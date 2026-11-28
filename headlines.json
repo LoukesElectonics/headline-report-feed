@@ -1,26 +1,38 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Saturday, 28 November 2026",
-    "display": "Saturday, November 28, 2026  5:58 PM AEDT (Australia/Sydney)",
-    "iso": "2026-11-28T17:58:54.148854+11:00",
-    "time": "5:58 PM AEDT",
+    "date": "Sunday, 29 November 2026",
+    "display": "Sunday, November 29, 2026  5:58 AM AEDT (Australia/Sydney)",
+    "iso": "2026-11-29T05:58:53.950493+11:00",
+    "time": "5:58 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
-    "rewrite": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
-    "url": "https://www.breitbart.com/politics/2026/11/27/half-dozen-trump-officials-moved-military-housing-iranian-death-threats/",
-    "source": "Breitbart",
-    "published": "2026-11-28T15:33:58+11:00",
-    "slot": "top",
+    "title": "Jess Wilson to become 51st Victorian premier as Coalition swept to state election victory",
+    "rewrite": "LANDSLIDE: Coalition sweeps Labor from power in Victoria after 12 years; Jess Wilson to be premier",
+    "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+    "source": "ABC News Australia",
+    "published": "2026-11-28T19:44:23+11:00",
+    "section": "VICTORIA",
     "urgent": false,
-    "section": "US",
+    "slot": "top",
     "is_new": false,
-    "summary": "CNN reported that about six civilian officials now live on military bases around Washington, including Treasury Secretary Scott Bessent, Secretary of State Marco Rubio, War Secretary Pete Hegseth, chief of staff Stephen Miller and Attorney General Todd Blanche. Bessent moved at the Secret Service's direction after Iranian threats against him escalated."
+    "summary": "Liberal leader Jess Wilson will be Victoria's 51st premier, and its first popularly elected female premier, after the Coalition ended 12 years of Labor government. Labor leader Ben Carroll lost his own seat of Niddrie and conceded before 8:30pm. Wilson campaigned on potholes, crime and state debt and claimed a 'mandate' to bring 'hope back to Victoria'."
   },
   "featured": [
+    {
+      "title": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
+      "rewrite": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
+      "url": "https://www.breitbart.com/politics/2026/11/27/half-dozen-trump-officials-moved-military-housing-iranian-death-threats/",
+      "source": "Breitbart",
+      "published": "2026-11-28T15:33:58+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "CNN reported that about six civilian officials now live on military bases around Washington, including Treasury Secretary Scott Bessent, Secretary of State Marco Rubio, War Secretary Pete Hegseth, chief of staff Stephen Miller and Attorney General Todd Blanche. Bessent moved at the Secret Service's direction after Iranian threats against him escalated."
+    },
     {
       "title": "U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from ‘Air and Sea’",
       "rewrite": "U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from 'Air and Sea'",
@@ -46,18 +58,6 @@
       "summary": "Sources told Reuters a breach of the Air Force's Cloud One platform, which runs on Microsoft, Amazon, Oracle and Alphabet services, was found during a system upgrade. The hackers reportedly reached its control plane, which could in theory expose data on munitions and aircraft. The Air Force said it does not comment on the security of specific networks."
     },
     {
-      "title": "Victoria's election day arrives, as state appears poised to dump Labor",
-      "rewrite": "Victoria's election day arrives, as state appears poised to dump Labor",
-      "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-day-arrives-ben-carroll-jess-wilson/107422598",
-      "source": "ABC News Australia",
-      "published": "2026-11-28T01:25:42+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "VICTORIA",
-      "is_new": false,
-      "summary": "Polls open today after a campaign marked by Labor's plunging polling and a last-minute Coalition policy dump, pitting the Coalition's Jess Wilson against Labor leader Ben Carroll. About half of Victoria's 4.7 million eligible voters had already voted early or by post."
-    },
-    {
       "title": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report",
       "rewrite": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report",
       "url": "https://www.foxnews.com/politics/mamdani-handed-95k-staff-raises-same-day-warned-12b-budget-deficit-report",
@@ -73,6 +73,54 @@
   "columns": {
     "left": [
       {
+        "title": "AOC leads DSA voting for party’s 2028 endorsement — as closest ‘Squad’ rival trails far behind",
+        "rewrite": "AOC leads DSA voting for party's 2028 endorsement — as closest 'Squad' rival trails far behind",
+        "url": "https://nypost.com/2026/11/28/us-news/aoc-leads-dsa-voting-for-partys-2028-endorsement-as-closest-squad-rival-trails-far-behind/",
+        "source": "New York Post",
+        "published": "2026-11-29T04:13:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Rep. Alexandria Ocasio-Cortez has emerged as the overwhelming favorite among Democratic Socialists of America members to run for president in 2028 racking up 73% of members votes so far -- despite lingering hostility over her past pro-Israel positions."
+      },
+      {
+        "title": "Boy, 12, charged with attempted murder in brutal NYC subway beatdown over noise",
+        "rewrite": "Boy, 12, charged with attempted murder in brutal NYC subway beatdown over noise",
+        "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
+        "source": "New York Post",
+        "published": "2026-11-29T03:18:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A 12-year-old boy is facing attempted murder charges for a sickening Brooklyn subway pummeling that nearly killed a straphanger who simply asked his attackers to keep the noise down, police and sources said."
+      },
+      {
+        "title": "Joe Rogan Tells GOP to Stop Acting Shocked by Voters Rejecting Their 'F*cking Chaos'",
+        "rewrite": "Joe Rogan Tells GOP to Stop Acting Shocked by Voters Rejecting Their 'F*cking Chaos'",
+        "url": "https://www.breitbart.com/entertainment/2026/11/28/joe-rogan-says-voters-elected-democrats-in-midterms-after-republicans-did-stupid-bulls/",
+        "source": "Breitbart",
+        "published": "2026-11-29T00:30:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in \"stupid bullshit\" that pushed voters toward Democrats."
+      },
+      {
+        "title": "Van Hollen’s Plan To Grow Dem Majority Hinges On Two New States",
+        "rewrite": "Van Hollen's Plan To Grow Dem Majority Hinges On Two New States",
+        "url": "https://www.dailywire.com/news/van-hollens-plan-to-grow-dem-majority-hinges-on-two-new-states",
+        "source": "Daily Wire",
+        "published": "2026-11-28T22:29:13+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Sen. Chris Van Hollen (D-MD), who is challenging Senate Minority Leader Chuck Schumer (D-NY) to lead Democrats next year, reaffirmed his support for statehood for Washington, D.C., and Puerto Rico during a Friday interview with Joy Reid."
+      },
+      {
         "title": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
         "rewrite": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
         "url": "https://nypost.com/2026/11/28/us-news/nyc-mayor-mamdani-has-surgery-after-tearing-achilles-tendon-playing-soccer/",
@@ -81,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York Mayor Zohran Mamdani underwent surgery Friday after tearing his right Achilles tendon last week in a soccer match against local journalists."
       },
       {
@@ -240,63 +288,16 @@
         "summary": "US President Donald Trump has marked Thanksgiving by publishing a message on Truth Social that took aim at deported immigrants, Somali-Americans in Minnesota, economic officials, journalists, and his political adversaries. Instead of a conventional expression of gratitude, the post, which appeared on this morning, read as a catalogue of grievances wrapped in mock holiday cheer."
       },
       {
-        "title": "Pete Hegseth's pastor mentor ignites firestorm with call for women to be stripped of their right to vote as he declares patriarchy is God's will",
-        "rewrite": "Pete Hegseth's pastor mentor ignites firestorm with call for women to be stripped of their right to vote...",
-        "url": "https://www.dailymail.com/news/article-16324401/Pete-Hegseths-pastor-mentor-women-vote.html?ns_campaign=1490",
+        "title": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
+        "rewrite": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
+        "url": "https://www.dailymail.com/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-11-27T05:28:56+11:00",
+        "published": "2026-11-29T00:02:20+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Doug Wilson is a self-described Christian nationalist who has called for women to be stripped of the right to vote. His most prominent follower is Secretary of War Pete Hegseth."
-      },
-      {
-        "title": "Macy's faces $1.7 MILLION price tag to inflate Thanksgiving Day parade balloons TWICE after Mamdani postpones it",
-        "rewrite": "Macy's faces $1.7 MILLION price tag to inflate Thanksgiving Day parade balloons TWICE after Mamdani...",
-        "url": "https://thepostmillennial.com/culture/macy-s-faces-usd1-7-million-price-tag-to-inflate-thanksgiving-day-parade-balloons-twice-after",
-        "source": "The Post Millennial",
-        "published": "2026-11-27T04:57:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false
-      },
-      {
-        "title": "Comer: 'I'm Pretty Confident that Donald Trump's Not Going to Fall for a Socialist Agenda'",
-        "rewrite": "Comer: 'I'm Pretty Confident that Donald Trump's Not Going to Fall for a Socialist Agenda'",
-        "url": "https://www.breitbart.com/clips/2026/11/26/comer-im-pretty-confident-that-donald-trumps-not-going-to-fall-for-a-socialist-agenda/",
-        "source": "Breitbart",
-        "published": "2026-11-27T03:34:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Wednesday on FNC's \"The Ingraham Angle,\" Rep. James Comer (R-KY) discussed President Donald Trump’s plan to meet with Sen.-elect Abdul El-Sayed (D-MI) to discuss a healthcare plan."
-      },
-      {
-        "title": "VA Supreme Court: State Acted Unconstitutionally in Disarming Felon",
-        "rewrite": "VA Supreme Court: State Acted Unconstitutionally in Disarming Felon",
-        "url": "https://www.breitbart.com/2nd-amendment/2026/11/26/va-supreme-court-state-acted-unconstitutionally-disarming-felon/",
-        "source": "Breitbart",
-        "published": "2026-11-27T03:28:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The VA Supreme Court overturned a lower court decision against Derek Ginevan, a felon who was disarmed and convicted in light of state law."
-      },
-      {
-        "title": "Schumer and Van Hollen court freshmen senators in feud for Senate leader post",
-        "rewrite": "Schumer and Van Hollen court freshmen senators in feud for Senate leader post",
-        "url": "https://www.washingtonexaminer.com/news/senate/4815647/schumer-van-hollen-court-freshmen-vote-senate-leader/",
-        "source": "Washington Examiner",
-        "published": "2026-11-26T23:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Senate Minority Leader Chuck Schumer (D-NY) and Sen. Chris Van Hollen (D-MD) are wooing their soon-to-be colleagues in their rivalry to be the next majority leader, a secret-ballot contest that will offer greater influence to the large class of incoming Senate Democrats than in sessions prior."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "It is understood that Doug Putman is preparing to put forward an offer to buy TG Jones, which traded under the name WH Smith for more than 200 years."
       },
       {
         "title": "France falls into recession after far-left riots break out across country in blow to Emmanuel Macron",
@@ -309,45 +310,21 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "France has fallen into recession after the European nation's economy shrank by more than the predicted figures. Emmanuel Macron is said to be facing a crisis after the economy plunged by 0.2 per cent in the third quarter between July and September. The shrinking of France's economy is bigger than the predicted 0.1 per cent figure."
-      },
-      {
-        "title": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
-        "rewrite": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
-        "url": "https://nypost.com/2026/11/26/business/marlboro-maker-altria-exploring-imperial-brands-takeover-in-big-tobacco-mega-deal/",
-        "source": "New York Post",
-        "published": "2026-11-27T05:19:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "The potential deal comes as the tobacco industry grapples with long-term declines in smoking and challenges in building up new revenue streams from alternatives like vapes."
-      },
-      {
-        "title": "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs",
-        "rewrite": "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs",
-        "url": "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs",
-        "source": "Fox News",
-        "published": "2026-11-27T00:56:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded."
-      },
-      {
-        "title": "Nearly ONE MILLION young people not in education, employment or training",
-        "rewrite": "Nearly ONE MILLION young people not in education, employment or training",
-        "url": "https://www.gbnews.com/news/unemployment-neets-education-employment-training-ons-figures",
-        "source": "GB News",
-        "published": "2026-11-26T20:50:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Almost one million young people are not in education, employment or training, latest figures from the Office for National Statistics have revealed. The percentage of 16 to 24-year-old \"Neets\" in the latest quarter was 12.7 per cent, remaining largely unchanged from the same period last year."
       }
     ],
     "center": [
+      {
+        "title": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
+        "rewrite": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
+        "url": "https://www.dailymail.com/news/article-16329073/Putin-spies-pay-girls-Ukrainian-soldiers-deaths.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T05:50:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Russian handlers are allegedly sending women and children money to rent flats for meetings, buy alcohol intended to be used in killings, and collect vials of poison."
+      },
       {
         "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
         "rewrite": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
@@ -357,7 +334,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
       },
       {
@@ -381,7 +358,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
       },
       {
@@ -470,54 +447,6 @@
         "summary": "President Volodymyr Zelensky's military adviser, Serhii 'Flash' Beskrestnov, said Ukraine's Blysk laser air defence systems had intercepted a jet-powered Iranian-made Shahed drone."
       },
       {
-        "title": "Putin, ‘the grandmaster of politics,’ showed restraint by not going nuclear on Ukraine, Kushner says",
-        "rewrite": "Putin, 'the grandmaster of politics,' showed restraint by not going nuclear on Ukraine, Kushner says",
-        "url": "https://nypost.com/2026/11/26/us-news/vladimir-putin-the-grandmaster-of-politics-showed-restraint-by-not-going-nuclear-on-ukraine-jared-kushner-says/",
-        "source": "New York Post",
-        "published": "2026-11-27T05:06:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russian tyrant Vladimir Putin has shown \"restraint\" in his bloody war on Ukraine by not deploying nuclear weapons, special envoy Jared Kushner claimed in an interview."
-      },
-      {
-        "title": "Kim Jong Un 'halts military aid for Putin after Kremlin comments about South Korea'",
-        "rewrite": "Kim Jong Un 'halts military aid for Putin after Kremlin comments about South Korea'",
-        "url": "https://www.dailymail.com/news/article-16324715/Kim-Jong-halts-military-aid-Putin-Kremlin-comments-South-Korea.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T04:01:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Ukraine's military intelligence says North Korea halted military aid to Russia, including KN-23 missiles and artillery shells, after a Russian deputy foreign minister offered to help ease tensions with Seoul. Pyongyang had sent about 14,000 troops to fight for Russia and was planning 40,000 more, according to the report."
-      },
-      {
-        "title": "Trump orders investigation into ‘fake’ GDP figures changed after midterms, alleges ‘purposeful’ error",
-        "rewrite": "Trump orders investigation into 'fake' GDP figures changed after midterms, alleges 'purposeful' error",
-        "url": "https://nypost.com/2026/11/26/us-news/president-trump-calls-for-probe-into-why-economic-growth-figures-revised-up-so-sharply-after-election-alleges-purposeful-error/",
-        "source": "New York Post",
-        "published": "2026-11-27T03:47:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The Bureau of Economic Analysis revised third-quarter GDP growth up from 3.4% to 4.3% annualised, the fastest in three years. Trump said on Truth Social the pre-election figures were 'FAKE' and called for an immediate investigation. The BEA said the revision reflected updated producer price data; so far there is no evidence the numbers were tampered with."
-      },
-      {
-        "title": "Two Italians killed in drone strike on Kuwait, Iran denies involvement",
-        "rewrite": "Two Italians killed in drone strike on Kuwait, Iran denies involvement",
-        "url": "https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996",
-        "source": "ABC News Australia",
-        "published": "2026-11-27T02:19:02+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Two Italian Rheinmetall technicians died when drones hit an air-defence surveillance station in Kuwait, Italian Foreign Minister Antonio Tajani said; a Kuwaiti and a Pakistani were injured. Kuwait called it an Iranian attack, which Iran's military denied. Two ships were also reported attacked in the Strait of Hormuz within 24 hours."
-      },
-      {
         "title": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
         "rewrite": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
         "url": "https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016",
@@ -526,7 +455,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Tributes are flowing for Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death has been attributed to medical complications."
       },
       {
@@ -538,7 +467,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is pending."
       },
       {
@@ -591,6 +520,30 @@
         "summary": "Recurring complaints about Albanese are where the conversations turn, including concerns about the worsening cost-of-living crisis on his watch."
       },
       {
+        "title": "One Nation finds its base in regional Victoria",
+        "rewrite": "One Nation finds its base in regional Victoria",
+        "url": "https://www.abc.net.au/news/2026-11-29/one-nation-regional-vic-election-results-geelong/107438258",
+        "source": "ABC News Australia",
+        "published": "2026-11-29T00:06:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "As a slow and complicated vote count continues, it is clear One Nation has found an electoral heartland in regional Victoria."
+      },
+      {
+        "title": "One Nation to The Age: ‘go and get stuffed’",
+        "rewrite": "One Nation to The Age: 'go and get stuffed'",
+        "url": "https://www.theage.com.au/national/victoria/one-nation-to-the-age-go-and-get-stuffed-20261128-p61i50.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-11-28T23:15:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "“To the editor of The Age - you can go and get stuffed,” said One Nation upper house candidate Mark Nicholson."
+      },
+      {
         "title": "Bendigo Writers Festival in 'unreserved' apology to author Abdel-Fattah",
         "rewrite": "Bendigo Writers Festival in 'unreserved' apology to author Abdel-Fattah",
         "url": "https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282",
@@ -599,45 +552,21 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Festival organiser Greater Bendigo City Council says it sincerely regrets infringing Palestinian Australian academic Dr Randa Abdel-Fattah's intellectual and artistic freedom."
       },
       {
-        "title": "Victorian Election: One Nation leader vows to cut government spending and expose decade of Victorian Cabinet decisions",
-        "rewrite": "Victorian Election: One Nation leader vows to cut government spending and expose decade of Victorian...",
-        "url": "https://7news.com.au/news/vic/vic-election-2026/victorian-election-one-nation-leader-vows-to-cut-government-spending-and-expose-decade-of-victorian-cabinet-decisions-c-23224398",
-        "source": "7News Victoria",
-        "published": "2026-11-28T09:51:37+11:00",
+        "title": "Victorian hot seats: ‘We beat them’: Shepparton mayor beats off One Nation threat",
+        "rewrite": "Victorian hot seats: 'We beat them': Shepparton mayor beats off One Nation threat",
+        "url": "https://www.theage.com.au/national/victoria/victorian-hot-seats-why-john-pesutto-is-betting-double-or-nothing-on-hawthorn-20261128-p61hi2.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-11-28T16:15:38+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Warren Pickering is facing a tight contest, with the final 7NEWS election model forecasting a 50-50 chance of him winning the Labor held Pakenham seat against the Liberals.",
-        "image": "https://images.7news.com.au/publication/C-23224398/ecd9fb51abe5ec0a7e5d1e6dd35299427101a405-16x9-x0y0w1280h720.png?imwidth=1200"
-      },
-      {
-        "title": "Live: Victorian Liberal costings reveal unannounced plan to scrap first home owner grant",
-        "rewrite": "Victorian Liberal costings reveal unannounced plan to scrap first home owner grant",
-        "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038",
-        "source": "ABC News Australia",
-        "published": "2026-11-28T07:00:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Victorians head to the polls today to decide who will lead Australia's second most populous state for the next four years. Follow live."
-      },
-      {
-        "title": "Victoria braces for political earthquake as angry voters head to polls",
-        "rewrite": "Victoria braces for political earthquake as angry voters head to polls",
-        "url": "https://7news.com.au/news/vic/vic-election-2026/victoria-braces-for-political-earthquake-as-angry-voters-head-to-polls-c-23223453",
-        "source": "7News Victoria",
-        "published": "2026-11-28T00:14:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "7NEWS Political Editor Mark Riley says voters will turn up with proverbial ‘bazookas to blow out a government’."
+        "is_new": true,
+        "image": "https://static.ffx.io/images/$zoom_0.2778927404295051%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_109%2C$y_78/t_crop_custom/q_86%2Cf_auto/70bd194573e34993aa62566274794082a6cfdf9a",
+        "summary": "In his winner’s speech, Shane Sali said it wasn’t the local candidate he’d been running against, but Pauline Hanson herself."
       },
       {
         "title": "Cyclist, 84, dies after hitting manhole cover residents say was reported for months",
@@ -653,6 +582,18 @@
       }
     ],
     "right": [
+      {
+        "title": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying weapons",
+        "rewrite": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying...",
+        "url": "https://www.dailymail.com/news/article-16328589/US-military-repelled-swarm-six-suspected-Iranian-drones-British-RAF-base-carrying-weapons.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T02:41:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Staff were told to shelter in place as security alerts rang out at RAF Lakenheath in Suffolk as the US military repelled a swarm of suspected Iranian drones."
+      },
       {
         "title": "Police arrest 33 in grooming gang probe after girls 'rounded up in taxis and raped at parties'",
         "rewrite": "Police arrest 33 in grooming gang probe after girls 'rounded up in taxis and raped at parties'",
@@ -726,18 +667,6 @@
         "summary": "Never was the gulf between the appearance of power and the exercise of it more obvious than when I went to the Foreign Office in Whitehall recently to see the Foreign Secretary, Ed Miliband."
       },
       {
-        "title": "Another huge crack in Labour's vow to deliver 1.5million new homes as additions to housing stock FELL last year to lowest for a decade - but Rayner refuses to drop key pledge",
-        "rewrite": "Another huge crack in Labour's vow to deliver 1.5million new homes as additions to housing stock FELL last...",
-        "url": "https://www.dailymail.com/news/article-16323899/Another-huge-crack-Labours-vow-deliver-1-5million-new-homes-additions-housing-stock-FELL-year-lowest-decade-Rayner-refuses-drop-key-pledge.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T01:03:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "New data published by the Ministry of Housing, Communities and Local Government (MHCLG) showed there were 203,690 net additional dwellings in England in 2025-26."
-      },
-      {
         "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
         "rewrite": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
         "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
@@ -746,7 +675,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Wall Street staged a strong comeback as the S&P 500 posted its largest weekly gain in more than a year, with investors returning to battered AI stocks."
       },
       {
@@ -822,6 +751,18 @@
         "summary": "Bargain hunters made the most of the Black Friday sales with cost conscious consumers snapping up deals."
       },
       {
+        "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+        "rewrite": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+        "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+        "source": "Cointelegraph",
+        "published": "2026-11-28T18:43:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
+      },
+      {
         "title": "Iran issues chilling Thanksgiving warning targeting America's biggest tech giants... with Amazon, Microsoft and Elon Musk's SpaceX in the crosshairs",
         "rewrite": "Iran issues chilling Thanksgiving warning targeting America's biggest tech giants... with Amazon,...",
         "url": "https://www.dailymail.com/news/article-16325373/Iran-Thanksgiving-Amazon-Microsoft.html?ns_campaign=1490",
@@ -870,16 +811,16 @@
         "summary": "On Tuesday’s broadcast of the Fox Business Network’s “Claman Countdown,” Sen. Kevin Cramer (R-ND) called for Congress to pass legislation codifying President Donald Trump’s export controls on advanced chips “so that it isn’t so flexible” and predicted it will pass"
       },
       {
-        "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-        "rewrite": "Musk's plan to send a million SpaceX data satellites into space approved",
-        "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
+        "title": "Actor and comedian PJ Gallagher dies aged 51",
+        "rewrite": "Actor and comedian PJ Gallagher dies aged 51",
+        "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
         "source": "BBC News",
-        "published": "2026-11-26T20:27:44+11:00",
+        "published": "2026-11-29T00:34:39+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders."
       },
       {
         "title": "‘The Hunting Wives’ Stars and Creator Break Down Margo and Sophie’s Dangerous Love Affair in Season 2: ‘It’s a F—-ed Up Commitment’ to ‘Move Past’ Murder",
@@ -952,29 +893,17 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "The former ESPN personality accused Creative Artists Agency of leaving her twisting in the wind when her outspoken comments sparked a backlash and the network allegedly demanded she apologize."
-      },
-      {
-        "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-        "rewrite": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
-        "source": "BBC News",
-        "published": "2026-11-27T01:44:26+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould."
       }
     ]
   },
-  "image_url": "https://media.breitbart.com/media/2026/11/trump-cabinet-rubio-bessent-hegseth-miller-wh-flickr-640x335.jpg",
-  "image_source_url": "https://www.breitbart.com/politics/2026/11/27/half-dozen-trump-officials-moved-military-housing-iranian-death-threats/",
+  "image_url": "https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+  "image_source_url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
   "counts": {
-    "total": 79,
+    "total": 73,
     "featured": 4,
     "columns": {
-      "left": 23,
-      "center": 25,
+      "left": 20,
+      "center": 22,
       "right": 26
     },
     "feeds_ok": 44,

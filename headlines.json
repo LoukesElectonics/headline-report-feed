@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Sunday, 29 November 2026",
-    "display": "Sunday, November 29, 2026  11:58 AM AEDT (Australia/Sydney)",
-    "iso": "2026-11-29T11:58:52.520695+11:00",
-    "time": "11:58 AM AEDT",
+    "display": "Sunday, November 29, 2026  5:59 PM AEDT (Australia/Sydney)",
+    "iso": "2026-11-29T17:59:24.257231+11:00",
+    "time": "5:59 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -73,6 +73,18 @@
   "columns": {
     "left": [
       {
+        "title": "US forces respond to suspected Iranian drone activity at UK air base",
+        "rewrite": "US forces respond to suspected Iranian drone activity at UK air base",
+        "url": "https://nypost.com/2026/11/28/us-news/us-forces-respond-to-suspected-iranian-drone-activity-at-uk-air-base/",
+        "source": "New York Post",
+        "published": "2026-11-29T14:46:48+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The US Air Force confirmed its security forces responded to about six unauthorised drones over RAF Lakenheath in Suffolk on 13 November, repelled with counter-drone technology. The Financial Times reported suspected Iranian involvement, which the USAF did not confirm; it said no personnel, aircraft or infrastructure were affected."
+      },
+      {
         "title": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
         "rewrite": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
         "url": "https://dailycaller.com/2026/11/28/just-how-many-gun-rights-decisions-could-be-resolved-after-supreme-court-decides-landmark-2a-case",
@@ -81,7 +93,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Surprising Virginia Supreme Court Decision Protects Gun Rights For Felons",
@@ -92,7 +104,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
@@ -103,7 +115,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A 15-year-old boy was found dead inside a notoriously violent NYC juvenile detention center early Saturday -- possibly from wounds he suffered in a brutal street stabbing just 10 days earlier, police and sources said."
       },
       {
@@ -115,7 +127,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Four days after the incident, the agency confirmed that its own staff had been receiving advance notice."
       },
       {
@@ -175,7 +187,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
@@ -297,18 +309,6 @@
         "is_new": false
       },
       {
-        "title": "SCOTUS Prepares To Scope Out Legality Of ‘Devastating’ AR-15 Bans",
-        "rewrite": "SCOTUS Prepares To Scope Out Legality Of 'Devastating' AR-15 Bans",
-        "url": "https://thefederalist.com/2026/11/27/scotus-prepares-to-scope-out-legality-of-devastating-ar-15-bans/",
-        "source": "The Federalist",
-        "published": "2026-11-27T23:25:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Democrat-led effort to ban these guns 'is really not driven by numbers or harm. It's driven by a political agenda that is just anti-gun in general.'"
-      },
-      {
         "title": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
         "rewrite": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
         "url": "https://www.dailymail.com/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html?ns_campaign=1490",
@@ -335,6 +335,30 @@
     ],
     "center": [
       {
+        "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+        "rewrite": "Israeli leadership rivals to hold critical talks to break election deadlock",
+        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+        "source": "BBC News",
+        "published": "2026-11-29T15:12:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
+      },
+      {
+        "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+        "rewrite": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+        "url": "https://www.washingtonexaminer.com/news/world/4817015/at-least-10-killed-across-ukraine-russia-downs-near-record-drones/",
+        "source": "Washington Examiner",
+        "published": "2026-11-29T10:55:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Russian drone attacks killed at least 10 civilians across Ukraine on Saturday, officials said, while Russia said it shot down a near-record number of Ukrainian drones overnight."
+      },
+      {
         "title": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
         "rewrite": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
         "url": "https://www.dailymail.com/news/article-16329335/Violent-student-protests-Albania-ugly-clashes-police.html?ns_campaign=1490",
@@ -343,7 +367,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Thousands of student protesters gathered in Tirana on Independence Day this Saturday before the demonstrations boiled over and turned ugly."
       },
       {
@@ -355,8 +379,20 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests."
+      },
+      {
+        "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+        "rewrite": "Costa Rica bars UN Special Rapporteur from entering country for award",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
+        "source": "BBC News",
+        "published": "2026-11-29T07:57:51+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport."
       },
       {
         "title": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
@@ -369,6 +405,18 @@
         "section": "WORLD",
         "is_new": false,
         "summary": "Russian handlers are allegedly sending women and children money to rent flats for meetings, buy alcohol intended to be used in killings, and collect vials of poison."
+      },
+      {
+        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+        "rewrite": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+        "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "source": "Fox News",
+        "published": "2026-11-29T00:19:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Zelenskyy called Vladimir Putin 'an aggressor and a killer', likened him to Adolf Hitler and argued he cannot be President Trump's friend, as Trump presses for a deal to end the war."
       },
       {
         "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
@@ -431,18 +479,6 @@
         "summary": "The mysterious death of Vladimir Putin's former bodyguard was recorded as suicide in secret Russian government files, it was revealed today."
       },
       {
-        "title": "Two men sanctioned over Iran-backed antisemitic arson attacks",
-        "rewrite": "Two men sanctioned over Iran-backed antisemitic arson attacks",
-        "url": "https://www.abc.net.au/news/2026-11-27/two-men-sanctioned-over-iran-backed-antisemitic-arson-attacks/107435226",
-        "source": "ABC News Australia",
-        "published": "2026-11-27T17:22:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Two men accused of organising the 2024 arson attacks in Sydney and Melbourne from abroad have been hit with sanctions."
-      },
-      {
         "title": "One in 10 homes sitting empty in some WA towns",
         "rewrite": "One in 10 homes sitting empty in some WA towns",
         "url": "https://www.abc.net.au/news/2026-11-29/report-ghost-homes-western-australia-housing-woes/107374588",
@@ -451,7 +487,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "There is a call to address empty and uninhabitable \"ghost homes\" in Western Australia to alleviate housing woes."
       },
       {
@@ -504,18 +540,6 @@
         "summary": "Sales of Australian wine have overtaken previous production volumes, but a glut of millions of litres persists."
       },
       {
-        "title": "Ex-NSW Liberal MP jailed for two years over rape of 13yo boy",
-        "rewrite": "Ex-NSW Liberal MP jailed for two years over rape of 13yo boy",
-        "url": "https://www.abc.net.au/news/2026-11-27/former-nsw-liberal-mp-rory-amon-jailed-2-years-rape-13yo-boy/107435644",
-        "source": "ABC News Australia",
-        "published": "2026-11-27T16:36:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The 13-year-old boy told the NSW Supreme Court the abuse inflicted by Rory Amon had led him \"down a path of self-harm and suffering\"."
-      },
-      {
         "title": "Victorian election: One Nation will have ‘sleepless’ nights over underwhelming results, expert says",
         "rewrite": "Victorian election: One Nation will have 'sleepless' nights over underwhelming results, expert says",
         "url": "https://7news.com.au/news/victorian-election-one-nation-will-have-sleepless-nights-over-underwhelming-results-expert-says-c-23226690",
@@ -524,7 +548,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "One Nation finds its base in regional Victoria",
@@ -586,20 +610,8 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
-        "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
-      },
-      {
-        "title": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying weapons",
-        "rewrite": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying...",
-        "url": "https://www.dailymail.com/news/article-16328589/US-military-repelled-swarm-six-suspected-Iranian-drones-British-RAF-base-carrying-weapons.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T02:41:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
         "is_new": false,
-        "summary": "Staff were told to shelter in place as security alerts rang out at RAF Lakenheath in Suffolk as the US military repelled a swarm of suspected Iranian drones."
+        "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
       },
       {
         "title": "Police arrest 33 in grooming gang probe after girls 'rounded up in taxis and raped at parties'",
@@ -658,7 +670,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
       },
       {
@@ -722,16 +734,28 @@
         "summary": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance."
       },
       {
-        "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
-        "rewrite": "Ethereum devs set Glamsterdam's Hoodi rollout for mid-December after delays",
-        "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays",
-        "source": "Cointelegraph",
-        "published": "2026-11-27T15:47:36+11:00",
+        "title": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives",
+        "rewrite": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two...",
+        "url": "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T17:04:04+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Elon Musk's Starlink fired two executives after Iran used the satellite internet services in attacks on ‌US forces after the United States and Israel launched strikes against Iran."
+      },
+      {
+        "title": "Google halts 'illegal construction' of Belgian AI data centre",
+        "rewrite": "Google halts 'illegal construction' of Belgian AI data centre",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+        "source": "BBC News",
+        "published": "2026-11-29T13:28:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
       },
       {
         "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
@@ -742,7 +766,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
       },
       {
@@ -754,7 +778,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "College Board is investigating a cyberattack it believes was carried out with artificial intelligence tools after hackers gained access to systems students and professionals use to create accounts and apply for financial aid. The nonprofit organization, which administers the SAT and Advanced Placement exams, disclosed the breach in a security update Friday."
       },
       {
@@ -770,16 +794,16 @@
         "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
       },
       {
-        "title": "Iran issues chilling Thanksgiving warning targeting America's biggest tech giants... with Amazon, Microsoft and Elon Musk's SpaceX in the crosshairs",
-        "rewrite": "Iran issues chilling Thanksgiving warning targeting America's biggest tech giants... with Amazon,...",
-        "url": "https://www.dailymail.com/news/article-16325373/Iran-Thanksgiving-Amazon-Microsoft.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T16:41:44+11:00",
+        "title": "The Beach Boys co-founder Mike Love dies aged 85",
+        "rewrite": "The Beach Boys co-founder Mike Love dies aged 85",
+        "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+        "source": "BBC News",
+        "published": "2026-11-29T16:58:50+11:00",
         "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Mehr News, which is based in Tehran and sponsored by the Iranian government, put out the message on their Telegram account Thursday afternoon."
+        "urgent": true,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Love died on Saturday evening surrounded by family, his publicist said; no cause was given. He co-founded the band in 1961 with cousins including Brian Wilson and sang on hits such as Good Vibrations and California Girls. His final performance was on 10 October at Nashville's Ryman Auditorium."
       },
       {
         "title": "Netflix viewers will now be forced to pay the £180 BBC licence fee",
@@ -790,8 +814,20 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Netflix users will be forced to pay a £180 licence fee in new plans to keep the BBC afloat. A TV licence is currently only required for watching live TV or to use BBC iPlayer. But a major overhaul will mandate a licence to watch on streaming platforms, including Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW and HBO Max, in addition to subscription costs."
+      },
+      {
+        "title": "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His ‘Last Movie’: ‘I Don’t Have as Much Patience as I Once Had’",
+        "rewrite": "David Fincher Says 'The Further Mis-Adventures of Cliff Booth' Could Be His 'Last Movie': 'I Don't Have as...",
+        "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
+        "source": "Variety",
+        "published": "2026-11-29T11:06:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "“The Further Mis-Adventures of Cliff Booth” might just be the last film helmed by David Fincher, the director announced while guesting on a recent episode of The Ringer’s “Big Picture” podcast. “I worry about my priorities changing. I mean, my priorities have already changed,” he explained."
       },
       {
         "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
@@ -802,7 +838,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Actor and comedian PJ Gallagher dies aged 51",
@@ -845,12 +881,12 @@
   "image_url": "https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
   "image_source_url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
   "counts": {
-    "total": 69,
+    "total": 72,
     "featured": 4,
     "columns": {
       "left": 22,
-      "center": 20,
-      "right": 22
+      "center": 22,
+      "right": 23
     },
     "feeds_ok": 44,
     "feeds_failed": 6

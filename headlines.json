@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Sunday, 29 November 2026",
-    "display": "Sunday, November 29, 2026  5:58 AM AEDT (Australia/Sydney)",
-    "iso": "2026-11-29T05:58:53.950493+11:00",
-    "time": "5:58 AM AEDT",
+    "display": "Sunday, November 29, 2026  11:58 AM AEDT (Australia/Sydney)",
+    "iso": "2026-11-29T11:58:52.520695+11:00",
+    "time": "11:58 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -73,6 +73,52 @@
   "columns": {
     "left": [
       {
+        "title": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
+        "rewrite": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
+        "url": "https://dailycaller.com/2026/11/28/just-how-many-gun-rights-decisions-could-be-resolved-after-supreme-court-decides-landmark-2a-case",
+        "source": "Daily Caller",
+        "published": "2026-11-29T09:21:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
+        "title": "Surprising Virginia Supreme Court Decision Protects Gun Rights For Felons",
+        "rewrite": "Surprising Virginia Supreme Court Decision Protects Gun Rights For Felons",
+        "url": "https://dailycaller.com/2026/11/28/this-states-supreme-court-unanimously-decided-felons-wont-automatically-lose-2a-rights",
+        "source": "Daily Caller",
+        "published": "2026-11-29T08:59:33+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
+        "title": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
+        "rewrite": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
+        "url": "https://nypost.com/2026/11/28/us-news/boy-15-found-dead-at-brooklyns-crossroads-juvenile-center/",
+        "source": "New York Post",
+        "published": "2026-11-29T07:53:51+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A 15-year-old boy was found dead inside a notoriously violent NYC juvenile detention center early Saturday -- possibly from wounds he suffered in a brutal street stabbing just 10 days earlier, police and sources said."
+      },
+      {
+        "title": "Port of Seattle walks back claim it had no knowledge of ICE operation to arrest illegal immigrant father, daughter at Sea-Tac airport",
+        "rewrite": "Port of Seattle walks back claim it had no knowledge of ICE operation to arrest illegal immigrant father,...",
+        "url": "https://thepostmillennial.com/news/port-of-seattle-walks-back-claim-it-had-no-knowledge-of-ice-operation-to-arrest-illegal",
+        "source": "The Post Millennial",
+        "published": "2026-11-29T07:50:51+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Four days after the incident, the agency confirmed that its own staff had been receiving advance notice."
+      },
+      {
         "title": "AOC leads DSA voting for party’s 2028 endorsement — as closest ‘Squad’ rival trails far behind",
         "rewrite": "AOC leads DSA voting for party's 2028 endorsement — as closest 'Squad' rival trails far behind",
         "url": "https://nypost.com/2026/11/28/us-news/aoc-leads-dsa-voting-for-partys-2028-endorsement-as-closest-squad-rival-trails-far-behind/",
@@ -81,7 +127,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Rep. Alexandria Ocasio-Cortez has emerged as the overwhelming favorite among Democratic Socialists of America members to run for president in 2028 racking up 73% of members votes so far -- despite lingering hostility over her past pro-Israel positions."
       },
       {
@@ -93,7 +139,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A 12-year-old boy is facing attempted murder charges for a sickening Brooklyn subway pummeling that nearly killed a straphanger who simply asked his attackers to keep the noise down, police and sources said."
       },
       {
@@ -105,7 +151,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in \"stupid bullshit\" that pushed voters toward Democrats."
       },
       {
@@ -117,8 +163,19 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Sen. Chris Van Hollen (D-MD), who is challenging Senate Minority Leader Chuck Schumer (D-NY) to lead Democrats next year, reaffirmed his support for statehood for Washington, D.C., and Puerto Rico during a Friday interview with Joy Reid."
+      },
+      {
+        "title": "Trump's 43 Nvidia trades laid bare... and the sale 'days after Rubio's Jensen Huang spy warning'",
+        "rewrite": "Trump's 43 Nvidia trades laid bare... and the sale 'days after Rubio's Jensen Huang spy warning'",
+        "url": "https://www.dailymail.com/news/article-16327459/trump-nvidia-trades-marco-rubio-jensen-huang.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-28T18:15:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
       },
       {
         "title": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
@@ -252,42 +309,6 @@
         "summary": "The Democrat-led effort to ban these guns 'is really not driven by numbers or harm. It's driven by a political agenda that is just anti-gun in general.'"
       },
       {
-        "title": "NYC public advocate says Thanksgiving is ‘commemoration of horrible time’ for some as Mamdani, AG James look on",
-        "rewrite": "NYC public advocate says Thanksgiving is 'commemoration of horrible time' for some as Mamdani, AG James...",
-        "url": "https://nypost.com/2026/11/26/us-news/nyc-public-advocate-says-thanksgiving-is-commemoration-of-horrible-time-for-some/",
-        "source": "New York Post",
-        "published": "2026-11-27T11:24:02+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "NYC Public Advocate Jumaane Williams said Thanksgiving \"is a commemoration of a horrible time in history,” at a holiday meal event in Harlem on Thursday."
-      },
-      {
-        "title": "Democratic kingmaker who chose Biden AND Kamala champions new 2028 prospect… but White House buzz sparks panic",
-        "rewrite": "Democratic kingmaker who chose Biden AND Kamala champions new 2028 prospect… but White House buzz sparks panic",
-        "url": "https://www.dailymail.com/news/us-politics/article-16301051/biden-jim-clyburn-aoc-south-carolina-president.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T10:55:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Despite being a former Vice President, Joe Biden was trailing his Democratic rival Bernie Sanders to be the party's next candidate for president in early 2020. Enter the kingmaker."
-      },
-      {
-        "title": "Donald Trump thanks 'murderers and rapists' deported from US in Thanksgiving address",
-        "rewrite": "Donald Trump thanks 'murderers and rapists' deported from US in Thanksgiving address",
-        "url": "https://www.gbnews.com/politics/us/donald-trump-thanks-murderers-rapists-thanksgiving-address",
-        "source": "GB News",
-        "published": "2026-11-27T10:04:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "US President Donald Trump has marked Thanksgiving by publishing a message on Truth Social that took aim at deported immigrants, Somali-Americans in Minnesota, economic officials, journalists, and his political adversaries. Instead of a conventional expression of gratitude, the post, which appeared on this morning, read as a catalogue of grievances wrapped in mock holiday cheer."
-      },
-      {
         "title": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
         "rewrite": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
         "url": "https://www.dailymail.com/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html?ns_campaign=1490",
@@ -296,7 +317,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "It is understood that Doug Putman is preparing to put forward an offer to buy TG Jones, which traded under the name WH Smith for more than 200 years."
       },
       {
@@ -314,6 +335,30 @@
     ],
     "center": [
       {
+        "title": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
+        "rewrite": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
+        "url": "https://www.dailymail.com/news/article-16329335/Violent-student-protests-Albania-ugly-clashes-police.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T09:02:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Thousands of student protesters gathered in Tirana on Independence Day this Saturday before the demonstrations boiled over and turned ugly."
+      },
+      {
+        "title": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
+        "rewrite": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine...",
+        "url": "https://www.dailymail.com/news/article-16328547/refugee-Iran-Amnesty-Palestine-praise-ayatollah.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T08:59:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests."
+      },
+      {
         "title": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
         "rewrite": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
         "url": "https://www.dailymail.com/news/article-16329073/Putin-spies-pay-girls-Ukrainian-soldiers-deaths.html?ns_campaign=1490",
@@ -322,7 +367,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Russian handlers are allegedly sending women and children money to rent flats for meetings, buy alcohol intended to be used in killings, and collect vials of poison."
       },
       {
@@ -398,53 +443,16 @@
         "summary": "Two men accused of organising the 2024 arson attacks in Sydney and Melbourne from abroad have been hit with sanctions."
       },
       {
-        "title": "Trump Tells U.S. Troops Victory over Iran Is ‘at Hand’: Tehran Has ‘Every Chance’ to Make Deal",
-        "rewrite": "Trump Tells U.S. Troops Victory over Iran Is 'at Hand': Tehran Has 'Every Chance' to Make Deal",
-        "url": "https://www.breitbart.com/politics/2026/11/26/trump-u-s-troops-victory-iran-hand/",
-        "source": "Breitbart",
-        "published": "2026-11-27T13:51:39+11:00",
+        "title": "One in 10 homes sitting empty in some WA towns",
+        "rewrite": "One in 10 homes sitting empty in some WA towns",
+        "url": "https://www.abc.net.au/news/2026-11-29/report-ghost-homes-western-australia-housing-woes/107374588",
+        "source": "ABC News Australia",
+        "published": "2026-11-29T09:00:05+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "On Thanksgiving calls to deployed service members, Trump said 'we have victory at hand' against Iran, whenever he wants it. He said Washington was giving Tehran 'every chance to make a deal and save a lot of lives' but doubted it would. A fighter squadron commander flying from Saudi Arabia said Iran was 'starting to run out of things'."
-      },
-      {
-        "title": "Horror of young singer lashed 74 times for daring to show her hair",
-        "rewrite": "Horror of young singer lashed 74 times for daring to show her hair",
-        "url": "https://www.dailymail.com/news/article-16325301/Horror-young-singer-lashed-74-times-daring-hair.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T10:33:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The brutal punishment meted out to an Iranian singer has become the focus of global condemnation. Parastoo Ahmadi, 29, is nursing 74 agonising welts across her back"
-      },
-      {
-        "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
-        "rewrite": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
-        "url": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-        "source": "Fox News",
-        "published": "2026-11-27T10:19:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/kuwait-iran-us-air-force-jets.jpg"
-      },
-      {
-        "title": "Ukraine 'shoots down Russian drone with a laser in world first'",
-        "rewrite": "Ukraine 'shoots down Russian drone with a laser in world first'",
-        "url": "https://www.dailymail.com/news/article-16325015/Ukraine-shoots-Russian-drone-laser-world-first.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T08:29:14+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "President Volodymyr Zelensky's military adviser, Serhii 'Flash' Beskrestnov, said Ukraine's Blysk laser air defence systems had intercepted a jet-powered Iranian-made Shahed drone."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "There is a call to address empty and uninhabitable \"ghost homes\" in Western Australia to alleviate housing woes."
       },
       {
         "title": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
@@ -508,16 +516,15 @@
         "summary": "The 13-year-old boy told the NSW Supreme Court the abuse inflicted by Rory Amon had led him \"down a path of self-harm and suffering\"."
       },
       {
-        "title": "It isn't easy under Albanese... except for Pauline Hanson. How PM has fuelled One Nation leader's rise and rise: PETER VAN ONSELEN",
-        "rewrite": "It isn't easy under Albanese... except for Pauline Hanson. How PM has fuelled One Nation leader's rise and...",
-        "url": "https://www.dailymail.com/news/article-16325369/albanese-one-nation-poll-surge-cost-living-hanson.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T10:36:53+11:00",
+        "title": "Victorian election: One Nation will have ‘sleepless’ nights over underwhelming results, expert says",
+        "rewrite": "Victorian election: One Nation will have 'sleepless' nights over underwhelming results, expert says",
+        "url": "https://7news.com.au/news/victorian-election-one-nation-will-have-sleepless-nights-over-underwhelming-results-expert-says-c-23226690",
+        "source": "7News Victoria",
+        "published": "2026-11-29T10:01:49+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Recurring complaints about Albanese are where the conversations turn, including concerns about the worsening cost-of-living crisis on his watch."
+        "section": "VICTORIA",
+        "is_new": true
       },
       {
         "title": "One Nation finds its base in regional Victoria",
@@ -528,7 +535,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "As a slow and complicated vote count continues, it is clear One Nation has found an electoral heartland in regional Victoria."
       },
       {
@@ -540,7 +547,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "“To the editor of The Age - you can go and get stuffed,” said One Nation upper house candidate Mark Nicholson."
       },
       {
@@ -564,24 +571,24 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.ffx.io/images/$zoom_0.2778927404295051%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_109%2C$y_78/t_crop_custom/q_86%2Cf_auto/70bd194573e34993aa62566274794082a6cfdf9a",
         "summary": "In his winner’s speech, Shane Sali said it wasn’t the local candidate he’d been running against, but Pauline Hanson herself."
-      },
-      {
-        "title": "Cyclist, 84, dies after hitting manhole cover residents say was reported for months",
-        "rewrite": "Cyclist, 84, dies after hitting manhole cover residents say was reported for months",
-        "url": "https://7news.com.au/news/vic/cyclist-84-dies-after-hitting-manhole-cover-residents-say-was-reported-for-months-c-23223607",
-        "source": "7News Victoria",
-        "published": "2026-11-27T22:42:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "‘It’s been a problem for quite some time, but now, of course, they’re very worried. Now someone died.’"
       }
     ],
     "right": [
+      {
+        "title": "Mother of Bangladeshi family of five weeps 'is she alive?' after girl, 16, is 'murdered' - as police arrest man 'known to her' at airport",
+        "rewrite": "Mother of Bangladeshi family of five weeps 'is she alive?' after girl, 16, is 'murdered' - as police...",
+        "url": "https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-29T08:43:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
+      },
       {
         "title": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying weapons",
         "rewrite": "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying...",
@@ -591,7 +598,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Staff were told to shelter in place as security alerts rang out at RAF Lakenheath in Suffolk as the US military repelled a swarm of suspected Iranian drones."
       },
       {
@@ -643,28 +650,16 @@
         "summary": "Mohammad al-Hassani, 35, who has been stripped of his British citizenship, is among a group of men charged with planning Iran-backed terrorist plots in Europe."
       },
       {
-        "title": "Don't worry about AI... Quantum computing might well get you first, Bank Of England boss warns",
-        "rewrite": "Don't worry about AI... Quantum computing might well get you first, Bank Of England boss warns",
-        "url": "https://www.dailymail.com/money/markets/article-16325191/AI-Thats-Theres-bigger-tech-threat-says-Bank-England-boss.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T13:30:22+11:00",
+        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "rewrite": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+        "source": "CoinDesk",
+        "published": "2026-11-29T06:06:11+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Even as the threat of cyber attacks powered by AI mounts, Andrew Bailey said advances in quantum computing - which could unlock passwords - may add fresh dangers."
-      },
-      {
-        "title": "Why are Burnham and Miliband doing NOTHING to help my poor mother, locked in a rat-infested Iranian jail cell on trumped-up spying charges?",
-        "rewrite": "Why are Burnham and Miliband doing NOTHING to help my poor mother, locked in a rat-infested Iranian jail...",
-        "url": "https://www.dailymail.com/news/article-16325305/Miliband-mother-jail-Iranian-spying.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-27T11:01:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Never was the gulf between the appearance of power and the exercise of it more obvious than when I went to the Foreign Office in Whitehall recently to see the Foreign Secretary, Ed Miliband."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
       },
       {
         "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
@@ -739,16 +734,28 @@
         "summary": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts."
       },
       {
-        "title": "Rising interest rates fail to dampen Black Friday sales frenzy",
-        "rewrite": "Rising interest rates fail to dampen Black Friday sales frenzy",
-        "url": "https://www.abc.net.au/news/2026-11-27/black-friday-sales/107433526",
-        "source": "ABC News Australia",
-        "published": "2026-11-27T11:57:27+11:00",
+        "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+        "rewrite": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
+        "source": "BBC News",
+        "published": "2026-11-29T08:22:56+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bargain hunters made the most of the Black Friday sales with cost conscious consumers snapping up deals."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
+      },
+      {
+        "title": "College Board investigates AI cyberattack gaining access to student information",
+        "rewrite": "College Board investigates AI cyberattack gaining access to student information",
+        "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+        "source": "Washington Examiner",
+        "published": "2026-11-29T08:14:01+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "College Board is investigating a cyberattack it believes was carried out with artificial intelligence tools after hackers gained access to systems students and professionals use to create accounts and apply for financial aid. The nonprofit organization, which administers the SAT and Advanced Placement exams, disclosed the breach in a security update Friday."
       },
       {
         "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
@@ -759,7 +766,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
       },
       {
@@ -775,40 +782,27 @@
         "summary": "Mehr News, which is based in Tehran and sponsored by the Iranian government, put out the message on their Telegram account Thursday afternoon."
       },
       {
-        "title": "Elon Musk announces two SpaceX shares for every American child",
-        "rewrite": "Elon Musk announces two SpaceX shares for every American child",
-        "url": "https://www.washingtonexaminer.com/news/business/4816338/elon-musk-two-spacex-shares-every-american-child/",
-        "source": "Washington Examiner",
-        "published": "2026-11-27T10:27:52+11:00",
+        "title": "Netflix viewers will now be forced to pay the £180 BBC licence fee",
+        "rewrite": "Netflix viewers will now be forced to pay the £180 BBC licence fee",
+        "url": "https://www.gbnews.com/news/netflix-forced-to-pay-180-bbc-licence-fee",
+        "source": "GB News",
+        "published": "2026-11-29T11:23:04+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "SpaceX CEO Elon Musk announced the gifting of two SpaceX shares to every American child. The company on Wednesday said the shares will be distributed to Trump Accounts, tax-advantaged investment accounts for all children in the United States opened in the president’s name last year."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Netflix users will be forced to pay a £180 licence fee in new plans to keep the BBC afloat. A TV licence is currently only required for watching live TV or to use BBC iPlayer. But a major overhaul will mandate a licence to watch on streaming platforms, including Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW and HBO Max, in addition to subscription costs."
       },
       {
-        "title": "Asia made a big AI bet on Nvidia. What happens now?",
-        "rewrite": "Asia made a big AI bet on Nvidia. What happens now?",
-        "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
-        "source": "BBC News",
-        "published": "2026-11-27T10:08:12+11:00",
+        "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
+        "rewrite": "Danny Trejo Says He Tried to Exit Daily Wire's Pro-ICE Film 'Pawn Shop' But Was Told They'd 'Sue the Hell...",
+        "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
+        "source": "Variety",
+        "published": "2026-11-29T09:26:43+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
-      },
-      {
-        "title": "GOP Sen. Cramer: Need to Codify Trump Chips EO 'So That It Isn't So Flexible'",
-        "rewrite": "GOP Sen. Cramer: Need to Codify Trump Chips EO 'So That It Isn't So Flexible'",
-        "url": "https://www.breitbart.com/clips/2026/11/26/gop-sen-cramer-need-to-codify-trump-chips-eo-so-that-it-isnt-so-flexible/",
-        "source": "Breitbart",
-        "published": "2026-11-27T09:52:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "On Tuesday’s broadcast of the Fox Business Network’s “Claman Countdown,” Sen. Kevin Cramer (R-ND) called for Congress to pass legislation codifying President Donald Trump’s export controls on advanced chips “so that it isn’t so flexible” and predicted it will pass"
+        "section": "ENTERTAINMENT",
+        "is_new": true
       },
       {
         "title": "Actor and comedian PJ Gallagher dies aged 51",
@@ -819,7 +813,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders."
       },
       {
@@ -845,66 +839,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "A TV channel exposed by GB News for backing the Iranian regime has had its broadcast license revoked by OfCom. The regulator said in an announcement today that Lualua TV had broadcast a speech that glorified the Hamas October 7 terrorist atrocities."
-      },
-      {
-        "title": "Melissa Gilbert Expresses “Undying Gratitude” After Timothy Busfield’s Child Sex Abuse Case Dismissed",
-        "rewrite": "Melissa Gilbert Expresses \"Undying Gratitude\" After Timothy Busfield's Child Sex Abuse Case Dismissed",
-        "url": "https://www.hollywoodreporter.com/news/general-news/melissa-gilbert-gratitude-timothy-busfield-case-dismissed-1236764064/",
-        "source": "Hollywood Reporter",
-        "published": "2026-11-27T12:57:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "\"This Thanksgiving I’m incredibly grateful for all those who came running toward us this year,\" she wrote in a lengthy Instagram post."
-      },
-      {
-        "title": "‘Blade Runner 2099’ Boss Silka Luisa on What the Finale Means for Replicants and the Fate of Cora and Olwen",
-        "rewrite": "'Blade Runner 2099' Boss Silka Luisa on What the Finale Means for Replicants and the Fate of Cora and Olwen",
-        "url": "https://variety.com/2026/tv/news/blade-runner-2099-finale-cora-olwen-fates-1236958380/",
-        "source": "Variety",
-        "published": "2026-11-27T12:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "SPOILER ALERT: This article contains major spoilers for the finale of “Blade Runner 2099,” now streaming on Prime Video. In the finale of “Blade Runner 2099,” the future of humanity is anything but certain."
-      },
-      {
-        "title": "Gerald R. Molen, Oscar-Winning ‘Schindler’s List’ Producer, Dies at 91",
-        "rewrite": "Gerald R. Molen, Oscar-Winning 'Schindler's List' Producer, Dies at 91",
-        "url": "https://variety.com/2026/film/news/gerald-r-molen-dead-schindlers-list-producer-1236959200/",
-        "source": "Variety",
-        "published": "2026-11-27T10:33:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Gerald R. Molen, the Oscar-winning producer behind Steven Spielberg’s “Schindler’s List,” has died. He was 91. Molen’s death was announced by his great-niece, Rachel Lorraine Pullan, in an Instagram post on Sunday."
-      },
-      {
-        "title": "Ex-ESPN star Sage Steele settles explosive lawsuit against Hollywood talent giant over COVID vaccine backlash",
-        "rewrite": "Ex-ESPN star Sage Steele settles explosive lawsuit against Hollywood talent giant over COVID vaccine backlash",
-        "url": "https://nypost.com/2026/11/26/us-news/sage-steele-settles-covid-19-and-freedom-of-speech-lawsuit-with-caa/",
-        "source": "New York Post",
-        "published": "2026-11-27T09:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "The former ESPN personality accused Creative Artists Agency of leaving her twisting in the wind when her outspoken comments sparked a backlash and the network allegedly demanded she apologize."
       }
     ]
   },
   "image_url": "https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
   "image_source_url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
   "counts": {
-    "total": 73,
+    "total": 69,
     "featured": 4,
     "columns": {
-      "left": 20,
-      "center": 22,
-      "right": 26
+      "left": 22,
+      "center": 20,
+      "right": 22
     },
     "feeds_ok": 44,
     "feeds_failed": 6

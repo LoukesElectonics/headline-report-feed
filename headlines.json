@@ -1,26 +1,50 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Monday, 30 November 2026",
-    "display": "Monday, November 30, 2026  5:58 PM AEDT (Australia/Sydney)",
-    "iso": "2026-11-30T17:58:09.628593+11:00",
-    "time": "5:58 PM AEDT",
+    "date": "Tuesday, 1 December 2026",
+    "display": "Tuesday, December 1, 2026  6:04 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-01T06:04:18.823822+11:00",
+    "time": "6:04 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-    "rewrite": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-    "url": "https://www.washingtonexaminer.com/news/world/4817285/us-strikes-iranian-vessel-mines-strait-of-hormuz-centcom/",
+    "title": "Iran vows to break US blockade as Trump holds back on strikes",
+    "rewrite": "Iran vows to break US blockade as Trump holds back on strikes",
+    "url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
     "source": "Washington Examiner",
-    "published": "2026-11-30T14:48:08+11:00",
+    "published": "2026-12-01T05:03:38+11:00",
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
     "is_new": true,
-    "summary": "CENTCOM said a US military aircraft fired a precision munition that destroyed an IRGC sea drone in the Strait of Hormuz on Sunday night before any mines were laid. The strike came two days after US forces disabled an Iranian commercial vessel trying to break the US naval blockade."
+    "summary": "Iran's security council secretary Mohsen Rezaei told CNN on Monday that Tehran has 'prepared ourselves to break the blockade' the US enforces in the Strait of Hormuz. It comes as Trump weighs resuming direct strikes, while US forces keep up targeted hits, including Sunday's destruction of an IRGC mine-laying sea drone."
   },
   "featured": [
+    {
+      "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
+      "rewrite": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
+      "url": "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-01T04:54:08+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "Estonia's road and pedestrian crossings with Russia close at 7pm local time Monday and may stay shut for about six months. Tallinn says they reopen only if Russia ends its war in Ukraine and its 'aggressive acts' against Europe, after a foiled Russian attack on the country earlier this year."
+    },
+    {
+      "title": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing, startling poll shows",
+      "rewrite": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing,...",
+      "url": "https://nypost.com/2026/11/30/us-news/republican-party-favorability-at-lowest-point-since-2013-debt-ceiling-crisis-after-midterm-drubbing-startling-poll-shows/",
+      "source": "New York Post",
+      "published": "2026-12-01T05:26:11+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
+    },
     {
       "title": "Trump faces rare GOP mutiny over Nvidia’s Jensen Huang: ‘No national security risk? Based on what?’",
       "rewrite": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang: 'No national security risk? Based on what?'",
@@ -44,34 +68,58 @@
       "section": "UK",
       "is_new": false,
       "summary": "Mohammed Ali Al-Hassani, 35, a London security company boss accused in US court papers of directing at least 20 plots this year including the RAF Fairford attempt, fled Britain while on police bail for alleged drug-driving. A US indictment says he has been in Iraq since March and is now hiding in Iran."
-    },
-    {
-      "title": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
-      "rewrite": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
-      "url": "https://dailycaller.com/2026/11/29/nikki-haley-nbc-newskristen-welker-meet-press-iran-war-deal-jd-vance",
-      "source": "Daily Caller",
-      "published": "2026-11-30T04:42:49+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "On NBC's Meet the Press, Haley said Trump's strikes on Iran were 'the right thing to do', rejecting JD Vance's view that the war cost Republicans the midterms. She said the mistake was trying to negotiate with Tehran afterwards and urged the US to 'finish this'."
-    },
-    {
-      "title": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin to face further costs every time he targets the West",
-      "rewrite": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin...",
-      "url": "https://www.dailymail.com/news/article-16330457/Former-PMs-calls-250bn-frozen-Russian-assets-sent-Ukraine-demands-Putin-face-costs-time-targets-West.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-11-30T05:21:47+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": false,
-      "summary": "Former UK military chief Sir Tony Radakin and ex-CIA director David Petraeus want an initial EUR 10bn of frozen Russian money released to Kyiv, with further tranches each time Russia commits a hostile act against the West. Rishi Sunak, Boris Johnson and Lord Cameron back the plan, the Sunday Times reported."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Vance’s sit-down with CEO who boasted of ‘doing it for the jihad’ sparks conservative uproar",
+        "rewrite": "Vance's sit-down with CEO who boasted of 'doing it for the jihad' sparks conservative uproar",
+        "url": "https://www.foxnews.com/politics/vance-sit-down-ceo-boasted-doing-jihad-sparks-conservative-uproar",
+        "source": "Fox News",
+        "published": "2026-12-01T05:24:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Replit CEO Amjad Masad met with Vice President Vance to discuss AI, but critics question White House vetting over his \"jihad\" post and pro-Palestine views."
+      },
+      {
+        "title": "NYC boy aged just 12 beats subway passenger to a pulp, leaving him with severe brain damage, cops say",
+        "rewrite": "NYC boy aged just 12 beats subway passenger to a pulp, leaving him with severe brain damage, cops say",
+        "url": "https://www.dailymail.com/news/article-16333211/NYC-boy-beats-subway-passenger-brain-damage.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T04:50:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The 12-year-old was arrested in New York City on Friday after the victim, a 42-year-old father of two, was left with brain damage following a brutal attack on a Brooklyn train."
+      },
+      {
+        "title": "Josh Shapiro pushes abortion rights in Pennsylvania constitution",
+        "rewrite": "Josh Shapiro pushes abortion rights in Pennsylvania constitution",
+        "url": "https://www.washingtonexaminer.com/policy/healthcare/4817662/josh-shapiro-pushes-abortion-rights-pennsylvania-constitution/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T04:39:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Gov. Josh Shapiro (D-PA) said he plans to usher through an abortion rights amendment to Pennsylvania’s constitution next year, putting the commonwealth in line to be the 13th state to enshrine a fundamental right to abortion since the federal Supreme Court overturned Roe v. Wade."
+      },
+      {
+        "title": "AOC would crush Chuck Schumer in Senate primary showdown: poll",
+        "rewrite": "AOC would crush Chuck Schumer in Senate primary showdown: poll",
+        "url": "https://nypost.com/2026/11/30/us-news/aoc-would-crush-chuck-schumer-in-senate-primary-showdown-poll/",
+        "source": "New York Post",
+        "published": "2026-12-01T04:24:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Firebrand US Rep. Alexandria Ocasio-Cortez would crush Sen. Schumer 52% to 26% in a 2028 Democratic Party primary, an embarrassing new poll found."
+      },
       {
         "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
         "rewrite": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -81,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
       },
       {
@@ -180,6 +228,18 @@
         "summary": "Sen. Chris Van Hollen (D-MD) said there’s a growing push for change as he seeks to unseat Senate Minority Leader Chuck Schumer (D-NY) in Democratic leadership."
       },
       {
+        "title": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
+        "rewrite": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
+        "url": "https://dailycaller.com/2026/11/29/nikki-haley-nbc-newskristen-welker-meet-press-iran-war-deal-jd-vance",
+        "source": "Daily Caller",
+        "published": "2026-11-30T04:42:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "On NBC's Meet the Press, Haley said Trump's strikes on Iran were 'the right thing to do', rejecting JD Vance's view that the war cost Republicans the midterms. She said the mistake was trying to negotiate with Tehran afterwards and urged the US to 'finish this'."
+      },
+      {
         "title": "Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal",
         "rewrite": "Kevin Hassett defends Trump administration's mixed messaging on Nvidia scandal",
         "url": "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
@@ -251,63 +311,16 @@
         "is_new": false
       },
       {
-        "title": "Surprising Virginia Supreme Court Decision Protects Gun Rights For Felons",
-        "rewrite": "Surprising Virginia Supreme Court Decision Protects Gun Rights For Felons",
-        "url": "https://dailycaller.com/2026/11/28/this-states-supreme-court-unanimously-decided-felons-wont-automatically-lose-2a-rights",
-        "source": "Daily Caller",
-        "published": "2026-11-29T08:59:33+11:00",
+        "title": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt' after Treasury recommends 2.4% increase",
+        "rewrite": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt'...",
+        "url": "https://www.dailymail.com/news/article-16332727/Unions-demand-inflation-proof-pay-rise-civil-servants.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T03:39:14+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false
-      },
-      {
-        "title": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
-        "rewrite": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
-        "url": "https://nypost.com/2026/11/28/us-news/boy-15-found-dead-at-brooklyns-crossroads-juvenile-center/",
-        "source": "New York Post",
-        "published": "2026-11-29T07:53:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A 15-year-old boy was found dead inside a notoriously violent NYC juvenile detention center early Saturday -- possibly from wounds he suffered in a brutal street stabbing just 10 days earlier, police and sources said."
-      },
-      {
-        "title": "Port of Seattle walks back claim it had no knowledge of ICE operation to arrest illegal immigrant father, daughter at Sea-Tac airport",
-        "rewrite": "Port of Seattle walks back claim it had no knowledge of ICE operation to arrest illegal immigrant father,...",
-        "url": "https://thepostmillennial.com/news/port-of-seattle-walks-back-claim-it-had-no-knowledge-of-ice-operation-to-arrest-illegal",
-        "source": "The Post Millennial",
-        "published": "2026-11-29T07:50:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Four days after the incident, the agency confirmed that its own staff had been receiving advance notice."
-      },
-      {
-        "title": "AOC leads DSA voting for party’s 2028 endorsement — as closest ‘Squad’ rival trails far behind",
-        "rewrite": "AOC leads DSA voting for party's 2028 endorsement — as closest 'Squad' rival trails far behind",
-        "url": "https://nypost.com/2026/11/28/us-news/aoc-leads-dsa-voting-for-partys-2028-endorsement-as-closest-squad-rival-trails-far-behind/",
-        "source": "New York Post",
-        "published": "2026-11-29T04:13:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Rep. Alexandria Ocasio-Cortez has emerged as the overwhelming favorite among Democratic Socialists of America members to run for president in 2028 racking up 73% of members votes so far -- despite lingering hostility over her past pro-Israel positions."
-      },
-      {
-        "title": "Boy, 12, charged with attempted murder in brutal NYC subway beatdown over noise",
-        "rewrite": "Boy, 12, charged with attempted murder in brutal NYC subway beatdown over noise",
-        "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
-        "source": "New York Post",
-        "published": "2026-11-29T03:18:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A 12-year-old boy is facing attempted murder charges for a sickening Brooklyn subway pummeling that nearly killed a straphanger who simply asked his attackers to keep the noise down, police and sources said."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Unison and Prospect have hit out after the Treasury recommended limiting salary increases of 2.3 to 2.4 per cent in the 2027 to 2028 financial year."
       },
       {
         "title": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail recession': 'Managers openly stealing from the business'",
@@ -331,21 +344,45 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "Some of Australia's most successful business leaders have warned of a looming recession, including Australia's wealthiest person, Gina Rinehart."
-      },
-      {
-        "title": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
-        "rewrite": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
-        "url": "https://www.dailymail.com/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T00:02:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "It is understood that Doug Putman is preparing to put forward an offer to buy TG Jones, which traded under the name WH Smith for more than 200 years."
       }
     ],
     "center": [
+      {
+        "title": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge escalation with Putin'",
+        "rewrite": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge...",
+        "url": "https://www.dailymail.com/news/article-16332191/poland-deploy-soldiers-baltics-nato-permission-russia-escalation.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T03:31:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Warsaw is reportedly readying soldiers from its elite Grom strike force to counter any limited attack by Vladimir Putin into Estonia, Lithuania and Latvia."
+      },
+      {
+        "title": "Iran's Rial Currency in Freefall as Truckers Pass One Week on Strike",
+        "rewrite": "Iran's Rial Currency in Freefall as Truckers Pass One Week on Strike",
+        "url": "https://www.breitbart.com/economy/2026/11/30/irans-rial-currency-in-freefall-as-truckers-pass-one-week-on-strike/",
+        "source": "Breitbart",
+        "published": "2026-12-01T03:01:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "One of the largest truck driver unions in Iran entered its ninth day on strike on Monday, suffocating the national economy as an ongoing U.S. maritime blockade makes the country more dependent than ever on land transport for its goods."
+      },
+      {
+        "title": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+        "rewrite": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+        "url": "https://www.washingtonexaminer.com/news/world/4817285/us-strikes-iranian-vessel-mines-strait-of-hormuz-centcom/",
+        "source": "Washington Examiner",
+        "published": "2026-11-30T14:48:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "CENTCOM said a US military aircraft fired a precision munition that destroyed an IRGC sea drone in the Strait of Hormuz on Sunday night before any mines were laid. The strike came two days after US forces disabled an Iranian commercial vessel trying to break the US naval blockade."
+      },
       {
         "title": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
         "rewrite": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
@@ -355,7 +392,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Toronto police arrested attendees at a downtown conference allegedly organized by Masar Badil, a group designated as a terrorist alias in Canada just days beforehand."
       },
       {
@@ -367,8 +404,9 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Brig. Gen. Nozar Nemati says Iran's ground forces are stationed on islands near the Strait of Hormuz and awaiting orders to break the U.S. blockade."
+        "is_new": false,
+        "summary": "Brig. Gen. Nozar Nemati says Iran's ground forces are stationed on islands near the Strait of Hormuz and awaiting orders to break the U.S. blockade.",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2022/12/Iran-mil.jpg"
       },
       {
         "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
@@ -379,7 +417,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Russian Embassy in Italy warns Ukraine could use Italian territory for attacks after Zelenskyy confirmed Mediterranean strikes on Russian vessels."
       },
       {
@@ -393,6 +431,18 @@
         "section": "WORLD",
         "is_new": false,
         "summary": "Taraneh Rahimi, 21, was given the death sentence in August after what Amnesty International described as a 'grossly unfair, torture-tainted trial'."
+      },
+      {
+        "title": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin to face further costs every time he targets the West",
+        "rewrite": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin...",
+        "url": "https://www.dailymail.com/news/article-16330457/Former-PMs-calls-250bn-frozen-Russian-assets-sent-Ukraine-demands-Putin-face-costs-time-targets-West.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-30T05:21:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Former UK military chief Sir Tony Radakin and ex-CIA director David Petraeus want an initial EUR 10bn of frozen Russian money released to Kyiv, with further tranches each time Russia commits a hostile act against the West. Rishi Sunak, Boris Johnson and Lord Cameron back the plan, the Sunday Times reported."
       },
       {
         "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
@@ -467,43 +517,6 @@
         "summary": "Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests."
       },
       {
-        "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-        "rewrite": "Costa Rica bars UN Special Rapporteur from entering country for award",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
-        "source": "BBC News",
-        "published": "2026-11-29T07:57:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport."
-      },
-      {
-        "title": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
-        "rewrite": "Putin spies pay girls as young as 11 just £750 to lure Ukrainian soldiers to their deaths",
-        "url": "https://www.dailymail.com/news/article-16329073/Putin-spies-pay-girls-Ukrainian-soldiers-deaths.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T05:50:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russian handlers are allegedly sending women and children money to rent flats for meetings, buy alcohol intended to be used in killings, and collect vials of poison."
-      },
-      {
-        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-        "rewrite": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-        "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
-        "source": "Fox News",
-        "published": "2026-11-29T00:19:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Zelenskyy called Vladimir Putin 'an aggressor and a killer', likened him to Adolf Hitler and argued he cannot be President Trump's friend, as Trump presses for a deal to end the war.",
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/08/putin-zelenskyy.jpg"
-      },
-      {
         "title": "Man pleads guilty to role in crocodile egg stealing case",
         "rewrite": "Man pleads guilty to role in crocodile egg stealing case",
         "url": "https://www.abc.net.au/news/2026-11-30/man-pleads-guilty-to-role-in-crocodile-egg-theft/107442754",
@@ -512,7 +525,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://live-production.wcms.abc-cdn.net.au/8ddc0d5f7407b74fec8309f51557ca2f?impolicy=wcms_watermark_news&cropH=1595&cropW=2835&xPos=0&yPos=124&width=862&height=485&imformat=generic",
         "summary": "A man who testified in Matt Wright's Supreme Court trial has pleaded guilty in Darwin Local Court to unlawfully \"taking, trading, keeping or moving\" crocodile eggs."
       },
@@ -525,7 +538,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "How Coalition’s landslide win in Victoria election could change Albanese’s policies",
@@ -536,7 +549,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
@@ -575,6 +588,30 @@
         "summary": "There is a call to address empty and uninhabitable \"ghost homes\" in Western Australia to alleviate housing woes."
       },
       {
+        "title": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
+        "rewrite": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
+        "url": "https://7news.com.au/news/crime/cruel-dog-poisoner-caught-on-camera-targeting-beloved-pet-in-melbournes-north-c-23233246",
+        "source": "7News Victoria",
+        "published": "2026-11-30T23:53:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Police are hunting the culprit, who left behind threatening notes and tainted food."
+      },
+      {
+        "title": "One Nation Victoria projected to win first lower house seat in Lara",
+        "rewrite": "One Nation Victoria projected to win first lower house seat in Lara",
+        "url": "https://www.abc.net.au/news/2026-11-30/victoria-one-nation-wins-first-seat-in-lara/107444548",
+        "source": "ABC News Australia",
+        "published": "2026-11-30T20:29:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "One Nation candidate Steven Spyros will defeat incumbent Labor MP Ella George to win the party's first seat."
+      },
+      {
         "title": "‘Hail our people’: White nationalist celebrates Victorian election results as he claims to have volunteered for One Nation",
         "rewrite": "'Hail our people': White nationalist celebrates Victorian election results as he claims to have...",
         "url": "https://7news.com.au/news/vic/vic-election-2026/hail-our-people-white-nationalist-celebrates-victorian-election-results-as-he-claims-to-have-volunteered-for-one-nation-c-23229722",
@@ -583,7 +620,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://images.7news.com.au/publication/C-23229722/3c086f526c853081c196f3a01e17da61d704f35a-16x9-x0y0w1280h720.png?imwidth=1200",
         "summary": "He gained access to the party’s election celebrations despite Pauline Hanson distancing herself from him months ago."
       },
@@ -610,33 +647,33 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Barnaby Joyce has shot down Tanya Plibersek’s reasoning for Labor’s historic defeat, while offering an excuse for One Nation’s lower house disappointment."
-      },
-      {
-        "title": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
-        "rewrite": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
-        "url": "https://www.abc.net.au/news/2026-11-30/deputy-premier-nationals-danny-obrien-one-nation-voters-distrust/107156530",
-        "source": "ABC News Australia",
-        "published": "2026-11-30T09:39:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Victoria's new deputy premier, Danny O'Brien, says One Nation mounted a strong campaign at the recent election."
-      },
-      {
-        "title": "One Nation to emerge as the real powerbrokers after Victorian election",
-        "rewrite": "One Nation to emerge as the real powerbrokers after Victorian election",
-        "url": "https://www.dailymail.com/news/article-16330685/One-Nation-emerge-real-powerbrokers-Victorian-election.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T00:24:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Out of 40 Upper House seats, the Coalition is projected to secure between 11 and 16 seats, while One Nation will likely finish second with between six and 11 seats."
       }
     ],
     "right": [
+      {
+        "title": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war readiness, says former Sea Lord",
+        "rewrite": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war...",
+        "url": "https://www.dailymail.com/news/article-16333209/Britain-bring-Admiralty-buy-warships-South-Korea-boost-Royal-Navys-war-readiness-says-former-Sea-Lord.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T05:42:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The report, backed by a former First Sea Lord, called for 'sea-blind' decision-makers at the Ministry of Defence (MoD) to be removed from deciding the Navy's future."
+      },
+      {
+        "title": "Two campaigners convicted over 'silent' protests outside abortion clinic - prompting White House scorn - are cleared after appeal in 'victory for free speech'",
+        "rewrite": "Two campaigners convicted over 'silent' protests outside abortion clinic - prompting White House scorn -...",
+        "url": "https://www.dailymail.com/news/article-16333221/Two-campaigners-convicted-silent-protests-outside-abortion-clinic-prompting-White-House-scorn-cleared-appeal-victory-free-speech.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T03:58:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Their cases prompted US Vice President JD Vance to mock Britain's free-speech rules but now two anti-abortion campaigners prosecuted for 'silent' protests have had their convictions quashed"
+      },
       {
         "title": "Labour's streaming service licence fee raid will raise £1.6billion for BBC",
         "rewrite": "Labour's streaming service licence fee raid will raise £1.6billion for BBC",
@@ -646,7 +683,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Labour's raid on streaming service subscribers will raise £1.6billion for the BBC. Culture Secretary Lisa Nandy is set to announce plans that will force subscribers to streaming services such as Netflix, Amazon and Disney+ to pay the £180-a-year BBC licence fee in the biggest overhaul of the scheme in over a decade."
       },
       {
@@ -710,6 +747,54 @@
         "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
       },
       {
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "rewrite": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+        "source": "Cointelegraph",
+        "published": "2026-12-01T04:12:32+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
+      },
+      {
+        "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+        "rewrite": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+        "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
+        "source": "Cointelegraph",
+        "published": "2026-12-01T00:21:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
+      },
+      {
+        "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+        "rewrite": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+        "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+        "source": "CoinDesk",
+        "published": "2026-12-01T00:11:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
+      },
+      {
+        "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+        "rewrite": "Worst November since 2018: Three things to know in Bitcoin this week",
+        "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week",
+        "source": "Cointelegraph",
+        "published": "2026-11-30T21:19:57+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week."
+      },
+      {
         "title": "Trump-backed crypto token World Liberty loses half of its value and falls to record low in just 24 hours",
         "rewrite": "Trump-backed crypto token World Liberty loses half of its value and falls to record low in just 24 hours",
         "url": "https://www.dailymail.com/news/article-16331861/Trump-crypto-token-World-Liberty-loses-half-value.html?ns_campaign=1490",
@@ -718,7 +803,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Trump-backed cryptocurrency World Liberty Financial plunged more than 50 percent in 24 hours, hitting a record low of 1.5 cents. The company blamed crypto exchange Binance for the collapse."
       },
       {
@@ -730,7 +815,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund."
       },
       {
@@ -746,16 +831,16 @@
         "summary": "Wall Street capped off a solid week of gains with another AI-driven spurt, while the ASX looks set to extend its winning streak. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
       },
       {
-        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "rewrite": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-        "source": "CoinDesk",
-        "published": "2026-11-29T06:06:11+11:00",
+        "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+        "rewrite": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+        "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+        "source": "Cointelegraph",
+        "published": "2026-12-01T00:07:10+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
       },
       {
         "title": "SpaceX rejects report Starlink was used by Iran against US forces",
@@ -815,6 +900,18 @@
         "section": "TECHNOLOGY",
         "is_new": false,
         "summary": "College Board is investigating a cyberattack it believes was carried out with artificial intelligence tools after hackers gained access to systems students and professionals use to create accounts and apply for financial aid. The nonprofit organization, which administers the SAT and Advanced Placement exams, disclosed the breach in a security update Friday."
+      },
+      {
+        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "rewrite": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o",
+        "source": "BBC News",
+        "published": "2026-12-01T01:36:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\"."
       },
       {
         "title": "Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’",
@@ -899,29 +996,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "“The Further Mis-Adventures of Cliff Booth” might just be the last film helmed by David Fincher, the director announced while guesting on a recent episode of The Ringer’s “Big Picture” podcast. “I worry about my priorities changing. I mean, my priorities have already changed,” he explained."
-      },
-      {
-        "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
-        "rewrite": "Danny Trejo Says He Tried to Exit Daily Wire's Pro-ICE Film 'Pawn Shop' But Was Told They'd 'Sue the Hell...",
-        "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
-        "source": "Variety",
-        "published": "2026-11-29T09:26:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false
       }
     ]
   },
-  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26230586918558.jpg?resize=1200,683",
-  "image_source_url": "https://www.washingtonexaminer.com/news/world/4817285/us-strikes-iranian-vessel-mines-strait-of-hormuz-centcom/",
+  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26234800648076.jpg?resize=1200,683",
+  "image_source_url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
   "counts": {
-    "total": 75,
+    "total": 82,
     "featured": 4,
     "columns": {
       "left": 23,
-      "center": 24,
-      "right": 23
+      "center": 25,
+      "right": 29
     },
     "feeds_ok": 44,
     "feeds_failed": 6

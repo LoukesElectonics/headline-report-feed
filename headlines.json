@@ -2,25 +2,37 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Monday, 30 November 2026",
-    "display": "Monday, November 30, 2026  6:00 AM AEDT (Australia/Sydney)",
-    "iso": "2026-11-30T06:00:26.454962+11:00",
-    "time": "6:00 AM AEDT",
+    "display": "Monday, November 30, 2026  11:59 AM AEDT (Australia/Sydney)",
+    "iso": "2026-11-30T11:59:26.329749+11:00",
+    "time": "11:59 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal",
-    "rewrite": "Kevin Hassett defends Trump administration's mixed messaging on Nvidia scandal",
-    "url": "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
-    "source": "Washington Examiner",
-    "published": "2026-11-30T03:26:48+11:00",
+    "title": "Trump faces rare GOP mutiny over Nvidia’s Jensen Huang: ‘No national security risk? Based on what?’",
+    "rewrite": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang: 'No national security risk? Based on what?'",
+    "url": "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
+    "source": "New York Post",
+    "published": "2026-11-30T10:16:20+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
     "is_new": true,
-    "summary": "On CNN's State of the Union, National Economic Council Director Kevin Hassett blamed the administration's shifting line on the Jensen Huang scandal on 'different personalities'. The White House first amplified claims the Nvidia CEO had an affair with a Chinese spy, then backtracked and ultimately pushed for his return."
+    "summary": "Thirteen congressional Republicans have questioned, and several flatly opposed, Jensen Huang's reinstatement at Nvidia ahead of his Capitol Hill hearings this week. Rep. Michael McCaul called Trump's intervention 'unprecedented' and 'a national security risk'. Huang quit on Nov. 12 over reported affairs, including with a suspected spy, and was back 11 days later."
   },
   "featured": [
+    {
+      "title": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
+      "rewrite": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
+      "url": "https://www.dailymail.com/news/article-16331683/RAF-Fairford-mastermind-fled-Iran.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-11-30T11:40:20+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "UK",
+      "is_new": true,
+      "summary": "Mohammed Ali Al-Hassani, 35, a London security company boss accused in US court papers of directing at least 20 plots this year including the RAF Fairford attempt, fled Britain while on police bail for alleged drug-driving. A US indictment says he has been in Iraq since March and is now hiding in Iran."
+    },
     {
       "title": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
       "rewrite": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
@@ -30,7 +42,7 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "On NBC's Meet the Press, Haley said Trump's strikes on Iran were 'the right thing to do', rejecting JD Vance's view that the war cost Republicans the midterms. She said the mistake was trying to negotiate with Tehran afterwards and urged the US to 'finish this'."
     },
     {
@@ -42,7 +54,7 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "Former UK military chief Sir Tony Radakin and ex-CIA director David Petraeus want an initial EUR 10bn of frozen Russian money released to Kyiv, with further tranches each time Russia commits a hostile act against the West. Rishi Sunak, Boris Johnson and Lord Cameron back the plan, the Sunday Times reported."
     },
     {
@@ -54,24 +66,95 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "The ACLJ is campaigning for Shahzad Masih, who was 16 and a hospital janitor in 2017 when a colleague accused him of blasphemy after a conversation about religion. He was sentenced to death by hanging in 2022; his appeal is still pending at the Lahore High Court."
-    },
-    {
-      "title": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: ‘A real cost’",
-      "rewrite": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: 'A real cost'",
-      "url": "https://nypost.com/2026/11/29/us-news/nyc-business-group-warns-mamdani-backed-bill-could-add-5-to-amazon-deliveries/",
-      "source": "New York Post",
-      "published": "2026-11-30T05:56:27+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Partnership for New York City CEO Steve Fulop said the Teamsters-backed Delivery Protection Act could cost about $5 per delivery. The bill before the City Council would require Amazon to license its 15 last-mile facilities in the city and hire delivery workers full-time."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Supreme Court to weigh case involving six-pack of Bud and a Cessna",
+        "rewrite": "Supreme Court to weigh case involving six-pack of Bud and a Cessna",
+        "url": "https://nypost.com/2026/11/29/us-news/supreme-court-to-weigh-case-involving-six-pack-of-budweiser/",
+        "source": "New York Post",
+        "published": "2026-11-30T11:15:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The nation's high court is set to hear arguments Tuesday in the case of an Alaskan bush pilot whose seaplane was confiscated after authorities spotted the beer with his aircraft as he was about to fly to a dry village."
+      },
+      {
+        "title": "Gov. Andy Beshear floats Jon Ossoff as new Senate Democratic voice days before Schumer–Van Hollen leadership vote",
+        "rewrite": "Gov. Andy Beshear floats Jon Ossoff as new Senate Democratic voice days before Schumer–Van Hollen...",
+        "url": "https://nypost.com/2026/11/29/us-news/gov-andy-beshear-floats-jon-ossoff-as-new-senate-democratic-voice-days-before-schumervan-hollen-leadership-vote/",
+        "source": "New York Post",
+        "published": "2026-11-30T11:05:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The caucus votes for its incoming majority leader behind closed doors on Tuesday."
+      },
+      {
+        "title": "Trump confirms unannounced JD Vance visit to Mar-a-Lago: 'He's done a very good job'",
+        "rewrite": "Trump confirms unannounced JD Vance visit to Mar-a-Lago: 'He's done a very good job'",
+        "url": "https://thepostmillennial.com/news/trump-confirms-unannounced-jd-vance-visit-to-mar-a-lago-he-s-done-a-very-good-job",
+        "source": "The Post Millennial",
+        "published": "2026-11-30T10:50:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
+        "title": "Himes hints at priorities for Huang hearings",
+        "rewrite": "Himes hints at priorities for Huang hearings",
+        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
+        "source": "Washington Examiner",
+        "published": "2026-11-30T09:25:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Rep. Jim Himes (D-CT), the top Democrat on the House Intelligence Committee, hinted at what embattled Nvidia CEO Jensen Huang can expect from lawmakers ahead of two hearings on Capitol Hill this week. “I’m a lot less interested in Jensen Huang than I am in Alice Huang,” he said while speaking with CNN’s Jake Tapper."
+      },
+      {
+        "title": "Florida Gov. Ron DeSantis: 'Texans Should Stand Strong, Not Flee' After Democrats' Midterm Wins",
+        "rewrite": "Florida Gov. Ron DeSantis: 'Texans Should Stand Strong, Not Flee' After Democrats' Midterm Wins",
+        "url": "https://www.breitbart.com/midterm-election/2026/11/29/florida-gov-ron-desantis-texans-should-stand-strong-not-flee-after-democrats-midterm-wins/",
+        "source": "Breitbart",
+        "published": "2026-11-30T08:33:22+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Florida's Republican governor is encouraging Texans to remain in the Lone Star State despite the Democrat Party's huge midterm wins."
+      },
+      {
+        "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
+        "rewrite": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn't call her during midterms: 'I won't...",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4817185/debbie-dingell-gavin-newsom-only-2028-hopeful-didnt-call-during-midterms/",
+        "source": "Washington Examiner",
+        "published": "2026-11-30T07:57:33+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Rep. Debbie Dingell (D-MI) revealed that Gov. Gavin Newsom (D-CA) was the only prospective 2028 presidential candidate who didn’t give her a call during the midterm elections, a move she interpreted as a transparent slight."
+      },
+      {
+        "title": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: ‘A real cost’",
+        "rewrite": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: 'A real cost'",
+        "url": "https://nypost.com/2026/11/29/us-news/nyc-business-group-warns-mamdani-backed-bill-could-add-5-to-amazon-deliveries/",
+        "source": "New York Post",
+        "published": "2026-11-30T05:56:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Partnership for New York City CEO Steve Fulop said the Teamsters-backed Delivery Protection Act could cost about $5 per delivery. The bill before the City Council would require Amazon to license its 15 last-mile facilities in the city and hire delivery workers full-time."
+      },
       {
         "title": "Van Hollen claims he has ‘north of 15’ supporters backing his run for Senate majority leader",
         "rewrite": "Van Hollen claims he has 'north of 15' supporters backing his run for Senate majority leader",
@@ -81,8 +164,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Sen. Chris Van Hollen (D-MD) said there’s a growing push for change as he seeks to unseat Senate Minority Leader Chuck Schumer (D-NY) in Democratic leadership."
+      },
+      {
+        "title": "Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal",
+        "rewrite": "Kevin Hassett defends Trump administration's mixed messaging on Nvidia scandal",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
+        "source": "Washington Examiner",
+        "published": "2026-11-30T03:26:48+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "On CNN's State of the Union, National Economic Council Director Kevin Hassett blamed the administration's shifting line on the Jensen Huang scandal on 'different personalities'. The White House first amplified claims the Nvidia CEO had an affair with a Chinese spy, then backtracked and ultimately pushed for his return."
       },
       {
         "title": "Georgia state representative demands judge throws out her midterm loss and orders a new election",
@@ -93,7 +188,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Soo Hong, who lost her state house seat by a razor-thin margin, is asking a judge not to certify the election results and to order a new election instead."
       },
       {
@@ -105,7 +200,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "United States Ambassador to France Charles Kushner has publicly broken ranks with both President Donald Trump and Vice President JD Vance over their bleak view of Europe."
       },
       {
@@ -117,7 +212,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "More than a dozen paraprofessionals in city schools have been busted for crimes since 2024 — including two in the weeks since a knife-wielding maniac teacher’s aide allegedly killed a Brooklyn jogger."
       },
       {
@@ -215,75 +310,15 @@
         "summary": "Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in \"stupid bullshit\" that pushed voters toward Democrats."
       },
       {
-        "title": "Van Hollen’s Plan To Grow Dem Majority Hinges On Two New States",
-        "rewrite": "Van Hollen's Plan To Grow Dem Majority Hinges On Two New States",
-        "url": "https://www.dailywire.com/news/van-hollens-plan-to-grow-dem-majority-hinges-on-two-new-states",
-        "source": "Daily Wire",
-        "published": "2026-11-28T22:29:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Sen. Chris Van Hollen (D-MD), who is challenging Senate Minority Leader Chuck Schumer (D-NY) to lead Democrats next year, reaffirmed his support for statehood for Washington, D.C., and Puerto Rico during a Friday interview with Joy Reid."
-      },
-      {
-        "title": "Trump's 43 Nvidia trades laid bare... and the sale 'days after Rubio's Jensen Huang spy warning'",
-        "rewrite": "Trump's 43 Nvidia trades laid bare... and the sale 'days after Rubio's Jensen Huang spy warning'",
-        "url": "https://www.dailymail.com/news/article-16327459/trump-nvidia-trades-marco-rubio-jensen-huang.html?ns_campaign=1490",
+        "title": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail recession': 'Managers openly stealing from the business'",
+        "rewrite": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail...",
+        "url": "https://www.dailymail.com/news/article-16304427/david-jones-worker-alleged-theft-staff-abuse-management-collapse.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-11-28T18:15:35+11:00",
+        "published": "2026-11-30T09:01:51+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false
-      },
-      {
-        "title": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
-        "rewrite": "Mamdani has surgery for torn Achilles tendon from soccer match injury",
-        "url": "https://nypost.com/2026/11/28/us-news/nyc-mayor-mamdani-has-surgery-after-tearing-achilles-tendon-playing-soccer/",
-        "source": "New York Post",
-        "published": "2026-11-28T16:51:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York Mayor Zohran Mamdani underwent surgery Friday after tearing his right Achilles tendon last week in a soccer match against local journalists."
-      },
-      {
-        "title": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
-        "rewrite": "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
-        "url": "https://www.breitbart.com/politics/2026/11/27/half-dozen-trump-officials-moved-military-housing-iranian-death-threats/",
-        "source": "Breitbart",
-        "published": "2026-11-28T15:33:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "CNN reported that about six civilian officials now live on military bases around Washington, including Treasury Secretary Scott Bessent, Secretary of State Marco Rubio, War Secretary Pete Hegseth, chief of staff Stephen Miller and Attorney General Todd Blanche. Bessent moved at the Secret Service's direction after Iranian threats against him escalated."
-      },
-      {
-        "title": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report",
-        "rewrite": "Mamdani handed out $95K in staff raises the same day he warned of $12B budget deficit: report",
-        "url": "https://www.foxnews.com/politics/mamdani-handed-95k-staff-raises-same-day-warned-12b-budget-deficit-report",
-        "source": "Fox News",
-        "published": "2026-11-28T11:23:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Payroll records reviewed by the New York Post show five City Hall staffers got raises totalling $95,000 on Jan. 28, the day Mamdani announced a $12 billion budget gap, later revised to about $5.4 billion. At least 46 aides have received raises worth roughly $850,000 in his first year, including 21 new hires."
-      },
-      {
-        "title": "Amnesty Advocates Tell Americans: Stop Saying 'Amnesty'",
-        "rewrite": "Amnesty Advocates Tell Americans: Stop Saying 'Amnesty'",
-        "url": "https://www.breitbart.com/economy/2026/11/27/amnesty-advocates-tell-americans-stop-saying-amnesty/",
-        "source": "Breitbart",
-        "published": "2026-11-28T08:13:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Investor-backed amnesty advocates are telling Vice President JD Vance — and all American citizens — to stop using the word \"amnesty.\""
+        "section": "BUSINESS",
+        "is_new": true
       },
       {
         "title": "Titans of business sound alarm over economy: Dick Smith says recession is imminent, Gerry Harvey issues mass bankruptcy warning and Gina Rinehart says our woes are government-made",
@@ -294,7 +329,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Some of Australia's most successful business leaders have warned of a looming recession, including Australia's wealthiest person, Gina Rinehart."
       },
       {
@@ -308,21 +343,21 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "It is understood that Doug Putman is preparing to put forward an offer to buy TG Jones, which traded under the name WH Smith for more than 200 years."
-      },
-      {
-        "title": "France falls into recession after far-left riots break out across country in blow to Emmanuel Macron",
-        "rewrite": "France falls into recession after far-left riots break out across country in blow to Emmanuel Macron",
-        "url": "https://www.gbnews.com/news/world/france-recession-far-left-riots-break-out-blow-emmanuel-macron",
-        "source": "GB News",
-        "published": "2026-11-28T08:50:54+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "France has fallen into recession after the European nation's economy shrank by more than the predicted figures. Emmanuel Macron is said to be facing a crisis after the economy plunged by 0.2 per cent in the third quarter between July and September. The shrinking of France's economy is bigger than the predicted 0.1 per cent figure."
       }
     ],
     "center": [
+      {
+        "title": "Iranian woman, 21, who has been sentenced to death over protests is rushed to hospital 'after falling down the stairs while speaking to prison guards'",
+        "rewrite": "Iranian woman, 21, who has been sentenced to death over protests is rushed to hospital 'after falling down...",
+        "url": "https://www.dailymail.com/news/article-16331133/Iranian-woman-sentenced-death-rushed-hospital.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-30T07:41:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Taraneh Rahimi, 21, was given the death sentence in August after what Amnesty International described as a 'grossly unfair, torture-tainted trial'."
+      },
       {
         "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
         "rewrite": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
@@ -332,7 +367,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Attacks in Ukraine and Russia killed at least four people and wounded more than 20, authorities said Sunday, while Moscow said it had shot down more than 1,000 Ukrainian drones for the second night in a row."
       },
       {
@@ -433,28 +468,16 @@
         "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
       },
       {
-        "title": "U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from ‘Air and Sea’",
-        "rewrite": "U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from 'Air and Sea'",
-        "url": "https://www.breitbart.com/politics/2026/11/27/u-s-disables-ship-attempting-to-breach-iran-blockade-tehran-threatens-military-action-from-air-and-sea/",
-        "source": "Breitbart",
-        "published": "2026-11-28T10:21:17+11:00",
+        "title": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
+        "rewrite": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
+        "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
+        "source": "ABC News Australia",
+        "published": "2026-11-30T11:19:52+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "A US aircraft struck the Palau-flagged bulk carrier M/V Pacific Archer in the Gulf of Oman on Thursday after it left Bandar Abbas and ignored warnings, disabling its propulsion; the crew was unharmed. CENTCOM says 158 ships have been redirected and six disabled. IRGC Aerospace Force commander Majid Mousavi vowed to break the blockade from 'the air and sea'."
-      },
-      {
-        "title": "Canadian Supreme Court largely upholds Quebec’s ban on religious symbols for public sector workers",
-        "rewrite": "Canadian Supreme Court largely upholds Quebec's ban on religious symbols for public sector workers",
-        "url": "https://www.washingtonexaminer.com/news/world/4816704/canada-supreme-court-upholds-quebec-ban-religious-symbols-public-workers/",
-        "source": "Washington Examiner",
-        "published": "2026-11-28T09:49:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The Supreme Court of Canada upheld most of Quebec’s law barring public employees in certain positions of authority from wearing religious symbols at work, delivering a major victory on Friday for the province’s secularism policy."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The Abalone Council wants a federal regulator to reject a Salmon Tasmania request for an emergency permit to use the antibiotic florfenicol, fearing it could shut down the wild catch sector's export market."
       },
       {
         "title": "Employers which failed workplace gender reporting laws named",
@@ -465,7 +488,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Employers with 100 or more staff must report key statistics each year to the Workplace Gender Equality Agency but this year's list could be the last in its current form following a recommendation from the Productivity Commission."
       },
       {
@@ -481,41 +504,40 @@
         "summary": "There is a call to address empty and uninhabitable \"ghost homes\" in Western Australia to alleviate housing woes."
       },
       {
-        "title": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
-        "rewrite": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
-        "url": "https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016",
-        "source": "ABC News Australia",
-        "published": "2026-11-28T13:05:33+11:00",
+        "title": "Victorian election 2026 results LIVE: Jess Wilson sworn in as premier; Colleen Harkin announced as new One Nation leader in Victoria",
+        "rewrite": "Victorian election 2026 results LIVE: Jess Wilson sworn in as premier; Colleen Harkin announced as new One...",
+        "url": "https://www.theage.com.au/national/victoria/victorian-election-2026-results-live-jess-wilson-gets-to-work-after-victory-greens-eye-opposition-as-labor-looks-for-answers-20261130-p61i9p.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-11-30T11:19:39+11:00",
         "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Tributes are flowing for Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death has been attributed to medical complications."
+        "urgent": true,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Jess Wilson was sworn in as Victoria's 51st premier at Government House, becoming the state's first popularly elected female premier. Colleen Harkin was announced as One Nation's new Victorian leader, with counting still under way."
       },
       {
-        "title": "UN rapporteur Francesca Albanese denied entry at Costa Rica Airport",
-        "rewrite": "UN rapporteur Francesca Albanese denied entry at Costa Rica Airport",
-        "url": "https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818",
-        "source": "ABC News Australia",
-        "published": "2026-11-28T12:39:22+11:00",
+        "title": "One Nation’s Barnaby Joyce and Labor MP Tanya Plibersek clash over Victoria election results",
+        "rewrite": "One Nation's Barnaby Joyce and Labor MP Tanya Plibersek clash over Victoria election results",
+        "url": "https://7news.com.au/politics/vic/one-nations-barnaby-joyce-and-labor-mp-tanya-plibersek-clash-over-labors-victoria-election-wipeout-c-23229069",
+        "source": "7News Victoria",
+        "published": "2026-11-30T10:22:39+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is pending."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Barnaby Joyce has shot down Tanya Plibersek’s reasoning for Labor’s historic defeat, while offering an excuse for One Nation’s lower house disappointment."
       },
       {
-        "title": "Farmers do not miss dusty old days as they embrace harvest technology",
-        "rewrite": "Farmers do not miss dusty old days as they embrace harvest technology",
-        "url": "https://www.abc.net.au/news/2026-11-28/advances-in-harvesting-machinery-transformed-farming-western-nsw/107399560",
+        "title": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
+        "rewrite": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
+        "url": "https://www.abc.net.au/news/2026-11-30/deputy-premier-nationals-danny-obrien-one-nation-voters-distrust/107156530",
         "source": "ABC News Australia",
-        "published": "2026-11-28T10:00:01+11:00",
+        "published": "2026-11-30T09:39:43+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/85c9c5bfc6b0cd83ab2ce5e965f7b777?impolicy=wcms_watermark_news&cropH=2304&cropW=4096&xPos=0&yPos=384&width=862&height=485&imformat=generic",
-        "summary": "Narromine farmer Rob McCutcheon has witnessed more than five decades of technological advances that have transformed the way farmers harvest their crops."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Victoria's new deputy premier, Danny O'Brien, says One Nation mounted a strong campaign at the recent election."
       },
       {
         "title": "One Nation to emerge as the real powerbrokers after Victorian election",
@@ -526,7 +548,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Out of 40 Upper House seats, the Coalition is projected to secure between 11 and 16 seats, while One Nation will likely finish second with between six and 11 seats."
       },
       {
@@ -540,45 +562,21 @@
         "section": "VICTORIA",
         "is_new": false,
         "image": "https://images.7news.com.au/publication/C-23226690/4ed3fbb3f436674aa25b921eaf48ad7c2a526a02-16x9-x0y0w1280h720.png?imwidth=1200"
-      },
-      {
-        "title": "Jess Wilson to become 51st Victorian premier as Coalition swept to state election victory",
-        "rewrite": "LANDSLIDE: Coalition sweeps Labor from power in Victoria after 12 years; Jess Wilson to be premier",
-        "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
-        "source": "ABC News Australia",
-        "published": "2026-11-28T19:44:23+11:00",
-        "section": "VICTORIA",
-        "urgent": false,
-        "slot": "column",
-        "is_new": false,
-        "summary": "Liberal leader Jess Wilson will be Victoria's 51st premier, and its first popularly elected female premier, after the Coalition ended 12 years of Labor government. Labor leader Ben Carroll lost his own seat of Niddrie and conceded before 8:30pm. Wilson campaigned on potholes, crime and state debt and claimed a 'mandate' to bring 'hope back to Victoria'."
-      },
-      {
-        "title": "Bendigo Writers Festival in 'unreserved' apology to author Abdel-Fattah",
-        "rewrite": "Bendigo Writers Festival in 'unreserved' apology to author Abdel-Fattah",
-        "url": "https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282",
-        "source": "ABC News Australia",
-        "published": "2026-11-28T17:43:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Festival organiser Greater Bendigo City Council says it sincerely regrets infringing Palestinian Australian academic Dr Randa Abdel-Fattah's intellectual and artistic freedom."
-      },
-      {
-        "title": "Victorian hot seats: ‘We beat them’: Shepparton mayor beats off One Nation threat",
-        "rewrite": "Victorian hot seats: 'We beat them': Shepparton mayor beats off One Nation threat",
-        "url": "https://www.theage.com.au/national/victoria/victorian-hot-seats-why-john-pesutto-is-betting-double-or-nothing-on-hawthorn-20261128-p61hi2.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-11-28T16:15:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "In his winner’s speech, Shane Sali said it wasn’t the local candidate he’d been running against, but Pauline Hanson herself."
       }
     ],
     "right": [
+      {
+        "title": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
+        "rewrite": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
+        "url": "https://www.gbnews.com/politics/politics-news-star-wars-lasers-slashed-labour-penny-pinching-defence-budget-dragonfire",
+        "source": "GB News",
+        "published": "2026-11-30T08:13:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Britain's order for Star Wars-like laser cannons has been cut in half by the Ministry of Defence, with the Tories accusing Labour of prioritising \"penny-pinching\" over readiness for conflict. The number of DragonFire systems has reduced from four to just two units destined for Royal Navy warships."
+      },
       {
         "title": "Man charged with 16-year-old girl's murder",
         "rewrite": "Man charged with 16-year-old girl's murder",
@@ -588,7 +586,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London."
       },
       {
@@ -600,7 +598,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title"
       },
       {
@@ -612,7 +610,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
       },
       {
@@ -628,16 +626,16 @@
         "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
       },
       {
-        "title": "Police arrest 33 in grooming gang probe after girls 'rounded up in taxis and raped at parties'",
-        "rewrite": "Police arrest 33 in grooming gang probe after girls 'rounded up in taxis and raped at parties'",
-        "url": "https://www.gbnews.com/news/grooming-southampton-arrested-teenage-girls-rounded-up-raped-parties",
-        "source": "GB News",
-        "published": "2026-11-28T09:39:26+11:00",
+        "title": "Live: Wall Street extends its rally supported by AI rebound, ASX set to gain",
+        "rewrite": "Wall Street extends its rally supported by AI rebound, ASX set to gain",
+        "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
+        "source": "ABC News Australia",
+        "published": "2026-11-30T06:52:42+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "At least 33 people have been arrested in Southampton following an investigation into \"child sexual exploitation\". Hampshire Police is understood to have seized more than 80 mobile phones and charged two men with offences in connection to the probe, the Daily Echo reports. Detectives have been investigating reports of teenage girls being collected in taxis and taken to parties."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Wall Street capped off a solid week of gains with another AI-driven spurt, while the ASX looks set to extend its winning streak. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
       },
       {
         "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -652,16 +650,16 @@
         "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high."
       },
       {
-        "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-        "rewrite": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-        "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-        "source": "Fox Business",
-        "published": "2026-11-28T13:00:10+11:00",
+        "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+        "rewrite": "SpaceX rejects report Starlink was used by Iran against US forces",
+        "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+        "source": "Sky News UK",
+        "published": "2026-11-30T05:09:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Wall Street staged a strong comeback as the S&P 500 posted its largest weekly gain in more than a year, with investors returning to battered AI stocks."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\"."
       },
       {
         "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
@@ -672,19 +670,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true
-      },
-      {
-        "title": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives",
-        "rewrite": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two...",
-        "url": "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T17:04:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Elon Musk's Starlink fired two executives after Iran used the satellite internet services in attacks on ‌US forces after the United States and Israel launched strikes against Iran."
+        "is_new": false
       },
       {
         "title": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -735,6 +721,18 @@
         "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025."
       },
       {
+        "title": "Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’",
+        "rewrite": "Candace Cameron Bure Felt 'Duped' After Joining 'The View' Because She Was Told It Was 'Steering Away From...",
+        "url": "https://variety.com/2026/tv/news/candace-cameron-bure-the-view-politics-1236960587/",
+        "source": "Variety",
+        "published": "2026-11-30T11:25:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Candace Cameron Bure recently admitted she felt she was “duped” when accepting her hosting gig on “The View,” which she held for two seasons, because she was assured the ABC daytime talk show was becoming less political and more pop culture-focused before joining."
+      },
+      {
         "title": "Denis Villeneuve Says ‘Dune 3’ Is Such a ‘Free Adaptation’ of the Book It ‘Would Have Been Dishonest’ to Call It ‘Dune Messiah’: ‘When You Adapt, You Kill’",
         "rewrite": "Denis Villeneuve Says 'Dune 3' Is Such a 'Free Adaptation' of the Book It 'Would Have Been Dishonest' to...",
         "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/",
@@ -743,7 +741,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "“Dune: Part Three” director Denis Villeneuve isn’t concerned about how fans will react to the “free adaptation” that his forthcoming film is. Speaking with Time Magazine, Villeneuve explained how he modified Frank Herbert’s “complex, paranoid” novel, “Dune Messiah,” for the screen and the choices he had to make in the process."
       },
       {
@@ -755,7 +753,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "A coffee table book featuring snapshots from the set of the film \"Reagan\" -- about 40th President Ronald Reagan -- was blocked from appearing on Amazon Kindle."
       },
       {
@@ -767,7 +765,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X."
       },
       {
@@ -816,29 +814,17 @@
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": false
-      },
-      {
-        "title": "Actor and comedian PJ Gallagher dies aged 51",
-        "rewrite": "Actor and comedian PJ Gallagher dies aged 51",
-        "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
-        "source": "BBC News",
-        "published": "2026-11-29T00:34:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders."
       }
     ]
   },
-  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/hassett-huang.jpg?1795953118&resize=1200,683",
-  "image_source_url": "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
+  "image_url": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/11/featured-upload.jpg",
+  "image_source_url": "https://dailycaller.com/2026/11/29/nikki-haley-nbc-newskristen-welker-meet-press-iran-war-deal-jd-vance",
   "counts": {
-    "total": 68,
+    "total": 67,
     "featured": 4,
     "columns": {
-      "left": 21,
-      "center": 21,
+      "left": 23,
+      "center": 18,
       "right": 21
     },
     "feeds_ok": 44,

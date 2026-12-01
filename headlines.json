@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 1 December 2026",
-    "display": "Tuesday, December 1, 2026  12:04 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-01T12:04:37.268770+11:00",
-    "time": "12:04 PM AEDT",
+    "display": "Tuesday, December 1, 2026  6:04 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-01T18:04:47.063745+11:00",
+    "time": "6:04 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -22,6 +22,18 @@
   },
   "featured": [
     {
+      "title": "Vance and el Sayed hold ‘polite’ meeting after bruising midterm attacks",
+      "rewrite": "Vance and el Sayed hold 'polite' meeting after bruising midterm attacks",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4818400/vance-el-sayed-polite-meeting-bruising-midterms/",
+      "source": "Washington Examiner",
+      "published": "2026-12-01T15:05:46+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
+    },
+    {
       "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
       "rewrite": "Supreme Court grapples with whether revoked asylum status derails an immigrant's ability to get a green card",
       "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/",
@@ -30,7 +42,7 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
     },
     {
@@ -56,22 +68,34 @@
       "section": "US",
       "is_new": false,
       "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
-    },
-    {
-      "title": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
-      "rewrite": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
-      "url": "https://www.dailymail.com/news/article-16331683/RAF-Fairford-mastermind-fled-Iran.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-11-30T11:40:20+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "UK",
-      "is_new": false,
-      "summary": "Mohammed Ali Al-Hassani, 35, a London security company boss accused in US court papers of directing at least 20 plots this year including the RAF Fairford attempt, fled Britain while on police bail for alleged drug-driving. A US indictment says he has been in Iraq since March and is now hiding in Iran."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+        "rewrite": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+        "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
+        "source": "Fox News",
+        "published": "2026-12-01T16:06:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda."
+      },
+      {
+        "title": "Mississippi governor calls special session on state Supreme Court redistricting",
+        "rewrite": "Mississippi governor calls special session on state Supreme Court redistricting",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/state/4818296/mississippi-governor-supreme-court-redistricting/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T12:47:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Gov. Tate Reeves (R-MS) on Monday called the Mississippi state legislature back into session to redraw the state’s judicial districts, reviving a redistricting effort he abandoned earlier in the year following the Supreme Court’s decision in Louisiana v. Callais."
+      },
       {
         "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race",
         "rewrite": "Cornyn says he 'absolutely did not' vote for Paxton in Texas Senate race",
@@ -81,7 +105,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Sen. John Cornyn (R-TX) revealed Monday that he did not vote for Texas Attorney General Ken Paxton in the state’s Senate election, making clear his disdain for the candidate after previously withholding whom he cast his vote for."
       },
       {
@@ -93,7 +117,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A Brooklyn Democrat has emerged as a “credible” candidate to replace Senate Majority Leader Andrea Stewart-Cousins after she died suddenly last week, sources told The Post."
       },
       {
@@ -105,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York’s teachers and school aides in its large cities would have to take a psychological evaluation before being hired under a new bill proposed after a Big Apple paraprofessional was charged in the murder of a Brooklyn jogger."
       },
       {
@@ -117,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/mamdani-tisch-dsa-chapter.jpg?resize=1200,683",
         "summary": "A DSA chapter based in Ohio noted Mamdani's alignment with the group, but said he has failed to take an adequate stance against Israel."
       },
@@ -289,30 +313,6 @@
         "summary": "Sen. Chris Van Hollen (D-MD) said there’s a growing push for change as he seeks to unseat Senate Minority Leader Chuck Schumer (D-NY) in Democratic leadership."
       },
       {
-        "title": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
-        "rewrite": "Nikki Haley Tells Kristen Welker Trump Made The Right Call On Iran Despite Midterm Losses",
-        "url": "https://dailycaller.com/2026/11/29/nikki-haley-nbc-newskristen-welker-meet-press-iran-war-deal-jd-vance",
-        "source": "Daily Caller",
-        "published": "2026-11-30T04:42:49+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "On NBC's Meet the Press, Haley said Trump's strikes on Iran were 'the right thing to do', rejecting JD Vance's view that the war cost Republicans the midterms. She said the mistake was trying to negotiate with Tehran afterwards and urged the US to 'finish this'."
-      },
-      {
-        "title": "Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal",
-        "rewrite": "Kevin Hassett defends Trump administration's mixed messaging on Nvidia scandal",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T03:26:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "On CNN's State of the Union, National Economic Council Director Kevin Hassett blamed the administration's shifting line on the Jensen Huang scandal on 'different personalities'. The White House first amplified claims the Nvidia CEO had an affair with a Chinese spy, then backtracked and ultimately pushed for his return."
-      },
-      {
         "title": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt' after Treasury recommends 2.4% increase",
         "rewrite": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt'...",
         "url": "https://www.dailymail.com/news/article-16332727/Unions-demand-inflation-proof-pay-rise-civil-servants.html?ns_campaign=1490",
@@ -350,6 +350,30 @@
     ],
     "center": [
       {
+        "title": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
+        "rewrite": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
+        "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
+        "source": "ABC News Australia",
+        "published": "2026-12-01T14:44:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?"
+      },
+      {
+        "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+        "rewrite": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+        "url": "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
+        "source": "Fox News",
+        "published": "2026-12-01T13:32:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m."
+      },
+      {
         "title": "Iran unveils new ‘troop killer’ drones, including US weapon look-alike, expert warns",
         "rewrite": "Iran unveils new 'troop killer' drones, including US weapon look-alike, expert warns",
         "url": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
@@ -358,7 +382,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iran unveiled three new military drones in Mashhad, including a design compared to the Switchblade 300, as an expert warned they could be troop killers."
       },
       {
@@ -370,7 +394,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Russians are being offered a new 272-page survival manual telling them how to stay alive if atomic Armageddon strikes."
       },
       {
@@ -495,16 +519,28 @@
         "summary": "The ACLJ is campaigning for Shahzad Masih, who was 16 and a hospital janitor in 2017 when a colleague accused him of blasphemy after a conversation about religion. He was sentenced to death by hanging in 2022; his appeal is still pending at the Lahore High Court."
       },
       {
-        "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-        "rewrite": "Israeli leadership rivals to hold critical talks to break election deadlock",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-        "source": "BBC News",
-        "published": "2026-11-29T15:12:53+11:00",
+        "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
+        "rewrite": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
+        "url": "https://www.dailymail.com/news/article-16334485/albanese-government-jobs-lifeline-axed-david-jones-workers.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T13:47:43+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The Albanese government has thrown a Christmas lifeline to almost 1,700 David Jones workers facing the axe by offering them a pathway into the public service."
+      },
+      {
+        "title": "Anthony Albanese's stunning admission after Australians turned on Labor at the Victoria election: 'We will examine any lessons'",
+        "rewrite": "Anthony Albanese's stunning admission after Australians turned on Labor at the Victoria election: 'We will...",
+        "url": "https://www.dailymail.com/news/article-16334533/albanese-victoria.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T13:17:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Anthony Albanese has spoken publicly for the first time since Labor's crushing defeat in Victoria."
       },
       {
         "title": "Police arrest eight people accused of helping police killer Dezi Freeman",
@@ -515,7 +551,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman."
       },
       {
@@ -554,28 +590,16 @@
         "is_new": false
       },
       {
-        "title": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
-        "rewrite": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
-        "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
+        "title": "Man found guilty of assaulting female hiker in Victoria",
+        "rewrite": "Man found guilty of assaulting female hiker in Victoria",
+        "url": "https://www.abc.net.au/news/2026-12-01/ruling-on-man-accused-of-stalking-victoria-goldfields-track/107446222",
         "source": "ABC News Australia",
-        "published": "2026-11-30T11:19:52+11:00",
+        "published": "2026-12-01T15:09:09+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The Abalone Council wants a federal regulator to reject a Salmon Tasmania request for an emergency permit to use the antibiotic florfenicol, fearing it could shut down the wild catch sector's export market."
-      },
-      {
-        "title": "Employers which failed workplace gender reporting laws named",
-        "rewrite": "Employers which failed workplace gender reporting laws named",
-        "url": "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770",
-        "source": "ABC News Australia",
-        "published": "2026-11-30T05:51:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Employers with 100 or more staff must report key statistics each year to the Workplace Gender Equality Agency but this year's list could be the last in its current form following a recommendation from the Productivity Commission."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A man has been found guilty of assaulting a woman while she was hiking alone in the Goldfields earlier this year."
       },
       {
         "title": "Two arrested after allegedly trying to run over police near Melbourne",
@@ -586,7 +610,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Police say a police officer has escaped injury after a driver tried to run him over in north of Melbourne."
       },
       {
@@ -598,7 +622,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Greens are poised to form Victoria's next opposition, as a victory in Williamstown pushes Labor further behind in the lower-house seat count. Follow live in our election blog."
       },
       {
@@ -624,19 +648,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "One Nation candidate Steven Spyros will defeat incumbent Labor MP Ella George to win the party's first seat."
-      },
-      {
-        "title": "‘Hail our people’: White nationalist celebrates Victorian election results as he claims to have volunteered for One Nation",
-        "rewrite": "'Hail our people': White nationalist celebrates Victorian election results as he claims to have...",
-        "url": "https://7news.com.au/news/vic/vic-election-2026/hail-our-people-white-nationalist-celebrates-victorian-election-results-as-he-claims-to-have-volunteered-for-one-nation-c-23229722",
-        "source": "7News Victoria",
-        "published": "2026-11-30T13:37:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "image": "https://images.7news.com.au/publication/C-23229722/3c086f526c853081c196f3a01e17da61d704f35a-16x9-x0y0w1280h720.png?imwidth=1200",
-        "summary": "He gained access to the party’s election celebrations despite Pauline Hanson distancing herself from him months ago."
       }
     ],
     "right": [
@@ -649,7 +660,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The UK prime minister tells parliament that AI's capabilities \"could advance faster than the ability to oversee and control them\", with \"potentially significant consequences for harm\"."
       },
       {
@@ -689,6 +700,18 @@
         "summary": "Labour's raid on streaming service subscribers will raise £1.6billion for the BBC. Culture Secretary Lisa Nandy is set to announce plans that will force subscribers to streaming services such as Netflix, Amazon and Disney+ to pay the £180-a-year BBC licence fee in the biggest overhaul of the scheme in over a decade."
       },
       {
+        "title": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
+        "rewrite": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
+        "url": "https://www.dailymail.com/news/article-16331683/RAF-Fairford-mastermind-fled-Iran.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-11-30T11:40:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Mohammed Ali Al-Hassani, 35, a London security company boss accused in US court papers of directing at least 20 plots this year including the RAF Fairford attempt, fled Britain while on police bail for alleged drug-driving. A US indictment says he has been in Iraq since March and is now hiding in Iran."
+      },
+      {
         "title": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
         "rewrite": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
         "url": "https://www.gbnews.com/politics/politics-news-star-wars-lasers-slashed-labour-penny-pinching-defence-budget-dragonfire",
@@ -725,16 +748,28 @@
         "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title"
       },
       {
-        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-        "rewrite": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o",
-        "source": "BBC News",
-        "published": "2026-11-30T00:38:36+11:00",
+        "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "rewrite": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+        "source": "CoinDesk",
+        "published": "2026-12-01T17:35:42+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
+      },
+      {
+        "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+        "rewrite": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+        "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+        "source": "CoinDesk",
+        "published": "2026-12-01T15:24:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
       },
       {
         "title": "Live: Australian fashion retailer saved, David Jones axes loyalty program",
@@ -745,7 +780,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "There is more movement in Australia's volatile retail sector, with one legacy brand saved and another axing loyalty points. Meanwhile, the ASX is rising again as Wall Street lifts. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
       },
       {
@@ -757,7 +792,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
       },
       {
@@ -797,30 +832,6 @@
         "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
       },
       {
-        "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-        "rewrite": "Worst November since 2018: Three things to know in Bitcoin this week",
-        "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week",
-        "source": "Cointelegraph",
-        "published": "2026-11-30T21:19:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week."
-      },
-      {
-        "title": "Trump-backed crypto token World Liberty loses half of its value and falls to record low in just 24 hours",
-        "rewrite": "Trump-backed crypto token World Liberty loses half of its value and falls to record low in just 24 hours",
-        "url": "https://www.dailymail.com/news/article-16331861/Trump-crypto-token-World-Liberty-loses-half-value.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T16:28:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Trump-backed cryptocurrency World Liberty Financial plunged more than 50 percent in 24 hours, hitting a record low of 1.5 cents. The company blamed crypto exchange Binance for the collapse."
-      },
-      {
         "title": "OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’",
         "rewrite": "OpenAI leaders urge mutual guardrails so humans 'remain in control of the future'",
         "url": "https://www.washingtonexaminer.com/policy/technology/4818109/openai-leaders-guardrails-humanity-control-future/",
@@ -829,7 +840,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "OpenAI leaders Sam Altman and Greg Brockman chimed in on the artificial intelligence industry’s Monday discussion of guardrails ahead of Nvidia’s congressional testimony this week. OpenAI joined U.S.-based AI giants Anthropic and Nvidia in releasing mission statements on what industry guardrails look like to each company."
       },
       {
@@ -857,15 +868,28 @@
         "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\"."
       },
       {
-        "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-        "rewrite": "Musk says Google is interested in renting more computing capacity from SpaceX",
-        "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
-        "source": "Cointelegraph",
-        "published": "2026-11-29T18:55:00+11:00",
+        "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
+        "rewrite": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch's 'Twin Peaks' Resentment and More",
+        "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/",
+        "source": "Variety",
+        "published": "2026-12-01T16:01:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "A new book detailing Bob Iger’s years at Disney — including both his first and second rounds as CEO — releases Tuesday from Wall Street Journal reporter Robbie Whelan and reveals some new anecdotes about Iger’s years running the Mouse House."
+      },
+      {
+        "title": "Universal Studios Hollywood to Close Tuesday Due to Extreme Weather in L.A.",
+        "rewrite": "Universal Studios Hollywood to Close Tuesday Due to Extreme Weather in L.A",
+        "url": "https://variety.com/2026/film/news/universal-studios-hollywood-close-los-angeles-weather-1236961601/",
+        "source": "Variety",
+        "published": "2026-12-01T13:37:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Universal Studios Hollywood will close its doors on Tuesday as Los Angeles prepares for severe weather. The theme park will reopen Wednesday."
       },
       {
         "title": "CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
@@ -876,7 +900,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Two Korean dramas from CJ Group’s short-form venture Studio Shortnapse, one starring I.O.I’s Choi Yoo-jung, are coming to microdrama platform FlareFlow along with AI-produced adaptations of hit Chinese web fiction."
       },
       {
@@ -888,7 +912,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month."
       },
       {
@@ -938,30 +962,6 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "A coffee table book featuring snapshots from the set of the film \"Reagan\" -- about 40th President Ronald Reagan -- was blocked from appearing on Amazon Kindle."
-      },
-      {
-        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-        "rewrite": "Binance founder CZ blasts 'outrageously false' Netflix FTX show 'The Altruists'",
-        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-        "source": "CoinDesk",
-        "published": "2026-11-29T23:43:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X."
-      },
-      {
-        "title": "The Beach Boys co-founder Mike Love dies aged 85",
-        "rewrite": "The Beach Boys co-founder Mike Love dies aged 85",
-        "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-        "source": "BBC News",
-        "published": "2026-11-29T16:58:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Love died on Saturday evening surrounded by family, his publicist said; no cause was given. He co-founded the band in 1961 with cousins including Brian Wilson and sang on hits such as Good Vibrations and California Girls. His final performance was on 10 October at Nashville's Ryman Auditorium."
       }
     ]
   },
@@ -972,8 +972,8 @@
     "featured": 4,
     "columns": {
       "left": 23,
-      "center": 24,
-      "right": 27
+      "center": 25,
+      "right": 26
     },
     "feeds_ok": 44,
     "feeds_failed": 6

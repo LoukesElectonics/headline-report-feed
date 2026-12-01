@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 1 December 2026",
-    "display": "Tuesday, December 1, 2026  6:04 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-01T06:04:18.823822+11:00",
-    "time": "6:04 AM AEDT",
+    "display": "Tuesday, December 1, 2026  12:04 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-01T12:04:37.268770+11:00",
+    "time": "12:04 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -17,10 +17,22 @@
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
-    "is_new": true,
+    "is_new": false,
     "summary": "Iran's security council secretary Mohsen Rezaei told CNN on Monday that Tehran has 'prepared ourselves to break the blockade' the US enforces in the Strait of Hormuz. It comes as Trump weighs resuming direct strikes, while US forces keep up targeted hits, including Sunday's destruction of an IRGC mine-laying sea drone."
   },
   "featured": [
+    {
+      "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
+      "rewrite": "Supreme Court grapples with whether revoked asylum status derails an immigrant's ability to get a green card",
+      "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/",
+      "source": "Washington Examiner",
+      "published": "2026-12-01T09:43:46+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
+    },
     {
       "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
       "rewrite": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
@@ -30,7 +42,7 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "Estonia's road and pedestrian crossings with Russia close at 7pm local time Monday and may stay shut for about six months. Tallinn says they reopen only if Russia ends its war in Ukraine and its 'aggressive acts' against Europe, after a foiled Russian attack on the country earlier this year."
     },
     {
@@ -42,20 +54,8 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
-      "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
-    },
-    {
-      "title": "Trump faces rare GOP mutiny over Nvidia’s Jensen Huang: ‘No national security risk? Based on what?’",
-      "rewrite": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang: 'No national security risk? Based on what?'",
-      "url": "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
-      "source": "New York Post",
-      "published": "2026-11-30T10:16:20+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
       "is_new": false,
-      "summary": "Thirteen congressional Republicans have questioned, and several flatly opposed, Jensen Huang's reinstatement at Nvidia ahead of his Capitol Hill hearings this week. Rep. Michael McCaul called Trump's intervention 'unprecedented' and 'a national security risk'. Huang quit on Nov. 12 over reported affairs, including with a suspected spy, and was back 11 days later."
+      "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
     },
     {
       "title": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
@@ -73,6 +73,55 @@
   "columns": {
     "left": [
       {
+        "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race",
+        "rewrite": "Cornyn says he 'absolutely did not' vote for Paxton in Texas Senate race",
+        "url": "https://www.washingtonexaminer.com/news/senate/4818208/cornyn-absolutely-did-not-vote-paxton-texas-senate-does-not-view-texas-as-blue/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T10:37:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Sen. John Cornyn (R-TX) revealed Monday that he did not vote for Texas Attorney General Ken Paxton in the state’s Senate election, making clear his disdain for the candidate after previously withholding whom he cast his vote for."
+      },
+      {
+        "title": "NYC Dem emerges as surprise candidate to lead state Senate after Andrea Stewart-Cousins’ death",
+        "rewrite": "NYC Dem emerges as surprise candidate to lead state Senate after Andrea Stewart-Cousins' death",
+        "url": "https://nypost.com/2026/11/30/us-news/zellnor-myrie-in-running-to-lead-ny-senate-after-andrea-stewart-cousins-death/",
+        "source": "New York Post",
+        "published": "2026-12-01T10:35:24+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A Brooklyn Democrat has emerged as a “credible” candidate to replace Senate Majority Leader Andrea Stewart-Cousins after she died suddenly last week, sources told The Post."
+      },
+      {
+        "title": "Teachers, aides in large NY cities would have to undergo psych test under proposed ‘Katie’s Law’ after slain jogger",
+        "rewrite": "Teachers, aides in large NY cities would have to undergo psych test under proposed 'Katie's Law' after...",
+        "url": "https://nypost.com/2026/11/30/us-news/teachers-aides-in-large-ny-cities-would-have-to-undergo-psych-test-under-proposed-katies-law/",
+        "source": "New York Post",
+        "published": "2026-12-01T10:14:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New York’s teachers and school aides in its large cities would have to take a psychological evaluation before being hired under a new bill proposed after a Big Apple paraprofessional was charged in the murder of a Brooklyn jogger."
+      },
+      {
+        "title": "DSA chapter turns on Mamdani over ‘Zionist’ police chief",
+        "rewrite": "DSA chapter turns on Mamdani over 'Zionist' police chief",
+        "url": "https://www.washingtonexaminer.com/news/crime/4818114/ohio-dsa-chapter-calls-on-mamdani-censure-zionist-police-chief-jessica-tisch/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T10:13:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/mamdani-tisch-dsa-chapter.jpg?resize=1200,683",
+        "summary": "A DSA chapter based in Ohio noted Mamdani's alignment with the group, but said he has failed to take an adequate stance against Israel."
+      },
+      {
         "title": "Vance’s sit-down with CEO who boasted of ‘doing it for the jihad’ sparks conservative uproar",
         "rewrite": "Vance's sit-down with CEO who boasted of 'doing it for the jihad' sparks conservative uproar",
         "url": "https://www.foxnews.com/politics/vance-sit-down-ceo-boasted-doing-jihad-sparks-conservative-uproar",
@@ -81,7 +130,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Replit CEO Amjad Masad met with Vice President Vance to discuss AI, but critics question White House vetting over his \"jihad\" post and pro-Palestine views."
       },
       {
@@ -93,7 +142,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The 12-year-old was arrested in New York City on Friday after the victim, a 42-year-old father of two, was left with brain damage following a brutal attack on a Brooklyn train."
       },
       {
@@ -105,7 +154,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gov. Josh Shapiro (D-PA) said he plans to usher through an abortion rights amendment to Pennsylvania’s constitution next year, putting the commonwealth in line to be the 13th state to enshrine a fundamental right to abortion since the federal Supreme Court overturned Roe v. Wade."
       },
       {
@@ -117,7 +166,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Firebrand US Rep. Alexandria Ocasio-Cortez would crush Sen. Schumer 52% to 26% in a 2028 Democratic Party primary, an embarrassing new poll found."
       },
       {
@@ -166,6 +215,18 @@
         "urgent": false,
         "section": "US",
         "is_new": false
+      },
+      {
+        "title": "Trump faces rare GOP mutiny over Nvidia’s Jensen Huang: ‘No national security risk? Based on what?’",
+        "rewrite": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang: 'No national security risk? Based on what?'",
+        "url": "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
+        "source": "New York Post",
+        "published": "2026-11-30T10:16:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Thirteen congressional Republicans have questioned, and several flatly opposed, Jensen Huang's reinstatement at Nvidia ahead of his Capitol Hill hearings this week. Rep. Michael McCaul called Trump's intervention 'unprecedented' and 'a national security risk'. Huang quit on Nov. 12 over reported affairs, including with a suspected spy, and was back 11 days later."
       },
       {
         "title": "Himes hints at priorities for Huang hearings",
@@ -252,65 +313,6 @@
         "summary": "On CNN's State of the Union, National Economic Council Director Kevin Hassett blamed the administration's shifting line on the Jensen Huang scandal on 'different personalities'. The White House first amplified claims the Nvidia CEO had an affair with a Chinese spy, then backtracked and ultimately pushed for his return."
       },
       {
-        "title": "Georgia state representative demands judge throws out her midterm loss and orders a new election",
-        "rewrite": "Georgia state representative demands judge throws out her midterm loss and orders a new election",
-        "url": "https://www.dailymail.com/news/article-16330707/Georgia-state-representative-midterm-loss-new-election.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T03:14:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Soo Hong, who lost her state house seat by a razor-thin margin, is asking a judge not to certify the election results and to order a new election instead."
-      },
-      {
-        "title": "Trump-in-law Charles Kushner breaks with president and Vance over Europe as ambassador reveals vile abuse hurled at grandson in Paris",
-        "rewrite": "Trump-in-law Charles Kushner breaks with president and Vance over Europe as ambassador reveals vile abuse...",
-        "url": "https://www.dailymail.com/news/article-16322473/Trump-Charles-Kushner-president-Vance.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T02:18:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "United States Ambassador to France Charles Kushner has publicly broken ranks with both President Donald Trump and Vice President JD Vance over their bleak view of Europe."
-      },
-      {
-        "title": "One accused killer — and 13 other NYC school paraprofessionals — busted since 2024: ‘Maniacs near our children’",
-        "rewrite": "One accused killer — and 13 other NYC school paraprofessionals — busted since 2024: 'Maniacs near our...",
-        "url": "https://nypost.com/2026/11/29/us-news/at-least-14-nyc-public-school-teachers-aides-busted-for-crimes-since-2024/",
-        "source": "New York Post",
-        "published": "2026-11-29T21:32:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "More than a dozen paraprofessionals in city schools have been busted for crimes since 2024 — including two in the weeks since a knife-wielding maniac teacher’s aide allegedly killed a Brooklyn jogger."
-      },
-      {
-        "title": "US forces respond to suspected Iranian drone activity at UK air base",
-        "rewrite": "US forces respond to suspected Iranian drone activity at UK air base",
-        "url": "https://nypost.com/2026/11/28/us-news/us-forces-respond-to-suspected-iranian-drone-activity-at-uk-air-base/",
-        "source": "New York Post",
-        "published": "2026-11-29T14:46:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The US Air Force confirmed its security forces responded to about six unauthorised drones over RAF Lakenheath in Suffolk on 13 November, repelled with counter-drone technology. The Financial Times reported suspected Iranian involvement, which the USAF did not confirm; it said no personnel, aircraft or infrastructure were affected."
-      },
-      {
-        "title": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
-        "rewrite": "Landmark Supreme Court Second Amendment Case Could Set Off Legal Domino Effect",
-        "url": "https://dailycaller.com/2026/11/28/just-how-many-gun-rights-decisions-could-be-resolved-after-supreme-court-decides-landmark-2a-case",
-        "source": "Daily Caller",
-        "published": "2026-11-29T09:21:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false
-      },
-      {
         "title": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt' after Treasury recommends 2.4% increase",
         "rewrite": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt'...",
         "url": "https://www.dailymail.com/news/article-16332727/Unions-demand-inflation-proof-pay-rise-civil-servants.html?ns_campaign=1490",
@@ -319,7 +321,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Unison and Prospect have hit out after the Treasury recommended limiting salary increases of 2.3 to 2.4 per cent in the 2027 to 2028 financial year."
       },
       {
@@ -348,6 +350,30 @@
     ],
     "center": [
       {
+        "title": "Iran unveils new ‘troop killer’ drones, including US weapon look-alike, expert warns",
+        "rewrite": "Iran unveils new 'troop killer' drones, including US weapon look-alike, expert warns",
+        "url": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
+        "source": "Fox News",
+        "published": "2026-12-01T09:56:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Iran unveiled three new military drones in Mashhad, including a design compared to the Switchblade 300, as an expert warned they could be troop killers."
+      },
+      {
+        "title": "Head of Russia's spy agency issues nuclear weapon threat as satellite images suggest Putin's Satan-2 doomsday weapon may finally have entered service",
+        "rewrite": "Head of Russia's spy agency issues nuclear weapon threat as satellite images suggest Putin's Satan-2...",
+        "url": "https://www.dailymail.com/news/article-16332187/Head-Russias-spy-agency-issues-nuclear-weapon-threat-satellite-images-suggest-Putins-Satan-2-doomsday-weapon-finally-entered-service.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T04:21:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Russians are being offered a new 272-page survival manual telling them how to stay alive if atomic Armageddon strikes."
+      },
+      {
         "title": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge escalation with Putin'",
         "rewrite": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge...",
         "url": "https://www.dailymail.com/news/article-16332191/poland-deploy-soldiers-baltics-nato-permission-russia-escalation.html?ns_campaign=1490",
@@ -356,7 +382,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Warsaw is reportedly readying soldiers from its elite Grom strike force to counter any limited attack by Vladimir Putin into Estonia, Lithuania and Latvia."
       },
       {
@@ -368,7 +394,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "One of the largest truck driver unions in Iran entered its ninth day on strike on Monday, suffocating the national economy as an ongoing U.S. maritime blockade makes the country more dependent than ever on land transport for its goods."
       },
       {
@@ -481,40 +507,16 @@
         "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
       },
       {
-        "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
-        "rewrite": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
-        "url": "https://www.washingtonexaminer.com/news/world/4817015/at-least-10-killed-across-ukraine-russia-downs-near-record-drones/",
-        "source": "Washington Examiner",
-        "published": "2026-11-29T10:55:14+11:00",
+        "title": "Police arrest eight people accused of helping police killer Dezi Freeman",
+        "rewrite": "Police arrest eight people accused of helping police killer Dezi Freeman",
+        "url": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-investigation-eight-arrested-assistance/107445800",
+        "source": "ABC News Australia",
+        "published": "2026-12-01T09:48:49+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russian drone attacks killed at least 10 civilians across Ukraine on Saturday, officials said, while Russia said it shot down a near-record number of Ukrainian drones overnight."
-      },
-      {
-        "title": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
-        "rewrite": "Protesters clash with police in Albania after unrest triggered by property deal linked to Trump's son-in-law",
-        "url": "https://www.dailymail.com/news/article-16329335/Violent-student-protests-Albania-ugly-clashes-police.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T09:02:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Thousands of student protesters gathered in Tirana on Independence Day this Saturday before the demonstrations boiled over and turned ugly."
-      },
-      {
-        "title": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
-        "rewrite": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine...",
-        "url": "https://www.dailymail.com/news/article-16328547/refugee-Iran-Amnesty-Palestine-praise-ayatollah.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T08:59:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman."
       },
       {
         "title": "Man pleads guilty to role in crocodile egg stealing case",
@@ -576,16 +578,28 @@
         "summary": "Employers with 100 or more staff must report key statistics each year to the Workplace Gender Equality Agency but this year's list could be the last in its current form following a recommendation from the Productivity Commission."
       },
       {
-        "title": "One in 10 homes sitting empty in some WA towns",
-        "rewrite": "One in 10 homes sitting empty in some WA towns",
-        "url": "https://www.abc.net.au/news/2026-11-29/report-ghost-homes-western-australia-housing-woes/107374588",
+        "title": "Two arrested after allegedly trying to run over police near Melbourne",
+        "rewrite": "Two arrested after allegedly trying to run over police near Melbourne",
+        "url": "https://www.abc.net.au/news/2026-12-01/two-arrested-police-allege-runover-attempt-whittlesea/107446226",
         "source": "ABC News Australia",
-        "published": "2026-11-29T09:00:05+11:00",
+        "published": "2026-12-01T11:57:23+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "There is a call to address empty and uninhabitable \"ghost homes\" in Western Australia to alleviate housing woes."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Police say a police officer has escaped injury after a driver tried to run him over in north of Melbourne."
+      },
+      {
+        "title": "Live: Greens set to form next Victorian opposition after Williamstown victory",
+        "rewrite": "Greens set to form next Victorian opposition after Williamstown victory",
+        "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198",
+        "source": "ABC News Australia",
+        "published": "2026-12-01T07:28:24+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The Greens are poised to form Victoria's next opposition, as a victory in Williamstown pushes Labor further behind in the lower-house seat count. Follow live in our election blog."
       },
       {
         "title": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
@@ -596,7 +610,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Police are hunting the culprit, who left behind threatening notes and tainted food."
       },
       {
@@ -608,7 +622,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "One Nation candidate Steven Spyros will defeat incumbent Labor MP Ella George to win the party's first seat."
       },
       {
@@ -623,33 +637,21 @@
         "is_new": false,
         "image": "https://images.7news.com.au/publication/C-23229722/3c086f526c853081c196f3a01e17da61d704f35a-16x9-x0y0w1280h720.png?imwidth=1200",
         "summary": "He gained access to the party’s election celebrations despite Pauline Hanson distancing herself from him months ago."
-      },
-      {
-        "title": "Victorian election 2026 results LIVE: Jess Wilson sworn in as premier; Colleen Harkin announced as new One Nation leader in Victoria",
-        "rewrite": "Victorian election 2026 results LIVE: Jess Wilson sworn in as premier; Colleen Harkin announced as new One...",
-        "url": "https://www.theage.com.au/national/victoria/victorian-election-2026-results-live-jess-wilson-gets-to-work-after-victory-greens-eye-opposition-as-labor-looks-for-answers-20261130-p61i9p.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-11-30T11:19:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Jess Wilson was sworn in as Victoria's 51st premier at Government House, becoming the state's first popularly elected female premier. Colleen Harkin was announced as One Nation's new Victorian leader, with counting still under way."
-      },
-      {
-        "title": "One Nation’s Barnaby Joyce and Labor MP Tanya Plibersek clash over Victoria election results",
-        "rewrite": "One Nation's Barnaby Joyce and Labor MP Tanya Plibersek clash over Victoria election results",
-        "url": "https://7news.com.au/politics/vic/one-nations-barnaby-joyce-and-labor-mp-tanya-plibersek-clash-over-labors-victoria-election-wipeout-c-23229069",
-        "source": "7News Victoria",
-        "published": "2026-11-30T10:22:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Barnaby Joyce has shot down Tanya Plibersek’s reasoning for Labor’s historic defeat, while offering an excuse for One Nation’s lower house disappointment."
       }
     ],
     "right": [
+      {
+        "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
+        "rewrite": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
+        "url": "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066",
+        "source": "ABC News Australia",
+        "published": "2026-12-01T06:36:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The UK prime minister tells parliament that AI's capabilities \"could advance faster than the ability to oversee and control them\", with \"potentially significant consequences for harm\"."
+      },
       {
         "title": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war readiness, says former Sea Lord",
         "rewrite": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war...",
@@ -659,7 +661,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The report, backed by a former First Sea Lord, called for 'sea-blind' decision-makers at the Ministry of Defence (MoD) to be removed from deciding the Navy's future."
       },
       {
@@ -671,7 +673,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Their cases prompted US Vice President JD Vance to mock Britain's free-speech rules but now two anti-abortion campaigners prosecuted for 'silent' protests have had their convictions quashed"
       },
       {
@@ -735,16 +737,28 @@
         "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
       },
       {
-        "title": "Mother of Bangladeshi family of five weeps 'is she alive?' after girl, 16, is 'murdered' - as police arrest man 'known to her' at airport",
-        "rewrite": "Mother of Bangladeshi family of five weeps 'is she alive?' after girl, 16, is 'murdered' - as police...",
-        "url": "https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-29T08:43:58+11:00",
+        "title": "Live: Australian fashion retailer saved, David Jones axes loyalty program",
+        "rewrite": "Australian fashion retailer saved, David Jones axes loyalty program",
+        "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458",
+        "source": "ABC News Australia",
+        "published": "2026-12-01T07:51:23+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Police were called to Grosvenor Gardens in East Ham, on Friday afternoon following reports of concern, as a 48-year-old man was arrested at Stansted Airport on suspicion of murder."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "There is more movement in Australia's volatile retail sector, with one legacy brand saved and another axing loyalty points. Meanwhile, the ASX is rising again as Wall Street lifts. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
+      },
+      {
+        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "rewrite": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are...",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "source": "CoinDesk",
+        "published": "2026-12-01T07:38:01+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
       },
       {
         "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
@@ -755,7 +769,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
       },
       {
@@ -767,7 +781,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
       },
       {
@@ -779,7 +793,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
       },
       {
@@ -791,7 +805,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week."
       },
       {
@@ -807,28 +821,16 @@
         "summary": "Trump-backed cryptocurrency World Liberty Financial plunged more than 50 percent in 24 hours, hitting a record low of 1.5 cents. The company blamed crypto exchange Binance for the collapse."
       },
       {
-        "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-        "rewrite": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-        "source": "CoinDesk",
-        "published": "2026-11-30T15:15:23+11:00",
+        "title": "OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’",
+        "rewrite": "OpenAI leaders urge mutual guardrails so humans 'remain in control of the future'",
+        "url": "https://www.washingtonexaminer.com/policy/technology/4818109/openai-leaders-guardrails-humanity-control-future/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T09:52:44+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund."
-      },
-      {
-        "title": "Live: Wall Street extends its rally supported by AI rebound, ASX set to gain",
-        "rewrite": "Wall Street extends its rally supported by AI rebound, ASX set to gain",
-        "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
-        "source": "ABC News Australia",
-        "published": "2026-11-30T06:52:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Wall Street capped off a solid week of gains with another AI-driven spurt, while the ASX looks set to extend its winning streak. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "OpenAI leaders Sam Altman and Greg Brockman chimed in on the artificial intelligence industry’s Monday discussion of guardrails ahead of Nvidia’s congressional testimony this week. OpenAI joined U.S.-based AI giants Anthropic and Nvidia in releasing mission statements on what industry guardrails look like to each company."
       },
       {
         "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
@@ -839,7 +841,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
       },
       {
@@ -866,40 +868,28 @@
         "is_new": false
       },
       {
-        "title": "Google halts 'illegal construction' of Belgian AI data centre",
-        "rewrite": "Google halts 'illegal construction' of Belgian AI data centre",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-        "source": "BBC News",
-        "published": "2026-11-29T13:28:05+11:00",
+        "title": "CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
+        "rewrite": "CJ's Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow...",
+        "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
+        "source": "Variety",
+        "published": "2026-12-01T11:50:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Two Korean dramas from CJ Group’s short-form venture Studio Shortnapse, one starring I.O.I’s Choi Yoo-jung, are coming to microdrama platform FlareFlow along with AI-produced adaptations of hit Chinese web fiction."
       },
       {
-        "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-        "rewrite": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
-        "source": "BBC News",
-        "published": "2026-11-29T08:22:56+11:00",
+        "title": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
+        "rewrite": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
+        "url": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
+        "source": "Variety",
+        "published": "2026-12-01T10:34:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
-      },
-      {
-        "title": "College Board investigates AI cyberattack gaining access to student information",
-        "rewrite": "College Board investigates AI cyberattack gaining access to student information",
-        "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
-        "source": "Washington Examiner",
-        "published": "2026-11-29T08:14:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "College Board is investigating a cyberattack it believes was carried out with artificial intelligence tools after hackers gained access to systems students and professionals use to create accounts and apply for financial aid. The nonprofit organization, which administers the SAT and Advanced Placement exams, disclosed the breach in a security update Friday."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month."
       },
       {
         "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
@@ -910,7 +900,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\"."
       },
       {
@@ -972,42 +962,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Love died on Saturday evening surrounded by family, his publicist said; no cause was given. He co-founded the band in 1961 with cousins including Brian Wilson and sang on hits such as Good Vibrations and California Girls. His final performance was on 10 October at Nashville's Ryman Auditorium."
-      },
-      {
-        "title": "Netflix viewers will now be forced to pay the £180 BBC licence fee",
-        "rewrite": "Netflix viewers will now be forced to pay the £180 BBC licence fee",
-        "url": "https://www.gbnews.com/news/netflix-forced-to-pay-180-bbc-licence-fee",
-        "source": "GB News",
-        "published": "2026-11-29T11:23:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Netflix users will be forced to pay a £180 licence fee in new plans to keep the BBC afloat. A TV licence is currently only required for watching live TV or to use BBC iPlayer. But a major overhaul will mandate a licence to watch on streaming platforms, including Amazon Prime Video, Disney+, Discovery+, Paramount+, NOW and HBO Max, in addition to subscription costs."
-      },
-      {
-        "title": "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His ‘Last Movie’: ‘I Don’t Have as Much Patience as I Once Had’",
-        "rewrite": "David Fincher Says 'The Further Mis-Adventures of Cliff Booth' Could Be His 'Last Movie': 'I Don't Have as...",
-        "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
-        "source": "Variety",
-        "published": "2026-11-29T11:06:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "“The Further Mis-Adventures of Cliff Booth” might just be the last film helmed by David Fincher, the director announced while guesting on a recent episode of The Ringer’s “Big Picture” podcast. “I worry about my priorities changing. I mean, my priorities have already changed,” he explained."
       }
     ]
   },
   "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26234800648076.jpg?resize=1200,683",
   "image_source_url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
   "counts": {
-    "total": 82,
+    "total": 79,
     "featured": 4,
     "columns": {
       "left": 23,
-      "center": 25,
-      "right": 29
+      "center": 24,
+      "right": 27
     },
     "feeds_ok": 44,
     "feeds_failed": 6

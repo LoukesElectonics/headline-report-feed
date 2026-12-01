@@ -1,26 +1,50 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Tuesday, 1 December 2026",
-    "display": "Tuesday, December 1, 2026  6:04 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-01T18:04:47.063745+11:00",
-    "time": "6:04 PM AEDT",
+    "date": "Wednesday, 2 December 2026",
+    "display": "Wednesday, December 2, 2026  6:07 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-02T06:07:19.901667+11:00",
+    "time": "6:07 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Iran vows to break US blockade as Trump holds back on strikes",
-    "rewrite": "Iran vows to break US blockade as Trump holds back on strikes",
-    "url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
-    "source": "Washington Examiner",
-    "published": "2026-12-01T05:03:38+11:00",
+    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "rewrite": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+    "source": "BBC News",
+    "published": "2026-12-01T14:10:00+00:00",
     "slot": "top",
     "urgent": false,
-    "section": "WORLD",
-    "is_new": false,
-    "summary": "Iran's security council secretary Mohsen Rezaei told CNN on Monday that Tehran has 'prepared ourselves to break the blockade' the US enforces in the Strait of Hormuz. It comes as Trump weighs resuming direct strikes, while US forces keep up targeted hits, including Sunday's destruction of an IRGC mine-laying sea drone."
+    "section": "US",
+    "is_new": true,
+    "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
   },
   "featured": [
+    {
+      "title": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
+      "rewrite": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
+      "url": "https://www.abc.net.au/news/2026-12-02/senator-chuck-schumer-wins-us-democratic-leadership-contest/107449752",
+      "source": "ABC News Australia",
+      "published": "2026-12-02T03:13:45+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "Senate Democrats re-elected Schumer as their leader in a secret ballot, the first contested race for the job in decades. Maryland's Chris Van Hollen had campaigned for weeks to replace him and afterwards said he wanted to work together on a populist agenda. Schumer said a unified party would focus on 'costs, chaos and corruption'."
+    },
+    {
+      "title": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
+      "rewrite": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
+      "url": "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482",
+      "source": "ABC News Australia",
+      "published": "2026-12-01T23:19:00+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones at Ukraine on Tuesday, killing six people across the country, Zelenskyy said. Shrapnel caused minor damage but no injuries at the UK ambassador's Kyiv residence, and London summoned Russia's charge d'affaires."
+    },
     {
       "title": "Vance and el Sayed hold ‘polite’ meeting after bruising midterm attacks",
       "rewrite": "Vance and el Sayed hold 'polite' meeting after bruising midterm attacks",
@@ -30,7 +54,7 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
     },
     {
@@ -44,34 +68,46 @@
       "section": "US",
       "is_new": false,
       "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
-    },
-    {
-      "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
-      "rewrite": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
-      "url": "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-01T04:54:08+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": false,
-      "summary": "Estonia's road and pedestrian crossings with Russia close at 7pm local time Monday and may stay shut for about six months. Tallinn says they reopen only if Russia ends its war in Ukraine and its 'aggressive acts' against Europe, after a foiled Russian attack on the country earlier this year."
-    },
-    {
-      "title": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing, startling poll shows",
-      "rewrite": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing,...",
-      "url": "https://nypost.com/2026/11/30/us-news/republican-party-favorability-at-lowest-point-since-2013-debt-ceiling-crisis-after-midterm-drubbing-startling-poll-shows/",
-      "source": "New York Post",
-      "published": "2026-12-01T05:26:11+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "SCOTUS appears divided in oral arguments over Alaska attempt to seize Cessna plane over case of beer",
+        "rewrite": "SCOTUS appears divided in oral arguments over Alaska attempt to seize Cessna plane over case of beer",
+        "url": "https://thepostmillennial.com/news/scotus-appears-divided-in-oral-arguments-over-alaska-attempt-to-seize-cessna-plane-over-case-of",
+        "source": "The Post Millennial",
+        "published": "2026-12-02T05:21:36+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Jouppi had picked up a passenger and her groceries in Fairbanks on his air taxi service to take her to Beaver in 2012. Among the groceries was beer."
+      },
+      {
+        "title": "Trump, Taylor Swift among celebs owing hundreds of thousands of dollars thanks to Mamdani’s pied-à-terre tax",
+        "rewrite": "Trump, Taylor Swift among celebs owing hundreds of thousands of dollars thanks to Mamdani's pied-à-terre tax",
+        "url": "https://nypost.com/2026/12/01/us-news/trump-taylor-swift-will-owe-hundreds-of-thousands-of-dollars-under-mamdanis-pied-a-terre-tax/",
+        "source": "New York Post",
+        "published": "2026-12-02T03:44:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "President Trump, Taylor Swift, Jeff Bezos and Jay-Z are among numerous high-rollers who will soon owe hundreds of of thousands of dollars when bills from Mayor Zohran Mamdani’s controversial pied-à-terre tax are due next year."
+      },
+      {
+        "title": "Immigrant Likely Brain Dead After Pre-Teen Thug’s Horrific Holiday Attack",
+        "rewrite": "Immigrant Likely Brain Dead After Pre-Teen Thug's Horrific Holiday Attack",
+        "url": "https://www.dailywire.com/news/immigrant-likely-brain-dead-after-pre-teen-thugs-horrific-holiday-attack",
+        "source": "Daily Wire",
+        "published": "2026-12-01T23:36:52+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "An immigrant chef may never recover from a brutal Thanksgiving Eve attack that was carried out by a 12-year-old thug."
+      },
       {
         "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
         "rewrite": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
@@ -81,7 +117,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda."
       },
       {
@@ -93,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gov. Tate Reeves (R-MS) on Monday called the Mississippi state legislature back into session to redraw the state’s judicial districts, reviving a redistricting effort he abandoned earlier in the year following the Supreme Court’s decision in Louisiana v. Callais."
       },
       {
@@ -144,6 +180,18 @@
         "is_new": false,
         "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/mamdani-tisch-dsa-chapter.jpg?resize=1200,683",
         "summary": "A DSA chapter based in Ohio noted Mamdani's alignment with the group, but said he has failed to take an adequate stance against Israel."
+      },
+      {
+        "title": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing, startling poll shows",
+        "rewrite": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing,...",
+        "url": "https://nypost.com/2026/11/30/us-news/republican-party-favorability-at-lowest-point-since-2013-debt-ceiling-crisis-after-midterm-drubbing-startling-poll-shows/",
+        "source": "New York Post",
+        "published": "2026-12-01T05:26:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
       },
       {
         "title": "Vance’s sit-down with CEO who boasted of ‘doing it for the jihad’ sparks conservative uproar",
@@ -265,64 +313,41 @@
         "summary": "Rep. Jim Himes (D-CT), the top Democrat on the House Intelligence Committee, hinted at what embattled Nvidia CEO Jensen Huang can expect from lawmakers ahead of two hearings on Capitol Hill this week. “I’m a lot less interested in Jensen Huang than I am in Alice Huang,” he said while speaking with CNN’s Jake Tapper."
       },
       {
-        "title": "Florida Gov. Ron DeSantis: 'Texans Should Stand Strong, Not Flee' After Democrats' Midterm Wins",
-        "rewrite": "Florida Gov. Ron DeSantis: 'Texans Should Stand Strong, Not Flee' After Democrats' Midterm Wins",
-        "url": "https://www.breitbart.com/midterm-election/2026/11/29/florida-gov-ron-desantis-texans-should-stand-strong-not-flee-after-democrats-midterm-wins/",
-        "source": "Breitbart",
-        "published": "2026-11-30T08:33:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Florida's Republican governor is encouraging Texans to remain in the Lone Star State despite the Democrat Party's huge midterm wins."
-      },
-      {
-        "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
-        "rewrite": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn't call her during midterms: 'I won't...",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4817185/debbie-dingell-gavin-newsom-only-2028-hopeful-didnt-call-during-midterms/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T07:57:33+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Rep. Debbie Dingell (D-MI) revealed that Gov. Gavin Newsom (D-CA) was the only prospective 2028 presidential candidate who didn’t give her a call during the midterm elections, a move she interpreted as a transparent slight."
-      },
-      {
-        "title": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: ‘A real cost’",
-        "rewrite": "NYC business group warns Mamdani-backed bill could add $5 to Amazon deliveries: 'A real cost'",
-        "url": "https://nypost.com/2026/11/29/us-news/nyc-business-group-warns-mamdani-backed-bill-could-add-5-to-amazon-deliveries/",
-        "source": "New York Post",
-        "published": "2026-11-30T05:56:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Partnership for New York City CEO Steve Fulop said the Teamsters-backed Delivery Protection Act could cost about $5 per delivery. The bill before the City Council would require Amazon to license its 15 last-mile facilities in the city and hire delivery workers full-time."
-      },
-      {
-        "title": "Van Hollen claims he has ‘north of 15’ supporters backing his run for Senate majority leader",
-        "rewrite": "Van Hollen claims he has 'north of 15' supporters backing his run for Senate majority leader",
-        "url": "https://www.washingtonexaminer.com/news/house/4817152/van-hollen-claims-supporters-senate-majority-leader/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T05:46:26+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Sen. Chris Van Hollen (D-MD) said there’s a growing push for change as he seeks to unseat Senate Minority Leader Chuck Schumer (D-NY) in Democratic leadership."
-      },
-      {
-        "title": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt' after Treasury recommends 2.4% increase",
-        "rewrite": "Unions demand 'inflation-proof' pay rise for civil servants and warn Government could 'grind to a halt'...",
-        "url": "https://www.dailymail.com/news/article-16332727/Unions-demand-inflation-proof-pay-rise-civil-servants.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T03:39:14+11:00",
+        "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+        "rewrite": "Below-inflation public sector pay would be a 'disgrace', union says",
+        "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+        "source": "BBC News",
+        "published": "2026-12-02T03:46:54+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Unison and Prospect have hit out after the Treasury recommended limiting salary increases of 2.3 to 2.4 per cent in the 2027 to 2028 financial year."
+        "is_new": true,
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
+        "summary": "The Treasury has warned government departments against offering more than they can afford next year."
+      },
+      {
+        "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+        "rewrite": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+        "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+        "source": "CoinDesk",
+        "published": "2026-12-02T03:17:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
+      },
+      {
+        "title": "Anthropic has room to run even as AI sentiment sours, Baird says",
+        "rewrite": "Anthropic has room to run even as AI sentiment sours, Baird says",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-baird-outperform-ai.html",
+        "source": "CNBC",
+        "published": "2026-12-02T00:20:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Baird initiated Anthropic at outperform with a $125 target, citing enterprise demand, new models and a stronger 2027 AI spending outlook."
       },
       {
         "title": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail recession': 'Managers openly stealing from the business'",
@@ -334,21 +359,33 @@
         "urgent": false,
         "section": "BUSINESS",
         "is_new": false
-      },
-      {
-        "title": "Titans of business sound alarm over economy: Dick Smith says recession is imminent, Gerry Harvey issues mass bankruptcy warning and Gina Rinehart says our woes are government-made",
-        "rewrite": "Titans of business sound alarm over economy: Dick Smith says recession is imminent, Gerry Harvey issues...",
-        "url": "https://www.dailymail.com/news/article-16322639/gina-rinehart-recession-warning-inflation-australia-albanese.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T01:11:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Some of Australia's most successful business leaders have warned of a looming recession, including Australia's wealthiest person, Gina Rinehart."
       }
     ],
     "center": [
+      {
+        "title": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
+        "rewrite": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
+        "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
+        "source": "Fox News",
+        "published": "2026-12-01T23:32:52+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Israeli Prime Minister Benjamin Netanyahu shelved strikes on Iran after failing to secure U.S. backing, officials say, with Israel a step away from war."
+      },
+      {
+        "title": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
+        "rewrite": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
+        "url": "https://www.foxnews.com/politics/spain-right-wing-victory-reshape-ties-trump-years-clashes-nato-iran",
+        "source": "Fox News",
+        "published": "2026-12-01T23:30:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Socialist Prime Minister Pedro Sánchez is out, but whether Spain's new right-wing government restores U.S. access to the Rota and Morón bases is unclear."
+      },
       {
         "title": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
         "rewrite": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
@@ -358,7 +395,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?"
       },
       {
@@ -370,7 +407,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m."
       },
       {
@@ -384,6 +421,30 @@
         "section": "WORLD",
         "is_new": false,
         "summary": "Iran unveiled three new military drones in Mashhad, including a design compared to the Switchblade 300, as an expert warned they could be troop killers."
+      },
+      {
+        "title": "Iran vows to break US blockade as Trump holds back on strikes",
+        "rewrite": "Iran vows to break US blockade as Trump holds back on strikes",
+        "url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T05:03:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Iran's security council secretary Mohsen Rezaei told CNN on Monday that Tehran has 'prepared ourselves to break the blockade' the US enforces in the Strait of Hormuz. It comes as Trump weighs resuming direct strikes, while US forces keep up targeted hits, including Sunday's destruction of an IRGC mine-laying sea drone."
+      },
+      {
+        "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
+        "rewrite": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
+        "url": "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-01T04:54:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Estonia's road and pedestrian crossings with Russia close at 7pm local time Monday and may stay shut for about six months. Tallinn says they reopen only if Russia ends its war in Ukraine and its 'aggressive acts' against Europe, after a foiled Russian attack on the country earlier this year."
       },
       {
         "title": "Head of Russia's spy agency issues nuclear weapon threat as satellite images suggest Putin's Satan-2 doomsday weapon may finally have entered service",
@@ -471,54 +532,6 @@
         "summary": "The Russian Embassy in Italy warns Ukraine could use Italian territory for attacks after Zelenskyy confirmed Mediterranean strikes on Russian vessels."
       },
       {
-        "title": "Iranian woman, 21, who has been sentenced to death over protests is rushed to hospital 'after falling down the stairs while speaking to prison guards'",
-        "rewrite": "Iranian woman, 21, who has been sentenced to death over protests is rushed to hospital 'after falling down...",
-        "url": "https://www.dailymail.com/news/article-16331133/Iranian-woman-sentenced-death-rushed-hospital.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T07:41:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Taraneh Rahimi, 21, was given the death sentence in August after what Amnesty International described as a 'grossly unfair, torture-tainted trial'."
-      },
-      {
-        "title": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin to face further costs every time he targets the West",
-        "rewrite": "Former PMs back calls for £250bn in frozen Russian assets to be sent to Ukraine - with demands for Putin...",
-        "url": "https://www.dailymail.com/news/article-16330457/Former-PMs-calls-250bn-frozen-Russian-assets-sent-Ukraine-demands-Putin-face-costs-time-targets-West.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T05:21:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Former UK military chief Sir Tony Radakin and ex-CIA director David Petraeus want an initial EUR 10bn of frozen Russian money released to Kyiv, with further tranches each time Russia commits a hostile act against the West. Rishi Sunak, Boris Johnson and Lord Cameron back the plan, the Sunday Times reported."
-      },
-      {
-        "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-        "rewrite": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-        "url": "https://www.washingtonexaminer.com/news/world/4817089/attacks-kill-ukraine-russia-moscow-drones/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T02:32:14+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Attacks in Ukraine and Russia killed at least four people and wounded more than 20, authorities said Sunday, while Moscow said it had shot down more than 1,000 Ukrainian drones for the second night in a row."
-      },
-      {
-        "title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him",
-        "rewrite": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him",
-        "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-        "source": "Fox News",
-        "published": "2026-11-30T02:01:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The ACLJ is campaigning for Shahzad Masih, who was 16 and a hospital janitor in 2017 when a colleague accused him of blasphemy after a conversation about religion. He was sentenced to death by hanging in 2022; his appeal is still pending at the Lahore High Court."
-      },
-      {
         "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
         "rewrite": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
         "url": "https://www.dailymail.com/news/article-16334485/albanese-government-jobs-lifeline-axed-david-jones-workers.html?ns_campaign=1490",
@@ -527,7 +540,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Albanese government has thrown a Christmas lifeline to almost 1,700 David Jones workers facing the axe by offering them a pathway into the public service."
       },
       {
@@ -539,7 +552,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Anthony Albanese has spoken publicly for the first time since Labor's crushing defeat in Victoria."
       },
       {
@@ -598,7 +611,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A man has been found guilty of assaulting a woman while she was hiking alone in the Goldfields earlier this year."
       },
       {
@@ -651,6 +664,17 @@
       }
     ],
     "right": [
+      {
+        "title": "British couple detained in Iran resume hunger strike",
+        "rewrite": "British couple detained in Iran resume hunger strike",
+        "url": "https://news.sky.com/story/british-couple-detained-in-iran-resume-hunger-strike-13618727",
+        "source": "Sky News UK",
+        "published": "2026-12-01T23:38:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true
+      },
       {
         "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
         "rewrite": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
@@ -724,28 +748,16 @@
         "summary": "Britain's order for Star Wars-like laser cannons has been cut in half by the Ministry of Defence, with the Tories accusing Labour of prioritising \"penny-pinching\" over readiness for conflict. The number of DragonFire systems has reduced from four to just two units destined for Royal Navy warships."
       },
       {
-        "title": "Man charged with 16-year-old girl's murder",
-        "rewrite": "Man charged with 16-year-old girl's murder",
-        "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o",
-        "source": "BBC News",
-        "published": "2026-11-30T03:20:02+11:00",
+        "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+        "rewrite": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+        "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+        "source": "Cointelegraph",
+        "published": "2026-12-02T04:09:16+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London."
-      },
-      {
-        "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-        "rewrite": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-        "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o",
-        "source": "BBC News",
-        "published": "2026-11-30T02:50:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title"
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
       },
       {
         "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
@@ -756,7 +768,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
       },
       {
@@ -768,7 +780,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
       },
       {
@@ -820,16 +832,40 @@
         "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
       },
       {
-        "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-        "rewrite": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-        "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-        "source": "CoinDesk",
-        "published": "2026-12-01T00:11:34+11:00",
+        "title": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
+        "rewrite": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
+        "url": "https://www.breitbart.com/tech/2026/12/01/anthropic-and-openai-pull-back-on-upcoming-models-to-focus-on-safety-call-for-government-regulation/",
+        "source": "Breitbart",
+        "published": "2026-12-02T04:57:40+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "OpenAI and Anthropic both claim they are diverting money and staff away from building ever-smarter AI models and into safety work, even as the delays cost them revenue from their most advanced systems. Anthropic CEO Dario Amodei has called for government regulation of AI, which critics view as a plan for a few companies to control the entire future of artificial intelligence."
+      },
+      {
+        "title": "Lawsuit: Dating Giant Hinge Mistreats Men in 'Platform-Wide Enforcement Regime'",
+        "rewrite": "Lawsuit: Dating Giant Hinge Mistreats Men in 'Platform-Wide Enforcement Regime'",
+        "url": "https://www.breitbart.com/tech/2026/12/01/lawsuit-dating-giant-hinge-mistreats-men-in-platform-wide-enforcement-regime/",
+        "source": "Breitbart",
+        "published": "2026-12-02T03:57:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "A proposed class-action lawsuit filed in Manhattan Supreme Court accuses dating giant Hinge of banning men from its dating app without refunds or any real chance to appeal, seeking $1.7 billion in damages."
+      },
+      {
+        "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+        "rewrite": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+        "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream",
+        "source": "Cointelegraph",
+        "published": "2026-12-01T22:51:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
       },
       {
         "title": "OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’",
@@ -856,16 +892,28 @@
         "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
       },
       {
-        "title": "SpaceX rejects report Starlink was used by Iran against US forces",
-        "rewrite": "SpaceX rejects report Starlink was used by Iran against US forces",
-        "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
-        "source": "Sky News UK",
-        "published": "2026-11-30T05:09:00+11:00",
+        "title": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
+        "rewrite": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
+        "url": "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
+        "source": "Variety",
+        "published": "2026-12-02T06:02:25+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\"."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Channel 4 has pulled its hugely controversial documentary about disgraced BBC news anchor Huw Edwards at the eleventh hour. Channel 4 chief executive Priya Dogra made the announcement in a statement sent just hours before “Huw Edwards — Guilty” was due to air."
+      },
+      {
+        "title": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
+        "rewrite": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
+        "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T04:27:21+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "His family said the two-time Oscar winner died peacefully at home on Tuesday, surrounded by family. Caine made more than 160 films, from Zulu, Alfie and The Italian Job to playing Alfred in Christopher Nolan's Batman trilogy, and retired in 2023 after The Great Escaper."
       },
       {
         "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
@@ -876,7 +924,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "A new book detailing Bob Iger’s years at Disney — including both his first and second rounds as CEO — releases Tuesday from Wall Street Journal reporter Robbie Whelan and reveals some new anecdotes about Iger’s years running the Mouse House."
       },
       {
@@ -888,7 +936,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Universal Studios Hollywood will close its doors on Tuesday as Los Angeles prepares for severe weather. The theme park will reopen Wednesday."
       },
       {
@@ -938,42 +986,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Candace Cameron Bure recently admitted she felt she was “duped” when accepting her hosting gig on “The View,” which she held for two seasons, because she was assured the ABC daytime talk show was becoming less political and more pop culture-focused before joining."
-      },
-      {
-        "title": "Denis Villeneuve Says ‘Dune 3’ Is Such a ‘Free Adaptation’ of the Book It ‘Would Have Been Dishonest’ to Call It ‘Dune Messiah’: ‘When You Adapt, You Kill’",
-        "rewrite": "Denis Villeneuve Says 'Dune 3' Is Such a 'Free Adaptation' of the Book It 'Would Have Been Dishonest' to...",
-        "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/",
-        "source": "Variety",
-        "published": "2026-11-30T05:07:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "“Dune: Part Three” director Denis Villeneuve isn’t concerned about how fans will react to the “free adaptation” that his forthcoming film is. Speaking with Time Magazine, Villeneuve explained how he modified Frank Herbert’s “complex, paranoid” novel, “Dune Messiah,” for the screen and the choices he had to make in the process."
-      },
-      {
-        "title": "Amazon Kindle ‘censors’ Ronald Reagan film coffee table book, publisher claims",
-        "rewrite": "Amazon Kindle 'censors' Ronald Reagan film coffee table book, publisher claims",
-        "url": "https://nypost.com/2026/11/29/us-news/amazon-kindle-censors-ronald-reagan-film-coffee-table-book/",
-        "source": "New York Post",
-        "published": "2026-11-30T03:20:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "A coffee table book featuring snapshots from the set of the film \"Reagan\" -- about 40th President Ronald Reagan -- was blocked from appearing on Amazon Kindle."
       }
     ]
   },
-  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26234800648076.jpg?resize=1200,683",
-  "image_source_url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
   "counts": {
-    "total": 79,
+    "total": 81,
     "featured": 4,
     "columns": {
-      "left": 23,
+      "left": 24,
       "center": 25,
-      "right": 26
+      "right": 27
     },
     "feeds_ok": 44,
     "feeds_failed": 6

@@ -1,26 +1,38 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Wednesday, 2 December 2026",
-    "display": "Wednesday, December 2, 2026  6:01 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-02T18:01:07.342343+11:00",
-    "time": "6:01 PM AEDT",
+    "date": "Thursday, 3 December 2026",
+    "display": "Thursday, December 3, 2026  6:07 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-03T06:07:47.229349+11:00",
+    "time": "6:07 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-    "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
-    "source": "BBC News",
-    "published": "2026-12-02T15:45:43+11:00",
+    "title": "Rubio says ‘no need’ for striking Iran as regime admits it has no money amid economic war with US",
+    "rewrite": "Rubio says 'no need' for striking Iran as regime admits it has no money amid economic war with US",
+    "url": "https://www.washingtonexaminer.com/news/world/4819924/rubio-no-need-strike-iran-economic-war/",
+    "source": "Washington Examiner",
+    "published": "2026-12-03T04:37:07+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "US",
+    "section": "WORLD",
     "is_new": true,
-    "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
+    "summary": "Speaking at NATO headquarters in Brussels after a foreign ministers meeting, Rubio said Iran's economy is \"devastated\" and getting worse every week, and that the President sees no need for military action for now because the economic campaign is working. The US still reserves the right to address imminent threats. Iran's President Pezeshkian admitted last week the country has \"no money\"."
   },
   "featured": [
+    {
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+      "source": "BBC News",
+      "published": "2026-12-02T15:45:43+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
+    },
     {
       "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
       "rewrite": "Lutnick will testify after Tim Scott's subpoena threat, White House says",
@@ -30,20 +42,20 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "A White House official said Commerce Secretary Howard Lutnick will agree to a rescheduled Senate Banking Committee hearing on Nvidia and AI chip export controls, though probably not on Dec. 10. Chairman Tim Scott had threatened to subpoena him after he reportedly backed out. The White House denied telling him not to testify."
     },
     {
-      "title": "Vance calls on GOP unity to tackle wealth inequality, healthcare ‘crisis’ and AI in speech decrying DC swamp politics",
-      "rewrite": "Vance calls on GOP unity to tackle wealth inequality, healthcare 'crisis' and AI in speech decrying DC...",
-      "url": "https://nypost.com/2026/12/01/us-news/vance-calls-on-gop-to-unite-to-tackle-wealth-inequality-healthcare-crisis-and-ai-in-speech-decrying-mistrust-in-dc-swamp-politics/",
-      "source": "New York Post",
-      "published": "2026-12-02T09:26:12+11:00",
+      "title": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+      "rewrite": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+      "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
+      "source": "ABC News Australia",
+      "published": "2026-12-03T00:40:48+11:00",
       "slot": "featured:1",
       "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "In a speech at Samford University in Alabama, the vice president urged Republicans to answer last month's election wipeout with policies to reduce wealth inequality and expand healthcare coverage. \"We have got to stop licking our wounds,\" he said, calling for Trump's populist overhaul of the party to continue."
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "At least 17 people were killed in Russia's latest wave of attacks across Ukraine. Zelenskyy said eight died and dozens were hurt in Kyiv, where one drone hit by the entrance of the German embassy, across the road from the National Opera, during the afternoon rush. Another strike on a bus stop killed six people."
     },
     {
       "title": "Kim Jong Un 'butters up' Xi Jinping as Beijing stays 'silent' on nuclear program",
@@ -54,24 +66,24 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
-      "summary": "Xi Jinping pledged Beijing's \"steadfast support\" as he hosted Kim Jong Un for about two hours of talks, the first state visit by a North Korean leader in more than 40 years. Experts said Kim wanted to show he is not drifting into Russia's orbit. State media readouts made no mention of North Korea's nuclear program."
-    },
-    {
-      "title": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
-      "rewrite": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
-      "url": "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482",
-      "source": "ABC News Australia",
-      "published": "2026-12-01T23:19:00+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "WORLD",
       "is_new": false,
-      "summary": "Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones at Ukraine on Tuesday, killing six people across the country, Zelenskyy said. Shrapnel caused minor damage but no injuries at the UK ambassador's Kyiv residence, and London summoned Russia's charge d'affaires."
+      "summary": "Xi Jinping pledged Beijing's \"steadfast support\" as he hosted Kim Jong Un for about two hours of talks, the first state visit by a North Korean leader in more than 40 years. Experts said Kim wanted to show he is not drifting into Russia's orbit. State media readouts made no mention of North Korea's nuclear program."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Mamdani slams door on Airbnb comeback as $1,000 Hampton Inn room rates persist",
+        "rewrite": "Mamdani slams door on Airbnb comeback as $1,000 Hampton Inn room rates persist",
+        "url": "https://nypost.com/2026/12/02/real-estate/mamdani-slams-door-on-airbnb-comeback/",
+        "source": "New York Post",
+        "published": "2026-12-03T05:46:44+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "City Hall says homes are for New Yorkers, not “predatory” investors, as the mayor shuts down Brian Chesky’s push to loosen the city’s rental rules."
+      },
       {
         "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
         "rewrite": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
@@ -81,7 +93,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Progressive Alexandria Ocasio-Cortez says voters want \"generational change\" after Chuck Schumer won Senate Democrats' leadership vote, citing big money frustration."
       },
       {
@@ -95,6 +107,18 @@
         "section": "US",
         "is_new": false,
         "summary": "Nvidia CEO Jensen Huang faced closed-door questions over whether Blackwell chips reached Chinese data centers, as Democrats pushed probes into Trump."
+      },
+      {
+        "title": "Vance calls on GOP unity to tackle wealth inequality, healthcare ‘crisis’ and AI in speech decrying DC swamp politics",
+        "rewrite": "Vance calls on GOP unity to tackle wealth inequality, healthcare 'crisis' and AI in speech decrying DC...",
+        "url": "https://nypost.com/2026/12/01/us-news/vance-calls-on-gop-to-unite-to-tackle-wealth-inequality-healthcare-crisis-and-ai-in-speech-decrying-mistrust-in-dc-swamp-politics/",
+        "source": "New York Post",
+        "published": "2026-12-02T09:26:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "In a speech at Samford University in Alabama, the vice president urged Republicans to answer last month's election wipeout with policies to reduce wealth inequality and expand healthcare coverage. \"We have got to stop licking our wounds,\" he said, calling for Trump's populist overhaul of the party to continue."
       },
       {
         "title": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
@@ -266,54 +290,6 @@
         "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
       },
       {
-        "title": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing, startling poll shows",
-        "rewrite": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing,...",
-        "url": "https://nypost.com/2026/11/30/us-news/republican-party-favorability-at-lowest-point-since-2013-debt-ceiling-crisis-after-midterm-drubbing-startling-poll-shows/",
-        "source": "New York Post",
-        "published": "2026-12-01T05:26:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A Gallup poll released Monday puts Republican favorability at 32%, the lowest since the October 2013 debt ceiling crisis, after this month's midterm losses. Democrats are at 47%, their best since January 2021, and just 18% of Americans are satisfied with the country's direction."
-      },
-      {
-        "title": "Vance’s sit-down with CEO who boasted of ‘doing it for the jihad’ sparks conservative uproar",
-        "rewrite": "Vance's sit-down with CEO who boasted of 'doing it for the jihad' sparks conservative uproar",
-        "url": "https://www.foxnews.com/politics/vance-sit-down-ceo-boasted-doing-jihad-sparks-conservative-uproar",
-        "source": "Fox News",
-        "published": "2026-12-01T05:24:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Replit CEO Amjad Masad met with Vice President Vance to discuss AI, but critics question White House vetting over his \"jihad\" post and pro-Palestine views."
-      },
-      {
-        "title": "NYC boy aged just 12 beats subway passenger to a pulp, leaving him with severe brain damage, cops say",
-        "rewrite": "NYC boy aged just 12 beats subway passenger to a pulp, leaving him with severe brain damage, cops say",
-        "url": "https://www.dailymail.com/news/article-16333211/NYC-boy-beats-subway-passenger-brain-damage.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T04:50:31+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The 12-year-old was arrested in New York City on Friday after the victim, a 42-year-old father of two, was left with brain damage following a brutal attack on a Brooklyn train."
-      },
-      {
-        "title": "Josh Shapiro pushes abortion rights in Pennsylvania constitution",
-        "rewrite": "Josh Shapiro pushes abortion rights in Pennsylvania constitution",
-        "url": "https://www.washingtonexaminer.com/policy/healthcare/4817662/josh-shapiro-pushes-abortion-rights-pennsylvania-constitution/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T04:39:54+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Gov. Josh Shapiro (D-PA) said he plans to usher through an abortion rights amendment to Pennsylvania’s constitution next year, putting the commonwealth in line to be the 13th state to enshrine a fundamental right to abortion since the federal Supreme Court overturned Roe v. Wade."
-      },
-      {
         "title": "Economic growth slows to weaker-than-expected 1.9pc",
         "rewrite": "Economic growth slows to weaker-than-expected 1.9pc",
         "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
@@ -377,6 +353,18 @@
     ],
     "center": [
       {
+        "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+        "rewrite": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
+        "source": "BBC News",
+        "published": "2026-12-03T00:50:57+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran."
+      },
+      {
         "title": "Russian oligarch who bankrolled Don Jr and Bettina's wedding was given secret military medal for Ukraine invasion",
         "rewrite": "Russian oligarch who bankrolled Don Jr and Bettina's wedding was given secret military medal for Ukraine...",
         "url": "https://www.dailymail.com/news/article-16337407/Russian-Don-Jr-Trump-military-medal-Ukraine.html?ns_campaign=1490",
@@ -385,7 +373,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Wealthy oligarch and friend of Russian President Putin, Umar Kremlev, partially funded the couple's nuptials."
       },
       {
@@ -397,7 +385,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border."
       },
       {
@@ -485,64 +473,16 @@
         "summary": "Iran unveiled three new military drones in Mashhad, including a design compared to the Switchblade 300, as an expert warned they could be troop killers."
       },
       {
-        "title": "Iran vows to break US blockade as Trump holds back on strikes",
-        "rewrite": "Iran vows to break US blockade as Trump holds back on strikes",
-        "url": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T05:03:38+11:00",
+        "title": "No rabbits left in the hat for Albanese — just a long wait for good news",
+        "rewrite": "No rabbits left in the hat for Albanese — just a long wait for good news",
+        "url": "https://www.abc.net.au/news/2026-12-03/albanese-chalmers-tax-inflation/107454262",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iran's security council secretary Mohsen Rezaei told CNN on Monday that Tehran has 'prepared ourselves to break the blockade' the US enforces in the Strait of Hormuz. It comes as Trump weighs resuming direct strikes, while US forces keep up targeted hits, including Sunday's destruction of an IRGC mine-laying sea drone."
-      },
-      {
-        "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
-        "rewrite": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
-        "url": "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T04:54:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Estonia's road and pedestrian crossings with Russia close at 7pm local time Monday and may stay shut for about six months. Tallinn says they reopen only if Russia ends its war in Ukraine and its 'aggressive acts' against Europe, after a foiled Russian attack on the country earlier this year."
-      },
-      {
-        "title": "Head of Russia's spy agency issues nuclear weapon threat as satellite images suggest Putin's Satan-2 doomsday weapon may finally have entered service",
-        "rewrite": "Head of Russia's spy agency issues nuclear weapon threat as satellite images suggest Putin's Satan-2...",
-        "url": "https://www.dailymail.com/news/article-16332187/Head-Russias-spy-agency-issues-nuclear-weapon-threat-satellite-images-suggest-Putins-Satan-2-doomsday-weapon-finally-entered-service.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T04:21:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russians are being offered a new 272-page survival manual telling them how to stay alive if atomic Armageddon strikes."
-      },
-      {
-        "title": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge escalation with Putin'",
-        "rewrite": "Poland 'is prepared to deploy troops against Russia without waiting for NATO Article 5 - risking huge...",
-        "url": "https://www.dailymail.com/news/article-16332191/poland-deploy-soldiers-baltics-nato-permission-russia-escalation.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T03:31:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Warsaw is reportedly readying soldiers from its elite Grom strike force to counter any limited attack by Vladimir Putin into Estonia, Lithuania and Latvia."
-      },
-      {
-        "title": "Iran's Rial Currency in Freefall as Truckers Pass One Week on Strike",
-        "rewrite": "Iran's Rial Currency in Freefall as Truckers Pass One Week on Strike",
-        "url": "https://www.breitbart.com/economy/2026/11/30/irans-rial-currency-in-freefall-as-truckers-pass-one-week-on-strike/",
-        "source": "Breitbart",
-        "published": "2026-12-01T03:01:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "One of the largest truck driver unions in Iran entered its ninth day on strike on Monday, suffocating the national economy as an ongoing U.S. maritime blockade makes the country more dependent than ever on land transport for its goods."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "There's no shortage of free advice being offered to Anthony Albanese and Jim Chalmers about the need to change course to avoid the sort of election humiliation delivered to Victorian Labor over the weekend."
       },
       {
         "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
@@ -581,6 +521,42 @@
         "summary": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman."
       },
       {
+        "title": "Opposition leader wasn't on her election bingo card, but Ellen Sandell is ready",
+        "rewrite": "Opposition leader wasn't on her election bingo card, but Ellen Sandell is ready",
+        "url": "https://www.abc.net.au/news/2026-12-03/victoria-greens-opposition-leader-ellen-sandell/107454140",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T05:09:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Victoria Greens leader Ellen Sandell admits that becoming opposition leader was not something she was expecting, but says she is ready for the job."
+      },
+      {
+        "title": "How the state election and ‘Team Nick’ donations created a Lunar New Year headache",
+        "rewrite": "How the state election and 'Team Nick' donations created a Lunar New Year headache",
+        "url": "https://www.theage.com.au/national/victoria/how-the-state-election-and-team-nick-donations-created-a-lunar-new-year-headache-20261203-p61iyq.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-12-03T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A combination of recusals and leaves of absence tied to the state election saw the City of Melbourne lose its quorum this week for the first time since 2024."
+      },
+      {
+        "title": "New Victorian Premier Jess Wilson outlines her 'common sense' approach to Welcome to Country ceremonies",
+        "rewrite": "New Victorian Premier Jess Wilson outlines her 'common sense' approach to Welcome to Country ceremonies",
+        "url": "https://www.dailymail.com/news/article-16338329/Victoria-Jess-Wilson-Welcome-Country.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-03T00:16:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Victoria's new premier Jess Wilson discussed Welcome to Country ceremonies on Melbourne's 3AW radio on Wednesday."
+      },
+      {
         "title": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
         "rewrite": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
         "url": "https://www.dailymail.com/news/article-16337297/jess-wilson-work-home-victoria-daniel-andrews.html?ns_campaign=1490",
@@ -589,7 +565,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The new premier said she had 'no intention' of moving forward with the work-from-home legislation."
       },
       {
@@ -601,48 +577,49 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://live-production.wcms.abc-cdn.net.au/7da14dc7046e07327f3ad70502179142?impolicy=wcms_watermark_news&cropH=870&cropW=1546&xPos=0&yPos=210&width=862&height=485&imformat=generic",
         "summary": "The prosecution told the jury Brian Barnes was \"fixated\" on 70-year-old Merril Kelly, a beloved community leader in her hometown of Quambatook."
-      },
-      {
-        "title": "Jess Wilson removes Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
-        "rewrite": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
-        "url": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690",
-        "source": "ABC News Australia",
-        "published": "2026-12-02T14:35:01+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "The decision of the Jess Wilson to remove Aboriginal flags from her press briefing room draws a mixed response, with Victorian Treaty leaders seeking a meeting as the new premier locks in on the Coalition's new direction on Indigenous affairs."
-      },
-      {
-        "title": "Man found guilty of assaulting female hiker in Victoria",
-        "rewrite": "Man found guilty of assaulting female hiker in Victoria",
-        "url": "https://www.abc.net.au/news/2026-12-01/ruling-on-man-accused-of-stalking-victoria-goldfields-track/107446222",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T15:09:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A man has been found guilty of assaulting a woman while she was hiking alone in the Goldfields earlier this year."
-      },
-      {
-        "title": "Two arrested after allegedly trying to run over police near Melbourne",
-        "rewrite": "Two arrested after allegedly trying to run over police near Melbourne",
-        "url": "https://www.abc.net.au/news/2026-12-01/two-arrested-police-allege-runover-attempt-whittlesea/107446226",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T11:57:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Police say a police officer has escaped injury after a driver tried to run him over in north of Melbourne."
       }
     ],
     "right": [
+      {
+        "title": "Drunk asylum seeker staying at UK's largest migrant camp 'groped woman's breasts in front of her young child as she visited a park'",
+        "rewrite": "Drunk asylum seeker staying at UK's largest migrant camp 'groped woman's breasts in front of her young...",
+        "url": "https://www.dailymail.com/news/article-16338871/Drunk-asylum-seeker-staying-UK-largest-migrant-camp-groped-womans-breasts-young-child-visited-park.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-03T02:50:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Ghafour Monir, 33, a resident of Wethersfield Immigration Centre in Essex, believed to be from Afghanistan, allegedly sexually assaulted the woman in front of her 11-year-old son."
+      },
+      {
+        "title": "Britain’s largest migrant camp set for MASSIVE expansion as Home Office's plan revealed",
+        "rewrite": "Britain's largest migrant camp set for MASSIVE expansion as Home Office's plan revealed",
+        "url": "https://www.gbnews.com/news/migrant-crisis-home-office-nearly-double-size-britains-largest-migrant-camp",
+        "source": "GB News",
+        "published": "2026-12-03T00:54:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://www.gbnews.com/media-library/raf-wethersfield.png?id=67694775&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+        "summary": "Britain’s largest migrant camp set for MASSIVE expansion as Home Office's plan revealed . The Home Office has proposed to keep the Wethersfield asylum centre open for another decade and double its capacity"
+      },
+      {
+        "title": "Two arrested in UK on suspicion of assisting Iran",
+        "rewrite": "Two arrested in UK on suspicion of assisting Iran",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29pkel15do",
+        "source": "BBC News",
+        "published": "2026-12-02T17:09:00+00:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The Met Police said a 45-year-old man and a 28-year-old woman were arrested on Tuesday in Borehamwood, Hertfordshire, under the National Security Act on suspicion of assisting Iran's foreign intelligence service. Counter-terror police say there is no direct or imminent threat to the public and the arrests are not linked to other recent cases."
+      },
       {
         "title": "Piddington residents to apply to house hundreds of migrants in Angela Rayner's constituency",
         "rewrite": "Piddington residents to apply to house hundreds of migrants in Angela Rayner's constituency",
@@ -652,7 +629,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The chairman of Piddington Parish Council, Tim McNally, said he will apply for permission to move hundreds of migrants into the Housing Secretary's Ashton-under-Lyne constituency."
       },
       {
@@ -665,42 +642,6 @@
         "urgent": false,
         "section": "UK",
         "is_new": false
-      },
-      {
-        "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
-        "rewrite": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
-        "url": "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T06:36:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The UK prime minister tells parliament that AI's capabilities \"could advance faster than the ability to oversee and control them\", with \"potentially significant consequences for harm\"."
-      },
-      {
-        "title": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war readiness, says former Sea Lord",
-        "rewrite": "Britain should bring back the Admiralty and buy warships from South Korea to boost Royal Navy's war...",
-        "url": "https://www.dailymail.com/news/article-16333209/Britain-bring-Admiralty-buy-warships-South-Korea-boost-Royal-Navys-war-readiness-says-former-Sea-Lord.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T05:42:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The report, backed by a former First Sea Lord, called for 'sea-blind' decision-makers at the Ministry of Defence (MoD) to be removed from deciding the Navy's future."
-      },
-      {
-        "title": "Two campaigners convicted over 'silent' protests outside abortion clinic - prompting White House scorn - are cleared after appeal in 'victory for free speech'",
-        "rewrite": "Two campaigners convicted over 'silent' protests outside abortion clinic - prompting White House scorn -...",
-        "url": "https://www.dailymail.com/news/article-16333221/Two-campaigners-convicted-silent-protests-outside-abortion-clinic-prompting-White-House-scorn-cleared-appeal-victory-free-speech.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T03:58:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Their cases prompted US Vice President JD Vance to mock Britain's free-speech rules but now two anti-abortion campaigners prosecuted for 'silent' protests have had their convictions quashed"
       },
       {
         "title": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has the guts to go higher",
@@ -751,40 +692,28 @@
         "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
       },
       {
-        "title": "Live: Australian fashion retailer saved, David Jones axes loyalty program",
-        "rewrite": "Australian fashion retailer saved, David Jones axes loyalty program",
-        "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T07:51:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "There is more movement in Australia's volatile retail sector, with one legacy brand saved and another axing loyalty points. Meanwhile, the ASX is rising again as Wall Street lifts. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
-      },
-      {
-        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-        "rewrite": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are...",
-        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+        "rewrite": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+        "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
         "source": "CoinDesk",
-        "published": "2026-12-01T07:38:01+11:00",
+        "published": "2026-12-03T03:54:36+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
       },
       {
-        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-        "rewrite": "Bitcoin misses tech rally as Anthropic reclaims $100",
-        "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
-        "source": "Cointelegraph",
-        "published": "2026-12-01T04:12:32+11:00",
+        "title": "Ed Miliband arrives in Brussels for NATO meeting as UK becomes first member of the alliance to sanction Russia's answer to Starlink, Rassvet",
+        "rewrite": "Ed Miliband arrives in Brussels for NATO meeting as UK becomes first member of the alliance to sanction...",
+        "url": "https://www.dailymail.com/news/article-16339049/ed-miliband-sanction-russia-rassvet-starlink.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-03T03:12:25+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Britain is seeking to cripple Vladimir Putin's answer to Elon Musk's Starlink network in a series of sanctions attacking Russia's space weapons industry."
       },
       {
         "title": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
@@ -835,16 +764,40 @@
         "summary": "OpenAI leaders Sam Altman and Greg Brockman chimed in on the artificial intelligence industry’s Monday discussion of guardrails ahead of Nvidia’s congressional testimony this week. OpenAI joined U.S.-based AI giants Anthropic and Nvidia in releasing mission statements on what industry guardrails look like to each company."
       },
       {
-        "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-        "rewrite": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-        "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
-        "source": "Cointelegraph",
-        "published": "2026-12-01T00:07:10+11:00",
+        "title": "Academy Award-winner Shaun Tan shortlisted for $98,000 Children's Booker Prize",
+        "rewrite": "Academy Award-winner Shaun Tan shortlisted for $98,000 Children's Booker Prize",
+        "url": "https://www.abc.net.au/news/2026-12-03/shaun-tan-hometown-childrens-booker-prize-shortlist/107447746",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T05:30:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "The author, illustrator and filmmaker's graphic novel Hometown is the sole Australian work in the running for the award in its first year."
+      },
+      {
+        "title": "BBC licence fee petition tops ONE MILLION signatures as furious Britons hit out at Labour's £180 Netflix levy",
+        "rewrite": "BBC licence fee petition tops ONE MILLION signatures as furious Britons hit out at Labour's £180 Netflix levy",
+        "url": "https://www.gbnews.com/news/bbc-licence-fee-petition-netflix-levy",
+        "source": "GB News",
+        "published": "2026-12-03T04:19:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "A petition demanding the scrapping of plans to extend the BBC TV licence fee to Netflix and other streaming services has surpassed one million signatures. Labour plans to cash in on viewers of Netflix, Apple TV and Disney+ to prop up the broadcaster with a £180 increase in their subscription fees."
+      },
+      {
+        "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+        "rewrite": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro",
+        "source": "BBC News",
+        "published": "2026-12-02T23:59:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises."
       },
       {
         "title": "Shah Rukh Khan’s ‘King’ Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)",
@@ -855,7 +808,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Shah Rukh Khan’s action film “King” has put tickets on sale in international markets before it opens in cinemas around the world on Dec. 24. Siddharth Anand directed the film, which Khan’s production banner Red Chillies Entertainment produced with Marflix Pictures."
       },
       {
@@ -867,7 +820,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jenny McCarthy recently revealed she once punched a Hollywood executive after he was “coming at” her in the early days of her career."
       },
       {
@@ -879,7 +832,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4. She’ll work alongside showrunner Julian Fellowes, who created and executive produces the show."
       },
       {
@@ -905,54 +858,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Democrats on the board outvoted Republicans to restore the name Orange County Airport, ending a debate that began when the actor's 1971 Playboy interview went viral in 2019."
-      },
-      {
-        "title": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
-        "rewrite": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
-        "url": "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
-        "source": "Variety",
-        "published": "2026-12-02T06:02:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Channel 4 has pulled its hugely controversial documentary about disgraced BBC news anchor Huw Edwards at the eleventh hour. Channel 4 chief executive Priya Dogra made the announcement in a statement sent just hours before “Huw Edwards — Guilty” was due to air."
-      },
-      {
-        "title": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
-        "rewrite": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
-        "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
-        "source": "ABC News Australia",
-        "published": "2026-12-02T04:27:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "His family said the two-time Oscar winner died peacefully at home on Tuesday, surrounded by family. Caine made more than 160 films, from Zulu, Alfie and The Italian Job to playing Alfred in Christopher Nolan's Batman trilogy, and retired in 2023 after The Great Escaper."
-      },
-      {
-        "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
-        "rewrite": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch's 'Twin Peaks' Resentment and More",
-        "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/",
-        "source": "Variety",
-        "published": "2026-12-01T16:01:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "A new book detailing Bob Iger’s years at Disney — including both his first and second rounds as CEO — releases Tuesday from Wall Street Journal reporter Robbie Whelan and reveals some new anecdotes about Iger’s years running the Mouse House."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26336443729874.jpg?resize=1200,683",
+  "image_source_url": "https://www.washingtonexaminer.com/news/world/4819924/rubio-no-need-strike-iran-economic-war/",
   "counts": {
-    "total": 77,
+    "total": 70,
     "featured": 4,
     "columns": {
-      "left": 25,
-      "center": 22,
-      "right": 25
+      "left": 23,
+      "center": 19,
+      "right": 23
     },
     "feeds_ok": 44,
     "feeds_failed": 6

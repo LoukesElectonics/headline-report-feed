@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Wednesday, 2 December 2026",
-    "display": "Wednesday, December 2, 2026  6:07 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-02T06:07:19.901667+11:00",
-    "time": "6:07 AM AEDT",
+    "display": "Wednesday, December 2, 2026  12:06 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-02T12:06:41.695187+11:00",
+    "time": "12:06 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -17,7 +17,7 @@
     "slot": "top",
     "urgent": false,
     "section": "US",
-    "is_new": true,
+    "is_new": false,
     "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
   },
   "featured": [
@@ -30,8 +30,32 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Senate Democrats re-elected Schumer as their leader in a secret ballot, the first contested race for the job in decades. Maryland's Chris Van Hollen had campaigned for weeks to replace him and afterwards said he wanted to work together on a populist agenda. Schumer said a unified party would focus on 'costs, chaos and corruption'."
+    },
+    {
+      "title": "Vance calls on GOP unity to tackle wealth inequality, healthcare ‘crisis’ and AI in speech decrying DC swamp politics",
+      "rewrite": "Vance calls on GOP unity to tackle wealth inequality, healthcare 'crisis' and AI in speech decrying DC...",
+      "url": "https://nypost.com/2026/12/01/us-news/vance-calls-on-gop-to-unite-to-tackle-wealth-inequality-healthcare-crisis-and-ai-in-speech-decrying-mistrust-in-dc-swamp-politics/",
+      "source": "New York Post",
+      "published": "2026-12-02T09:26:12+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "In a speech at Samford University in Alabama, the vice president urged Republicans to answer last month's election wipeout with policies to reduce wealth inequality and expand healthcare coverage. \"We have got to stop licking our wounds,\" he said, calling for Trump's populist overhaul of the party to continue."
+    },
+    {
+      "title": "Howard Lutnick refusing to testify in front of Senate banking committee: John Kennedy",
+      "rewrite": "Howard Lutnick refusing to testify in front of Senate banking committee: John Kennedy",
+      "url": "https://www.washingtonexaminer.com/news/senate/4819409/lutnick-refusing-testify-senate-banking-committee-john-kennedy/",
+      "source": "Washington Examiner",
+      "published": "2026-12-02T09:58:39+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "Sen. John Kennedy said Commerce Secretary Howard Lutnick no longer wants to appear before the Senate Banking Committee on Dec. 10, as he had agreed, and that he would vote to subpoena him. The hearing was to examine enforcement of export controls on advanced AI chips to China amid the Nvidia scandal. Lutnick has not explained the reversal."
     },
     {
       "title": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
@@ -42,36 +66,36 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones at Ukraine on Tuesday, killing six people across the country, Zelenskyy said. Shrapnel caused minor damage but no injuries at the UK ambassador's Kyiv residence, and London summoned Russia's charge d'affaires."
-    },
-    {
-      "title": "Vance and el Sayed hold ‘polite’ meeting after bruising midterm attacks",
-      "rewrite": "Vance and el Sayed hold 'polite' meeting after bruising midterm attacks",
-      "url": "https://www.washingtonexaminer.com/news/white-house/4818400/vance-el-sayed-polite-meeting-bruising-midterms/",
-      "source": "Washington Examiner",
-      "published": "2026-12-01T15:05:46+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
-    },
-    {
-      "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
-      "rewrite": "Supreme Court grapples with whether revoked asylum status derails an immigrant's ability to get a green card",
-      "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/",
-      "source": "Washington Examiner",
-      "published": "2026-12-01T09:43:46+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
+        "rewrite": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
+        "url": "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority",
+        "source": "Fox News",
+        "published": "2026-12-02T09:34:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Nvidia CEO Jensen Huang faced closed-door questions over whether Blackwell chips reached Chinese data centers, as Democrats pushed probes into Trump."
+      },
+      {
+        "title": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
+        "rewrite": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
+        "url": "https://www.foxnews.com/politics/newsoms-bid-spare-548-death-row-inmates-faces-court-hearing-white-house-fires-back",
+        "source": "Fox News",
+        "published": "2026-12-02T08:43:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The White House condemned California Gov. Gavin Newsom's plan to spare 548 death row inmates as the state Supreme Court weighs his clemency proposal."
+      },
       {
         "title": "SCOTUS appears divided in oral arguments over Alaska attempt to seize Cessna plane over case of beer",
         "rewrite": "SCOTUS appears divided in oral arguments over Alaska attempt to seize Cessna plane over case of beer",
@@ -81,7 +105,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jouppi had picked up a passenger and her groceries in Fairbanks on his air taxi service to take her to Beaver in 2012. Among the groceries was beer."
       },
       {
@@ -93,7 +117,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "President Trump, Taylor Swift, Jeff Bezos and Jay-Z are among numerous high-rollers who will soon owe hundreds of of thousands of dollars when bills from Mayor Zohran Mamdani’s controversial pied-à-terre tax are due next year."
       },
       {
@@ -105,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "An immigrant chef may never recover from a brutal Thanksgiving Eve attack that was carried out by a 12-year-old thug."
       },
       {
@@ -119,6 +143,18 @@
         "section": "US",
         "is_new": false,
         "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda."
+      },
+      {
+        "title": "Vance and el Sayed hold ‘polite’ meeting after bruising midterm attacks",
+        "rewrite": "Vance and el Sayed hold 'polite' meeting after bruising midterm attacks",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4818400/vance-el-sayed-polite-meeting-bruising-midterms/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T15:05:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
       },
       {
         "title": "Mississippi governor calls special session on state Supreme Court redistricting",
@@ -180,6 +216,18 @@
         "is_new": false,
         "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/mamdani-tisch-dsa-chapter.jpg?resize=1200,683",
         "summary": "A DSA chapter based in Ohio noted Mamdani's alignment with the group, but said he has failed to take an adequate stance against Israel."
+      },
+      {
+        "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
+        "rewrite": "Supreme Court grapples with whether revoked asylum status derails an immigrant's ability to get a green card",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/",
+        "source": "Washington Examiner",
+        "published": "2026-12-01T09:43:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
       },
       {
         "title": "Republican Party favorability at lowest point since 2013 debt ceiling crisis after midterm drubbing, startling poll shows",
@@ -254,63 +302,28 @@
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
       },
       {
-        "title": "Supreme Court to weigh case involving six-pack of Bud and a Cessna",
-        "rewrite": "Supreme Court to weigh case involving six-pack of Bud and a Cessna",
-        "url": "https://nypost.com/2026/11/29/us-news/supreme-court-to-weigh-case-involving-six-pack-of-budweiser/",
-        "source": "New York Post",
-        "published": "2026-11-30T11:15:10+11:00",
+        "title": "Economic growth slows to weaker-than-expected 1.9pc",
+        "rewrite": "Economic growth slows to weaker-than-expected 1.9pc",
+        "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T11:39:17+11:00",
         "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The nation's high court is set to hear arguments Tuesday in the case of an Alaskan bush pilot whose seaplane was confiscated after authorities spotted the beer with his aircraft as he was about to fly to a dry village."
+        "urgent": true,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "GDP rose just 0.3 per cent in the September quarter, taking annual growth to 1.9 per cent from 2 per cent, the ABS said. GDP per capita was flat. Data centre and energy spending lifted private business investment 6.6 per cent, but imported equipment blunted the boost and household spending stayed subdued."
       },
       {
-        "title": "Gov. Andy Beshear floats Jon Ossoff as new Senate Democratic voice days before Schumer–Van Hollen leadership vote",
-        "rewrite": "Gov. Andy Beshear floats Jon Ossoff as new Senate Democratic voice days before Schumer–Van Hollen...",
-        "url": "https://nypost.com/2026/11/29/us-news/gov-andy-beshear-floats-jon-ossoff-as-new-senate-democratic-voice-days-before-schumervan-hollen-leadership-vote/",
-        "source": "New York Post",
-        "published": "2026-11-30T11:05:12+11:00",
+        "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
+        "rewrite": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
+        "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil",
+        "source": "Fox Business",
+        "published": "2026-12-02T07:32:55+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The caucus votes for its incoming majority leader behind closed doors on Tuesday."
-      },
-      {
-        "title": "Trump confirms unannounced JD Vance visit to Mar-a-Lago: 'He's done a very good job'",
-        "rewrite": "Trump confirms unannounced JD Vance visit to Mar-a-Lago: 'He's done a very good job'",
-        "url": "https://thepostmillennial.com/news/trump-confirms-unannounced-jd-vance-visit-to-mar-a-lago-he-s-done-a-very-good-job",
-        "source": "The Post Millennial",
-        "published": "2026-11-30T10:50:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false
-      },
-      {
-        "title": "Trump faces rare GOP mutiny over Nvidia’s Jensen Huang: ‘No national security risk? Based on what?’",
-        "rewrite": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang: 'No national security risk? Based on what?'",
-        "url": "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
-        "source": "New York Post",
-        "published": "2026-11-30T10:16:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Thirteen congressional Republicans have questioned, and several flatly opposed, Jensen Huang's reinstatement at Nvidia ahead of his Capitol Hill hearings this week. Rep. Michael McCaul called Trump's intervention 'unprecedented' and 'a national security risk'. Huang quit on Nov. 12 over reported affairs, including with a suspected spy, and was back 11 days later."
-      },
-      {
-        "title": "Himes hints at priorities for Huang hearings",
-        "rewrite": "Himes hints at priorities for Huang hearings",
-        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T09:25:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Rep. Jim Himes (D-CT), the top Democrat on the House Intelligence Committee, hinted at what embattled Nvidia CEO Jensen Huang can expect from lawmakers ahead of two hearings on Capitol Hill this week. “I’m a lot less interested in Jensen Huang than I am in Alice Huang,” he said while speaking with CNN’s Jake Tapper."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Nvidia CFO Colette Kress says growth plans remain intact after Jensen Huang's resignation and reinstatement, reaffirming 75% growth next fiscal year."
       },
       {
         "title": "Below-inflation public sector pay would be a 'disgrace', union says",
@@ -321,7 +334,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
         "summary": "The Treasury has warned government departments against offering more than they can afford next year."
       },
@@ -334,7 +347,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
       },
       {
@@ -346,22 +359,35 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Baird initiated Anthropic at outperform with a $125 target, citing enterprise demand, new models and a stronger 2027 AI spending outlook."
-      },
-      {
-        "title": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail recession': 'Managers openly stealing from the business'",
-        "rewrite": "Ex-David Jones worker on what really caused its collapse - and why it's got nothing to do with a 'retail...",
-        "url": "https://www.dailymail.com/news/article-16304427/david-jones-worker-alleged-theft-staff-abuse-management-collapse.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-11-30T09:01:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false
       }
     ],
     "center": [
+      {
+        "title": "Trump says he was ‘never about’ regime change in Iran",
+        "rewrite": "Trump says he was 'never about' regime change in Iran",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4819310/trump-never-about-regime-change-iran/",
+        "source": "Washington Examiner",
+        "published": "2026-12-02T08:52:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "President Donald Trump on Tuesday said the U.S. military operation in Iran was “never about” regime change, though he acknowledged new leadership in Tehran would be an acceptable outcome in the monthslong conflict."
+      },
+      {
+        "title": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+        "rewrite": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+        "url": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+        "source": "Fox News",
+        "published": "2026-12-02T07:45:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Pakistan's troop deployment to Saudi Arabia tests the Makkah Joint Defense Agreement, raising questions over Turkey's role and intervention in Yemen."
+      },
       {
         "title": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
         "rewrite": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
@@ -371,7 +397,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Israeli Prime Minister Benjamin Netanyahu shelved strikes on Iran after failing to secure U.S. backing, officials say, with Israel a step away from war."
       },
       {
@@ -383,7 +409,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Socialist Prime Minister Pedro Sánchez is out, but whether Spain's new right-wing government restores U.S. access to the Rota and Morón bases is unclear."
       },
       {
@@ -505,31 +531,6 @@
         "section": "WORLD",
         "is_new": false,
         "summary": "Toronto police arrested attendees at a downtown conference allegedly organized by Masar Badil, a group designated as a terrorist alias in Canada just days beforehand."
-      },
-      {
-        "title": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'",
-        "rewrite": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'",
-        "url": "https://www.foxnews.com/world/iran-confirms-troops-positioned-strategic-islands-coast-awaiting-order",
-        "source": "Fox News",
-        "published": "2026-11-30T13:20:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Brig. Gen. Nozar Nemati says Iran's ground forces are stationed on islands near the Strait of Hormuz and awaiting orders to break the U.S. blockade.",
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2022/12/Iran-mil.jpg"
-      },
-      {
-        "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
-        "rewrite": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
-        "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
-        "source": "Fox News",
-        "published": "2026-11-30T12:08:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The Russian Embassy in Italy warns Ukraine could use Italian territory for attacks after Zelenskyy confirmed Mediterranean strikes on Russian vessels."
       },
       {
         "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
@@ -673,7 +674,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
@@ -724,28 +725,16 @@
         "summary": "Labour's raid on streaming service subscribers will raise £1.6billion for the BBC. Culture Secretary Lisa Nandy is set to announce plans that will force subscribers to streaming services such as Netflix, Amazon and Disney+ to pay the £180-a-year BBC licence fee in the biggest overhaul of the scheme in over a decade."
       },
       {
-        "title": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
-        "rewrite": "RAF Fairford 'plot mastermind fled to Iran after being held for drug-driving'",
-        "url": "https://www.dailymail.com/news/article-16331683/RAF-Fairford-mastermind-fled-Iran.html?ns_campaign=1490",
+        "title": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has the guts to go higher",
+        "rewrite": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has...",
+        "url": "https://www.dailymail.com/news/article-16337025/Michele-Bullock-rba-rates-warning.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-11-30T11:40:20+11:00",
+        "published": "2026-12-02T08:54:05+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Mohammed Ali Al-Hassani, 35, a London security company boss accused in US court papers of directing at least 20 plots this year including the RAF Fairford attempt, fled Britain while on police bail for alleged drug-driving. A US indictment says he has been in Iraq since March and is now hiding in Iran."
-      },
-      {
-        "title": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
-        "rewrite": "Star Wars-style LASERS slashed from Labour's 'penny-pinching' defence budget",
-        "url": "https://www.gbnews.com/politics/politics-news-star-wars-lasers-slashed-labour-penny-pinching-defence-budget-dragonfire",
-        "source": "GB News",
-        "published": "2026-11-30T08:13:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Britain's order for Star Wars-like laser cannons has been cut in half by the Ministry of Defence, with the Tories accusing Labour of prioritising \"penny-pinching\" over readiness for conflict. The number of DragonFire systems has reduced from four to just two units destined for Royal Navy warships."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Michele Bullock indicated that interest rates were the most effective way to bring down inflation, adding that RBA officials 'have the guts' to go higher."
       },
       {
         "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -756,7 +745,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
       },
       {
@@ -820,18 +809,6 @@
         "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
       },
       {
-        "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-        "rewrite": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-        "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
-        "source": "Cointelegraph",
-        "published": "2026-12-01T00:21:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
-      },
-      {
         "title": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
         "rewrite": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
         "url": "https://www.breitbart.com/tech/2026/12/01/anthropic-and-openai-pull-back-on-upcoming-models-to-focus-on-safety-call-for-government-regulation/",
@@ -840,7 +817,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "OpenAI and Anthropic both claim they are diverting money and staff away from building ever-smarter AI models and into safety work, even as the delays cost them revenue from their most advanced systems. Anthropic CEO Dario Amodei has called for government regulation of AI, which critics view as a plan for a few companies to control the entire future of artificial intelligence."
       },
       {
@@ -852,7 +829,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "A proposed class-action lawsuit filed in Manhattan Supreme Court accuses dating giant Hinge of banning men from its dating app without refunds or any real chance to appeal, seeking $1.7 billion in damages."
       },
       {
@@ -864,7 +841,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
       },
       {
@@ -892,6 +869,30 @@
         "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
       },
       {
+        "title": "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
+        "rewrite": "Versant Chairman David Novak Resigns for 'Personal Health Reasons'",
+        "url": "https://variety.com/2026/tv/news/versant-chairman-david-novak-resigns-health-reasons-1236962736/",
+        "source": "Variety",
+        "published": "2026-12-02T11:08:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Versant Media, the parent of CNBC, MS NOW, USA Network and other brands, said that chairman David Novak had resigned from the board “due to personal health reasons.” Novak, 74, notified the board on Monday, Nov. 30, of his decision, according to an SEC filing by Versant."
+      },
+      {
+        "title": "John Wayne’s Name Stripped From Orange County Airport in Party-Line Vote",
+        "rewrite": "John Wayne's Name Stripped From Orange County Airport in Party-Line Vote",
+        "url": "https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/",
+        "source": "Hollywood Reporter",
+        "published": "2026-12-02T10:23:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Democrats on the board outvoted Republicans to restore the name Orange County Airport, ending a debate that began when the actor's 1971 Playboy interview went viral in 2019."
+      },
+      {
         "title": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
         "rewrite": "Huw Edwards Doc Pulled by Channel 4 Hours Before Broadcast After Mounting Pressure",
         "url": "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
@@ -900,7 +901,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Channel 4 has pulled its hugely controversial documentary about disgraced BBC news anchor Huw Edwards at the eleventh hour. Channel 4 chief executive Priya Dogra made the announcement in a statement sent just hours before “Huw Edwards — Guilty” was due to air."
       },
       {
@@ -910,9 +911,9 @@
         "source": "ABC News Australia",
         "published": "2026-12-02T04:27:21+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "His family said the two-time Oscar winner died peacefully at home on Tuesday, surrounded by family. Caine made more than 160 films, from Zulu, Alfie and The Italian Job to playing Alfred in Christopher Nolan's Batman trilogy, and retired in 2023 after The Great Escaper."
       },
       {
@@ -962,42 +963,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month."
-      },
-      {
-        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-        "rewrite": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o",
-        "source": "BBC News",
-        "published": "2026-12-01T01:36:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\"."
-      },
-      {
-        "title": "Candace Cameron Bure Felt ‘Duped’ After Joining ‘The View’ Because She Was Told It Was ‘Steering Away From Politics’: ‘I Came in a Bit Naive’",
-        "rewrite": "Candace Cameron Bure Felt 'Duped' After Joining 'The View' Because She Was Told It Was 'Steering Away From...",
-        "url": "https://variety.com/2026/tv/news/candace-cameron-bure-the-view-politics-1236960587/",
-        "source": "Variety",
-        "published": "2026-11-30T11:25:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Candace Cameron Bure recently admitted she felt she was “duped” when accepting her hosting gig on “The View,” which she held for two seasons, because she was assured the ABC daytime talk show was becoming less political and more pop culture-focused before joining."
       }
     ]
   },
   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
   "image_source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
   "counts": {
-    "total": 81,
+    "total": 79,
     "featured": 4,
     "columns": {
       "left": 24,
       "center": 25,
-      "right": 27
+      "right": 25
     },
     "feeds_ok": 44,
     "feeds_failed": 6

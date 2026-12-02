@@ -2,36 +2,36 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Wednesday, 2 December 2026",
-    "display": "Wednesday, December 2, 2026  12:06 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-02T12:06:41.695187+11:00",
-    "time": "12:06 PM AEDT",
+    "display": "Wednesday, December 2, 2026  6:01 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-02T18:01:07.342343+11:00",
+    "time": "6:01 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "rewrite": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+    "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+    "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
     "source": "BBC News",
-    "published": "2026-12-01T14:10:00+00:00",
+    "published": "2026-12-02T15:45:43+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
-    "is_new": false,
-    "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
+    "is_new": true,
+    "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
   },
   "featured": [
     {
-      "title": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
-      "rewrite": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
-      "url": "https://www.abc.net.au/news/2026-12-02/senator-chuck-schumer-wins-us-democratic-leadership-contest/107449752",
-      "source": "ABC News Australia",
-      "published": "2026-12-02T03:13:45+11:00",
+      "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
+      "rewrite": "Lutnick will testify after Tim Scott's subpoena threat, White House says",
+      "url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/",
+      "source": "Washington Examiner",
+      "published": "2026-12-02T14:46:30+11:00",
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": false,
-      "summary": "Senate Democrats re-elected Schumer as their leader in a secret ballot, the first contested race for the job in decades. Maryland's Chris Van Hollen had campaigned for weeks to replace him and afterwards said he wanted to work together on a populist agenda. Schumer said a unified party would focus on 'costs, chaos and corruption'."
+      "is_new": true,
+      "summary": "A White House official said Commerce Secretary Howard Lutnick will agree to a rescheduled Senate Banking Committee hearing on Nvidia and AI chip export controls, though probably not on Dec. 10. Chairman Tim Scott had threatened to subpoena him after he reportedly backed out. The White House denied telling him not to testify."
     },
     {
       "title": "Vance calls on GOP unity to tackle wealth inequality, healthcare ‘crisis’ and AI in speech decrying DC swamp politics",
@@ -42,20 +42,20 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "In a speech at Samford University in Alabama, the vice president urged Republicans to answer last month's election wipeout with policies to reduce wealth inequality and expand healthcare coverage. \"We have got to stop licking our wounds,\" he said, calling for Trump's populist overhaul of the party to continue."
     },
     {
-      "title": "Howard Lutnick refusing to testify in front of Senate banking committee: John Kennedy",
-      "rewrite": "Howard Lutnick refusing to testify in front of Senate banking committee: John Kennedy",
-      "url": "https://www.washingtonexaminer.com/news/senate/4819409/lutnick-refusing-testify-senate-banking-committee-john-kennedy/",
-      "source": "Washington Examiner",
-      "published": "2026-12-02T09:58:39+11:00",
+      "title": "Kim Jong Un 'butters up' Xi Jinping as Beijing stays 'silent' on nuclear program",
+      "rewrite": "Xi lavishes Kim with honour given to his grandfather as countries cement ties",
+      "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+      "source": "ABC News Australia",
+      "published": "2026-12-02T16:44:28+11:00",
       "slot": "featured:1",
       "urgent": false,
-      "section": "US",
+      "section": "WORLD",
       "is_new": true,
-      "summary": "Sen. John Kennedy said Commerce Secretary Howard Lutnick no longer wants to appear before the Senate Banking Committee on Dec. 10, as he had agreed, and that he would vote to subpoena him. The hearing was to examine enforcement of export controls on advanced AI chips to China amid the Nvidia scandal. Lutnick has not explained the reversal."
+      "summary": "Xi Jinping pledged Beijing's \"steadfast support\" as he hosted Kim Jong Un for about two hours of talks, the first state visit by a North Korean leader in more than 40 years. Experts said Kim wanted to show he is not drifting into Russia's orbit. State media readouts made no mention of North Korea's nuclear program."
     },
     {
       "title": "Six dead in Russian missile attack on Kyiv, shrapnel hits UK ambassador residence",
@@ -73,6 +73,18 @@
   "columns": {
     "left": [
       {
+        "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
+        "rewrite": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
+        "url": "https://www.foxnews.com/politics/aoc-acknowledges-voters-want-generational-change-schumer-beats-back-leadership-challenge",
+        "source": "Fox News",
+        "published": "2026-12-02T11:55:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Progressive Alexandria Ocasio-Cortez says voters want \"generational change\" after Chuck Schumer won Senate Democrats' leadership vote, citing big money frustration."
+      },
+      {
         "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
         "rewrite": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
         "url": "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority",
@@ -81,7 +93,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Nvidia CEO Jensen Huang faced closed-door questions over whether Blackwell chips reached Chinese data centers, as Democrats pushed probes into Trump."
       },
       {
@@ -93,7 +105,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The White House condemned California Gov. Gavin Newsom's plan to spare 548 death row inmates as the state Supreme Court weighs his clemency proposal."
       },
       {
@@ -119,6 +131,18 @@
         "section": "US",
         "is_new": false,
         "summary": "President Trump, Taylor Swift, Jeff Bezos and Jay-Z are among numerous high-rollers who will soon owe hundreds of of thousands of dollars when bills from Mayor Zohran Mamdani’s controversial pied-à-terre tax are due next year."
+      },
+      {
+        "title": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
+        "rewrite": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
+        "url": "https://www.abc.net.au/news/2026-12-02/senator-chuck-schumer-wins-us-democratic-leadership-contest/107449752",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T03:13:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Senate Democrats re-elected Schumer as their leader in a secret ballot, the first contested race for the job in decades. Maryland's Chris Van Hollen had campaigned for weeks to replace him and afterwards said he wanted to work together on a populist agenda. Schumer said a unified party would focus on 'costs, chaos and corruption'."
       },
       {
         "title": "Immigrant Likely Brain Dead After Pre-Teen Thug’s Horrific Holiday Attack",
@@ -155,6 +179,18 @@
         "section": "US",
         "is_new": false,
         "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
+      },
+      {
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "rewrite": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+        "source": "BBC News",
+        "published": "2026-12-01T14:10:00+00:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
       },
       {
         "title": "Mississippi governor calls special session on state Supreme Court redistricting",
@@ -278,39 +314,15 @@
         "summary": "Gov. Josh Shapiro (D-PA) said he plans to usher through an abortion rights amendment to Pennsylvania’s constitution next year, putting the commonwealth in line to be the 13th state to enshrine a fundamental right to abortion since the federal Supreme Court overturned Roe v. Wade."
       },
       {
-        "title": "AOC would crush Chuck Schumer in Senate primary showdown: poll",
-        "rewrite": "AOC would crush Chuck Schumer in Senate primary showdown: poll",
-        "url": "https://nypost.com/2026/11/30/us-news/aoc-would-crush-chuck-schumer-in-senate-primary-showdown-poll/",
-        "source": "New York Post",
-        "published": "2026-12-01T04:24:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Firebrand US Rep. Alexandria Ocasio-Cortez would crush Sen. Schumer 52% to 26% in a 2028 Democratic Party primary, an embarrassing new poll found."
-      },
-      {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "rewrite": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-        "source": "BBC News",
-        "published": "2026-11-30T17:02:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
-      },
-      {
         "title": "Economic growth slows to weaker-than-expected 1.9pc",
         "rewrite": "Economic growth slows to weaker-than-expected 1.9pc",
         "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
         "source": "ABC News Australia",
         "published": "2026-12-02T11:39:17+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "GDP rose just 0.3 per cent in the September quarter, taking annual growth to 1.9 per cent from 2 per cent, the ABS said. GDP per capita was flat. Data centre and energy spending lifted private business investment 6.6 per cent, but imported equipment blunted the boost and household spending stayed subdued."
       },
       {
@@ -322,7 +334,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Nvidia CFO Colette Kress says growth plans remain intact after Jensen Huang's resignation and reinstatement, reaffirming 75% growth next fiscal year."
       },
       {
@@ -365,6 +377,30 @@
     ],
     "center": [
       {
+        "title": "Russian oligarch who bankrolled Don Jr and Bettina's wedding was given secret military medal for Ukraine invasion",
+        "rewrite": "Russian oligarch who bankrolled Don Jr and Bettina's wedding was given secret military medal for Ukraine...",
+        "url": "https://www.dailymail.com/news/article-16337407/Russian-Don-Jr-Trump-military-medal-Ukraine.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-02T17:27:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Wealthy oligarch and friend of Russian President Putin, Umar Kremlev, partially funded the couple's nuptials."
+      },
+      {
+        "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
+        "rewrite": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
+        "url": "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
+        "source": "Fox News",
+        "published": "2026-12-02T11:16:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border."
+      },
+      {
         "title": "Trump says he was ‘never about’ regime change in Iran",
         "rewrite": "Trump says he was 'never about' regime change in Iran",
         "url": "https://www.washingtonexaminer.com/news/white-house/4819310/trump-never-about-regime-change-iran/",
@@ -373,7 +409,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "President Donald Trump on Tuesday said the U.S. military operation in Iran was “never about” regime change, though he acknowledged new leadership in Tehran would be an acceptable outcome in the monthslong conflict."
       },
       {
@@ -385,7 +421,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Pakistan's troop deployment to Saudi Arabia tests the Makkah Joint Defense Agreement, raising questions over Turkey's role and intervention in Yemen."
       },
       {
@@ -509,30 +545,6 @@
         "summary": "One of the largest truck driver unions in Iran entered its ninth day on strike on Monday, suffocating the national economy as an ongoing U.S. maritime blockade makes the country more dependent than ever on land transport for its goods."
       },
       {
-        "title": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-        "rewrite": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-        "url": "https://www.washingtonexaminer.com/news/world/4817285/us-strikes-iranian-vessel-mines-strait-of-hormuz-centcom/",
-        "source": "Washington Examiner",
-        "published": "2026-11-30T14:48:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "CENTCOM said a US military aircraft fired a precision munition that destroyed an IRGC sea drone in the Strait of Hormuz on Sunday night before any mines were laid. The strike came two days after US forces disabled an Iranian commercial vessel trying to break the US naval blockade."
-      },
-      {
-        "title": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
-        "rewrite": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
-        "url": "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group",
-        "source": "Fox News",
-        "published": "2026-11-30T14:29:24+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Toronto police arrested attendees at a downtown conference allegedly organized by Masar Badil, a group designated as a terrorist alias in Canada just days beforehand."
-      },
-      {
         "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
         "rewrite": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
         "url": "https://www.dailymail.com/news/article-16334485/albanese-government-jobs-lifeline-axed-david-jones-workers.html?ns_campaign=1490",
@@ -569,39 +581,41 @@
         "summary": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman."
       },
       {
-        "title": "Man pleads guilty to role in crocodile egg stealing case",
-        "rewrite": "Man pleads guilty to role in crocodile egg stealing case",
-        "url": "https://www.abc.net.au/news/2026-11-30/man-pleads-guilty-to-role-in-crocodile-egg-theft/107442754",
-        "source": "ABC News Australia",
-        "published": "2026-11-30T16:27:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/8ddc0d5f7407b74fec8309f51557ca2f?impolicy=wcms_watermark_news&cropH=1595&cropW=2835&xPos=0&yPos=124&width=862&height=485&imformat=generic",
-        "summary": "A man who testified in Matt Wright's Supreme Court trial has pleaded guilty in Darwin Local Court to unlawfully \"taking, trading, keeping or moving\" crocodile eggs."
-      },
-      {
-        "title": "Labor senator breaks ranks to slam Anthony Albanese in furious rant",
-        "rewrite": "Labor senator breaks ranks to slam Anthony Albanese in furious rant",
-        "url": "https://www.dailymail.com/news/article-16331461/Michelle-Ananda-Rajah-slams-labor-tax-reforms.html?ns_campaign=1490",
+        "title": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
+        "rewrite": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
+        "url": "https://www.dailymail.com/news/article-16337297/jess-wilson-work-home-victoria-daniel-andrews.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-11-30T15:13:38+11:00",
+        "published": "2026-12-02T16:50:30+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The new premier said she had 'no intention' of moving forward with the work-from-home legislation."
       },
       {
-        "title": "How Coalition’s landslide win in Victoria election could change Albanese’s policies",
-        "rewrite": "How Coalition's landslide win in Victoria election could change Albanese's policies",
-        "url": "https://7news.com.au/politics/vic/how-coalitions-landslide-win-in-victoria-election-could-change-albanese-governments-policies-c-23229385",
-        "source": "7News Victoria",
-        "published": "2026-11-30T14:17:18+11:00",
+        "title": "Man found guilty of murdering community leader in rural Victorian town",
+        "rewrite": "Man found guilty of murdering community leader in rural Victorian town",
+        "url": "https://www.abc.net.au/news/2026-12-02/merril-kelly-murder-trial-brian-barnes-verdict/105983982",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T16:18:07+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/7da14dc7046e07327f3ad70502179142?impolicy=wcms_watermark_news&cropH=870&cropW=1546&xPos=0&yPos=210&width=862&height=485&imformat=generic",
+        "summary": "The prosecution told the jury Brian Barnes was \"fixated\" on 70-year-old Merril Kelly, a beloved community leader in her hometown of Quambatook."
+      },
+      {
+        "title": "Jess Wilson removes Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
+        "rewrite": "Jess Wilson drops Aboriginal flag from briefings, readies to repeal Victoria's Treaty",
+        "url": "https://www.abc.net.au/news/2026-12-02/jess-wilson-victoria-treaty-repeal-aboriginal-flags/107450690",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T14:35:01+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The decision of the Jess Wilson to remove Aboriginal flags from her press briefing room draws a mixed response, with Victorian Treaty leaders seeking a meeting as the new premier locks in on the Coalition's new direction on Indigenous affairs."
       },
       {
         "title": "Man found guilty of assaulting female hiker in Victoria",
@@ -626,45 +640,21 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Police say a police officer has escaped injury after a driver tried to run him over in north of Melbourne."
-      },
-      {
-        "title": "Live: Greens set to form next Victorian opposition after Williamstown victory",
-        "rewrite": "Greens set to form next Victorian opposition after Williamstown victory",
-        "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T07:28:24+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "The Greens are poised to form Victoria's next opposition, as a victory in Williamstown pushes Labor further behind in the lower-house seat count. Follow live in our election blog."
-      },
-      {
-        "title": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
-        "rewrite": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
-        "url": "https://7news.com.au/news/crime/cruel-dog-poisoner-caught-on-camera-targeting-beloved-pet-in-melbournes-north-c-23233246",
-        "source": "7News Victoria",
-        "published": "2026-11-30T23:53:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Police are hunting the culprit, who left behind threatening notes and tainted food."
-      },
-      {
-        "title": "One Nation Victoria projected to win first lower house seat in Lara",
-        "rewrite": "One Nation Victoria projected to win first lower house seat in Lara",
-        "url": "https://www.abc.net.au/news/2026-11-30/victoria-one-nation-wins-first-seat-in-lara/107444548",
-        "source": "ABC News Australia",
-        "published": "2026-11-30T20:29:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "One Nation candidate Steven Spyros will defeat incumbent Labor MP Ella George to win the party's first seat."
       }
     ],
     "right": [
+      {
+        "title": "Piddington residents to apply to house hundreds of migrants in Angela Rayner's constituency",
+        "rewrite": "Piddington residents to apply to house hundreds of migrants in Angela Rayner's constituency",
+        "url": "https://www.dailymail.com/news/article-16336909/Piddington-apply-house-migrants-Angela-Rayner-constituency.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-02T10:19:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The chairman of Piddington Parish Council, Tim McNally, said he will apply for permission to move hundreds of migrants into the Housing Secretary's Ashton-under-Lyne constituency."
+      },
       {
         "title": "British couple detained in Iran resume hunger strike",
         "rewrite": "British couple detained in Iran resume hunger strike",
@@ -713,18 +703,6 @@
         "summary": "Their cases prompted US Vice President JD Vance to mock Britain's free-speech rules but now two anti-abortion campaigners prosecuted for 'silent' protests have had their convictions quashed"
       },
       {
-        "title": "Labour's streaming service licence fee raid will raise £1.6billion for BBC",
-        "rewrite": "Labour's streaming service licence fee raid will raise £1.6billion for BBC",
-        "url": "https://www.gbnews.com/news/labours-streaming-service-bbc-licence-fee-raid",
-        "source": "GB News",
-        "published": "2026-11-30T16:15:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Labour's raid on streaming service subscribers will raise £1.6billion for the BBC. Culture Secretary Lisa Nandy is set to announce plans that will force subscribers to streaming services such as Netflix, Amazon and Disney+ to pay the £180-a-year BBC licence fee in the biggest overhaul of the scheme in over a decade."
-      },
-      {
         "title": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has the guts to go higher",
         "rewrite": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has...",
         "url": "https://www.dailymail.com/news/article-16337025/Michele-Bullock-rba-rates-warning.html?ns_campaign=1490",
@@ -733,7 +711,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Michele Bullock indicated that interest rates were the most effective way to bring down inflation, adding that RBA officials 'have the guts' to go higher."
       },
       {
@@ -869,6 +847,42 @@
         "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
       },
       {
+        "title": "Shah Rukh Khan’s ‘King’ Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)",
+        "rewrite": "Shah Rukh Khan's 'King' Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
+        "source": "Variety",
+        "published": "2026-12-02T17:40:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Shah Rukh Khan’s action film “King” has put tickets on sale in international markets before it opens in cinemas around the world on Dec. 24. Siddharth Anand directed the film, which Khan’s production banner Red Chillies Entertainment produced with Marflix Pictures."
+      },
+      {
+        "title": "Jenny McCarthy Says She Punched a Hollywood Exec Who ‘Pushed’ Her Into a Hotel Room: I ‘Broke His Nose’ and ‘Blood Just Came Spraying Out’",
+        "rewrite": "Jenny McCarthy Says She Punched a Hollywood Exec Who 'Pushed' Her Into a Hotel Room: I 'Broke His Nose'...",
+        "url": "https://variety.com/2026/film/news/jenny-mccarthy-punched-hollywood-exec-nose-1236962930/",
+        "source": "Variety",
+        "published": "2026-12-02T16:04:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Jenny McCarthy recently revealed she once punched a Hollywood executive after he was “coming at” her in the early days of her career."
+      },
+      {
+        "title": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
+        "rewrite": "'The Gilded Age' Names Davita Scarlett as Season 5 Co-Showrunner",
+        "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/",
+        "source": "Variety",
+        "published": "2026-12-02T14:04:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4. She’ll work alongside showrunner Julian Fellowes, who created and executive produces the show."
+      },
+      {
         "title": "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
         "rewrite": "Versant Chairman David Novak Resigns for 'Personal Health Reasons'",
         "url": "https://variety.com/2026/tv/news/versant-chairman-david-novak-resigns-health-reasons-1236962736/",
@@ -877,7 +891,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Versant Media, the parent of CNBC, MS NOW, USA Network and other brands, said that chairman David Novak had resigned from the board “due to personal health reasons.” Novak, 74, notified the board on Monday, Nov. 30, of his decision, according to an SEC filing by Versant."
       },
       {
@@ -889,7 +903,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Democrats on the board outvoted Republicans to restore the name Orange County Airport, ending a debate that began when the actor's 1971 Playboy interview went viral in 2019."
       },
       {
@@ -927,53 +941,17 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "A new book detailing Bob Iger’s years at Disney — including both his first and second rounds as CEO — releases Tuesday from Wall Street Journal reporter Robbie Whelan and reveals some new anecdotes about Iger’s years running the Mouse House."
-      },
-      {
-        "title": "Universal Studios Hollywood to Close Tuesday Due to Extreme Weather in L.A.",
-        "rewrite": "Universal Studios Hollywood to Close Tuesday Due to Extreme Weather in L.A",
-        "url": "https://variety.com/2026/film/news/universal-studios-hollywood-close-los-angeles-weather-1236961601/",
-        "source": "Variety",
-        "published": "2026-12-01T13:37:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Universal Studios Hollywood will close its doors on Tuesday as Los Angeles prepares for severe weather. The theme park will reopen Wednesday."
-      },
-      {
-        "title": "CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
-        "rewrite": "CJ's Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow...",
-        "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
-        "source": "Variety",
-        "published": "2026-12-01T11:50:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Two Korean dramas from CJ Group’s short-form venture Studio Shortnapse, one starring I.O.I’s Choi Yoo-jung, are coming to microdrama platform FlareFlow along with AI-produced adaptations of hit Chinese web fiction."
-      },
-      {
-        "title": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
-        "rewrite": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
-        "url": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
-        "source": "Variety",
-        "published": "2026-12-01T10:34:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
   "counts": {
-    "total": 79,
+    "total": 77,
     "featured": 4,
     "columns": {
-      "left": 24,
-      "center": 25,
+      "left": 25,
+      "center": 22,
       "right": 25
     },
     "feeds_ok": 44,

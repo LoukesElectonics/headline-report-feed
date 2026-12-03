@@ -2,25 +2,37 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Thursday, 3 December 2026",
-    "display": "Thursday, December 3, 2026  6:07 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-03T06:07:47.229349+11:00",
-    "time": "6:07 AM AEDT",
+    "display": "Thursday, December 3, 2026  12:00 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-03T12:00:21.977772+11:00",
+    "time": "12:00 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Rubio says ‘no need’ for striking Iran as regime admits it has no money amid economic war with US",
-    "rewrite": "Rubio says 'no need' for striking Iran as regime admits it has no money amid economic war with US",
-    "url": "https://www.washingtonexaminer.com/news/world/4819924/rubio-no-need-strike-iran-economic-war/",
-    "source": "Washington Examiner",
-    "published": "2026-12-03T04:37:07+11:00",
+    "title": "Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding",
+    "rewrite": "Schumer again facing messy gov't shutdown crisis with progressive Dems over Iran war funding",
+    "url": "https://nypost.com/2026/12/02/us-news/schumer-again-facing-messy-govt-shutdown-crisis-with-progressive-dems-over-iran-war-funding/",
+    "source": "New York Post",
+    "published": "2026-12-03T09:35:58+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "WORLD",
+    "section": "US",
     "is_new": true,
-    "summary": "Speaking at NATO headquarters in Brussels after a foreign ministers meeting, Rubio said Iran's economy is \"devastated\" and getting worse every week, and that the President sees no need for military action for now because the economic campaign is working. The US still reserves the right to address imminent threats. Iran's President Pezeshkian admitted last week the country has \"no money\"."
+    "summary": "Schumer's left flank is demanding that Democrats make defunding US military operations in Iran a condition of any deal to avert a government shutdown after 11:59 pm on 11 December. It is the same kind of shutdown fight that began the progressive revolt against him last year, coming just after he beat back a challenge to keep his Senate Democratic leadership."
   },
   "featured": [
+    {
+      "title": "Rubio says ‘no need’ for striking Iran as regime admits it has no money amid economic war with US",
+      "rewrite": "Rubio says 'no need' for striking Iran as regime admits it has no money amid economic war with US",
+      "url": "https://www.washingtonexaminer.com/news/world/4819924/rubio-no-need-strike-iran-economic-war/",
+      "source": "Washington Examiner",
+      "published": "2026-12-03T04:37:07+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": false,
+      "summary": "Speaking at NATO headquarters in Brussels after a foreign ministers meeting, Rubio said Iran's economy is \"devastated\" and getting worse every week, and that the President sees no need for military action for now because the economic campaign is working. The US still reserves the right to address imminent threats. Iran's President Pezeshkian admitted last week the country has \"no money\"."
+    },
     {
       "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
       "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
@@ -34,44 +46,68 @@
       "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
     },
     {
-      "title": "Lutnick will testify after Tim Scott’s subpoena threat, White House says",
-      "rewrite": "Lutnick will testify after Tim Scott's subpoena threat, White House says",
-      "url": "https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/",
+      "title": "Lutnick agrees to closed-door interview after back-and-forth with Senate committee",
+      "rewrite": "Lutnick agrees to closed-door interview after back-and-forth with Senate committee",
+      "url": "https://www.washingtonexaminer.com/news/senate/4820921/howard-lutnick-closed-door-interview-senate-banking-committee/",
       "source": "Washington Examiner",
-      "published": "2026-12-02T14:46:30+11:00",
+      "published": "2026-12-03T09:40:56+11:00",
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
-      "is_new": false,
-      "summary": "A White House official said Commerce Secretary Howard Lutnick will agree to a rescheduled Senate Banking Committee hearing on Nvidia and AI chip export controls, though probably not on Dec. 10. Chairman Tim Scott had threatened to subpoena him after he reportedly backed out. The White House denied telling him not to testify."
+      "is_new": true,
+      "summary": "The Commerce Department says Lutnick will testify under oath behind closed doors to the Senate Banking Committee on 17 December, one week after he was due at the panel's public hearing. The deal follows reports he had refused to testify about Nvidia and a subpoena threat from chairman Tim Scott."
     },
     {
-      "title": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
-      "rewrite": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
-      "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
-      "source": "ABC News Australia",
-      "published": "2026-12-03T00:40:48+11:00",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "rewrite": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+      "source": "BBC News",
+      "published": "2026-12-02T16:31:39+00:00",
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "At least 17 people were killed in Russia's latest wave of attacks across Ukraine. Zelenskyy said eight died and dozens were hurt in Kyiv, where one drone hit by the entrance of the German embassy, across the road from the National Opera, during the afternoon rush. Another strike on a bus stop killed six people."
-    },
-    {
-      "title": "Kim Jong Un 'butters up' Xi Jinping as Beijing stays 'silent' on nuclear program",
-      "rewrite": "Xi lavishes Kim with honour given to his grandfather as countries cement ties",
-      "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
-      "source": "ABC News Australia",
-      "published": "2026-12-02T16:44:28+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": false,
-      "summary": "Xi Jinping pledged Beijing's \"steadfast support\" as he hosted Kim Jong Un for about two hours of talks, the first state visit by a North Korean leader in more than 40 years. Experts said Kim wanted to show he is not drifting into Russia's orbit. State media readouts made no mention of North Korea's nuclear program."
+      "summary": "At least 25 people were killed across Ukraine in Russian drone and missile strikes, including at least 10 in Kyiv, where the German embassy's facade and the National Opera House were damaged; Germany said no embassy staff were hurt. Zelensky called it deliberate, brazen and vile Russian terror. Six more died in a strike on Kharkiv's main bus terminal."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Americans' confidence in US military hits record low amid Iran war, survey finds",
+        "rewrite": "Americans' confidence in US military hits record low amid Iran war, survey finds",
+        "url": "https://www.foxnews.com/politics/americans-confidence-us-military-hits-record-low-amid-iran-war-survey-finds",
+        "source": "Fox News",
+        "published": "2026-12-03T11:13:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Just 41% of Americans trust the U.S. military, the lowest since the survey began in 2018, amid doubts over winning wars and staying above politics."
+      },
+      {
+        "title": "Hochul meeting with NY biz leaders as Dem eyes tax hikes to fund childcare agenda following re-election: sources",
+        "rewrite": "Hochul meeting with NY biz leaders as Dem eyes tax hikes to fund childcare agenda following re-election:...",
+        "url": "https://nypost.com/2026/12/02/us-news/hochul-meeting-with-ny-biz-leaders-sources-say-as-she-eyes-tax-hike-to-fund-childcare-agenda/",
+        "source": "New York Post",
+        "published": "2026-12-03T10:31:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "\"She has to raise taxes to cover child care,” a Democratic Party insider told The Post. “She owes Mamdani.”"
+      },
+      {
+        "title": "Mamdani meddles with NY Senate Dems for new leader who will boost DSA agenda: sources",
+        "rewrite": "Mamdani meddles with NY Senate Dems for new leader who will boost DSA agenda: sources",
+        "url": "https://nypost.com/2026/12/02/us-news/mamdani-meddles-with-nys-senate-dems-for-new-leader-wholl-boost-dsa-agenda/",
+        "source": "New York Post",
+        "published": "2026-12-03T10:20:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The move would be a massive coup for Mamdani, whose DSA comrades have little meaningful power in the state legislature but would suddenly have a man in a top role."
+      },
       {
         "title": "Mamdani slams door on Airbnb comeback as $1,000 Hampton Inn room rates persist",
         "rewrite": "Mamdani slams door on Airbnb comeback as $1,000 Hampton Inn room rates persist",
@@ -81,8 +117,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "City Hall says homes are for New Yorkers, not “predatory” investors, as the mayor shuts down Brian Chesky’s push to loosen the city’s rental rules."
+      },
+      {
+        "title": "Justices Signal Where They Stand As SCOTUS Weighs AR-15 Bans",
+        "rewrite": "Justices Signal Where They Stand As SCOTUS Weighs AR-15 Bans",
+        "url": "https://www.dailywire.com/news/justices-signal-where-they-stand-as-scotus-weighs-ar-15-bans",
+        "source": "Daily Wire",
+        "published": "2026-12-03T00:59:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A majority of the U.S. Supreme Court’s conservative justices appeared skeptical Wednesday of sweeping bans on AR-15-style weapons in a landmark case that could reshape gun rights nationwide."
       },
       {
         "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
@@ -217,79 +265,6 @@
         "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
       },
       {
-        "title": "Mississippi governor calls special session on state Supreme Court redistricting",
-        "rewrite": "Mississippi governor calls special session on state Supreme Court redistricting",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/state/4818296/mississippi-governor-supreme-court-redistricting/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T12:47:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Gov. Tate Reeves (R-MS) on Monday called the Mississippi state legislature back into session to redraw the state’s judicial districts, reviving a redistricting effort he abandoned earlier in the year following the Supreme Court’s decision in Louisiana v. Callais."
-      },
-      {
-        "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race",
-        "rewrite": "Cornyn says he 'absolutely did not' vote for Paxton in Texas Senate race",
-        "url": "https://www.washingtonexaminer.com/news/senate/4818208/cornyn-absolutely-did-not-vote-paxton-texas-senate-does-not-view-texas-as-blue/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T10:37:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Sen. John Cornyn (R-TX) revealed Monday that he did not vote for Texas Attorney General Ken Paxton in the state’s Senate election, making clear his disdain for the candidate after previously withholding whom he cast his vote for."
-      },
-      {
-        "title": "NYC Dem emerges as surprise candidate to lead state Senate after Andrea Stewart-Cousins’ death",
-        "rewrite": "NYC Dem emerges as surprise candidate to lead state Senate after Andrea Stewart-Cousins' death",
-        "url": "https://nypost.com/2026/11/30/us-news/zellnor-myrie-in-running-to-lead-ny-senate-after-andrea-stewart-cousins-death/",
-        "source": "New York Post",
-        "published": "2026-12-01T10:35:24+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A Brooklyn Democrat has emerged as a “credible” candidate to replace Senate Majority Leader Andrea Stewart-Cousins after she died suddenly last week, sources told The Post."
-      },
-      {
-        "title": "Teachers, aides in large NY cities would have to undergo psych test under proposed ‘Katie’s Law’ after slain jogger",
-        "rewrite": "Teachers, aides in large NY cities would have to undergo psych test under proposed 'Katie's Law' after...",
-        "url": "https://nypost.com/2026/11/30/us-news/teachers-aides-in-large-ny-cities-would-have-to-undergo-psych-test-under-proposed-katies-law/",
-        "source": "New York Post",
-        "published": "2026-12-01T10:14:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York’s teachers and school aides in its large cities would have to take a psychological evaluation before being hired under a new bill proposed after a Big Apple paraprofessional was charged in the murder of a Brooklyn jogger."
-      },
-      {
-        "title": "DSA chapter turns on Mamdani over ‘Zionist’ police chief",
-        "rewrite": "DSA chapter turns on Mamdani over 'Zionist' police chief",
-        "url": "https://www.washingtonexaminer.com/news/crime/4818114/ohio-dsa-chapter-calls-on-mamdani-censure-zionist-police-chief-jessica-tisch/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T10:13:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/mamdani-tisch-dsa-chapter.jpg?resize=1200,683",
-        "summary": "A DSA chapter based in Ohio noted Mamdani's alignment with the group, but said he has failed to take an adequate stance against Israel."
-      },
-      {
-        "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
-        "rewrite": "Supreme Court grapples with whether revoked asylum status derails an immigrant's ability to get a green card",
-        "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T09:43:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The justices heard Wassily v. Blanche on Monday, the first of several big immigration cases this term, and a majority, including Justices Thomas and Alito, sounded sceptical. Two men granted asylum later had it terminated over serious crimes but argue they can still seek green cards; the Justice Department says that path is only for people who still hold asylum status."
-      },
-      {
         "title": "Economic growth slows to weaker-than-expected 1.9pc",
         "rewrite": "Economic growth slows to weaker-than-expected 1.9pc",
         "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
@@ -361,7 +336,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran."
       },
       {
@@ -375,6 +350,18 @@
         "section": "WORLD",
         "is_new": false,
         "summary": "Wealthy oligarch and friend of Russian President Putin, Umar Kremlev, partially funded the couple's nuptials."
+      },
+      {
+        "title": "Kim Jong Un 'butters up' Xi Jinping as Beijing stays 'silent' on nuclear program",
+        "rewrite": "Xi lavishes Kim with honour given to his grandfather as countries cement ties",
+        "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+        "source": "ABC News Australia",
+        "published": "2026-12-02T16:44:28+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Xi Jinping pledged Beijing's \"steadfast support\" as he hosted Kim Jong Un for about two hours of talks, the first state visit by a North Korean leader in more than 40 years. Experts said Kim wanted to show he is not drifting into Russia's orbit. State media readouts made no mention of North Korea's nuclear program."
       },
       {
         "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
@@ -449,28 +436,28 @@
         "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?"
       },
       {
-        "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
-        "rewrite": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
-        "url": "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
-        "source": "Fox News",
-        "published": "2026-12-01T13:32:18+11:00",
+        "title": "Afghanistan veteran David Hore awarded Victoria Cross",
+        "rewrite": "Afghanistan veteran David Hore awarded Victoria Cross",
+        "url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T09:48:19+11:00",
         "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m."
+        "urgent": true,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Former sergeant David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan, where he saved the life of a fellow soldier under heavy fire."
       },
       {
-        "title": "Iran unveils new ‘troop killer’ drones, including US weapon look-alike, expert warns",
-        "rewrite": "Iran unveils new 'troop killer' drones, including US weapon look-alike, expert warns",
-        "url": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
-        "source": "Fox News",
-        "published": "2026-12-01T09:56:20+11:00",
+        "title": "Jim Chalmers makes frank admission about Labor after Victoria election wipeout but didges big question",
+        "rewrite": "Jim Chalmers makes frank admission about Labor after Victoria election wipeout but didges big question",
+        "url": "https://7news.com.au/sunrise/jim-chalmers-makes-frank-admission-about-labor-after-victoria-election-wipeout-c-23245843",
+        "source": "7News Victoria",
+        "published": "2026-12-03T09:26:31+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iran unveiled three new military drones in Mashhad, including a design compared to the Switchblade 300, as an expert warned they could be troop killers."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The treasurer has faced a grilling over the government’s economic performance."
       },
       {
         "title": "No rabbits left in the hat for Albanese — just a long wait for good news",
@@ -481,44 +468,19 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "There's no shortage of free advice being offered to Anthony Albanese and Jim Chalmers about the need to change course to avoid the sort of election humiliation delivered to Victorian Labor over the weekend."
       },
       {
-        "title": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
-        "rewrite": "Christmas lifeline for 1,700 axed David Jones workers as Albanese government offers them public service jobs",
-        "url": "https://www.dailymail.com/news/article-16334485/albanese-government-jobs-lifeline-axed-david-jones-workers.html?ns_campaign=1490",
+        "title": "Backstabbing Labor politician turns on Anthony Albanese and demands he resign as Prime Minister: 'Take a forever holiday'",
+        "rewrite": "Backstabbing Labor politician turns on Anthony Albanese and demands he resign as Prime Minister: 'Take a...",
+        "url": "https://www.dailymail.com/news/article-16340719/Labor-politician-turns-Anthony-Albanese-demands-resign-Prime-Minister-forever-holiday.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-01T13:47:43+11:00",
+        "published": "2026-12-02T23:20:06+00:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The Albanese government has thrown a Christmas lifeline to almost 1,700 David Jones workers facing the axe by offering them a pathway into the public service."
-      },
-      {
-        "title": "Anthony Albanese's stunning admission after Australians turned on Labor at the Victoria election: 'We will examine any lessons'",
-        "rewrite": "Anthony Albanese's stunning admission after Australians turned on Labor at the Victoria election: 'We will...",
-        "url": "https://www.dailymail.com/news/article-16334533/albanese-victoria.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-01T13:17:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Anthony Albanese has spoken publicly for the first time since Labor's crushing defeat in Victoria."
-      },
-      {
-        "title": "Police arrest eight people accused of helping police killer Dezi Freeman",
-        "rewrite": "Police arrest eight people accused of helping police killer Dezi Freeman",
-        "url": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-investigation-eight-arrested-assistance/107445800",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T09:48:49+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Police arrest eight people across Victoria, New South Wales and Western Australia over alleged assistance they provided to Dezi Freeman."
+        "is_new": true
       },
       {
         "title": "Opposition leader wasn't on her election bingo card, but Ellen Sandell is ready",
@@ -529,7 +491,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Victoria Greens leader Ellen Sandell admits that becoming opposition leader was not something she was expecting, but says she is ready for the job."
       },
       {
@@ -541,7 +503,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A combination of recusals and leaves of absence tied to the state election saw the City of Melbourne lose its quorum this week for the first time since 2024."
       },
       {
@@ -553,7 +515,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Victoria's new premier Jess Wilson discussed Welcome to Country ceremonies on Melbourne's 3AW radio on Wednesday."
       },
       {
@@ -584,6 +546,30 @@
     ],
     "right": [
       {
+        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "rewrite": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+        "source": "BBC News",
+        "published": "2026-12-03T11:01:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran."
+      },
+      {
+        "title": "Andy Burnham eyes £30 BBC licence fee cut to silence backlash over Netflix raid",
+        "rewrite": "Andy Burnham eyes £30 BBC licence fee cut to silence backlash over Netflix raid",
+        "url": "https://www.gbnews.com/politics/andy-burnham-eyes-bbc-licence-fee-cut-silence-backlash-netflix-raid",
+        "source": "GB News",
+        "published": "2026-12-03T09:43:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Andy Burnham is considering a cut to the BBC licence fee after widespread backlash over plans to extend the cost to include other streaming companies. The Prime Minister is said to be eyeing a £30 cut, dropping the cost for Britons from £180 to £150. Mr Burnham's latest move follows stark criticism of plans to expand the BBC licence fee to include huge streaming apps such as Netflix."
+      },
+      {
         "title": "Drunk asylum seeker staying at UK's largest migrant camp 'groped woman's breasts in front of her young child as she visited a park'",
         "rewrite": "Drunk asylum seeker staying at UK's largest migrant camp 'groped woman's breasts in front of her young...",
         "url": "https://www.dailymail.com/news/article-16338871/Drunk-asylum-seeker-staying-UK-largest-migrant-camp-groped-womans-breasts-young-child-visited-park.html?ns_campaign=1490",
@@ -592,7 +578,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ghafour Monir, 33, a resident of Wethersfield Immigration Centre in Essex, believed to be from Afghanistan, allegedly sexually assaulted the woman in front of her 11-year-old son."
       },
       {
@@ -604,7 +590,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.gbnews.com/media-library/raf-wethersfield.png?id=67694775&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
         "summary": "Britain’s largest migrant camp set for MASSIVE expansion as Home Office's plan revealed . The Home Office has proposed to keep the Wethersfield asylum centre open for another decade and double its capacity"
       },
@@ -615,9 +601,9 @@
         "source": "BBC News",
         "published": "2026-12-02T17:09:00+00:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Met Police said a 45-year-old man and a 28-year-old woman were arrested on Tuesday in Borehamwood, Hertfordshire, under the National Security Act on suspicion of assisting Iran's foreign intelligence service. Counter-terror police say there is no direct or imminent threat to the public and the arrests are not linked to other recent cases."
       },
       {
@@ -692,6 +678,18 @@
         "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
       },
       {
+        "title": "Iranian hackers using AI arsenal to attack the West at home: report",
+        "rewrite": "Iranian hackers using AI arsenal to attack the West at home: report",
+        "url": "https://nypost.com/2026/12/02/us-news/iranian-hackers-using-ai-arsenal-to-attack-the-west-at-home-report/",
+        "source": "New York Post",
+        "published": "2026-12-03T11:36:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Iranian hackers are building an AI-powered arsenal to attack the machinery that keeps civilization running — from power plants and factories to supermarket refrigerators — as US intelligence officials sound the alarm over the future of cybersecurity."
+      },
+      {
         "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
         "rewrite": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
         "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
@@ -700,7 +698,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
       },
       {
@@ -712,7 +710,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Britain is seeking to cripple Vladimir Putin's answer to Elon Musk's Starlink network in a series of sanctions attacking Russia's space weapons industry."
       },
       {
@@ -752,16 +750,28 @@
         "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
       },
       {
-        "title": "OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’",
-        "rewrite": "OpenAI leaders urge mutual guardrails so humans 'remain in control of the future'",
-        "url": "https://www.washingtonexaminer.com/policy/technology/4818109/openai-leaders-guardrails-humanity-control-future/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T09:52:44+11:00",
+        "title": "Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
+        "rewrite": "Christopher Nolan Says Emily Blunt 'Told Me Shut Up' on 'Oppenheimer' Set Due to 'Unhelpful' Directing:...",
+        "url": "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
+        "source": "Variety",
+        "published": "2026-12-03T11:44:46+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "OpenAI leaders Sam Altman and Greg Brockman chimed in on the artificial intelligence industry’s Monday discussion of guardrails ahead of Nvidia’s congressional testimony this week. OpenAI joined U.S.-based AI giants Anthropic and Nvidia in releasing mission statements on what industry guardrails look like to each company."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Christopher Nolan is widely regarded as one of the greatest living filmmakers, but he’s not without fault on his movie sets."
+      },
+      {
+        "title": "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+        "rewrite": "Chi McBride, 'Hawaii Five-0' and 'Boston Public' Actor, Dies at 65",
+        "url": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/",
+        "source": "Variety",
+        "published": "2026-12-03T09:32:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Kenneth “Chi” McBride, who played Captain Lou Grover on the reboot of the “Hawaii Five-0” series and high school principal Steven Harper on “Boston Public” and made dozens of guest and recurring appearances on other shows, has died. He was 65. His son Courtney McBride told TMZ that his father’s death was “very unexpected.”"
       },
       {
         "title": "Academy Award-winner Shaun Tan shortlisted for $98,000 Children's Booker Prize",
@@ -772,7 +782,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "The author, illustrator and filmmaker's graphic novel Hometown is the sole Australian work in the running for the award in its first year."
       },
       {
@@ -784,7 +794,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "A petition demanding the scrapping of plans to extend the BBC TV licence fee to Netflix and other streaming services has surpassed one million signatures. Labour plans to cash in on viewers of Netflix, Apple TV and Disney+ to prop up the broadcaster with a £180 increase in their subscription fees."
       },
       {
@@ -796,7 +806,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises."
       },
       {
@@ -834,42 +844,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4. She’ll work alongside showrunner Julian Fellowes, who created and executive produces the show."
-      },
-      {
-        "title": "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
-        "rewrite": "Versant Chairman David Novak Resigns for 'Personal Health Reasons'",
-        "url": "https://variety.com/2026/tv/news/versant-chairman-david-novak-resigns-health-reasons-1236962736/",
-        "source": "Variety",
-        "published": "2026-12-02T11:08:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Versant Media, the parent of CNBC, MS NOW, USA Network and other brands, said that chairman David Novak had resigned from the board “due to personal health reasons.” Novak, 74, notified the board on Monday, Nov. 30, of his decision, according to an SEC filing by Versant."
-      },
-      {
-        "title": "John Wayne’s Name Stripped From Orange County Airport in Party-Line Vote",
-        "rewrite": "John Wayne's Name Stripped From Orange County Airport in Party-Line Vote",
-        "url": "https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/",
-        "source": "Hollywood Reporter",
-        "published": "2026-12-02T10:23:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Democrats on the board outvoted Republicans to restore the name Orange County Airport, ending a debate that began when the actor's 1971 Playboy interview went viral in 2019."
       }
     ]
   },
-  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26336443729874.jpg?resize=1200,683",
-  "image_source_url": "https://www.washingtonexaminer.com/news/world/4819924/rubio-no-need-strike-iran-economic-war/",
+  "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150740168.jpg?quality=75&strip=all&w=1200",
+  "image_source_url": "https://nypost.com/2026/12/02/us-news/schumer-again-facing-messy-govt-shutdown-crisis-with-progressive-dems-over-iran-war-funding/",
   "counts": {
-    "total": 70,
+    "total": 69,
     "featured": 4,
     "columns": {
-      "left": 23,
-      "center": 19,
-      "right": 23
+      "left": 21,
+      "center": 18,
+      "right": 25
     },
     "feeds_ok": 44,
     "feeds_failed": 6

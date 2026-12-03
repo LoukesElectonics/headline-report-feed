@@ -2,25 +2,37 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Thursday, 3 December 2026",
-    "display": "Thursday, December 3, 2026  12:00 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-03T12:00:21.977772+11:00",
-    "time": "12:00 PM AEDT",
+    "display": "Thursday, December 3, 2026  6:03 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-03T18:03:26.359602+11:00",
+    "time": "6:03 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding",
-    "rewrite": "Schumer again facing messy gov't shutdown crisis with progressive Dems over Iran war funding",
-    "url": "https://nypost.com/2026/12/02/us-news/schumer-again-facing-messy-govt-shutdown-crisis-with-progressive-dems-over-iran-war-funding/",
-    "source": "New York Post",
-    "published": "2026-12-03T09:35:58+11:00",
+    "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+    "rewrite": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+    "url": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
+    "source": "Fox News",
+    "published": "2026-12-03T11:04:17+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
     "is_new": true,
-    "summary": "Schumer's left flank is demanding that Democrats make defunding US military operations in Iran a condition of any deal to avert a government shutdown after 11:59 pm on 11 December. It is the same kind of shutdown fight that began the progressive revolt against him last year, coming just after he beat back a challenge to keep his Senate Democratic leadership."
+    "summary": "Lutnick posted on X that he wants a public hearing and has 'nothing to hide', adding 'See you on the 17th!' Hours earlier the Commerce Department said he would give a sworn, closed-door interview to the Senate Banking Committee on 17 December, after he pulled out of its public 10 December hearing on Nvidia chip exports to China amid subpoena threats from Sens. Tim Scott and John Kennedy."
   },
   "featured": [
+    {
+      "title": "Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding",
+      "rewrite": "Schumer again facing messy gov't shutdown crisis with progressive Dems over Iran war funding",
+      "url": "https://nypost.com/2026/12/02/us-news/schumer-again-facing-messy-govt-shutdown-crisis-with-progressive-dems-over-iran-war-funding/",
+      "source": "New York Post",
+      "published": "2026-12-03T09:35:58+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Schumer's left flank is demanding that Democrats make defunding US military operations in Iran a condition of any deal to avert a government shutdown after 11:59 pm on 11 December. It is the same kind of shutdown fight that began the progressive revolt against him last year, coming just after he beat back a challenge to keep his Senate Democratic leadership."
+    },
     {
       "title": "Rubio says ‘no need’ for striking Iran as regime admits it has no money amid economic war with US",
       "rewrite": "Rubio says 'no need' for striking Iran as regime admits it has no money amid economic war with US",
@@ -34,28 +46,16 @@
       "summary": "Speaking at NATO headquarters in Brussels after a foreign ministers meeting, Rubio said Iran's economy is \"devastated\" and getting worse every week, and that the President sees no need for military action for now because the economic campaign is working. The US still reserves the right to address imminent threats. Iran's President Pezeshkian admitted last week the country has \"no money\"."
     },
     {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
-      "source": "BBC News",
-      "published": "2026-12-02T15:45:43+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
-    },
-    {
-      "title": "Lutnick agrees to closed-door interview after back-and-forth with Senate committee",
-      "rewrite": "Lutnick agrees to closed-door interview after back-and-forth with Senate committee",
-      "url": "https://www.washingtonexaminer.com/news/senate/4820921/howard-lutnick-closed-door-interview-senate-banking-committee/",
-      "source": "Washington Examiner",
-      "published": "2026-12-03T09:40:56+11:00",
+      "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+      "rewrite": "'Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+      "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+      "source": "Fox News",
+      "published": "2026-12-03T12:30:22+11:00",
       "slot": "featured:1",
       "urgent": false,
       "section": "US",
       "is_new": true,
-      "summary": "The Commerce Department says Lutnick will testify under oath behind closed doors to the Senate Banking Committee on 17 December, one week after he was due at the panel's public hearing. The deal follows reports he had refused to testify about Nvidia and a subpoena threat from chairman Tim Scott."
+      "summary": "After nearly 12 hours of closed-door testimony from Nvidia CEO Jensen Huang, House lawmakers said they were shocked he took few precautions against espionage before trips to China. China committee chairman John Moolenaar called Huang 'very naive' about Chinese Communist Party threats, and members want US business leaders prepared for blackmail and honeypot-style schemes."
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -66,12 +66,48 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "At least 25 people were killed across Ukraine in Russian drone and missile strikes, including at least 10 in Kyiv, where the German embassy's facade and the National Opera House were damaged; Germany said no embassy staff were hurt. Zelensky called it deliberate, brazen and vile Russian terror. Six more died in a strike on Kharkiv's main bus terminal."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+        "rewrite": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o",
+        "source": "BBC News",
+        "published": "2026-12-03T15:03:34+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "US",
+        "is_new": true,
+        "summary": "Nidal Hasan's lawyers will ask the Supreme Court to step in after the 10th Circuit lifted a stay and cleared his execution by firing squad. The Army now plans to carry it out on 5 December at Fort Hood, where Hasan killed 13 soldiers in 2009. It is unclear whether the court will hear the case."
+      },
+      {
+        "title": "Mamdani faces scrutiny for plan to expand program paying families to house released inmates",
+        "rewrite": "Mamdani faces scrutiny for plan to expand program paying families to house released inmates",
+        "url": "https://www.foxnews.com/us/mamdani-faces-scrutiny-plan-expand-program-paying-families-house-released-inmates",
+        "source": "Fox News",
+        "published": "2026-12-03T13:30:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Zohran Mamdani wants to expand the Kinship Reentry Housing Program, which pays families $500 a month, but critics say money should go to crime victims."
+      },
+      {
+        "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
+        "rewrite": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
+        "url": "https://www.foxnews.com/politics/mamdani-touts-crime-progress-response-brutal-nyc-subway-beating-left-chef-life-support",
+        "source": "Fox News",
+        "published": "2026-12-03T12:51:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New York City Mayor Zohran Mamdani broke his silence on the Thanksgiving Eve subway beating that left Brooklyn chef Jie Cai Liang on life support."
+      },
       {
         "title": "Americans' confidence in US military hits record low amid Iran war, survey finds",
         "rewrite": "Americans' confidence in US military hits record low amid Iran war, survey finds",
@@ -81,7 +117,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Just 41% of Americans trust the U.S. military, the lowest since the survey began in 2018, amid doubts over winning wars and staying above politics."
       },
       {
@@ -93,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "\"She has to raise taxes to cover child care,” a Democratic Party insider told The Post. “She owes Mamdani.”"
       },
       {
@@ -105,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The move would be a massive coup for Mamdani, whose DSA comrades have little meaningful power in the state legislature but would suddenly have a man in a top role."
       },
       {
@@ -129,8 +165,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A majority of the U.S. Supreme Court’s conservative justices appeared skeptical Wednesday of sweeping bans on AR-15-style weapons in a landmark case that could reshape gun rights nationwide."
+      },
+      {
+        "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+        "rewrite": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+        "source": "BBC News",
+        "published": "2026-12-02T15:45:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Republican committee chairs Mast and Moolenaar said Huang was evasive and at times not credible after nearly 12 hours of closed-door questioning, with Mast citing \"wilful blindness\". Huang said he did not believe he gave sensitive information to Alice Huang, an alleged Chinese intelligence asset. China calls the spying claims groundless."
       },
       {
         "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
@@ -229,30 +277,6 @@
         "summary": "An immigrant chef may never recover from a brutal Thanksgiving Eve attack that was carried out by a 12-year-old thug."
       },
       {
-        "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
-        "rewrite": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
-        "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
-        "source": "Fox News",
-        "published": "2026-12-01T16:06:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda."
-      },
-      {
-        "title": "Vance and el Sayed hold ‘polite’ meeting after bruising midterm attacks",
-        "rewrite": "Vance and el Sayed hold 'polite' meeting after bruising midterm attacks",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4818400/vance-el-sayed-polite-meeting-bruising-midterms/",
-        "source": "Washington Examiner",
-        "published": "2026-12-01T15:05:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The vice president and the Michigan Democrat met at the Capitol on Monday. El Sayed's spokesman said they spoke about raising kids in the Senate and finding common ground on working people and healthcare; Vance's office called it a productive introductory conversation. In August Vance had called el Sayed \"very, very evil\" while campaigning in Michigan."
-      },
-      {
         "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "rewrite": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
         "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
@@ -263,6 +287,17 @@
         "section": "US",
         "is_new": false,
         "summary": "In prepared remarks before a closed-door hearing with two congressional committees, Nvidia's CEO said he never gave sensitive information to Alice Huang, a former executive at customer Megaspeed alleged to work with Chinese intelligence, and did not believe she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone diverting them there. China calls the claims groundless."
+      },
+      {
+        "title": "El Jannah millionaires suffer $7.7million property blow after striking billion-dollar deal for their cult chicken empire",
+        "rewrite": "El Jannah millionaires suffer $7.7million property blow after striking billion-dollar deal for their cult...",
+        "url": "https://www.dailymail.com/news/article-16340689/El-Jannah-millionaires.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-03T16:07:24+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true
       },
       {
         "title": "Economic growth slows to weaker-than-expected 1.9pc",
@@ -424,27 +459,15 @@
         "summary": "Socialist Prime Minister Pedro Sánchez is out, but whether Spain's new right-wing government restores U.S. access to the Rota and Morón bases is unclear."
       },
       {
-        "title": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
-        "rewrite": "Recent attacks in Strait of Hormuz threaten a return to all-out war",
-        "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
-        "source": "ABC News Australia",
-        "published": "2026-12-01T14:44:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?"
-      },
-      {
         "title": "Afghanistan veteran David Hore awarded Victoria Cross",
         "rewrite": "Afghanistan veteran David Hore awarded Victoria Cross",
         "url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
         "source": "ABC News Australia",
         "published": "2026-12-03T09:48:19+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Former sergeant David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan, where he saved the life of a fellow soldier under heavy fire."
       },
       {
@@ -456,7 +479,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The treasurer has faced a grilling over the government’s economic performance."
       },
       {
@@ -480,7 +503,32 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false
+      },
+      {
+        "title": "Jess Wilson says new ministry will deliver on 'strong mandate' in Victoria",
+        "rewrite": "Jess Wilson says new ministry will deliver on 'strong mandate' in Victoria",
+        "url": "https://www.abc.net.au/news/2026-12-03/jess-wilson-unveils-cabinet-greens-one-nation-plan-opposition/107455624",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T16:24:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/4196d3696059d0f9e309918620edee06?impolicy=wcms_watermark_news&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "Victoria's new parliament will be called to sit on the Monday before Christmas to deal with the Coalition's tough-on-crime proposal, Premier Jess Wilson has confirmed as she unveiled her new cabinet."
+      },
+      {
+        "title": "Teenage girl avoids jail over role in fatal assault of Sunshine grocer",
+        "rewrite": "Teenage girl avoids jail over role in fatal assault of Sunshine grocer",
+        "url": "https://www.abc.net.au/news/2026-12-03/victoria-teenage-girl-sentenced-for-role-sunshine-fatal-assault/107457036",
+        "source": "ABC News Australia",
+        "published": "2026-12-03T14:54:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Hong Hung Asian Grocery owner Van Viet Truong, 60, died in August from injuries he suffered as he tried to stop a group of youths from stealing clothes from a neighbouring store."
       },
       {
         "title": "Opposition leader wasn't on her election bingo card, but Ellen Sandell is ready",
@@ -517,31 +565,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Victoria's new premier Jess Wilson discussed Welcome to Country ceremonies on Melbourne's 3AW radio on Wednesday."
-      },
-      {
-        "title": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
-        "rewrite": "Victoria's new Premier kills off Labor's plan to make working from home a legal right",
-        "url": "https://www.dailymail.com/news/article-16337297/jess-wilson-work-home-victoria-daniel-andrews.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-02T16:50:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "The new premier said she had 'no intention' of moving forward with the work-from-home legislation."
-      },
-      {
-        "title": "Man found guilty of murdering community leader in rural Victorian town",
-        "rewrite": "Man found guilty of murdering community leader in rural Victorian town",
-        "url": "https://www.abc.net.au/news/2026-12-02/merril-kelly-murder-trial-brian-barnes-verdict/105983982",
-        "source": "ABC News Australia",
-        "published": "2026-12-02T16:18:07+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/7da14dc7046e07327f3ad70502179142?impolicy=wcms_watermark_news&cropH=870&cropW=1546&xPos=0&yPos=210&width=862&height=485&imformat=generic",
-        "summary": "The prosecution told the jury Brian Barnes was \"fixated\" on 70-year-old Merril Kelly, a beloved community leader in her hometown of Quambatook."
       }
     ],
     "right": [
@@ -554,8 +577,9 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
-        "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran."
+        "is_new": false,
+        "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
       },
       {
         "title": "Andy Burnham eyes £30 BBC licence fee cut to silence backlash over Netflix raid",
@@ -566,7 +590,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Andy Burnham is considering a cut to the BBC licence fee after widespread backlash over plans to extend the cost to include other streaming companies. The Prime Minister is said to be eyeing a £30 cut, dropping the cost for Britons from £180 to £150. Mr Burnham's latest move follows stark criticism of plans to expand the BBC licence fee to include huge streaming apps such as Netflix."
       },
       {
@@ -591,7 +615,6 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "image": "https://www.gbnews.com/media-library/raf-wethersfield.png?id=67694775&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
         "summary": "Britain’s largest migrant camp set for MASSIVE expansion as Home Office's plan revealed . The Home Office has proposed to keep the Wethersfield asylum centre open for another decade and double its capacity"
       },
       {
@@ -630,6 +653,30 @@
         "is_new": false
       },
       {
+        "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+        "rewrite": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+        "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+        "source": "CoinDesk",
+        "published": "2026-12-03T17:46:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow."
+      },
+      {
+        "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+        "rewrite": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+        "source": "CoinDesk",
+        "published": "2026-12-03T16:45:09+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin fell about 4% to near $56,500 in Asian trading as an NSA call to speed up post-quantum encryption revived quantum fears and futures priced an 8% chance of a half-point Fed hike this month. The 10-year Treasury yield climbed above 5%, and major altcoins including ETH, XRP and SOL also fell 4% or more."
+      },
+      {
         "title": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has the guts to go higher",
         "rewrite": "RBA boss puts millions of Aussies on notice as she warns of even more interest rate pain and says she has...",
         "url": "https://www.dailymail.com/news/article-16337025/Michele-Bullock-rba-rates-warning.html?ns_campaign=1490",
@@ -654,30 +701,6 @@
         "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran."
       },
       {
-        "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-        "rewrite": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-        "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-        "source": "CoinDesk",
-        "published": "2026-12-01T17:35:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors."
-      },
-      {
-        "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-        "rewrite": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-        "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-        "source": "CoinDesk",
-        "published": "2026-12-01T15:24:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations."
-      },
-      {
         "title": "Iranian hackers using AI arsenal to attack the West at home: report",
         "rewrite": "Iranian hackers using AI arsenal to attack the West at home: report",
         "url": "https://nypost.com/2026/12/02/us-news/iranian-hackers-using-ai-arsenal-to-attack-the-west-at-home-report/",
@@ -686,7 +709,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iranian hackers are building an AI-powered arsenal to attack the machinery that keeps civilization running — from power plants and factories to supermarket refrigerators — as US intelligence officials sound the alarm over the future of cybersecurity."
       },
       {
@@ -750,6 +773,30 @@
         "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype."
       },
       {
+        "title": "‘Shark Tank India’ Names Sahil Khattar Host of Season 6 (EXCLUSIVE)",
+        "rewrite": "'Shark Tank India' Names Sahil Khattar Host of Season 6 (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/shark-tank-india-season-6-sahil-khattar-host-1236963710/",
+        "source": "Variety",
+        "published": "2026-12-03T17:30:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Sahil Khattar, an entertainer who also invests in startups, has been named host of Season 6 of “Shark Tank India,” the entrepreneurship series that streams on SonyLIV and airs on Sony Entertainment Television."
+      },
+      {
+        "title": "Paul Walter Hauser and Amy Boland Hauser Join ‘Renovating Hope’ Documentary as Executive Producers",
+        "rewrite": "Paul Walter Hauser and Amy Boland Hauser Join 'Renovating Hope' Documentary as Executive Producers",
+        "url": "https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/",
+        "source": "Variety",
+        "published": "2026-12-03T12:11:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Emmy and Golden Globe-winning actor Paul Walter Hauser and his wife and producer Amy Boland Hauser have signed on to executive produce “Renovating Hope,” a documentary about disability advocate Katherine Wolf."
+      },
+      {
         "title": "Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
         "rewrite": "Christopher Nolan Says Emily Blunt 'Told Me Shut Up' on 'Oppenheimer' Set Due to 'Unhelpful' Directing:...",
         "url": "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
@@ -758,7 +805,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Christopher Nolan is widely regarded as one of the greatest living filmmakers, but he’s not without fault on his movie sets."
       },
       {
@@ -770,7 +817,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Kenneth “Chi” McBride, who played Captain Lou Grover on the reboot of the “Hawaii Five-0” series and high school principal Steven Harper on “Boston Public” and made dozens of guest and recurring appearances on other shows, has died. He was 65. His son Courtney McBride told TMZ that his father’s death was “very unexpected.”"
       },
       {
@@ -820,41 +867,17 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Shah Rukh Khan’s action film “King” has put tickets on sale in international markets before it opens in cinemas around the world on Dec. 24. Siddharth Anand directed the film, which Khan’s production banner Red Chillies Entertainment produced with Marflix Pictures."
-      },
-      {
-        "title": "Jenny McCarthy Says She Punched a Hollywood Exec Who ‘Pushed’ Her Into a Hotel Room: I ‘Broke His Nose’ and ‘Blood Just Came Spraying Out’",
-        "rewrite": "Jenny McCarthy Says She Punched a Hollywood Exec Who 'Pushed' Her Into a Hotel Room: I 'Broke His Nose'...",
-        "url": "https://variety.com/2026/film/news/jenny-mccarthy-punched-hollywood-exec-nose-1236962930/",
-        "source": "Variety",
-        "published": "2026-12-02T16:04:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Jenny McCarthy recently revealed she once punched a Hollywood executive after he was “coming at” her in the early days of her career."
-      },
-      {
-        "title": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
-        "rewrite": "'The Gilded Age' Names Davita Scarlett as Season 5 Co-Showrunner",
-        "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/",
-        "source": "Variety",
-        "published": "2026-12-02T14:04:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "“The Gilded Age” is reorganizing its writers’ room ahead of its fifth season. The period drama’s forthcoming season will be co-showrun by Davita Scarlett, who first joined the show as a writer and executive producer in Season 4. She’ll work alongside showrunner Julian Fellowes, who created and executive produces the show."
       }
     ]
   },
-  "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150740168.jpg?quality=75&strip=all&w=1200",
-  "image_source_url": "https://nypost.com/2026/12/02/us-news/schumer-again-facing-messy-govt-shutdown-crisis-with-progressive-dems-over-iran-war-funding/",
+  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/commerce-secretary-howard-lutnick.png",
+  "image_source_url": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
   "counts": {
-    "total": 69,
+    "total": 71,
     "featured": 4,
     "columns": {
-      "left": 21,
-      "center": 18,
+      "left": 24,
+      "center": 17,
       "right": 25
     },
     "feeds_ok": 44,

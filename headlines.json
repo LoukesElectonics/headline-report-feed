@@ -1,77 +1,112 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Saturday, 05 December 2026",
-    "display": "Saturday, December 5, 2026  6:08 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-05T18:08:12.713209+11:00",
-    "time": "6:08 PM AEDT",
+    "date": "Sunday, 06 December 2026",
+    "display": "Sunday, December 6, 2026  6:06 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-06T06:06:52.620270+11:00",
+    "time": "6:06 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-    "rewrite": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-    "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
-    "source": "Fox News",
-    "published": "2026-12-05T15:36:38+11:00",
+    "title": "Fort Hood killer Nidal Hasan to be executed by firing squad after Supreme Court rejects last-ditch appeal",
+    "rewrite": "Fort Hood killer Nidal Hasan to be executed by firing squad after Supreme Court rejects last-ditch appeal",
+    "url": "https://www.dailymail.com/news/article-16346287/fort-hood-execution-shooting-firing-squad-nidal-hassan-live-blog.html?ns_campaign=1490",
+    "source": "Daily Mail",
+    "published": "2026-12-06T05:57:44+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
     "is_new": true,
-    "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
+    "summary": "Hasan, who killed 13 people at Fort Hood in 2009, was due to face a firing squad at 1pm local time Saturday after the Supreme Court rejected his last-ditch appeal, its second refusal in two days. A district judge and the Tenth Circuit had also denied stays. It would be the US military's first firing-squad execution since 1945."
   },
   "featured": [
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "rewrite": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-      "source": "BBC News",
-      "published": "2026-12-04T07:11:57+11:00",
+      "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+      "rewrite": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+      "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+      "source": "Fox News",
+      "published": "2026-12-05T15:36:38+11:00",
       "slot": "featured",
       "urgent": false,
-      "section": "TECHNOLOGY",
+      "section": "US",
       "is_new": false,
-      "summary": "In a three-hour grilling, his first public questioning since admitting an affair with a woman suspected of being a Chinese spy, Huang said 'regretfully' he believes computers with Nvidia chips are being smuggled into China, blaming customers rather than the company. He denied sharing sensitive information. Trump told the New York Times he still backs Huang but could 'very easily change my mind'."
+      "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
     },
     {
-      "title": "Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in ‘Great Shape’",
-      "rewrite": "Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in 'Great Shape'",
-      "url": "https://www.breitbart.com/politics/2026/12/04/pentagon-suspects-iran-downed-u-s-f-16-near-strait-of-hormuz-trump-says-rescued-pilot-in-great-shape/",
-      "source": "Breitbart",
-      "published": "2026-12-05T11:44:54+11:00",
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "rewrite": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
+      "source": "BBC News",
+      "published": "2026-12-05T23:57:42+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "UK",
+      "is_new": true,
+      "summary": "In a surprise speech in Doha, MI6 chief Blaise Metreweli warned of a 'world of unpeace' in 2027 and accused Russia of sabotage, assassinations and cyber attacks across Europe. She said Russia has taken 1.6 million battlefield casualties, and urged more spending on AI safety testing."
+    },
+    {
+      "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
+      "rewrite": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
+      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+      "source": "ABC News Australia",
+      "published": "2026-12-06T02:02:10+11:00",
       "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday in what the Pentagon suspects was an Iranian shootdown."
+      "summary": "Iran's Khatam al-Anbiya headquarters claimed the F-16 that crashed near the Strait of Hormuz on Friday was hit by another US jet after a misidentification. CENTCOM did not immediately comment, and Iran's Mehr agency withdrew an earlier report that Iranian air defences downed it. Trump said the rescued pilot is in 'great shape'."
     },
     {
-      "title": "Supreme Court green-lights firing squad execution of wheelchair-bound Fort Hood terrorist Nidal Hasan",
-      "rewrite": "Supreme Court green-lights firing squad execution of wheelchair-bound Fort Hood terrorist Nidal Hasan",
-      "url": "https://www.dailymail.com/news/article-16346207/Fort-Hood-execution-Supreme-Court-allows-Nidal-Hasan.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-05T06:25:00+11:00",
+      "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
+      "rewrite": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
+      "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries",
+      "source": "Fox News",
+      "published": "2026-12-06T03:57:05+11:00",
       "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": false,
-      "summary": "The court made the decision Friday, declining to pause the controversial execution of the wheelchair-bound convict."
-    },
-    {
-      "title": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it highly entertaining'",
-      "rewrite": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it...",
-      "url": "https://www.dailymail.com/news/article-16345481/elon-musk-taunts-democrats-subpoena.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-05T03:09:00+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "Following Nvidia CEO Jensen Huang's grilling on Capitol Hill, Elon Musk is practically daring lawmakers to target him next."
+      "is_new": true,
+      "summary": "Chef Jie Cai 'Jacky' Liang died Friday, more than a week after he was attacked on a Brooklyn subway platform on Thanksgiving Eve, and Mamdani said he visited the family that night. Three teen suspects face murder charges, and NYC transit homicides have reached 10 this year."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Jewish New Yorkers ditching Mamdani’s first Hanukkah party at Gracie Mansion: ‘Whoever’s going is kissing his tuchus’",
+        "rewrite": "Jewish New Yorkers ditching Mamdani's first Hanukkah party at Gracie Mansion: 'Whoever's going is kissing...",
+        "url": "https://nypost.com/2026/12/05/us-news/jewish-new-yorkers-ditching-mamdanis-first-hanukkah-party-at-gracie-mansion/",
+        "source": "New York Post",
+        "published": "2026-12-06T05:35:28+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The latkes may be piping hot, but Mayor Mamdani’s first Hanukkah party is far from the hottest ticket in town as Jewish New Yorkers told The Post they’re passing over the phony festivities"
+      },
+      {
+        "title": "Mamdani slammed for his soft-on-crime response to NYC chef’s death after heinous subway attack: ‘Took you over a week’",
+        "rewrite": "Mamdani slammed for his soft-on-crime response to NYC chef's death after heinous subway attack: 'Took you...",
+        "url": "https://nypost.com/2026/12/05/us-news/mamdani-slammed-for-his-soft-on-crime-response-to-nyc-chefs-death-after-heinous-subway-attack/",
+        "source": "New York Post",
+        "published": "2026-12-06T05:10:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
+        "title": "Female athletes ask Washington Supreme Court to uphold voters’ ban on boys in girls’ sports",
+        "rewrite": "Female athletes ask Washington Supreme Court to uphold voters' ban on boys in girls' sports",
+        "url": "https://thepostmillennial.com/news/female-athletes-ask-washington-supreme-court-to-uphold-voters-ban-on-boys-in-girls-sports",
+        "source": "The Post Millennial",
+        "published": "2026-12-06T02:34:37+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "\"We’re asking the Washington Supreme Court to restore fairness for female athletes and to respect the will of the voters.\""
+      },
       {
         "title": "NYC rapper shot in the neck as gunfire erupts at barbershop: sources",
         "rewrite": "NYC rapper shot in the neck as gunfire erupts at barbershop: sources",
@@ -81,7 +116,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gunfire broke out at the Brooklyn barbershop Friday evening."
       },
       {
@@ -93,7 +128,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Speaking at the Reagan National Defense Forum, Trump invoked Ronald Reagan's 'peace through strength' doctrine and pressed Congress to pass a $1.5 trillion defense budget."
       },
       {
@@ -105,20 +140,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The union representing city building and housing inspectors is coming out swinging, claiming the deadly building collapse in Flatbush, Brooklyn last month could have been prevented and the Buildings Department is woefully understaffed."
-      },
-      {
-        "title": "Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies",
-        "rewrite": "Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies",
-        "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
-        "source": "Breitbart",
-        "published": "2026-12-05T11:22:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "The Chinese immigrant chef beaten by minors at a Brooklyn subway station on Thanksgiving Eve died Friday, prosecutors said."
       },
       {
         "title": "Democrats want Trump to rescind order threatening to cut contractors who talk to Congress",
@@ -141,7 +164,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Barry Arrington, who built the Justice Department's Second Amendment Section, will leave on December 15 to start a litigation firm in Texas. He says his exit is unrelated to Harmeet Dhillon's resignation."
       },
       {
@@ -241,40 +264,28 @@
         "summary": "The U.S. Supreme Court declined on Thursday to allow a Maine teenager to be exempt from the state’s school vaccine requirement due to religious reasons. Only Justices Samuel Alito and Neil Gorsuch would have granted the request as to the named child."
       },
       {
-        "title": "Supreme Court Gears Up To Weigh Arizona’s Citizenship-Verification Laws",
-        "rewrite": "Supreme Court Gears Up To Weigh Arizona's Citizenship-Verification Laws",
-        "url": "https://thefederalist.com/2026/12/04/supreme-court-gears-up-to-weigh-arizonas-citizenship-verification-laws/",
-        "source": "The Federalist",
-        "published": "2026-12-04T23:35:22+11:00",
+        "title": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it highly entertaining'",
+        "rewrite": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it...",
+        "url": "https://www.dailymail.com/news/article-16345481/elon-musk-taunts-democrats-subpoena.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-05T03:09:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "'If you want an honest election, that begins by making sure that only qualified, eligible Americans are casting ballots,' said the Honest Elections Project's Jason Snead."
+        "summary": "Following Nvidia CEO Jensen Huang's grilling on Capitol Hill, Elon Musk is practically daring lawmakers to target him next."
       },
       {
-        "title": "Biden judge previously checked by Supreme Court invokes Scalia in new clash over Trump firing powers",
-        "rewrite": "Biden judge previously checked by Supreme Court invokes Scalia in new clash over Trump firing powers",
-        "url": "https://www.foxnews.com/politics/biden-judge-previously-checked-supreme-court-invokes-scalia-new-clash-trump-firing-powers",
-        "source": "Fox News",
-        "published": "2026-12-04T23:30:58+11:00",
+        "title": "Reserve Bank concerns about private credit impacts",
+        "rewrite": "Reserve Bank concerns about private credit impacts",
+        "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+        "source": "ABC News Australia",
+        "published": "2026-12-06T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Judge Sparkle Sooknanan rejected President Donald Trump's Article II firing power claims, ruling Title VII and First Amendment protect immigration judges."
-      },
-      {
-        "title": "Dem Rep. Stansbury: We'll Investigate Hegseth Even if He Leaves Office",
-        "rewrite": "Dem Rep. Stansbury: We'll Investigate Hegseth Even if He Leaves Office",
-        "url": "https://www.breitbart.com/clips/2026/12/04/dem-rep-stansbury-well-investigate-hegseth-even-if-he-leaves-office/",
-        "source": "Breitbart",
-        "published": "2026-12-04T22:54:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "On Thursday’s broadcast of “CNN News Central,” Rep. Melanie Stansbury (D-NM) stated that even if Secretary Pete Hegseth leaves office, they’ll keep investigating him."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit."
       },
       {
         "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s punitive shipping bill: report",
@@ -311,21 +322,33 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-      },
-      {
-        "title": "Nigeria Launches Investigation into Chinese Takeover of Retail Sector",
-        "rewrite": "Nigeria Launches Investigation into Chinese Takeover of Retail Sector",
-        "url": "https://www.breitbart.com/africa/2026/12/03/nigeria-launches-investigation-into-chinese-takeover-of-retail-sector/",
-        "source": "Breitbart",
-        "published": "2026-12-04T11:13:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Nigeria’s House of Representatives on Wednesday launched an investigation of Chinese retail activity over the past decade, fearing that Chinese merchants were using unfair trade practices to undercut Nigerian businesses and dominate the retail sector."
       }
     ],
     "center": [
+      {
+        "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+        "rewrite": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+        "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+        "source": "Fox News",
+        "published": "2026-12-06T02:43:57+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Saudi air defenses intercepted Houthi drones launched toward Riyadh and the south, as a ballistic missile struck the Farasan Island pier, officials said."
+      },
+      {
+        "title": "Russia kills four Ukrainians in drone and missile attack - as Moscow says Kyiv can 'never' join Nato",
+        "rewrite": "Russia kills four Ukrainians in drone and missile attack - as Moscow says Kyiv can 'never' join Nato",
+        "url": "https://www.dailymail.com/news/article-16347131/Russia-kills-four-Ukrainians-drone-missile-attack-Zelensky-reveals-renews-plea-Patriot-interceptors.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-06T01:09:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "The assault began on Friday evening and saw 123 attack drones and 25 missiles rain down on the war-torn nation, Zelensky said on Facebook."
+      },
       {
         "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
         "rewrite": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
@@ -335,7 +358,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Industry analysts credited surging U.S. supplies for bringing prices down by offsetting the oil shipments blocked by Iranian terrorism in the Strait of Hormuz."
       },
       {
@@ -347,7 +370,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iranian President Masoud Pezeshkian on Thursday called for a single unified currency across the Middle East, a move that would ostensibly reduce the influence of outside governments while “strengthening trade and economic cooperation.”"
       },
       {
@@ -359,7 +382,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps (IRGC) sea drone attempting to lay mines in the Strait of Hormuz on Thursday, thwarting the second such attempt in five days as the Trump administration tightens its naval blockade and deepens Tehran’s economic isolation."
       },
       {
@@ -410,30 +433,6 @@
         "summary": "Iranian security forces unleashed a coordinated campaign of deadly violence against protesters in January, killing thousands of people in a crackdown that a Wall Street Journal investigation describes as bloodier than China’s 1989 Tiananmen Square massacre."
       },
       {
-        "title": "Satellite images show Russia 'expanding military infrastructure near Estonian border' amid growing fears Putin is preparing to invade Nato country",
-        "rewrite": "Satellite images show Russia 'expanding military infrastructure near Estonian border' amid growing fears...",
-        "url": "https://www.dailymail.com/news/article-16342293/Russia-expands-military-infrastructure-Estonian-fears-Putin-invasion.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-04T11:03:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "According to new satellite images, Moscow appears to have been quietly clearing forests, creating new roads and installing new fortifications in the Leningrad region."
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "rewrite": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
-        "source": "BBC News",
-        "published": "2026-12-04T09:01:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-      },
-      {
         "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
         "rewrite": "Police arrest man after woman's 'suspicious' death in Darwin's north",
         "url": "https://www.abc.net.au/news/2026-12-05/man-arrested-after-womans-suspicious-death-in-malak/107465820",
@@ -442,7 +441,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://live-production.wcms.abc-cdn.net.au/0f37177ebd52f8532f2e428e50f21b11?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=18&width=862&height=485&imformat=generic",
         "summary": "A 44-year-old man is in police custody after officers found a woman, 46, dead inside a home in Darwin's north yesterday."
       },
@@ -483,15 +482,16 @@
         "summary": "Shadow defence minister James Paterson has challenged the Albanese government to test existing hate speech laws in court, stopping short of committing the Coalition to backing changes to close legal loopholes."
       },
       {
-        "title": "Fresh row over Aboriginal flag above Sydney Harbour Bridge - as Premier Chris Minns stands his ground after One Nation vowed to remove it",
-        "rewrite": "Fresh row over Aboriginal flag above Sydney Harbour Bridge - as Premier Chris Minns stands his ground...",
-        "url": "https://www.dailymail.com/news/article-16341923/Sydney-Harbour-Bridge-Aboriginal-flag.html?ns_campaign=1490",
+        "title": "Pregnant woman killed along with her unborn daughter in horror crash is identified - as an 18-year-old Mercedes driver is charged",
+        "rewrite": "Pregnant woman killed along with her unborn daughter in horror crash is identified - as an 18-year-old...",
+        "url": "https://www.dailymail.com/news/article-16346743/pregnant-woman-baby-killed-melbourne-drag-racing-crash.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-04T06:03:24+11:00",
+        "published": "2026-12-05T23:21:42+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Sayera Zaki had been returning home after helping her sister with wedding preparations, with the ceremony to take place in weeks."
       },
       {
         "title": "Jess Wilson's purge of Jacinta Allan's legacy continues as apology to Indigenous Australians disappears from premier's website... as she vows to scrap treaty",
@@ -502,7 +502,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The apology included a transcript from a speech that Allan had delivered in state parliament on December 9, 2025."
       },
       {
@@ -514,7 +514,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.ffx.io/images/$zoom_0.8032%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_725/t_crop_custom/q_86%2Cf_auto/7a3d2ae248e113d8975e6e68ffaa442d137fff0e",
         "summary": "The Greens couldn’t get journalists to show up to their press conferences. Now they’re the opposition."
       },
@@ -527,7 +527,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Separate CCTV footage reveals how a quick-thinking teacher brought the bus carrying 46 students to a halt."
       },
       {
@@ -541,21 +541,34 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "As Victorian Premier Jess Wilson follows through on her pledge to dismantle the state's Treaty, many elders who have lived through the pain of family removals and segregation are watching on in grief and despair."
-      },
-      {
-        "title": "Police suspect car involved in street race killed pregnant woman",
-        "rewrite": "Police suspect car involved in street race killed pregnant woman",
-        "url": "https://www.abc.net.au/news/2026-12-05/vic-fatal-crash-narre-warren/107465132",
-        "source": "ABC News Australia",
-        "published": "2026-12-05T07:20:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Police believe two vehicles were drag racing in Narre Warren, in Melbourne's south-east, when one struck a woman's car, killing her and her unborn child. Victoria Police said her car was torn in half by the impact."
       }
     ],
     "right": [
+      {
+        "title": "Iranian father 'douses his ten-year-old daughter in boiling water and stabs her to death after she refused to testify against her mother in divorce hearing'",
+        "rewrite": "Iranian father 'douses his ten-year-old daughter in boiling water and stabs her to death after she refused...",
+        "url": "https://www.dailymail.com/news/article-16332371/Iranian-father-daughter-boiling-water-divorce.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-06T00:37:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Baran Sadeghi, 10, had been living in Karaj, in Iran's Alborz province before the brutal murder, local media reported."
+      },
+      {
+        "title": "Iran calls on Britain to help secure peace deal with US and end war",
+        "rewrite": "Iran calls on Britain to help secure peace deal with US and end war",
+        "url": "https://www.gbnews.com/news/world/iran-peace-deal-uk-help-united-stated-end-war",
+        "source": "GB News",
+        "published": "2026-12-05T20:29:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://www.gbnews.com/media-library/ed-miliband-major-general-mohsen-rezaei.png?id=68841526&width=1200&height=600&coordinates=0%2C0%2C0%2C120",
+        "summary": "Tehran is seeking a mediator to tell Washington that it has been 'defeated and should accept it'"
+      },
       {
         "title": "Graveyards of the superyachts: After a £38million Russian vessel was found languishing in a London dock, the Mail tracked down a whole fleet of oligarchs' gin palaces impounded all over Europe - and it's costing taxpayers a fortune to keep them afloat",
         "rewrite": "Graveyards of the superyachts: After a £38million Russian vessel was found languishing in a London dock,...",
@@ -578,7 +591,6 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "image": "https://www.gbnews.com/media-library/flags.png?id=68835031&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
         "summary": "Damning revelations uncovered by the People's Channel strike at the heart of Britain's immigration system"
       },
       {
@@ -618,28 +630,16 @@
         "summary": "Vladimir Putin has summoned the British ambassador over a transcript of a \"fake\" phone call between Andy Burnham and Emmanuel Macron detailing plans to invade Russia. The Kremlin has claimed the alleged conversation between the two leaders took place on October 16, with the document first published in Japanese by an anonymous user on a online publishing platform Medium."
       },
       {
-        "title": "Asylum seeker, 20, charged with 'flashing' near migrant camp in town that has sparked huge protests",
-        "rewrite": "Asylum seeker, 20, charged with 'flashing' near migrant camp in town that has sparked huge protests",
-        "url": "https://www.dailymail.com/news/article-16344423/Asylum-seeker-20-charged-flashing-near-migrant-camp-town-sparked-huge-protests.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-04T21:48:14+11:00",
+        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "rewrite": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+        "source": "Cointelegraph",
+        "published": "2026-12-05T18:46:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Twenty-year-old Rama Mohammadi was arrested at around 7.10pm on November 10 in The Warren, near the Crowborough Training Camp in East Sussex."
-      },
-      {
-        "title": "Government backs 'next generation' nuclear plans",
-        "rewrite": "Government backs 'next generation' nuclear plans",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo",
-        "source": "BBC News",
-        "published": "2026-12-04T07:30:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Under plans, Hartlepool will see Europe’s first commercial advanced modular reactor development."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
       },
       {
         "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -702,16 +702,16 @@
         "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
       },
       {
-        "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-        "rewrite": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-        "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-        "source": "CNBC",
-        "published": "2026-12-04T07:04:53+11:00",
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "rewrite": "Binance announces post-quantum upgrade for blockchain security",
+        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+        "source": "Cointelegraph",
+        "published": "2026-12-06T01:23:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
       },
       {
         "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
@@ -722,7 +722,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
         "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
       },
@@ -775,16 +775,40 @@
         "summary": "Major cyberattacks will be a regular event for years to come, Microsoft co-founder Bill Gates has warned."
       },
       {
-        "title": "19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic",
-        "rewrite": "19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic",
-        "url": "https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/",
-        "source": "Breitbart",
-        "published": "2026-12-04T11:29:59+11:00",
+        "title": "Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket’ and ‘Peter the Great,’ Dies at 100",
+        "rewrite": "Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of 'The Miracle Worker,' 'Becket' and 'Peter...",
+        "url": "https://variety.com/2026/music/news/laurence-rosenthal-dead-the-miracle-worker-composer-1236966589/",
+        "source": "Variety",
+        "published": "2026-12-06T05:27:43+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Nineteen of the 23 senators who questioned Nvidia CEO Jensen Huang at Thursday's Senate Banking Committee hearing have taken money from Anthropic's employees, its political action committee, or lobbyists named on its filings, according to writer Kevin Bass."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Laurence Rosenthal, Oscar-nominated composer of such classic film scores as “The Miracle Worker” and “Becket” and winner of seven Emmys for his television music, died Friday at a hospital in Geneva, Switzerland. He was 100 years old. His daughter Maria confirmed the death, noting that he died of “multiple complications” stemming from old age."
+      },
+      {
+        "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
+        "rewrite": "Viola Davis Exits Paramount+ Series 'Ascent'",
+        "url": "https://variety.com/2026/tv/news/viola-davis-exits-paramounts-ascent-1236966602/",
+        "source": "Variety",
+        "published": "2026-12-06T05:18:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Viola Davis has exited Paramount+’s “Ascent,” which she had been set to star in, Variety has confirmed. The Oscar-winning actress left the thriller series due to creative differences, though the departure was amicable. A casting search has ensued to find Davis’ replacement, while other cast members will remain involved."
+      },
+      {
+        "title": "Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
+        "rewrite": "Denis Villeneuve Says He 'Considered' Moving the 'Dune 3' Release Date to Avoid Premiering on the Same Day...",
+        "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/",
+        "source": "Variety",
+        "published": "2026-12-06T04:34:37+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day. “Of course, we considered all the options,” Villeneuve told Entertainment Weekly."
       },
       {
         "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
@@ -795,20 +819,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday."
-      },
-      {
-        "title": "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
-        "rewrite": "'Spider-Man: Beyond the Spider-Verse' Duo Phil Lord and Chris Miller Tease Old and New Variants as...",
-        "url": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
-        "source": "Variety",
-        "published": "2026-12-05T10:12:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
         "is_new": false,
-        "summary": "Phil Lord and Chris Miller talked all things Miles Morales during a Q&A at the Imax headquarters in Los Angeles following a screening of the “Spider-Man: Beyond the Spider-Verse” trailer. The longtime duo touched on everything from their favorite things about franchise star Shameik Moore to the pressures of closing out the “Spider-Verse” franchise."
+        "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday."
       },
       {
         "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
@@ -833,40 +845,17 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Elisabeth Moss will star in the upcoming Peacock series adaptation of “The Break-In,” Variety has learned. Moss will play the lead role of Alice Rathbone. She is the first cast member confirmed for the series."
-      },
-      {
-        "title": "NYC comes for Hollywood as Mamdani opens iron curtain to poach film production",
-        "rewrite": "NYC comes for Hollywood as Mamdani opens iron curtain to poach film production",
-        "url": "https://nypost.com/2026/12/03/us-news/nyc-mayor-zoran-mamdani-targets-la-film-production-with-new-grants/",
-        "source": "New York Post",
-        "published": "2026-12-04T12:31:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false
-      },
-      {
-        "title": "Hollywood Braces For A Wave Of Layoffs After Warner Bros. Mega-Merger",
-        "rewrite": "Hollywood Braces For A Wave Of Layoffs After Warner Bros. Mega-Merger",
-        "url": "https://www.dailywire.com/news/hollywood-braces-for-a-wave-of-layoffs-after-warner-bros-mega-merger",
-        "source": "Daily Wire",
-        "published": "2026-12-04T05:49:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Hollywood is bracing for a massive wave of layoffs early next year as Skydance looks to slash $6 billion in costs to help finance its Warner Bros. merger."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1063/live/055ab940-f0b3-11f1-a094-5fdc692f3e33.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
   "counts": {
-    "total": 70,
+    "total": 69,
     "featured": 4,
     "columns": {
       "left": 21,
-      "center": 19,
+      "center": 18,
       "right": 25
     },
     "feeds_ok": 43,

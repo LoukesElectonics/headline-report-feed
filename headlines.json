@@ -2,36 +2,48 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Sunday, 06 December 2026",
-    "display": "Sunday, December 6, 2026  6:06 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-06T06:06:52.620270+11:00",
-    "time": "6:06 AM AEDT",
+    "display": "Sunday, December 6, 2026  11:58 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-06T11:58:15.267641+11:00",
+    "time": "11:58 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Fort Hood killer Nidal Hasan to be executed by firing squad after Supreme Court rejects last-ditch appeal",
-    "rewrite": "Fort Hood killer Nidal Hasan to be executed by firing squad after Supreme Court rejects last-ditch appeal",
-    "url": "https://www.dailymail.com/news/article-16346287/fort-hood-execution-shooting-firing-squad-nidal-hassan-live-blog.html?ns_campaign=1490",
-    "source": "Daily Mail",
-    "published": "2026-12-06T05:57:44+11:00",
+    "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+    "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+    "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
+    "source": "The Blaze",
+    "published": "2026-12-06T07:12:00+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
     "is_new": true,
-    "summary": "Hasan, who killed 13 people at Fort Hood in 2009, was due to face a firing squad at 1pm local time Saturday after the Supreme Court rejected his last-ditch appeal, its second refusal in two days. A district judge and the Tenth Circuit had also denied stays. It would be the US military's first firing-squad execution since 1945."
+    "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
   },
   "featured": [
     {
-      "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-      "rewrite": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-      "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
-      "source": "Fox News",
-      "published": "2026-12-05T15:36:38+11:00",
+      "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
+      "rewrite": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
+      "url": "https://nypost.com/2026/12/05/us-news/thousands-march-on-city-hall-to-demand-mamdani-curb-subway-violence-following-deadly-attack-on-chinese-immigrant/",
+      "source": "New York Post",
+      "published": "2026-12-06T11:03:04+11:00",
       "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": false,
-      "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
+      "is_new": true,
+      "summary": "Thousands marched across the Brooklyn Bridge to City Hall on Saturday after chef Jie Cai 'Jacky' Liang, 42, died a week after a Thanksgiving Eve subway beating. Family, neighbours and Councilwoman Susan Zhuang attacked Mayor Mamdani's week-long silence and soft-on-crime policies."
+    },
+    {
+      "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
+      "rewrite": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
+      "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-06T10:47:04+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
     },
     {
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
@@ -42,32 +54,20 @@
       "slot": "featured",
       "urgent": false,
       "section": "UK",
-      "is_new": true,
+      "is_new": false,
       "summary": "In a surprise speech in Doha, MI6 chief Blaise Metreweli warned of a 'world of unpeace' in 2027 and accused Russia of sabotage, assassinations and cyber attacks across Europe. She said Russia has taken 1.6 million battlefield casualties, and urged more spending on AI safety testing."
     },
     {
-      "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
-      "rewrite": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
-      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+      "title": "PM says it is 'in the country's interests' for him to remain as leader",
+      "rewrite": "PM says it is 'in the country's interests' for him to remain as leader",
+      "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
       "source": "ABC News Australia",
-      "published": "2026-12-06T02:02:10+11:00",
+      "published": "2026-12-06T10:21:30+11:00",
       "slot": "featured",
       "urgent": false,
-      "section": "WORLD",
+      "section": "AUSTRALIA",
       "is_new": true,
-      "summary": "Iran's Khatam al-Anbiya headquarters claimed the F-16 that crashed near the Strait of Hormuz on Friday was hit by another US jet after a misidentification. CENTCOM did not immediately comment, and Iran's Mehr agency withdrew an earlier report that Iranian air defences downed it. Trump said the rescued pilot is in 'great shape'."
-    },
-    {
-      "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
-      "rewrite": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
-      "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries",
-      "source": "Fox News",
-      "published": "2026-12-06T03:57:05+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Chef Jie Cai 'Jacky' Liang died Friday, more than a week after he was attacked on a Brooklyn subway platform on Thanksgiving Eve, and Mamdani said he visited the family that night. Three teen suspects face murder charges, and NYC transit homicides have reached 10 this year."
+      "summary": "On ABC's Insiders, Albanese confirmed he will lead Labor to the next federal election and ruled out an early poll, citing lessons from Labor's heavy Victorian defeat. Friday's mid-year budget update will offer minimal cost-of-living relief, with Suburban Rail Loop money among the savings."
     }
   ],
   "columns": {
@@ -81,19 +81,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The latkes may be piping hot, but Mayor Mamdani’s first Hanukkah party is far from the hottest ticket in town as Jewish New Yorkers told The Post they’re passing over the phony festivities"
-      },
-      {
-        "title": "Mamdani slammed for his soft-on-crime response to NYC chef’s death after heinous subway attack: ‘Took you over a week’",
-        "rewrite": "Mamdani slammed for his soft-on-crime response to NYC chef's death after heinous subway attack: 'Took you...",
-        "url": "https://nypost.com/2026/12/05/us-news/mamdani-slammed-for-his-soft-on-crime-response-to-nyc-chefs-death-after-heinous-subway-attack/",
-        "source": "New York Post",
-        "published": "2026-12-06T05:10:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true
       },
       {
         "title": "Female athletes ask Washington Supreme Court to uphold voters’ ban on boys in girls’ sports",
@@ -104,8 +93,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "\"We’re asking the Washington Supreme Court to restore fairness for female athletes and to respect the will of the voters.\""
+      },
+      {
+        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+        "rewrite": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+        "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "source": "Fox News",
+        "published": "2026-12-05T15:36:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
       },
       {
         "title": "NYC rapper shot in the neck as gunfire erupts at barbershop: sources",
@@ -118,6 +119,18 @@
         "section": "US",
         "is_new": false,
         "summary": "Gunfire broke out at the Brooklyn barbershop Friday evening."
+      },
+      {
+        "title": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
+        "rewrite": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
+        "url": "https://www.breitbart.com/clips/2026/12/04/wright-quite-unlikely-huang-will-get-security-clearance-back-its-not-relevant-no-one-asked-for-it-back/",
+        "source": "Breitbart",
+        "published": "2026-12-05T14:01:36+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "On Friday’s edition of NBC’s “Meet the Press NOW,” Energy Secretary Chris Wright stated that NVIDIA CEO Jensen Huang had his security clearance removed when he left NVIDIA, no one has asked for it to be reinstated and him getting"
       },
       {
         "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
@@ -284,7 +297,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit."
       },
       {
@@ -326,15 +339,27 @@
     ],
     "center": [
       {
+        "title": "Journalist Alleges His Family Was Debanked After EU Sanctioned Him For Investigating Zelenskyy",
+        "rewrite": "Journalist Alleges His Family Was Debanked After EU Sanctioned Him For Investigating Zelenskyy",
+        "url": "https://dailycaller.com/2026/12/05/journalist-chay-bowes-debanking-european-union-sactioned-volodymyr-zelenskyy",
+        "source": "Daily Caller",
+        "published": "2026-12-06T04:42:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "‘Speak out against it, you’re nailed to the barn door as a warning’"
+      },
+      {
         "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
         "rewrite": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
         "url": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
         "source": "Fox News",
         "published": "2026-12-06T02:43:57+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Saudi air defenses intercepted Houthi drones launched toward Riyadh and the south, as a ballistic missile struck the Farasan Island pier, officials said."
       },
       {
@@ -346,7 +371,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The assault began on Friday evening and saw 123 attack drones and 25 missiles rain down on the war-torn nation, Zelensky said on Facebook."
       },
       {
@@ -421,16 +446,16 @@
         "is_new": false
       },
       {
-        "title": "How Iran Targeted Protesters In Crackdown Deadlier Than Tiananmen Square",
-        "rewrite": "How Iran Targeted Protesters In Crackdown Deadlier Than Tiananmen Square",
-        "url": "https://www.dailywire.com/news/how-iran-targeted-protesters-in-crackdown-deadlier-than-tiananmen-square",
-        "source": "Daily Wire",
-        "published": "2026-12-04T19:41:06+11:00",
+        "title": "What to know as Tasmania heads into bushfire season",
+        "rewrite": "What to know as Tasmania heads into bushfire season",
+        "url": "https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498",
+        "source": "ABC News Australia",
+        "published": "2026-12-06T08:03:25+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iranian security forces unleashed a coordinated campaign of deadly violence against protesters in January, killing thousands of people in a crackdown that a Wall Street Journal investigation describes as bloodier than China’s 1989 Tiananmen Square massacre."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The fire service has a simple message for Tasmanians ahead of bushfire season: Make a plan, and know where to get your information."
       },
       {
         "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
@@ -470,16 +495,16 @@
         "summary": "Events marking the anniversary of the Bondi terror attack include a special Hanukkah morning tea honouring four Jewish seniors' group volunteers who were killed. Michael Britvan, father of the youngest victim, met the police officer who shot the attacker."
       },
       {
-        "title": "Paterson dares Labor to test hate speech laws after zero charges",
-        "rewrite": "Paterson dares Labor to test hate speech laws after zero charges",
-        "url": "https://www.abc.net.au/news/2026-12-04/paterson-hate-speech-law-challenge-afp-zero-charges/107462924",
+        "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
+        "rewrite": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
+        "url": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106",
         "source": "ABC News Australia",
-        "published": "2026-12-04T16:52:31+11:00",
+        "published": "2026-12-06T11:39:10+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Shadow defence minister James Paterson has challenged the Albanese government to test existing hate speech laws in court, stopping short of committing the Coalition to backing changes to close legal loopholes."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east."
       },
       {
         "title": "Pregnant woman killed along with her unborn daughter in horror crash is identified - as an 18-year-old Mercedes driver is charged",
@@ -490,7 +515,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Sayera Zaki had been returning home after helping her sister with wedding preparations, with the ceremony to take place in weeks."
       },
       {
@@ -504,19 +529,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "The apology included a transcript from a speech that Allan had delivered in state parliament on December 9, 2025."
-      },
-      {
-        "title": "How the Greens gambled on the Mamdani playbook – and won",
-        "rewrite": "How the Greens gambled on the Mamdani playbook – and won",
-        "url": "https://www.theage.com.au/national/victoria/how-the-greens-gambled-on-the-mamdani-playbook-and-won-20261205-p61jiz.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-05T16:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "image": "https://static.ffx.io/images/$zoom_0.8032%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_725/t_crop_custom/q_86%2Cf_auto/7a3d2ae248e113d8975e6e68ffaa442d137fff0e",
-        "summary": "The Greens couldn’t get journalists to show up to their press conferences. Now they’re the opposition."
       },
       {
         "title": "Police release CCTV of truck after school bus driver killed by rock smashing through windscreen in Donnybrook, Melbourne",
@@ -545,6 +557,18 @@
     ],
     "right": [
       {
+        "title": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological males using female facilities",
+        "rewrite": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological...",
+        "url": "https://www.dailymail.com/news/article-16347963/Angela-Rayner-advice-staff-single-sex-spaces.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-06T11:03:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Officials working for the Housing Secretary have been warned they 'must not police or monitor other colleagues' use of facilities, or question or challenge other colleagues directly'."
+      },
+      {
         "title": "Iranian father 'douses his ten-year-old daughter in boiling water and stabs her to death after she refused to testify against her mother in divorce hearing'",
         "rewrite": "Iranian father 'douses his ten-year-old daughter in boiling water and stabs her to death after she refused...",
         "url": "https://www.dailymail.com/news/article-16332371/Iranian-father-daughter-boiling-water-divorce.html?ns_campaign=1490",
@@ -553,7 +577,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Baran Sadeghi, 10, had been living in Karaj, in Iran's Alborz province before the brutal murder, local media reported."
       },
       {
@@ -565,7 +589,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.gbnews.com/media-library/ed-miliband-major-general-mohsen-rezaei.png?id=68841526&width=1200&height=600&coordinates=0%2C0%2C0%2C120",
         "summary": "Tehran is seeking a mediator to tell Washington that it has been 'defeated and should accept it'"
       },
@@ -638,7 +662,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
       },
       {
@@ -702,6 +726,18 @@
         "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
       },
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "rewrite": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+        "source": "BBC News",
+        "published": "2026-12-06T07:56:26+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+      },
+      {
         "title": "Binance announces post-quantum upgrade for blockchain security",
         "rewrite": "Binance announces post-quantum upgrade for blockchain security",
         "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
@@ -710,7 +746,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
       },
       {
@@ -763,16 +799,16 @@
         "summary": "More than 10,000 residents of Vineland, New Jersey, claim they have been harmed by relentless noise from a nearby data center, according to a lawsuit filed against Microsoft and its partners in U.S. district court in New Jersey."
       },
       {
-        "title": "Major cyberattacks will be a weekly event for the next several years, Bill Gates warns",
-        "rewrite": "Major cyberattacks will be a weekly event for the next several years, Bill Gates warns",
-        "url": "https://www.dailymail.com/news/article-16345121/Major-cyber-attacks-weekly-event-Bill-Gates.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-05T01:11:01+11:00",
+        "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
+        "rewrite": "Drake's 'Fortnite' Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game's History",
+        "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
+        "source": "Variety",
+        "published": "2026-12-06T11:43:36+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Major cyberattacks will be a regular event for years to come, Microsoft co-founder Bill Gates has warned."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history and the largest digital concert globally."
       },
       {
         "title": "Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket’ and ‘Peter the Great,’ Dies at 100",
@@ -783,7 +819,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Laurence Rosenthal, Oscar-nominated composer of such classic film scores as “The Miracle Worker” and “Becket” and winner of seven Emmys for his television music, died Friday at a hospital in Geneva, Switzerland. He was 100 years old. His daughter Maria confirmed the death, noting that he died of “multiple complications” stemming from old age."
       },
       {
@@ -795,7 +831,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Viola Davis has exited Paramount+’s “Ascent,” which she had been set to star in, Variety has confirmed. The Oscar-winning actress left the thriller series due to creative differences, though the departure was amicable. A casting search has ensued to find Davis’ replacement, while other cast members will remain involved."
       },
       {
@@ -807,7 +843,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day. “Of course, we considered all the options,” Villeneuve told Entertainment Weekly."
       },
       {
@@ -833,30 +869,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes."
-      },
-      {
-        "title": "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’",
-        "rewrite": "Elisabeth Moss Set for Lead Role in Peacock Limited Series 'The Break-In'",
-        "url": "https://variety.com/2026/tv/news/elisabeth-moss-peacock-limited-series-the-break-in-1236965910/",
-        "source": "Variety",
-        "published": "2026-12-05T06:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Elisabeth Moss will star in the upcoming Peacock series adaptation of “The Break-In,” Variety has learned. Moss will play the lead role of Alice Rathbone. She is the first cast member confirmed for the series."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1063/live/055ab940-f0b3-11f1-a094-5fdc692f3e33.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
+  "image_url": "https://www.theblaze.com/media-library/image.jpg?id=68819878&width=1200&height=600&coordinates=0%2C106%2C0%2C106",
+  "image_source_url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
   "counts": {
-    "total": 69,
+    "total": 71,
     "featured": 4,
     "columns": {
-      "left": 21,
+      "left": 22,
       "center": 18,
-      "right": 25
+      "right": 26
     },
     "feeds_ok": 43,
     "feeds_failed": 7

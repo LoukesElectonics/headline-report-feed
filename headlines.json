@@ -2,25 +2,37 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Sunday, 06 December 2026",
-    "display": "Sunday, December 6, 2026  11:58 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-06T11:58:15.267641+11:00",
-    "time": "11:58 AM AEDT",
+    "display": "Sunday, December 6, 2026  6:00 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-06T18:00:00.256533+11:00",
+    "time": "6:00 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-    "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-    "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
-    "source": "The Blaze",
-    "published": "2026-12-06T07:12:00+11:00",
-    "slot": "top",
+    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "source": "Al Jazeera",
+    "published": "2026-12-05T23:34:18+00:00",
+    "rewrite": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
     "urgent": false,
-    "section": "US",
+    "section": "WORLD",
+    "slot": "top",
     "is_new": true,
-    "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
+    "summary": "Iran's Revolutionary Guards navy said five tankers were hit by explosions and fires on Saturday in the eastern Strait of Hormuz, accusing them of illicit crude transfers with tracking switched off. It named no ships. UKMTO separately reported four attacks on tankers off Fujairah and Dibba on Friday and Saturday, with three crew taken to hospital."
   },
   "featured": [
+    {
+      "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+      "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+      "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
+      "source": "The Blaze",
+      "published": "2026-12-06T07:12:00+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
+    },
     {
       "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
       "rewrite": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
@@ -30,8 +42,20 @@
       "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Thousands marched across the Brooklyn Bridge to City Hall on Saturday after chef Jie Cai 'Jacky' Liang, 42, died a week after a Thanksgiving Eve subway beating. Family, neighbours and Councilwoman Susan Zhuang attacked Mayor Mamdani's week-long silence and soft-on-crime policies."
+    },
+    {
+      "title": "Australian among eight hostages killed in militant siege at Pakistan mine named",
+      "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+      "source": "ABC News Australia",
+      "published": "2026-12-05T19:16:26+00:00",
+      "rewrite": "Australian among eight hostages killed in militant siege at Pakistan mine named",
+      "urgent": false,
+      "section": "AUSTRALIA",
+      "slot": "featured",
+      "is_new": true,
+      "summary": "Shane Hudson, a Queensland army veteran working as security manager at the Reko Diq mine in Balochistan, was among eight hostages killed: three foreigners and five Pakistanis. The Balochistan Liberation Front siege lasted 24 hours before security forces killed all seven gunmen. Penny Wong said other Australians were confirmed safe."
     },
     {
       "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
@@ -42,36 +66,37 @@
       "slot": "featured",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
-      "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
-    },
-    {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "rewrite": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
-      "source": "BBC News",
-      "published": "2026-12-05T23:57:42+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "UK",
       "is_new": false,
-      "summary": "In a surprise speech in Doha, MI6 chief Blaise Metreweli warned of a 'world of unpeace' in 2027 and accused Russia of sabotage, assassinations and cyber attacks across Europe. She said Russia has taken 1.6 million battlefield casualties, and urged more spending on AI safety testing."
-    },
-    {
-      "title": "PM says it is 'in the country's interests' for him to remain as leader",
-      "rewrite": "PM says it is 'in the country's interests' for him to remain as leader",
-      "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
-      "source": "ABC News Australia",
-      "published": "2026-12-06T10:21:30+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "AUSTRALIA",
-      "is_new": true,
-      "summary": "On ABC's Insiders, Albanese confirmed he will lead Labor to the next federal election and ruled out an early poll, citing lessons from Labor's heavy Victorian defeat. Friday's mid-year budget update will offer minimal cost-of-living relief, with Suburban Rail Loop money among the savings."
+      "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+        "rewrite": "'Lost' star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+        "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+        "source": "Fox News",
+        "published": "2026-12-06T13:36:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/daniel-dae-kim-split-1.jpg",
+        "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be \"the change\" he promised."
+      },
+      {
+        "title": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
+        "rewrite": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
+        "url": "https://nypost.com/2026/12/05/us-news/suspect-with-long-rap-sheet-identified-in-shooting-of-brooklyn-drill-rapper-cops/",
+        "source": "New York Post",
+        "published": "2026-12-06T11:57:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "He has a rap sheet spanning 11 prior arrests dating back to 1993 for attempted murder, robbery, illegal weapons possession, and drug charges."
+      },
       {
         "title": "Jewish New Yorkers ditching Mamdani’s first Hanukkah party at Gracie Mansion: ‘Whoever’s going is kissing his tuchus’",
         "rewrite": "Jewish New Yorkers ditching Mamdani's first Hanukkah party at Gracie Mansion: 'Whoever's going is kissing...",
@@ -109,18 +134,6 @@
         "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
       },
       {
-        "title": "NYC rapper shot in the neck as gunfire erupts at barbershop: sources",
-        "rewrite": "NYC rapper shot in the neck as gunfire erupts at barbershop: sources",
-        "url": "https://nypost.com/2026/12/04/us-news/nyc-rapper-shot-in-the-neck-as-gunfire-erupts-at-barbershop/",
-        "source": "New York Post",
-        "published": "2026-12-05T15:02:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Gunfire broke out at the Brooklyn barbershop Friday evening."
-      },
-      {
         "title": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
         "rewrite": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
         "url": "https://www.breitbart.com/clips/2026/12/04/wright-quite-unlikely-huang-will-get-security-clearance-back-its-not-relevant-no-one-asked-for-it-back/",
@@ -129,7 +142,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "On Friday’s edition of NBC’s “Meet the Press NOW,” Energy Secretary Chris Wright stated that NVIDIA CEO Jensen Huang had his security clearance removed when he left NVIDIA, no one has asked for it to be reinstated and him getting"
       },
       {
@@ -347,7 +360,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "‘Speak out against it, you’re nailed to the barn door as a warning’"
       },
       {
@@ -446,6 +459,19 @@
         "is_new": false
       },
       {
+        "title": "PM says it is 'in the country's interests' for him to remain as leader",
+        "rewrite": "PM says it is 'in the country's interests' for him to remain as leader",
+        "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+        "source": "ABC News Australia",
+        "published": "2026-12-06T10:21:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": false,
+        "summary": "On ABC's Insiders, Albanese confirmed he will lead Labor to the next federal election and ruled out an early poll, citing lessons from Labor's heavy Victorian defeat. Friday's mid-year budget update will offer minimal cost-of-living relief, with Suburban Rail Loop money among the savings.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/98991a469dffce157eebf3bf348e64ed?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic"
+      },
+      {
         "title": "What to know as Tasmania heads into bushfire season",
         "rewrite": "What to know as Tasmania heads into bushfire season",
         "url": "https://www.abc.net.au/news/2026-12-06/tas-bushfire-outlook-tfs-preparedness/107442498",
@@ -454,8 +480,20 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The fire service has a simple message for Tasmanians ahead of bushfire season: Make a plan, and know where to get your information."
+      },
+      {
+        "title": "Human remains found during search for missing surfer after suspected shark attack on NSW south coast",
+        "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990",
+        "source": "ABC News Australia",
+        "published": "2026-12-05T22:56:05+00:00",
+        "rewrite": "Human remains found during search for missing surfer after suspected shark attack on NSW south coast",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "slot": "column",
+        "is_new": true,
+        "summary": "Emergency services were called to Handkerchief Beach near Narooma about 7:40am Sunday after a surfer in his 20s was attacked and did not resurface. Searchers found human remains and part of a surfboard believed to be his. The beach was closed and a report will be prepared for the coroner."
       },
       {
         "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
@@ -467,7 +505,6 @@
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/0f37177ebd52f8532f2e428e50f21b11?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=18&width=862&height=485&imformat=generic",
         "summary": "A 44-year-old man is in police custody after officers found a woman, 46, dead inside a home in Darwin's north yesterday."
       },
       {
@@ -483,16 +520,28 @@
         "summary": "Woolworths' chief executive has apologised for a cyber attack in which criminals accessed about 14 million customer records, and customers are being warned to watch for scams. Experts say it could rank among Australia's largest data breaches, though it is unclear how many people were directly affected."
       },
       {
-        "title": "Father of 10yo Bondi victim meets police officer who gunned down attacker",
-        "rewrite": "Father of 10yo Bondi victim meets police officer who gunned down attacker",
-        "url": "https://www.abc.net.au/news/2026-12-05/young-and-old-honoured-during-bondi-terror-attack-anniversary/107399288",
-        "source": "ABC News Australia",
-        "published": "2026-12-05T08:27:54+11:00",
+        "title": "Police looking for Nigel Kessen for questioning over human remains found at Lang Lang property in Victoria",
+        "rewrite": "Police looking for Nigel Kessen for questioning over human remains found at Lang Lang property in Victoria",
+        "url": "https://7news.com.au/news/vic/police-looking-for-nigel-kessen-for-questioning-over-human-remains-found-at-lang-lang-property-in-victoria-c-23259152",
+        "source": "7News Victoria",
+        "published": "2026-12-06T16:02:20+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Events marking the anniversary of the Bondi terror attack include a special Hanukkah morning tea honouring four Jewish seniors' group volunteers who were killed. Michael Britvan, father of the youngest victim, met the police officer who shot the attacker."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Police are looking for a man for questioning over the discovery of a woman’s body southeast of Melbourne"
+      },
+      {
+        "title": "Two people die after charter boat capsizes off Bellarine Peninsula",
+        "rewrite": "Two people die after charter boat capsizes off Bellarine Peninsula",
+        "url": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
+        "source": "ABC News Australia",
+        "published": "2026-12-06T13:00:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning."
       },
       {
         "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
@@ -503,7 +552,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east."
       },
       {
@@ -529,33 +578,21 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "The apology included a transcript from a speech that Allan had delivered in state parliament on December 9, 2025."
-      },
-      {
-        "title": "Police release CCTV of truck after school bus driver killed by rock smashing through windscreen in Donnybrook, Melbourne",
-        "rewrite": "Police release CCTV of truck after school bus driver killed by rock smashing through windscreen in...",
-        "url": "https://7news.com.au/news/car-accidents/police-release-cctv-of-truck-after-school-bus-driver-killed-by-rock-smashing-through-windscreen-in-donnybrook-melbourne-c-23256232",
-        "source": "7News Victoria",
-        "published": "2026-12-05T12:59:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Separate CCTV footage reveals how a quick-thinking teacher brought the bus carrying 46 students to a halt."
-      },
-      {
-        "title": "As the tearing down of Victoria's Treaty nears, elders watch in shock",
-        "rewrite": "As the tearing down of Victoria's Treaty nears, elders watch in shock",
-        "url": "https://www.abc.net.au/news/2026-12-05/vic-treaty-repeal-jess-wilson-aboriginal-elders-respond/107461716",
-        "source": "ABC News Australia",
-        "published": "2026-12-05T07:24:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "As Victorian Premier Jess Wilson follows through on her pledge to dismantle the state's Treaty, many elders who have lived through the pain of family removals and segregation are watching on in grief and despair."
       }
     ],
     "right": [
+      {
+        "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+        "rewrite": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+        "source": "BBC News",
+        "published": "2026-12-06T17:08:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
+      },
       {
         "title": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological males using female facilities",
         "rewrite": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological...",
@@ -565,7 +602,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Officials working for the Housing Secretary have been warned they 'must not police or monitor other colleagues' use of facilities, or question or challenge other colleagues directly'."
       },
       {
@@ -579,6 +616,18 @@
         "section": "UK",
         "is_new": false,
         "summary": "Baran Sadeghi, 10, had been living in Karaj, in Iran's Alborz province before the brutal murder, local media reported."
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "rewrite": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo",
+        "source": "BBC News",
+        "published": "2026-12-05T23:57:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "In a surprise speech in Doha, MI6 chief Blaise Metreweli warned of a 'world of unpeace' in 2027 and accused Russia of sabotage, assassinations and cyber attacks across Europe. She said Russia has taken 1.6 million battlefield casualties, and urged more spending on AI safety testing."
       },
       {
         "title": "Iran calls on Britain to help secure peace deal with US and end war",
@@ -628,30 +677,6 @@
         "section": "UK",
         "is_new": false,
         "summary": "Vahid Aberi, from Liverpool, pleads not guilty to the offence at the Old Bailey on Friday."
-      },
-      {
-        "title": "UK and Norway to form 'joint navy' to fend off Russian submarines as Putin targets North Atlantic undersea cables",
-        "rewrite": "UK and Norway to form 'joint navy' to fend off Russian submarines as Putin targets North Atlantic undersea...",
-        "url": "https://www.dailymail.com/news/article-16344813/britain-norway-joint-navy-tackle-russian-fleet-high-north.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-05T02:16:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Putin's subs are increasingly threatening the area, with officials alleging they have been used in attempts to sabotage the UK's critical network of undersea data cables."
-      },
-      {
-        "title": "Vladimir Putin summons British ambassador over 'fake' phone call detailing UK plan to invade Russia",
-        "rewrite": "Vladimir Putin summons British ambassador over 'fake' phone call detailing UK plan to invade Russia",
-        "url": "https://www.gbnews.com/news/world/vladimir-putin-british-ambassador-fake-phone-call-plans-invade-russia",
-        "source": "GB News",
-        "published": "2026-12-05T01:15:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Vladimir Putin has summoned the British ambassador over a transcript of a \"fake\" phone call between Andy Burnham and Emmanuel Macron detailing plans to invade Russia. The Kremlin has claimed the alleged conversation between the two leaders took place on October 16, with the document first published in Japanese by an anonymous user on a online publishing platform Medium."
       },
       {
         "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -734,7 +759,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
       },
       {
@@ -799,6 +824,18 @@
         "summary": "More than 10,000 residents of Vineland, New Jersey, claim they have been harmed by relentless noise from a nearby data center, according to a lawsuit filed against Microsoft and its partners in U.S. district court in New Jersey."
       },
       {
+        "title": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’",
+        "rewrite": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: 'I Just Don't Like Doing It'",
+        "url": "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/",
+        "source": "Variety",
+        "published": "2026-12-06T12:17:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Cardi B shared that she is planning on a third album and that she “absolutely” has a tour in the works for next year while talking with Variety on the red carpet at the Hitmakers 2026 event in Los Angeles."
+      },
+      {
         "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
         "rewrite": "Drake's 'Fortnite' Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game's History",
         "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
@@ -807,7 +844,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history and the largest digital concert globally."
       },
       {
@@ -857,29 +894,17 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday."
-      },
-      {
-        "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-        "rewrite": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
-        "source": "Variety",
-        "published": "2026-12-05T08:43:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes."
       }
     ]
   },
-  "image_url": "https://www.theblaze.com/media-library/image.jpg?id=68819878&width=1200&height=600&coordinates=0%2C106%2C0%2C106",
-  "image_source_url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
+  "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
+  "image_source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
   "counts": {
-    "total": 71,
+    "total": 73,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 18,
+      "left": 23,
+      "center": 19,
       "right": 26
     },
     "feeds_ok": 43,

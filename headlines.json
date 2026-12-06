@@ -1,37 +1,49 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Sunday, 06 December 2026",
-    "display": "Sunday, December 6, 2026  6:00 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-06T18:00:00.256533+11:00",
-    "time": "6:00 PM AEDT",
+    "date": "Monday, 07 December 2026",
+    "display": "Monday, December 7, 2026  6:03 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-07T06:03:15.762468+11:00",
+    "time": "6:03 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-    "source": "Al Jazeera",
-    "published": "2026-12-05T23:34:18+00:00",
-    "rewrite": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-    "urgent": false,
-    "section": "WORLD",
+    "title": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+    "rewrite": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+    "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
+    "source": "Fox News",
+    "published": "2026-12-07T05:43:01+11:00",
     "slot": "top",
+    "urgent": false,
+    "section": "US",
     "is_new": true,
-    "summary": "Iran's Revolutionary Guards navy said five tankers were hit by explosions and fires on Saturday in the eastern Strait of Hormuz, accusing them of illicit crude transfers with tracking switched off. It named no ships. UKMTO separately reported four attacks on tankers off Fujairah and Dibba on Friday and Saturday, with three crew taken to hospital."
+    "summary": "Chuck Schumer, 76, said Sunday he will retire when his Senate term ends in 2028, after nearly 50 years in Albany and Washington. Barack Obama thanked him for \"passing the baton\", Kamala Harris praised his service and Alexandria Ocasio-Cortez called him \"indefatigable\"."
   },
   "featured": [
     {
-      "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-      "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-      "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
-      "source": "The Blaze",
-      "published": "2026-12-06T07:12:00+11:00",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T23:34:18+00:00",
+      "rewrite": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "urgent": false,
+      "section": "WORLD",
+      "slot": "featured",
+      "is_new": false,
+      "summary": "Iran's Revolutionary Guards navy said five tankers were hit by explosions and fires on Saturday in the eastern Strait of Hormuz, accusing them of illicit crude transfers with tracking switched off. It named no ships. UKMTO separately reported four attacks on tankers off Fujairah and Dibba on Friday and Saturday, with three crew taken to hospital."
+    },
+    {
+      "title": "Senate progressives eye AOC as Schumer successor: ‘She has the right values’",
+      "rewrite": "Senate progressives eye AOC as Schumer successor: 'She has the right values'",
+      "url": "https://www.washingtonexaminer.com/news/senate/4824456/senate-progressives-aoc-schumer-successor/",
+      "source": "Washington Examiner",
+      "published": "2026-12-07T03:43:17+11:00",
       "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": false,
-      "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
+      "is_new": true,
+      "summary": "Sens. Elizabeth Warren and Chris Van Hollen both encouraged Alexandria Ocasio-Cortez to run for Schumer's New York seat in 2028, with Warren saying she \"would make a terrific senator\". Schumer told the New York Times the two have differences but both seek practical ways to reach their ideals."
     },
     {
       "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
@@ -46,32 +58,80 @@
       "summary": "Thousands marched across the Brooklyn Bridge to City Hall on Saturday after chef Jie Cai 'Jacky' Liang, 42, died a week after a Thanksgiving Eve subway beating. Family, neighbours and Councilwoman Susan Zhuang attacked Mayor Mamdani's week-long silence and soft-on-crime policies."
     },
     {
-      "title": "Australian among eight hostages killed in militant siege at Pakistan mine named",
-      "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
-      "source": "ABC News Australia",
-      "published": "2026-12-05T19:16:26+00:00",
-      "rewrite": "Australian among eight hostages killed in militant siege at Pakistan mine named",
-      "urgent": false,
-      "section": "AUSTRALIA",
-      "slot": "featured",
-      "is_new": true,
-      "summary": "Shane Hudson, a Queensland army veteran working as security manager at the Reko Diq mine in Balochistan, was among eight hostages killed: three foreigners and five Pakistanis. The Balochistan Liberation Front siege lasted 24 hours before security forces killed all seven gunmen. Penny Wong said other Australians were confirmed safe."
-    },
-    {
-      "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
-      "rewrite": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
-      "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-06T10:47:04+11:00",
+      "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+      "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+      "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
+      "source": "The Blaze",
+      "published": "2026-12-06T07:12:00+11:00",
       "slot": "featured",
       "urgent": false,
-      "section": "WORLD",
+      "section": "US",
       "is_new": false,
-      "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
+      "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Letitia James’ longtime adviser urges her to run for Schumer’s seat — and give AOC a run for her money",
+        "rewrite": "Letitia James' longtime adviser urges her to run for Schumer's seat — and give AOC a run for her money",
+        "url": "https://nypost.com/2026/12/06/us-news/letitia-james-longtime-adviser-urges-her-to-run-for-schumers-seat/",
+        "source": "New York Post",
+        "published": "2026-12-07T05:44:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "An adviser to NY AG Letitia James is urging her to run for Chuck Schumer's Senate seat in 2028, creating a potential primary clash with AOC."
+      },
+      {
+        "title": "Chuck Schumer's rival shades retiring veteran Democrat as he backs Alexandria Ocasio-Cortez to replace him: 'She has the right values'",
+        "rewrite": "Chuck Schumer's rival shades retiring veteran Democrat as he backs Alexandria Ocasio-Cortez to replace...",
+        "url": "https://www.dailymail.com/news/article-16349009/Chuck-Schumer-Chris-Van-Hollen-Democrat-backs-Alexandria-Ocasio-Cortez.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-07T05:15:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Amid long-term Democrat Chuck Schumer's retirement from the U.S. Senate, the race to replace him is already on."
+      },
+      {
+        "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
+        "rewrite": "Schumer's retirement opens the door to a high-profile New York Senate race",
+        "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
+        "source": "Fox News",
+        "published": "2026-12-07T05:03:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat."
+      },
+      {
+        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
+        "rewrite": "Incoming press secretary Mike Waltz vows to bring 'fighter' mentality to briefing room",
+        "url": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
+        "source": "Fox News",
+        "published": "2026-12-07T04:22:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists."
+      },
+      {
+        "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
+        "rewrite": "NYC councilwoman blasts 'carefully choreographed' Democratic response to chef's killing",
+        "url": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing",
+        "source": "Fox News",
+        "published": "2026-12-07T03:17:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died."
+      },
       {
         "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
         "rewrite": "'Lost' star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
@@ -81,9 +141,9 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/daniel-dae-kim-split-1.jpg",
-        "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be \"the change\" he promised."
+        "is_new": false,
+        "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be \"the change\" he promised.",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/daniel-dae-kim-split-1.jpg"
       },
       {
         "title": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
@@ -94,7 +154,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "He has a rap sheet spanning 11 prior arrests dating back to 1993 for attempted murder, robbery, illegal weapons possession, and drug charges."
       },
       {
@@ -120,18 +180,6 @@
         "section": "US",
         "is_new": false,
         "summary": "\"We’re asking the Washington Supreme Court to restore fairness for female athletes and to respect the will of the voters.\""
-      },
-      {
-        "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-        "rewrite": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-        "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
-        "source": "Fox News",
-        "published": "2026-12-05T15:36:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Trump announced on Truth Social late Friday, US time, that Michael Waltz, the US ambassador to the United Nations, will become White House press secretary and take up the role on January 1. Trump called it 'one of the most prestigious positions, anywhere in the World.'"
       },
       {
         "title": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
@@ -170,136 +218,28 @@
         "summary": "The union representing city building and housing inspectors is coming out swinging, claiming the deadly building collapse in Flatbush, Brooklyn last month could have been prevented and the Buildings Department is woefully understaffed."
       },
       {
-        "title": "Democrats want Trump to rescind order threatening to cut contractors who talk to Congress",
-        "rewrite": "Democrats want Trump to rescind order threatening to cut contractors who talk to Congress",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4823714/democrat-trump-urged-to-rescind-order-cut-contractor-talk-congress-jamie-raskin/",
-        "source": "Washington Examiner",
-        "published": "2026-12-05T09:13:57+11:00",
+        "title": "Will the rate of inflation ever again lead with a two?",
+        "rewrite": "Will the rate of inflation ever again lead with a two?",
+        "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932",
+        "source": "ABC News Australia",
+        "published": "2026-12-07T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Top congressional Democrats are demanding that President Donald Trump immediately rescind a recent executive order threatening to cancel federal contracts for businesses that cooperate with congressional inquiries without prior White House approval. In a letter sent Thursday evening to Trump, Attorney General Todd Blanche, and Commerce Secretary Howard Lutnick, Rep. Jamie Raskin (D-MD) and Sen."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "The Reserve Bank is meeting on Monday and Tuesday to discuss inflation. But opinions are divided on the best way forward for Australia’s economy."
       },
       {
-        "title": "DOJ Second Amendment chief Barry Arrington to step down Dec 15, return to Texas",
-        "rewrite": "DOJ Second Amendment chief Barry Arrington to step down Dec 15, return to Texas",
-        "url": "https://www.foxnews.com/politics/exclusive-doj-second-amendment-chief-barry-arrington-step-dec-15-return-texas",
-        "source": "Fox News",
-        "published": "2026-12-05T08:36:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Barry Arrington, who built the Justice Department's Second Amendment Section, will leave on December 15 to start a litigation firm in Texas. He says his exit is unrelated to Harmeet Dhillon's resignation."
-      },
-      {
-        "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
-        "rewrite": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
-        "url": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
-        "source": "Fox News",
-        "published": "2026-12-05T08:21:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The ABA rated Texas Supreme Court Justice James Sullivan \"Not Qualified\" over his judicial temperament, citing an altercation and drinking allegations."
-      },
-      {
-        "title": "Lutnick stands by Trump’s side at TSMC groundbreaking event in Arizona",
-        "rewrite": "Lutnick stands by Trump's side at TSMC groundbreaking event in Arizona",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4823814/howard-lutnick-attends-trump-tsmc-groundbreaking-ceremony-arizona/",
-        "source": "Washington Examiner",
-        "published": "2026-12-05T08:00:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The commerce secretary has been accused of ignoring internal administration warnings about the alleged diversion of Nvidia chips to China."
-      },
-      {
-        "title": "Pied-à-error: Mamdani admin botches $10M for second home tax, forced to send out new bills after undercharging",
-        "rewrite": "Pied-à-error: Mamdani admin botches $10M for second home tax, forced to send out new bills after undercharging",
-        "url": "https://nypost.com/2026/12/04/us-news/mamdani-admin-botches-10m-in-pied-a-terre-tax-bills/",
-        "source": "New York Post",
-        "published": "2026-12-05T05:56:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Department of Finance sent out this week the adjusted city invoice to 570 second homes in the city that are subject to the new levy handed down by the state, according to multiple sources with the knowledge."
-      },
-      {
-        "title": "Zohran Mamdani Embraces A Radical Left, Pro-Violence Anthem Tied To Charlie Kirk’s Murder",
-        "rewrite": "Zohran Mamdani Embraces A Radical Left, Pro-Violence Anthem Tied To Charlie Kirk's Murder",
-        "url": "https://www.dailywire.com/news/zohran-mamdani-embraces-a-radical-left-pro-violence-anthem-tied-to-charlie-kirks-murder",
-        "source": "Daily Wire",
-        "published": "2026-12-05T05:37:33+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York City Democrat Mayor Zohran Mamdani sang “Bella Ciao” in a video promoting the Metropolitan Opera. Prosecutors say lyrics from the radical anthem were etched on an unfired cartridge found in the rifle recovered after the assassination of Turning Point USA founder Charlie Kirk."
-      },
-      {
-        "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-        "rewrite": "John Bolton sentenced to six months in prison for mishandling classified information",
-        "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
-        "source": "Fox News",
-        "published": "2026-12-05T05:33:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Former national security adviser John Bolton was sentenced on Friday to six months in prison after pleading guilty in June to unlawfully retaining classified information. The case covered more than 1,000 pages of notes from classified briefings he sent by personal email, later exposed when an Iran-linked hacker breached his account. Judge Theodore Chuang said he 'should have known better'."
-      },
-      {
-        "title": "RNC starts 2028 cycle with $41 million",
-        "rewrite": "RNC starts 2028 cycle with $41 million",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4823016/rnc-2028-latest-fec-filings-october-through-november-staff-in-22-states-this-cycle/",
-        "source": "Washington Examiner",
-        "published": "2026-12-05T04:30:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "EXCLUSIVE — Republicans are entering the 2028 presidential cycle battered at the ballot box but flush with cash, with the Republican National Committee sitting on more than $41 million after last month’s midterm elections."
-      },
-      {
-        "title": "Oregon Supreme Court Strikes Down Government Mandated Firearms Training and Testing Requirements",
-        "rewrite": "Oregon Supreme Court Strikes Down Government Mandated Firearms Training and Testing Requirements",
-        "url": "https://www.breitbart.com/2nd-amendment/2026/12/04/oregon-supreme-court-strikes-down-government-mandated-firearms-training-and-testing-requirements/",
-        "source": "Breitbart",
-        "published": "2026-12-05T03:41:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Oregon Supreme Court upheld portions of Ballot Measure 114 (BM 114) on December 3, 2026, but struck down the mandated firearms training and testing requirements."
-      },
-      {
-        "title": "SCOTUS Rejects Teen’s Plea To Forgo Maine’s School Vaccine Mandate",
-        "rewrite": "SCOTUS Rejects Teen's Plea To Forgo Maine's School Vaccine Mandate",
-        "url": "https://thefederalist.com/2026/12/04/scotus-rejects-teens-plea-to-forgo-maines-school-vaccine-mandate/",
-        "source": "The Federalist",
-        "published": "2026-12-05T03:24:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The U.S. Supreme Court declined on Thursday to allow a Maine teenager to be exempt from the state’s school vaccine requirement due to religious reasons. Only Justices Samuel Alito and Neil Gorsuch would have granted the request as to the named child."
-      },
-      {
-        "title": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it highly entertaining'",
-        "rewrite": "Defiant Elon Musk taunts Democrats itching to subpoena him as he trashes Huang grilling: 'I will make it...",
-        "url": "https://www.dailymail.com/news/article-16345481/elon-musk-taunts-democrats-subpoena.html?ns_campaign=1490",
+        "title": "Jim Chalmers says he is now focused on delivering savings in budget update after a string of spending-fuelled interest rate hikes by the central bank",
+        "rewrite": "Jim Chalmers says he is now focused on delivering savings in budget update after a string of...",
+        "url": "https://www.dailymail.com/news/article-16348521/jim-chalmers-inflation-rate-australia-rba.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-05T03:09:00+11:00",
+        "published": "2026-12-06T22:21:04+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Following Nvidia CEO Jensen Huang's grilling on Capitol Hill, Elon Musk is practically daring lawmakers to target him next."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Jim Chalmers is under pressure to find savings in the budget as the Reserve Bank prepares to meet this week."
       },
       {
         "title": "Reserve Bank concerns about private credit impacts",
@@ -312,45 +252,45 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit."
-      },
-      {
-        "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s punitive shipping bill: report",
-        "rewrite": "Amazon plans to scrap NYC warehouse expansion over Mamdani's punitive shipping bill: report",
-        "url": "https://thepostmillennial.com/news/amazon-plans-to-scrap-nyc-warehouse-expansion-over-mamdani-s-punitive-shipping-bill-report",
-        "source": "The Post Millennial",
-        "published": "2026-12-05T03:40:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "The Delivery Protection Act will require Amazon to employ last-mile delivery employees instead of contracting the work out to third parties."
-      },
-      {
-        "title": "Consumer Sentiment Surges into Holiday Season as Inflation Fears Fall",
-        "rewrite": "Consumer Sentiment Surges into Holiday Season as Inflation Fears Fall",
-        "url": "https://www.breitbart.com/economy/2026/12/04/consumer-sentiment-surges-into-holiday-season-as-inflation-fears-fall/",
-        "source": "Breitbart",
-        "published": "2026-12-05T02:32:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Americans grew more optimistic about the economy heading into the heart of the holiday shopping season, as inflation expectations eased and the outlook for jobs improved. The University of Michigan’s consumer sentiment index climbed to 55.7 in early December from"
-      },
-      {
-        "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-        "rewrite": "OECD upgrades UK growth outlook but says inflation risks remain",
-        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-        "source": "BBC News",
-        "published": "2026-12-04T23:17:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
       }
     ],
     "center": [
+      {
+        "title": "WATCH: Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
+        "rewrite": "Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
+        "url": "https://www.gbnews.com/news/world/video-russia-drone-ukraine-tree",
+        "source": "GB News",
+        "published": "2026-12-07T04:30:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Drone and missile attacks by Vladimir Putin's 'utterly cynical' forces killed at least 12 people across Ukraine yesterday"
+      },
+      {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "rewrite": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+        "source": "BBC News",
+        "published": "2026-12-07T03:45:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
+      },
+      {
+        "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
+        "rewrite": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
+        "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-06T10:47:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
+      },
       {
         "title": "Journalist Alleges His Family Was Debanked After EU Sanctioned Him For Investigating Zelenskyy",
         "rewrite": "Journalist Alleges His Family Was Debanked After EU Sanctioned Him For Investigating Zelenskyy",
@@ -400,63 +340,28 @@
         "summary": "Industry analysts credited surging U.S. supplies for bringing prices down by offsetting the oil shipments blocked by Iranian terrorism in the Strait of Hormuz."
       },
       {
-        "title": "Iran Calls for Unified Middle Eastern Currency",
-        "rewrite": "Iran Calls for Unified Middle Eastern Currency",
-        "url": "https://www.breitbart.com/middle-east/2026/12/04/iran-calls-for-unified-middle-eastern-currency/",
-        "source": "Breitbart",
-        "published": "2026-12-05T10:06:08+11:00",
+        "title": "Anthony Albanese and Pauline Hanson join sombre crowds at Bondi Beach - as the family of youngest terror attack victim speak out",
+        "rewrite": "Anthony Albanese and Pauline Hanson join sombre crowds at Bondi Beach - as the family of youngest terror...",
+        "url": "https://www.dailymail.com/news/article-16348669/Bondi-Beach-Albanese-Hanson.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-06T22:51:11+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iranian President Masoud Pezeshkian on Thursday called for a single unified currency across the Middle East, a move that would ostensibly reduce the influence of outside governments while “strengthening trade and economic cooperation.”"
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Thousands attended a free 'We Are One' concert at Bondi on Sunday night ahead of the first anniversary of the December 14, 2025 Hanukkah mass shooting that killed 15 people. Anthony Albanese, Pauline Hanson and Opposition Leader Angus Taylor were among the crowd."
       },
       {
-        "title": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-        "rewrite": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-        "url": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
-        "source": "Breitbart",
-        "published": "2026-12-05T08:29:13+11:00",
-        "slot": "column",
+        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+        "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
+        "source": "Cointelegraph",
+        "published": "2026-12-06T10:40:00+00:00",
+        "rewrite": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps (IRGC) sea drone attempting to lay mines in the Strait of Hormuz on Thursday, thwarting the second such attempt in five days as the Trump administration tightens its naval blockade and deepens Tehran’s economic isolation."
-      },
-      {
-        "title": "Soldiers Contradict Army’s Findings On Deadliest Attack Against US Troops In Iran War",
-        "rewrite": "Soldiers Contradict Army's Findings On Deadliest Attack Against US Troops In Iran War",
-        "url": "https://dailycaller.com/2026/12/04/soldiers-contradict-army-findings-iran-war",
-        "source": "Daily Caller",
-        "published": "2026-12-05T05:38:20+11:00",
+        "section": "AUSTRALIA",
         "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "A nearly 400-page Army investigation concluded 'every effort was made' to protect troops in the 1 March Iranian drone strike at Port Shuaiba, Kuwait, which killed six US soldiers and wounded 35. Sworn testimony from survivors in the same report alleged failings in preparedness and emergency medical care, the AP reported. The Pentagon and Army did not immediately comment."
-      },
-      {
-        "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-        "rewrite": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-        "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
-        "source": "Fox News",
-        "published": "2026-12-05T05:14:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iranian President Masoud Pezeshkian says Iran is ready for dialogue with the United States as a U.S. naval blockade, sanctions and Gulf strikes continue."
-      },
-      {
-        "title": "Pentagon Reportedly Keeping Americans In Dark About Mounting Iran War Losses",
-        "rewrite": "Pentagon Reportedly Keeping Americans In Dark About Mounting Iran War Losses",
-        "url": "https://dailycaller.com/2026/12/04/pentagon-keeping-americans-dark-iran-war-losses",
-        "source": "Daily Caller",
-        "published": "2026-12-05T04:04:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false
+        "is_new": true,
+        "summary": "Meta has removed about 1.5 million teen accounts under Australia's under-16 social media ban, Reuters reports. The rules took effect last December over concerns about children's health."
       },
       {
         "title": "PM says it is 'in the country's interests' for him to remain as leader",
@@ -492,8 +397,20 @@
         "urgent": false,
         "section": "AUSTRALIA",
         "slot": "column",
-        "is_new": true,
+        "is_new": false,
         "summary": "Emergency services were called to Handkerchief Beach near Narooma about 7:40am Sunday after a surfer in his 20s was attacked and did not resurface. Searchers found human remains and part of a surfboard believed to be his. The beach was closed and a report will be prepared for the coroner."
+      },
+      {
+        "title": "Australian among eight hostages killed in militant siege at Pakistan mine named",
+        "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+        "source": "ABC News Australia",
+        "published": "2026-12-05T19:16:26+00:00",
+        "rewrite": "Australian among eight hostages killed in militant siege at Pakistan mine named",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "slot": "column",
+        "is_new": false,
+        "summary": "Shane Hudson, a Queensland army veteran working as security manager at the Reko Diq mine in Balochistan, was among eight hostages killed: three foreigners and five Pakistanis. The Balochistan Liberation Front siege lasted 24 hours before security forces killed all seven gunmen. Penny Wong said other Australians were confirmed safe."
       },
       {
         "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
@@ -508,16 +425,16 @@
         "summary": "A 44-year-old man is in police custody after officers found a woman, 46, dead inside a home in Darwin's north yesterday."
       },
       {
-        "title": "Woolworths warns customers to brace for scams after data breach",
-        "rewrite": "Woolworths warns customers to brace for scams after data breach",
-        "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
+        "title": "Victorian Labor secretly deferred promised mental health funding",
+        "rewrite": "Victorian Labor secretly deferred promised mental health funding",
+        "url": "https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970",
         "source": "ABC News Australia",
-        "published": "2026-12-05T10:23:10+11:00",
+        "published": "2026-12-07T05:25:05+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Woolworths' chief executive has apologised for a cyber attack in which criminals accessed about 14 million customer records, and customers are being warned to watch for scams. Experts say it could rank among Australia's largest data breaches, though it is unclear how many people were directly affected."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Internal documents reveal a decision to defer promised funding for mental health support was hidden in the 2024 Victorian budget."
       },
       {
         "title": "Police looking for Nigel Kessen for questioning over human remains found at Lang Lang property in Victoria",
@@ -528,7 +445,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Police are looking for a man for questioning over the discovery of a woman’s body southeast of Melbourne"
       },
       {
@@ -540,7 +457,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning."
       },
       {
@@ -554,18 +471,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east."
-      },
-      {
-        "title": "Pregnant woman killed along with her unborn daughter in horror crash is identified - as an 18-year-old Mercedes driver is charged",
-        "rewrite": "Pregnant woman killed along with her unborn daughter in horror crash is identified - as an 18-year-old...",
-        "url": "https://www.dailymail.com/news/article-16346743/pregnant-woman-baby-killed-melbourne-drag-racing-crash.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-05T23:21:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Sayera Zaki had been returning home after helping her sister with wedding preparations, with the ceremony to take place in weeks."
       },
       {
         "title": "Jess Wilson's purge of Jacinta Allan's legacy continues as apology to Indigenous Australians disappears from premier's website... as she vows to scrap treaty",
@@ -582,6 +487,30 @@
     ],
     "right": [
       {
+        "title": "Ukraine's Zelensky makes surprise visit to the UK for summit and talks with Burnham",
+        "rewrite": "Ukraine's Zelensky makes surprise visit to the UK for summit and talks with Burnham",
+        "url": "https://www.dailymail.com/news/article-16349111/Ukraines-Zelensky-makes-surprise-visit-UK-summit.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-07T05:43:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Zelensky arrived in Britain on Sunday, meeting Defence Secretary Wes Streeting and visiting Ukrainian pilots in joint flight training with the UK, Canada and the US. He will attend Monday's Crimea Platform parliamentary summit in London, where more than 70 participants are expected."
+      },
+      {
+        "title": "Sierra Leone nationals arrested over child migrant death after incident in Channel",
+        "rewrite": "Sierra Leone nationals arrested over child migrant death after incident in Channel",
+        "url": "https://www.gbnews.com/news/migrant-crisis-small-boat-girl-dead-sierra-leone-nationals-arrested",
+        "source": "GB News",
+        "published": "2026-12-07T00:02:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Two men from Sierra Leone have been arrested on suspicion of manslaughter following the death of an 11-year-old girl during a small boat crossing over the English Channel. Kent Police confirmed the pair, aged 23 and 26, had been detained. Earlier this week, the force confirmed that a child died following an incident in a small boat while trying to cross the Channel."
+      },
+      {
         "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
         "rewrite": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
         "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
@@ -590,7 +519,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
       },
       {
@@ -639,44 +568,32 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "image": "https://www.gbnews.com/media-library/ed-miliband-major-general-mohsen-rezaei.png?id=68841526&width=1200&height=600&coordinates=0%2C0%2C0%2C120",
-        "summary": "Tehran is seeking a mediator to tell Washington that it has been 'defeated and should accept it'"
+        "summary": "Tehran is seeking a mediator to tell Washington that it has been 'defeated and should accept it'",
+        "image": "https://www.gbnews.com/media-library/ed-miliband-major-general-mohsen-rezaei.png?id=68841526&width=1200&height=600&coordinates=0%2C0%2C0%2C120"
       },
       {
-        "title": "Graveyards of the superyachts: After a £38million Russian vessel was found languishing in a London dock, the Mail tracked down a whole fleet of oligarchs' gin palaces impounded all over Europe - and it's costing taxpayers a fortune to keep them afloat",
-        "rewrite": "Graveyards of the superyachts: After a £38million Russian vessel was found languishing in a London dock,...",
-        "url": "https://www.dailymail.com/news/article-16346119/Graveyards-superyachts-Russian-London-Mail-oligarch-impounded.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-05T11:35:04+11:00",
-        "slot": "column",
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+        "source": "Cointelegraph",
+        "published": "2026-12-06T14:08:00+00:00",
+        "rewrite": "Payward wins conditional OCC approval for US national trust bank",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The Phi is one of a benighted fleet of 20 Russian superyachts, with a combined value of around $4.3 billion, impounded after Vladimir Putin invaded Ukraine in February 2022."
+        "section": "MARKETS",
+        "slot": "column",
+        "is_new": true,
+        "summary": "The Office of the Comptroller of the Currency granted conditional approval, moving Payward toward a federally regulated, bank-level crypto custody service under OCC oversight."
       },
       {
-        "title": "Immigration judges strike again as GB News investigation exposes the great Iranian asylum scam",
-        "rewrite": "Immigration judges strike again as GB News investigation exposes the great Iranian asylum scam",
-        "url": "https://www.gbnews.com/news/migrant-judges-iranian-asylum-scam",
-        "source": "GB News",
-        "published": "2026-12-05T07:59:02+11:00",
+        "title": "Trump calls for ‘giant’ interest rate cut from the Federal Reserve",
+        "rewrite": "Trump calls for 'giant' interest rate cut from the Federal Reserve",
+        "url": "https://justthenews.com/government/white-house/trump-calls-giant-interest-rate-cut-fed",
+        "source": "Just the News",
+        "published": "2026-12-06T11:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Damning revelations uncovered by the People's Channel strike at the heart of Britain's immigration system"
-      },
-      {
-        "title": "Man denies offering to help Iranian intelligence service",
-        "rewrite": "Man denies offering to help Iranian intelligence service",
-        "url": "https://www.bbc.co.uk/news/articles/crkgvy7q1kd8o",
-        "source": "BBC News",
-        "published": "2026-12-05T04:30:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Vahid Aberi, from Liverpool, pleads not guilty to the offence at the Old Bailey on Friday."
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Trump wrote: “WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION.”"
       },
       {
         "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -691,64 +608,40 @@
         "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
       },
       {
-        "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-        "rewrite": "Why Metaplanet might sell Bitcoin to buy back its stock",
-        "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-        "source": "Cointelegraph",
-        "published": "2026-12-05T09:46:06+11:00",
+        "title": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+        "rewrite": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+        "url": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-07T03:59:03+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing."
       },
       {
-        "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-        "rewrite": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-        "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-        "source": "CNBC",
-        "published": "2026-12-05T08:42:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch."
-      },
-      {
-        "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-        "rewrite": "Bitcoin exchange inflows reach highest level since FTX collapse",
-        "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
-        "source": "Cointelegraph",
-        "published": "2026-12-05T07:15:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears."
-      },
-      {
-        "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-        "rewrite": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-        "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
-        "source": "Fox Business",
-        "published": "2026-12-05T06:48:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards."
-      },
-      {
-        "title": "Wall Street to launch all-night share trading",
-        "rewrite": "Wall Street to launch all-night share trading",
-        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
+        "title": "Business secretary warns against laws to slow AI development",
+        "rewrite": "Business secretary warns against laws to slow AI development",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
         "source": "BBC News",
-        "published": "2026-12-05T00:26:00+11:00",
+        "published": "2026-12-07T01:43:37+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      },
+      {
+        "title": "GOP Sen. Lankford: Need to Fix 'Case-by-Case Piece' of Chip Export Controls",
+        "rewrite": "GOP Sen. Lankford: Need to Fix 'Case-by-Case Piece' of Chip Export Controls",
+        "url": "https://www.breitbart.com/clips/2026/12/05/gop-sen-lankford-need-to-fix-case-by-case-piece-of-chip-export-controls/",
+        "source": "Breitbart",
+        "published": "2026-12-06T09:50:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "On Friday's broadcast of Newsmax TV's \"National Report,\" Sen. James Lankford (R-OK) argued that \"We've got to fix the case-by-case piece\" of export | Clips"
       },
       {
         "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -784,44 +677,20 @@
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": false,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
-        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
       },
       {
-        "title": "King Charles and tech giants agree to principles for human-centred AI",
-        "rewrite": "King Charles and tech giants agree to principles for human-centred AI",
-        "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164",
-        "source": "ABC News Australia",
-        "published": "2026-12-05T09:26:51+11:00",
+        "title": "Antarctica Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
+        "rewrite": "Antarctica Romance 'Shiver,' Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
+        "url": "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479/",
+        "source": "Variety",
+        "published": "2026-12-07T06:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Nvidia, OpenAI, Google and Anthropic are among those who have agreed on a set of principles to guide the development of AI."
-      },
-      {
-        "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-        "rewrite": "Binance warns Chrome flaw could expose Android users' saved passwords",
-        "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-        "source": "Cointelegraph",
-        "published": "2026-12-05T08:18:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
-      },
-      {
-        "title": "10,000 New Jersey Residents Sue Microsoft over Data Center Noise Pollution",
-        "rewrite": "10,000 New Jersey Residents Sue Microsoft over Data Center Noise Pollution",
-        "url": "https://www.breitbart.com/tech/2026/12/04/10000-new-jersey-residents-sue-microsoft-over-data-center-noise-pollution/",
-        "source": "Breitbart",
-        "published": "2026-12-05T01:57:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "More than 10,000 residents of Vineland, New Jersey, claim they have been harmed by relentless noise from a nearby data center, according to a lawsuit filed against Microsoft and its partners in U.S. district court in New Jersey."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Netflix has unveiled first looks at “Shiver,” a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge (“Elvis”) and Xavier Samuel (“Blonde”) in the lead roles. The production filmed on location on the frozen continent. No Australian narrative feature had been shot there before."
       },
       {
         "title": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’",
@@ -832,7 +701,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Cardi B shared that she is planning on a third album and that she “absolutely” has a tour in the works for next year while talking with Variety on the red carpet at the Hitmakers 2026 event in Los Angeles."
       },
       {
@@ -882,30 +751,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day. “Of course, we considered all the options,” Villeneuve told Entertainment Weekly."
-      },
-      {
-        "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
-        "rewrite": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
-        "url": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
-        "source": "Variety",
-        "published": "2026-12-05T12:19:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday."
       }
     ]
   },
-  "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
-  "image_source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/chuck-schumer-news-conference-fox-news_.jpg",
+  "image_source_url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
   "counts": {
-    "total": 73,
+    "total": 61,
     "featured": 4,
     "columns": {
-      "left": 23,
+      "left": 15,
       "center": 19,
-      "right": 26
+      "right": 22
     },
     "feeds_ok": 43,
     "feeds_failed": 7

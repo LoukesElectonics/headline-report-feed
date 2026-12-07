@@ -2,36 +2,60 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Monday, 07 December 2026",
-    "display": "Monday, December 7, 2026  6:03 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-07T06:03:15.762468+11:00",
-    "time": "6:03 AM AEDT",
+    "display": "Monday, December 7, 2026  11:59 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-07T11:59:19.225448+11:00",
+    "time": "11:59 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
-    "rewrite": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
-    "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
-    "source": "Fox News",
-    "published": "2026-12-07T05:43:01+11:00",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "rewrite": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+    "source": "BBC News",
+    "published": "2026-12-07T11:45:21+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "US",
+    "section": "WORLD",
     "is_new": true,
-    "summary": "Chuck Schumer, 76, said Sunday he will retire when his Senate term ends in 2028, after nearly 50 years in Albany and Washington. Barack Obama thanked him for \"passing the baton\", Kamala Harris praised his service and Alexandria Ocasio-Cortez called him \"indefatigable\"."
+    "summary": "Central Command said the F-16 pilot ejected near the Strait of Hormuz on Friday \"due to incorrect targeting by another US aircraft\", amid Iranian drone and missile threats. A drone boat rescued him and he is in good condition. A full investigation is under way; Iran had claimed the jet was hit by another US F-16."
   },
   "featured": [
     {
-      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T23:34:18+00:00",
-      "rewrite": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+      "rewrite": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+      "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+      "source": "Fox News",
+      "published": "2026-12-07T10:17:39+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
+      "is_new": true,
+      "summary": "A US aircraft disabled the Angola-flagged LPG tanker M/T Fogas with precision munitions on Sunday after its crew ignored repeated warnings while trying to breach the blockade, CENTCOM said. No crew injuries were reported. US forces have redirected 166 vessels and disabled seven since July."
+    },
+    {
+      "title": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+      "rewrite": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+      "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
+      "source": "Fox News",
+      "published": "2026-12-07T05:43:01+11:00",
       "slot": "featured",
+      "urgent": false,
+      "section": "US",
       "is_new": false,
-      "summary": "Iran's Revolutionary Guards navy said five tankers were hit by explosions and fires on Saturday in the eastern Strait of Hormuz, accusing them of illicit crude transfers with tracking switched off. It named no ships. UKMTO separately reported four attacks on tankers off Fujairah and Dibba on Friday and Saturday, with three crew taken to hospital."
+      "summary": "Chuck Schumer, 76, said Sunday he will retire when his Senate term ends in 2028, after nearly 50 years in Albany and Washington. Barack Obama thanked him for \"passing the baton\", Kamala Harris praised his service and Alexandria Ocasio-Cortez called him \"indefatigable\"."
+    },
+    {
+      "title": "Pauline Hanson's One Nation pushes ahead of Labor in new poll - as voters warm up to Liberals under Angus Taylor",
+      "rewrite": "Pauline Hanson's One Nation pushes ahead of Labor in new poll - as voters warm up to Liberals under Angus...",
+      "url": "https://www.dailymail.com/news/article-16349657/one-nation-poll-labor-coalition-albanese.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-07T11:11:22+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "AUSTRALIA",
+      "is_new": true,
+      "summary": "The final Resolve Political Monitor of 2026 has Labor's primary vote down three points to 25 per cent, its equal lowest of the Albanese government, with the Coalition up four to 26 and One Nation also on 26. Albanese still leads as preferred PM on 28 per cent, ahead of Hanson on 26 and Angus Taylor on 23."
     },
     {
       "title": "Senate progressives eye AOC as Schumer successor: ‘She has the right values’",
@@ -42,36 +66,48 @@
       "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Sens. Elizabeth Warren and Chris Van Hollen both encouraged Alexandria Ocasio-Cortez to run for Schumer's New York seat in 2028, with Warren saying she \"would make a terrific senator\". Schumer told the New York Times the two have differences but both seek practical ways to reach their ideals."
-    },
-    {
-      "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
-      "rewrite": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
-      "url": "https://nypost.com/2026/12/05/us-news/thousands-march-on-city-hall-to-demand-mamdani-curb-subway-violence-following-deadly-attack-on-chinese-immigrant/",
-      "source": "New York Post",
-      "published": "2026-12-06T11:03:04+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "Thousands marched across the Brooklyn Bridge to City Hall on Saturday after chef Jie Cai 'Jacky' Liang, 42, died a week after a Thanksgiving Eve subway beating. Family, neighbours and Councilwoman Susan Zhuang attacked Mayor Mamdani's week-long silence and soft-on-crime policies."
-    },
-    {
-      "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-      "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
-      "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
-      "source": "The Blaze",
-      "published": "2026-12-06T07:12:00+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Daniel Penny accuses AOC of 'hiding like a rat' after chef's fatal NYC subway beating",
+        "rewrite": "Daniel Penny accuses AOC of 'hiding like a rat' after chef's fatal NYC subway beating",
+        "url": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+        "source": "Fox News",
+        "published": "2026-12-07T11:15:52+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Marine veteran Daniel Penny calls out Alexandria Ocasio-Cortez over her Jordan Neely \"murderer\" post, asking if she spoke out on chef Jacky Liang's death."
+      },
+      {
+        "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+        "rewrite": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+        "url": "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement",
+        "source": "Fox News",
+        "published": "2026-12-07T09:41:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Singham-funded groups CodePink and the Democratic Socialists of America rallied outside Chuck Schumer's Manhattan office demanding \"HANDS OFF IRAN\"."
+      },
+      {
+        "title": "Dem activist Leila Esera arrested for brutally assaulting TPUSA student head at Utah Tech University",
+        "rewrite": "Dem activist Leila Esera arrested for brutally assaulting TPUSA student head at Utah Tech University",
+        "url": "https://thepostmillennial.com/news/dem-activist-leila-esera-arrested-for-brutally-assaulting-tpusa-student-head-at-utah-tech",
+        "source": "The Post Millennial",
+        "published": "2026-12-07T05:52:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Leila Esera was arrested Thursday over the alleged assault of Utah Tech University’s Turning Point USA chapter president, Gali Contreras."
+      },
       {
         "title": "Letitia James’ longtime adviser urges her to run for Schumer’s seat — and give AOC a run for her money",
         "rewrite": "Letitia James' longtime adviser urges her to run for Schumer's seat — and give AOC a run for her money",
@@ -81,7 +117,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "An adviser to NY AG Letitia James is urging her to run for Chuck Schumer's Senate seat in 2028, creating a potential primary clash with AOC."
       },
       {
@@ -93,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Amid long-term Democrat Chuck Schumer's retirement from the U.S. Senate, the race to replace him is already on."
       },
       {
@@ -105,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat."
       },
       {
@@ -117,7 +153,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists."
       },
       {
@@ -129,7 +165,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died."
       },
       {
@@ -158,6 +194,30 @@
         "summary": "He has a rap sheet spanning 11 prior arrests dating back to 1993 for attempted murder, robbery, illegal weapons possession, and drug charges."
       },
       {
+        "title": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
+        "rewrite": "Thousands march on City Hall, demand Mamdani curb subway violence after fatal beatdown of NYC chef",
+        "url": "https://nypost.com/2026/12/05/us-news/thousands-march-on-city-hall-to-demand-mamdani-curb-subway-violence-following-deadly-attack-on-chinese-immigrant/",
+        "source": "New York Post",
+        "published": "2026-12-06T11:03:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Thousands marched across the Brooklyn Bridge to City Hall on Saturday after chef Jie Cai 'Jacky' Liang, 42, died a week after a Thanksgiving Eve subway beating. Family, neighbours and Councilwoman Susan Zhuang attacked Mayor Mamdani's week-long silence and soft-on-crime policies."
+      },
+      {
+        "title": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+        "rewrite": "Fort Hood terrorist executed by firing squad after Supreme Court rejects last-minute motions",
+        "url": "https://www.theblaze.com/news/fort-hood-shooter-executed-firing",
+        "source": "The Blaze",
+        "published": "2026-12-06T07:12:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday and pronounced dead at 1:17pm local time, the Army said. It was the first US military execution since 1961. The 10th Circuit overturned a Kansas judge's stay, and the Supreme Court rejected his final motions."
+      },
+      {
         "title": "Jewish New Yorkers ditching Mamdani’s first Hanukkah party at Gracie Mansion: ‘Whoever’s going is kissing his tuchus’",
         "rewrite": "Jewish New Yorkers ditching Mamdani's first Hanukkah party at Gracie Mansion: 'Whoever's going is kissing...",
         "url": "https://nypost.com/2026/12/05/us-news/jewish-new-yorkers-ditching-mamdanis-first-hanukkah-party-at-gracie-mansion/",
@@ -182,42 +242,6 @@
         "summary": "\"We’re asking the Washington Supreme Court to restore fairness for female athletes and to respect the will of the voters.\""
       },
       {
-        "title": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
-        "rewrite": "Wright: 'Quite Unlikely' Huang Will Get Security Clearance Back, It's Not Relevant, No One Asked for It Back",
-        "url": "https://www.breitbart.com/clips/2026/12/04/wright-quite-unlikely-huang-will-get-security-clearance-back-its-not-relevant-no-one-asked-for-it-back/",
-        "source": "Breitbart",
-        "published": "2026-12-05T14:01:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "On Friday’s edition of NBC’s “Meet the Press NOW,” Energy Secretary Chris Wright stated that NVIDIA CEO Jensen Huang had his security clearance removed when he left NVIDIA, no one has asked for it to be reinstated and him getting"
-      },
-      {
-        "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
-        "rewrite": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
-        "url": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
-        "source": "Fox News",
-        "published": "2026-12-05T13:08:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Speaking at the Reagan National Defense Forum, Trump invoked Ronald Reagan's 'peace through strength' doctrine and pressed Congress to pass a $1.5 trillion defense budget."
-      },
-      {
-        "title": "NYC was short over 100 inspectors before deadly Brooklyn building collapse, union boss says",
-        "rewrite": "NYC was short over 100 inspectors before deadly Brooklyn building collapse, union boss says",
-        "url": "https://nypost.com/2026/12/04/us-news/nyc-was-short-over-100-inspectors-before-brooklyn-building-collapse-union/",
-        "source": "New York Post",
-        "published": "2026-12-05T12:20:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The union representing city building and housing inspectors is coming out swinging, claiming the deadly building collapse in Flatbush, Brooklyn last month could have been prevented and the Buildings Department is woefully understaffed."
-      },
-      {
         "title": "Will the rate of inflation ever again lead with a two?",
         "rewrite": "Will the rate of inflation ever again lead with a two?",
         "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932",
@@ -226,7 +250,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Reserve Bank is meeting on Monday and Tuesday to discuss inflation. But opinions are divided on the best way forward for Australia’s economy."
       },
       {
@@ -238,7 +262,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jim Chalmers is under pressure to find savings in the budget as the Reserve Bank prepares to meet this week."
       },
       {
@@ -256,6 +280,31 @@
     ],
     "center": [
       {
+        "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+        "rewrite": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+        "url": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
+        "source": "Fox News",
+        "published": "2026-12-07T09:43:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "CIA Director John Ratcliffe says Iran's IRGC put Mojtaba Khamenei in power and can remove him, as his long absence fuels questions about his health."
+      },
+      {
+        "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
+        "rewrite": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
+        "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
+        "source": "Fox News",
+        "published": "2026-12-07T08:36:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Iran warns civilian aircraft could be misidentified near the Strait of Hormuz as electronic warfare and GPS interference prompt a NOTAM to Jan. 10, 2027.",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/iranian-fighter-jets.jpg"
+      },
+      {
         "title": "WATCH: Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
         "rewrite": "Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
         "url": "https://www.gbnews.com/news/world/video-russia-drone-ukraine-tree",
@@ -264,7 +313,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Drone and missile attacks by Vladimir Putin's 'utterly cynical' forces killed at least 12 people across Ukraine yesterday"
       },
       {
@@ -276,20 +325,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
-      },
-      {
-        "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
-        "rewrite": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
-        "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-06T10:47:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
         "is_new": false,
-        "summary": "Pentagon sources believe an Iranian surface-to-air missile hit the F-16 on Friday night, while Iranian state media claimed, without evidence, that friendly fire from another US jet downed it. The pilot was picked up by an unmanned Saronic Corsair drone boat. CENTCOM did not comment."
+        "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
       },
       {
         "title": "Journalist Alleges His Family Was Debanked After EU Sanctioned Him For Investigating Zelenskyy",
@@ -328,16 +365,16 @@
         "summary": "The assault began on Friday evening and saw 123 attack drones and 25 missiles rain down on the war-torn nation, Zelensky said on Facebook."
       },
       {
-        "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
-        "rewrite": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
-        "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/",
-        "source": "Breitbart",
-        "published": "2026-12-05T10:40:45+11:00",
-        "slot": "column",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "source": "Al Jazeera",
+        "published": "2026-12-05T23:34:18+00:00",
+        "rewrite": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
         "urgent": false,
         "section": "WORLD",
+        "slot": "column",
         "is_new": false,
-        "summary": "Industry analysts credited surging U.S. supplies for bringing prices down by offsetting the oil shipments blocked by Iranian terrorism in the Strait of Hormuz."
+        "summary": "Iran's Revolutionary Guards navy said five tankers were hit by explosions and fires on Saturday in the eastern Strait of Hormuz, accusing them of illicit crude transfers with tracking switched off. It named no ships. UKMTO separately reported four attacks on tankers off Fujairah and Dibba on Friday and Saturday, with three crew taken to hospital."
       },
       {
         "title": "Anthony Albanese and Pauline Hanson join sombre crowds at Bondi Beach - as the family of youngest terror attack victim speak out",
@@ -348,7 +385,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Thousands attended a free 'We Are One' concert at Bondi on Sunday night ahead of the first anniversary of the December 14, 2025 Hanukkah mass shooting that killed 15 people. Anthony Albanese, Pauline Hanson and Opposition Leader Angus Taylor were among the crowd."
       },
       {
@@ -360,7 +397,7 @@
         "urgent": false,
         "section": "AUSTRALIA",
         "slot": "column",
-        "is_new": true,
+        "is_new": false,
         "summary": "Meta has removed about 1.5 million teen accounts under Australia's under-16 social media ban, Reuters reports. The rules took effect last December over concerns about children's health."
       },
       {
@@ -413,16 +450,27 @@
         "summary": "Shane Hudson, a Queensland army veteran working as security manager at the Reko Diq mine in Balochistan, was among eight hostages killed: three foreigners and five Pakistanis. The Balochistan Liberation Front siege lasted 24 hours before security forces killed all seven gunmen. Penny Wong said other Australians were confirmed safe."
       },
       {
-        "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
-        "rewrite": "Police arrest man after woman's 'suspicious' death in Darwin's north",
-        "url": "https://www.abc.net.au/news/2026-12-05/man-arrested-after-womans-suspicious-death-in-malak/107465820",
-        "source": "ABC News Australia",
-        "published": "2026-12-05T15:34:19+11:00",
+        "title": "School bus driver killed by rock in Donnybrook identified as Victoria Police investigators find truck involved",
+        "rewrite": "School bus driver killed by rock in Donnybrook identified as Victoria Police investigators find truck involved",
+        "url": "https://7news.com.au/news/vic/school-bus-driver-killed-by-rock-in-donnybrook-identified-as-investigators-identify-truck-involved-c-23261553",
+        "source": "7News Victoria",
+        "published": "2026-12-07T11:29:38+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "A 44-year-old man is in police custody after officers found a woman, 46, dead inside a home in Darwin's north yesterday."
+        "section": "VICTORIA",
+        "is_new": true
+      },
+      {
+        "title": "Further funding woes for waste incinerator in Victoria's east",
+        "rewrite": "Further funding woes for waste incinerator in Victoria's east",
+        "url": "https://www.abc.net.au/news/2026-12-07/waste-energy-funding-falters-again-for-maryvale-mill-project-/107454922",
+        "source": "ABC News Australia",
+        "published": "2026-12-07T08:31:57+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A major partner of a planned rubbish incinerator in Victoria's east has pulled out of the project, as the industry keeps a close eye on developments."
       },
       {
         "title": "Victorian Labor secretly deferred promised mental health funding",
@@ -433,7 +481,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Internal documents reveal a decision to defer promised funding for mental health support was hidden in the 2024 Victorian budget."
       },
       {
@@ -459,33 +507,21 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Two people have died after a charter boat carrying eight people capsized off the Bellarine Peninsula this morning."
-      },
-      {
-        "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
-        "rewrite": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
-        "url": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106",
-        "source": "ABC News Australia",
-        "published": "2026-12-06T11:39:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east."
-      },
-      {
-        "title": "Jess Wilson's purge of Jacinta Allan's legacy continues as apology to Indigenous Australians disappears from premier's website... as she vows to scrap treaty",
-        "rewrite": "Jess Wilson's purge of Jacinta Allan's legacy continues as apology to Indigenous Australians disappears...",
-        "url": "https://www.dailymail.com/news/article-16346971/Jess-Wilson-Aboriginal-apology-Jacinta-Allan.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-05T17:21:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "The apology included a transcript from a speech that Allan had delivered in state parliament on December 9, 2025."
       }
     ],
     "right": [
+      {
+        "title": "Trade unions are accused of stretching Labour's workers' rights law by demanding access to businesses twice a week",
+        "rewrite": "Trade unions are accused of stretching Labour's workers' rights law by demanding access to businesses...",
+        "url": "https://www.dailymail.com/news/article-16349761/Trade-unions-accused-stretching-Labours-workers-rights-law-demanding-access-businesses-twice.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-07T10:52:37+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "In powers handed to them by Angela Rayner, unions can ask for in-person weekly meetings on a firm's premises, even if they have no members working there."
+      },
       {
         "title": "Ukraine's Zelensky makes surprise visit to the UK for summit and talks with Burnham",
         "rewrite": "Ukraine's Zelensky makes surprise visit to the UK for summit and talks with Burnham",
@@ -495,7 +531,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Zelensky arrived in Britain on Sunday, meeting Defence Secretary Wes Streeting and visiting Ukrainian pilots in joint flight training with the UK, Canada and the US. He will attend Monday's Crimea Platform parliamentary summit in London, where more than 70 participants are expected."
       },
       {
@@ -507,7 +543,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Two men from Sierra Leone have been arrested on suspicion of manslaughter following the death of an 11-year-old girl during a small boat crossing over the English Channel. Kent Police confirmed the pair, aged 23 and 26, had been detained. Earlier this week, the force confirmed that a child died following an incident in a small boat while trying to cross the Channel."
       },
       {
@@ -580,7 +616,7 @@
         "urgent": false,
         "section": "MARKETS",
         "slot": "column",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Office of the Comptroller of the Currency granted conditional approval, moving Payward toward a federally regulated, bank-level crypto custody service under OCC oversight."
       },
       {
@@ -592,7 +628,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Trump wrote: “WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION.”"
       },
       {
@@ -608,6 +644,18 @@
         "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
       },
       {
+        "title": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+        "rewrite": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+        "url": "https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/",
+        "source": "Washington Examiner",
+        "published": "2026-12-07T06:21:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Sen. John Kennedy said Sunday that Commerce Secretary Howard Lutnick could lose his authority over US export controls as Congress investigates how advanced Nvidia chips reached China despite restrictions. He contrasted Lutnick with Biden-era secretary Gina Raimondo, who he said was tougher on protecting US chips."
+      },
+      {
         "title": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
         "rewrite": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
         "url": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_campaign=1490",
@@ -616,7 +664,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing."
       },
       {
@@ -628,7 +676,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
       },
       {
@@ -640,7 +688,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "On Friday's broadcast of Newsmax TV's \"National Report,\" Sen. James Lankford (R-OK) argued that \"We've got to fix the case-by-case piece\" of export | Clips"
       },
       {
@@ -668,17 +716,28 @@
         "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
       },
       {
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "rewrite": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-        "source": "BBC News",
-        "published": "2026-12-05T14:44:06+11:00",
+        "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
+        "rewrite": "Marlyne Barrett Remembered as a 'Truly Gifted Actor' By 'Chicago Med' Co-Stars and More: 'What a Gift It...",
+        "url": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/",
+        "source": "Variety",
+        "published": "2026-12-07T11:04:44+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48. Barrett starred as charge nurse Maggie Lockwood on NBC’s “Chicago Med” for 10 seasons, during which she guest-starred on “Chicago Fire” and “Chicago P.D.” for franchise crossovers."
+      },
+      {
+        "title": "Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
+        "rewrite": "Denis Villeneuve Says He's 'Meditating' on Florence Pugh's Request to Play a Bond Villain: 'One Thing at a...",
+        "url": "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
+        "source": "Variety",
+        "published": "2026-12-07T08:53:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007."
       },
       {
         "title": "Antarctica Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
@@ -689,7 +748,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Netflix has unveiled first looks at “Shiver,” a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge (“Elvis”) and Xavier Samuel (“Blonde”) in the lead roles. The production filmed on location on the frozen continent. No Australian narrative feature had been shot there before."
       },
       {
@@ -727,42 +786,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Laurence Rosenthal, Oscar-nominated composer of such classic film scores as “The Miracle Worker” and “Becket” and winner of seven Emmys for his television music, died Friday at a hospital in Geneva, Switzerland. He was 100 years old. His daughter Maria confirmed the death, noting that he died of “multiple complications” stemming from old age."
-      },
-      {
-        "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
-        "rewrite": "Viola Davis Exits Paramount+ Series 'Ascent'",
-        "url": "https://variety.com/2026/tv/news/viola-davis-exits-paramounts-ascent-1236966602/",
-        "source": "Variety",
-        "published": "2026-12-06T05:18:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Viola Davis has exited Paramount+’s “Ascent,” which she had been set to star in, Variety has confirmed. The Oscar-winning actress left the thriller series due to creative differences, though the departure was amicable. A casting search has ensued to find Davis’ replacement, while other cast members will remain involved."
-      },
-      {
-        "title": "Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
-        "rewrite": "Denis Villeneuve Says He 'Considered' Moving the 'Dune 3' Release Date to Avoid Premiering on the Same Day...",
-        "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/",
-        "source": "Variety",
-        "published": "2026-12-06T04:34:37+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "While audiences might be looking forward to “Dunesday” come Dec. 18, Denis Villeneuve is admitting he considered changing the release of “Dune: Part Three” after it was announced that “Avengers: Doomsday” would hit theaters on the same day. “Of course, we considered all the options,” Villeneuve told Entertainment Weekly."
       }
     ]
   },
-  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/chuck-schumer-news-conference-fox-news_.jpg",
-  "image_source_url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
   "counts": {
-    "total": 61,
+    "total": 64,
     "featured": 4,
     "columns": {
-      "left": 15,
+      "left": 17,
       "center": 19,
-      "right": 22
+      "right": 23
     },
     "feeds_ok": 43,
     "feeds_failed": 7

@@ -2,76 +2,124 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 08 December 2026",
-    "display": "Tuesday, December 8, 2026  6:01 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-08T06:01:40.691878+11:00",
-    "time": "6:01 AM AEDT",
+    "display": "Tuesday, December 8, 2026  12:08 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-08T12:08:08+11:00",
+    "time": "12:08 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-    "rewrite": "Nvidia shares fall further as Huang's affair delays financial filing",
-    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-    "source": "BBC News",
-    "published": "2026-12-08T04:49:22+11:00",
+    "title": "Suspected Chinese spy charged in Sydney",
+    "rewrite": "Suspected Chinese spy charged in Sydney",
+    "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
+    "source": "ABC News Australia",
+    "published": "2026-12-08T11:46:12+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "BUSINESS",
+    "section": "AUSTRALIA",
     "is_new": true,
-    "summary": "Nvidia shares fell as much as 7% on Monday, after a near-8% drop on Friday, once the chipmaker said its quarterly 10-Q filing was delayed by \"material weaknesses\" in internal controls linked to Jensen Huang's affair and other policy violations. It is also reviewing some controlled-product shipments in Taiwan. Huang faces a closed-door House Intelligence hearing on Thursday."
+    "summary": "A 40-year-old Sydney man, a China-born Australian citizen since 2015, was arrested by the Counter Foreign Interference Task Force and charged with intentional foreign interference and supporting a foreign intelligence agency. He allegedly hired a private investigator to watch a Hong Kong democracy activist and was paid to spy on officials and a Buddhist leader. AFP details are due at midday."
   },
   "featured": [
     {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "rewrite": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
-      "source": "BBC News",
-      "published": "2026-12-08T01:50:45+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "TECHNOLOGY",
-      "is_new": true,
-      "summary": "The two Musk-led companies said they could not agree terms, including valuation, ending talks that began in October; each is worth more than $1 trillion. Tesla shares fell 11.8% after the announcement. Analysts said Tesla's committee was free to reject a deal driven by SpaceX, which Musk controls."
-    },
-    {
-      "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-      "rewrite": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo",
-      "source": "BBC News",
-      "published": "2026-12-08T04:46:32+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "UK",
-      "is_new": true,
-      "summary": "PM Andy Burnham said a new package of long-range Storm Shadow missiles will reach Ukraine next month, as he hosted Zelensky in Downing Street on Monday. Zelensky also met Prince William at Kensington Palace. Burnham warned that unchecked Russian aggression would soon reach Britain more directly."
-    },
-    {
-      "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-      "rewrite": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-      "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
-      "source": "Fox News",
-      "published": "2026-12-08T05:00:11+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Lebanon's unrest entered a seventh day on Monday as Hezbollah supporters blocked roads in Beirut and the east over a government move to send an explosives-smuggling case involving members to the Judicial Council. Officials say 115 soldiers and police have been injured. Secretary of State Marco Rubio backed the referral amid a US-backed push to disarm the group."
-    },
-    {
-      "title": "Daniel Penny blasts Mamdani, calls for ‘modern day’ Boston Tea Party after calling out AOC double standard",
-      "rewrite": "Daniel Penny blasts Mamdani, calls for 'modern day' Boston Tea Party after calling out AOC double standard",
-      "url": "https://nypost.com/2026/12/07/us-news/daniel-penny-blasts-mamdani-calls-for-modern-day-boston-tea-party-after-calling-out-aoc-double-standard/",
+      "title": "AOC publicly acknowledges murder of Jie Cai ‘Jacky’ Liang — after shaming by Daniel Penny",
+      "rewrite": "AOC publicly acknowledges murder of Jie Cai 'Jacky' Liang — after shaming by Daniel Penny",
+      "url": "https://nypost.com/2026/12/07/us-news/aoc-publicly-acknowledges-murder-of-jie-cai-jacky-liang-after-shaming-by-daniel-penny/",
       "source": "New York Post",
-      "published": "2026-12-08T05:16:17+11:00",
+      "published": "2026-12-08T11:14:22+11:00",
       "slot": "featured",
       "urgent": false,
       "section": "US",
       "is_new": true,
-      "summary": "On X, Daniel Penny attacked Mayor Zohran Mamdani for backing Gov. Kathy Hochul's tax-the-rich plan and urged a \"modern day Boston Tea Party\" against illegal street vendors on Canal Street. It came a day after he accused Rep. Alexandria Ocasio-Cortez of silence over the subway killing of chef Jacky Jie Cai Liang."
+      "summary": "Alexandria Ocasio-Cortez posted on X that she was \"horrified\" by the killing of Brooklyn chef Jie Cai \"Jacky\" Liang, 42, who was beaten by teens at a subway station on Nov. 25 and died more than a week later. The post came a day after Daniel Penny accused her of staying silent, though it did not directly condemn the attackers."
+    },
+    {
+      "title": "Visa approval offers relief to slain chef’s family as 17-year-old suspect indicted on murder charge",
+      "rewrite": "Visa approval offers relief to slain chef's family as 17-year-old suspect indicted on murder charge",
+      "url": "https://www.washingtonexaminer.com/news/crime/4825349/visas-approved-liang-jie-cai-family-new-york-subway-killing-indictment/",
+      "source": "Washington Examiner",
+      "published": "2026-12-08T09:30:08+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "Mayor Zohran Mamdani said on Dec. 7 that President Trump granted his request for visas so Jacky Liang's family can travel to grieve, as a 17-year-old suspect was indicted on a murder charge. Liang, a 42-year-old Brooklyn chef, was attacked by three youths on Nov. 25 and died of head injuries on Dec. 4. China's foreign ministry has urged accountability."
+    },
+    {
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "rewrite": "Nasa publishes first images of the Universe from new space telescope",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+      "source": "BBC News",
+      "published": "2026-12-08T08:42:06+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "TECHNOLOGY",
+      "is_new": true,
+      "summary": "Nasa released the first images from the Nancy Grace Roman Space Telescope, including a Carina Nebula panorama showing 2.5 million stars, 100 days into its five-year mission. Administrator Jared Isaacman said the images are too detailed for any screen to show at full resolution. Roman will study why the Universe is expanding and hunt for planets beyond our Solar System."
+    },
+    {
+      "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "rewrite": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+      "source": "BBC News",
+      "published": "2026-12-08T10:31:46+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "BUSINESS",
+      "is_new": true,
+      "summary": "Nvidia general counsel Tim Teter told a congressional committee he learned of Jensen Huang's affair with Alice Huang, a Megaspeed executive suspected of sharing intelligence with Beijing, only from media reports. His testimony undercut parts of Huang's own account, including on internal security and customers suspected of smuggling AI chips into China."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "NYC transit system murders double in Mamdani’s first year – as mayor stays mum on Trump’s offer for help",
+        "rewrite": "NYC transit system murders double in Mamdani's first year – as mayor stays mum on Trump's offer for help",
+        "url": "https://nypost.com/2026/12/07/us-news/nyc-transit-system-murders-double-in-mamdanis-first-year-as-mayor-stays-mum-on-trumps-offer-for-help/",
+        "source": "New York Post",
+        "published": "2026-12-08T10:35:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "With three transit murders over the past three months, the New York City subway system has become increasingly dangerous for straphangers."
+      },
+      {
+        "title": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
+        "rewrite": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
+        "url": "https://www.theblaze.com/news/washington-state-will-help-transition-child-runaways-scotus-just-gave-opponents-some-hope",
+        "source": "The Blaze",
+        "published": "2026-12-08T08:20:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Conservative justices on the U.S. Supreme Court appeared skeptical on Monday about a Washington state law that enables authorities to hide runaway, \"gender-confused\" minors from their parents."
+      },
+      {
+        "title": "Alito flips the script on Kagan in Supreme Court showdown over transgender laws",
+        "rewrite": "Alito flips the script on Kagan in Supreme Court showdown over transgender laws",
+        "url": "https://www.foxnews.com/politics/alito-flips-script-kagan-supreme-court-showdown-over-transgender-laws",
+        "source": "Fox News",
+        "published": "2026-12-08T06:02:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Justice Elena Kagan pressed Gene Schaerr to name one injury during Supreme Court oral arguments over Washington state's child gender transition laws."
+      },
+      {
+        "title": "Daniel Penny blasts Mamdani, calls for ‘modern day’ Boston Tea Party after calling out AOC double standard",
+        "rewrite": "Daniel Penny blasts Mamdani, calls for 'modern day' Boston Tea Party after calling out AOC double standard",
+        "url": "https://nypost.com/2026/12/07/us-news/daniel-penny-blasts-mamdani-calls-for-modern-day-boston-tea-party-after-calling-out-aoc-double-standard/",
+        "source": "New York Post",
+        "published": "2026-12-08T05:16:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "On X, Daniel Penny attacked Mayor Zohran Mamdani for backing Gov. Kathy Hochul's tax-the-rich plan and urged a \"modern day Boston Tea Party\" against illegal street vendors on Canal Street. It came a day after he accused Rep. Alexandria Ocasio-Cortez of silence over the subway killing of chef Jacky Jie Cai Liang."
+      },
       {
         "title": "Ruby Franke admits she treated her kids worse than Iranian prisoners at 1st parole hearing",
         "rewrite": "Ruby Franke admits she treated her kids worse than Iranian prisoners at 1st parole hearing",
@@ -81,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Disgraced mommy influencer Ruby Franke said she treated her own kids worse than prisoners in Iran as she tried to convince a Utah parole board to let her out of prison Monday."
       },
       {
@@ -93,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "BREAKING: Suspect in custody for punching 1-year-old at Brooklyn mall",
@@ -104,7 +152,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The man, 32, is being questioned by police and is set to be charged for clobbering the toddler for no reason."
       },
       {
@@ -116,7 +164,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The lunatic public school staffer and ex-cop charged in the random stabbing of a beloved Brooklyn jogger stunned a courtroom Monday by confessing to the senseless slaying."
       },
       {
@@ -128,7 +176,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Transgender YouTuber sides with parents against minor transition procedures ahead of Supreme Court case",
@@ -139,19 +187,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Blaire White warns puberty blockers pose lifelong health risks to transgender minors as the Supreme Court hears a parental rights challenge to Washington."
-      },
-      {
-        "title": "Trump agrees to grant visas to family of Chinese immigrant killed in NYC subway attack, Mamdani says",
-        "rewrite": "Trump agrees to grant visas to family of Chinese immigrant killed in NYC subway attack, Mamdani says",
-        "url": "https://nypost.com/2026/12/07/us-news/trump-agrees-to-grant-visas-to-family-of-chinese-immigrant-jia-cai-liang-killed-in-nyc-subway-attack-mamdani-says/",
-        "source": "New York Post",
-        "published": "2026-12-07T17:23:07+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false
       },
       {
         "title": "Pete Hegseth allegedly wanted Fort Hood terrorist Nidal Hasan's execution caught on camera and ordered soldiers to film it for possible social media posts",
@@ -201,18 +238,6 @@
         "summary": "An adviser to NY AG Letitia James is urging her to run for Chuck Schumer's Senate seat in 2028, creating a potential primary clash with AOC."
       },
       {
-        "title": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
-        "rewrite": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
-        "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
-        "source": "Fox News",
-        "published": "2026-12-07T05:43:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Chuck Schumer, 76, said Sunday he will retire when his Senate term ends in 2028, after nearly 50 years in Albany and Washington. Barack Obama thanked him for \"passing the baton\", Kamala Harris praised his service and Alexandria Ocasio-Cortez called him \"indefatigable\"."
-      },
-      {
         "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
         "rewrite": "Schumer's retirement opens the door to a high-profile New York Senate race",
         "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
@@ -237,16 +262,28 @@
         "summary": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists."
       },
       {
-        "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
-        "rewrite": "NYC councilwoman blasts 'carefully choreographed' Democratic response to chef's killing",
-        "url": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing",
-        "source": "Fox News",
-        "published": "2026-12-07T03:17:59+11:00",
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "rewrite": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+        "source": "BBC News",
+        "published": "2026-12-08T04:49:22+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
+        "section": "BUSINESS",
         "is_new": false,
-        "summary": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died."
+        "summary": "Nvidia shares fell as much as 7% on Monday, after a near-8% drop on Friday, once the chipmaker said its quarterly 10-Q filing was delayed by \"material weaknesses\" in internal controls linked to Jensen Huang's affair and other policy violations. It is also reviewing some controlled-product shipments in Taiwan. Huang faces a closed-door House Intelligence hearing on Thursday."
+      },
+      {
+        "title": "Inflation Expectations Fall as Spending Outlook Strengthens",
+        "rewrite": "Inflation Expectations Fall as Spending Outlook Strengthens",
+        "url": "https://www.breitbart.com/economy/2026/12/07/inflation-expectations-fall-as-spending-outlook-strengthens/",
+        "source": "Breitbart",
+        "published": "2026-12-08T04:34:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Consumers expected prices to rise 3.5 percent over the next 12 months, down from 3.9 percent in October."
       },
       {
         "title": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Keeps Rising",
@@ -257,8 +294,9 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Monday marked the sixteenth day of an ongoing strike by truck drivers throughout Iran, the product of multiple economic calamities."
+        "is_new": false,
+        "summary": "Monday marked the sixteenth day of an ongoing strike by truck drivers throughout Iran, the product of multiple economic calamities.",
+        "image": "https://media.breitbart.com/media/2026/12/Iran-trucker-strike-640x335.jpg"
       },
       {
         "title": "More jobs to go and households to rein in spending in 2027, Treasury says",
@@ -270,7 +308,7 @@
         "urgent": false,
         "section": "BUSINESS",
         "is_new": false,
-        "summary": "Treasury forecasts unemployment rising to 5.25 per cent next financial year, the equivalent of more than 100,000 jobs lost, with households expected to tighten spending through 2027."
+        "summary": "Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses."
       },
       {
         "title": "Will the rate of inflation ever again lead with a two?",
@@ -299,17 +337,40 @@
     ],
     "center": [
       {
-        "title": "Zelensky says US ‘can stop’ Ukraine war if it puts ‘pressure’ on Putin",
-        "rewrite": "Zelensky says US 'can stop' Ukraine war if it puts 'pressure' on Putin",
-        "url": "https://nypost.com/2026/12/07/us-news/zelensky-says-us-can-stop-ukraine-war-if-it-puts-pressure-on-putin/",
-        "source": "New York Post",
-        "published": "2026-12-08T05:22:59+11:00",
+        "title": "Zelensky says he does not consider Trump 'a friend' - after he and Prince William meet at Kensington Palace and hold first official audience",
+        "rewrite": "Zelensky says he does not consider Trump 'a friend' - after he and Prince William meet at Kensington...",
+        "url": "https://www.dailymail.com/news/article-16351991/Zelensky-Trump-friend-Prince-William-Kensington-Palace-official-audience.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-08T11:01:34+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "summary": "“America can stop this war — if it puts pressure on the aggressor,” Zelensky told the annual Crimea Platform meeting in London on Monday.",
-        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/zelensky-says-us-can-stop-151327833.jpg?quality=75&strip=all&w=1200"
+        "summary": "The Ukrainian leader touched down in the UK over the weekend as he met the Prince of Wales on Monday at Kensington Palace for the royal's first official audience with him."
+      },
+      {
+        "title": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
+        "rewrite": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
+        "url": "https://www.foxnews.com/world/death-america-iran-cements-mojtaba-khamenei-religious-authority-declare-jihad",
+        "source": "Fox News",
+        "published": "2026-12-08T09:38:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Iranian clerics have endorsed Supreme Leader Mojtaba Khamenei as a \"marja\" in Shiite Islam, granting authority to issue fatwas on war and jihad."
+      },
+      {
+        "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+        "rewrite": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+        "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
+        "source": "Fox News",
+        "published": "2026-12-08T05:00:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council."
       },
       {
         "title": "Iran nuclear chief says still-unseen ayatollah won’t let them negotiate nuclear energy with US",
@@ -320,7 +381,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Islamic Republic of Iran’s top official for nuclear energy affairs says the country’s diplomatic corps is not permitted to negotiate the issue with the United States."
       },
       {
@@ -333,7 +394,8 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "summary": "Zelenskyy challenged Putin to attend the G20 summit in Florida and said he would meet him there if invited. He also questioned why Ukraine was left off President Trump's guest list for the summit."
+        "summary": "Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/zelenskyy-putin-ukraine-russia.jpg"
       },
       {
         "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -372,42 +434,6 @@
         "summary": "CIA Director John Ratcliffe says Iran's IRGC put Mojtaba Khamenei in power and can remove him, as his long absence fuels questions about his health."
       },
       {
-        "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
-        "rewrite": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
-        "url": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
-        "source": "Fox News",
-        "published": "2026-12-07T08:36:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iran warns civilian aircraft could be misidentified near the Strait of Hormuz as electronic warfare and GPS interference prompt a NOTAM to Jan. 10, 2027."
-      },
-      {
-        "title": "WATCH: Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
-        "rewrite": "Russian drone hits Ukrainians near Christmas tree as Volodymyr Zelensky meets Wes Streeting",
-        "url": "https://www.gbnews.com/news/world/video-russia-drone-ukraine-tree",
-        "source": "GB News",
-        "published": "2026-12-07T04:30:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Drone and missile attacks by Vladimir Putin's 'utterly cynical' forces killed at least 12 people across Ukraine yesterday"
-      },
-      {
-        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-        "rewrite": "Iran says women can ride motorcycles - but only if they wear a hijab",
-        "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
-        "source": "BBC News",
-        "published": "2026-12-07T03:45:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police."
-      },
-      {
         "title": "Search for missing Malaysia Airlines flight MH370 resumes",
         "rewrite": "Search for missing Malaysia Airlines flight MH370 resumes",
         "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
@@ -416,7 +442,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found."
       },
       {
@@ -428,7 +454,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cbe3/live/39db7d00-f205-11f1-99b6-a35a62fa4264.jpg"
       },
@@ -443,6 +469,17 @@
         "section": "AUSTRALIA",
         "is_new": false,
         "summary": "The final Resolve Political Monitor of 2026 has Labor's primary vote down three points to 25 per cent, its equal lowest of the Albanese government, with the Coalition up four to 26 and One Nation also on 26. Albanese still leads as preferred PM on 28 per cent, ahead of Hanson on 26 and Angus Taylor on 23."
+      },
+      {
+        "title": "Seven in Ten Australians Back Stronger Free Speech Protections as Pauline Hanson Pledges Referendum",
+        "rewrite": "Seven in Ten Australians Back Stronger Free Speech Protections as Pauline Hanson Pledges Referendum",
+        "url": "https://www.skynews.com.au/politics/australian-politics/seven-in-ten-australians-back-stronger-free-speech-protections-as-pauline-hanson-pledges-referendum/news-story/61e365349730166be0c748c67fdf93a9",
+        "source": "Sky News Australia",
+        "published": "2026-12-07T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true
       },
       {
         "title": "Anthony Albanese and Pauline Hanson join sombre crowds at Bondi Beach - as the family of youngest terror attack victim speak out",
@@ -469,16 +506,41 @@
         "summary": "Meta has removed about 1.5 million teen accounts under Australia's under-16 social media ban, Reuters reports. The rules took effect last December over concerns about children's health."
       },
       {
-        "title": "PM says it is 'in the country's interests' for him to remain as leader",
-        "rewrite": "PM says it is 'in the country's interests' for him to remain as leader",
-        "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
-        "source": "ABC News Australia",
-        "published": "2026-12-06T10:21:30+11:00",
+        "title": "Victorian commuters face $28.50 weekly public transport hit as Jess Wilson axes half-price fares",
+        "rewrite": "Victorian commuters face $28.50 weekly public transport hit as Jess Wilson axes half-price fares",
+        "url": "https://7news.com.au/news/vic/vic-election-2026/victorian-commuters-face-2850-weekly-public-transport-hit-as-jess-wilson-axes-half-price-fares-c-23266784",
+        "source": "7News Victoria",
+        "published": "2026-12-08T11:53:55+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "On ABC's Insiders, Albanese confirmed he will lead Labor to the next federal election and ruled out an early poll, citing lessons from Labor's heavy Victorian defeat. Friday's mid-year budget update will offer minimal cost-of-living relief, with Suburban Rail Loop money among the savings."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Jess Wilson has confirmed the decision, admitting: ‘It will have to come to an end because the budget cannot afford it.’"
+      },
+      {
+        "title": "What police knew: Court to probe Dezi Freeman timeline",
+        "rewrite": "What police knew: Court to probe Dezi Freeman timeline",
+        "url": "https://www.theage.com.au/national/victoria/what-police-knew-court-to-probe-dezi-freeman-timeline-20261208-p61kht.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-12-08T10:52:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A coroner is set to investigate what Victoria Police knew about Dezi Freeman before they attended his Porepunkah residence, where two officers were shot dead."
+      },
+      {
+        "title": "Melbourne gym targeted in shooting",
+        "rewrite": "Melbourne gym targeted in shooting",
+        "url": "https://www.abc.net.au/news/2026-12-08/vic-altona-gym-shooting/107472830",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T07:03:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Police say a gym at Altona was extensively damaged when multiple shots were fired into the building overnight.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/08b47f2822b1e5b53ba92e06ecace4e3?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic"
       },
       {
         "title": "Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne",
@@ -489,21 +551,8 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Property owners and local residents are increasingly frustrated with illegal dumping on Melbourne's outskirts, with several accusing authorities of being too slow to intervene.",
-        "image": "https://live-production.wcms.abc-cdn.net.au/d327133f4da522d9a05f09000b948b60?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic"
-      },
-      {
-        "title": "Police close investigation into claim Katy Perry sexually assaulted Ruby Rose",
-        "rewrite": "Police close investigation into claim Katy Perry sexually assaulted Ruby Rose",
-        "url": "https://www.abc.net.au/news/2026-12-07/ruby-rose-katy-perry-police-sex-assault-investigation-melbourne/107471700",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T17:50:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
         "is_new": false,
-        "summary": "Victorian detectives have closed their investigation into Ruby Rose's allegation that Katy Perry sexually assaulted her at a Melbourne CBD nightclub in 2010. Rose made the claim in April in a social media post she later deleted."
+        "summary": "Property owners and local residents are increasingly frustrated with illegal dumping on Melbourne's outskirts, with several accusing authorities of being too slow to intervene."
       },
       {
         "title": "Man charged with murder after human remains found in Victoria's south-east",
@@ -516,32 +565,21 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "A 34-year-old man has been charged with one count of murder after human remains were found on Saturday at a Lang Lang property, south-east of Melbourne."
-      },
-      {
-        "title": "School bus driver killed by rock in Donnybrook identified as Victoria Police investigators find truck involved",
-        "rewrite": "School bus driver killed by rock in Donnybrook identified as Victoria Police investigators find truck involved",
-        "url": "https://7news.com.au/news/vic/school-bus-driver-killed-by-rock-in-donnybrook-identified-as-investigators-identify-truck-involved-c-23261553",
-        "source": "7News Victoria",
-        "published": "2026-12-07T11:29:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false
-      },
-      {
-        "title": "Victorian Labor secretly deferred promised mental health funding",
-        "rewrite": "Victorian Labor secretly deferred promised mental health funding",
-        "url": "https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T05:25:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Internal documents reveal a decision to defer promised funding for mental health support was hidden in the 2024 Victorian budget."
       }
     ],
     "right": [
+      {
+        "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+        "rewrite": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo",
+        "source": "BBC News",
+        "published": "2026-12-08T04:46:32+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales."
+      },
       {
         "title": "RAF shot down drone heading towards UK's biggest warship",
         "rewrite": "RAF shot down drone heading towards UK's biggest warship",
@@ -551,7 +589,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ca3b/live/7c221ed0-f237-11f1-99b6-a35a62fa4264.jpg"
       },
@@ -592,28 +630,15 @@
         "summary": "Two men from Sierra Leone have been arrested on suspicion of manslaughter following the death of an 11-year-old girl during a small boat crossing over the English Channel. Kent Police confirmed the pair, aged 23 and 26, had been detained. Earlier this week, the force confirmed that a child died following an incident in a small boat while trying to cross the Channel."
       },
       {
-        "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
-        "rewrite": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
-        "source": "BBC News",
-        "published": "2026-12-06T17:08:49+11:00",
+        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "rewrite": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-08T07:42:19+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
-      },
-      {
-        "title": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological males using female facilities",
-        "rewrite": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological...",
-        "url": "https://www.dailymail.com/news/article-16347963/Angela-Rayner-advice-staff-single-sex-spaces.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-06T11:03:49+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Officials working for the Housing Secretary have been warned they 'must not police or monitor other colleagues' use of facilities, or question or challenge other colleagues directly'."
+        "section": "MARKETS",
+        "is_new": true
       },
       {
         "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -624,7 +649,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends."
       },
       {
@@ -636,7 +661,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses."
       },
       {
@@ -648,7 +673,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion."
       },
       {
@@ -676,18 +701,6 @@
         "summary": "The ASX ended a seven-session winning streak, while the authors of a new report warned the data centre build-out lacks adequate safeguards."
       },
       {
-        "title": "Payward wins conditional OCC approval for US national trust bank",
-        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
-        "source": "Cointelegraph",
-        "published": "2026-12-06T14:08:00+00:00",
-        "rewrite": "Payward wins conditional OCC approval for US national trust bank",
-        "urgent": false,
-        "section": "MARKETS",
-        "slot": "column",
-        "is_new": false,
-        "summary": "The Office of the Comptroller of the Currency granted conditional approval, moving Payward toward a federally regulated, bank-level crypto custody service under OCC oversight."
-      },
-      {
         "title": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI model with pirated books without paying for content",
         "rewrite": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI model with pirated...",
         "url": "https://www.dailymail.com/news/article-16350683/anthropic-claude-ai-pirated-books-settlement.html?ns_campaign=1490",
@@ -696,7 +709,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The American tech giant has made the first payment following a record £1.1billion settlement of a copyright class action lawsuit in the US."
       },
       {
@@ -708,8 +721,20 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Police swooped on the man in Southampton, Hampshire, after cameras incorrectly identified him."
+      },
+      {
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "rewrite": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+        "source": "BBC News",
+        "published": "2026-12-08T01:50:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "The two Musk-led companies said they could not agree terms, including valuation, ending talks that began in October; each is worth more than $1 trillion. Tesla shares fell 11.8% after the announcement. Analysts said Tesla's committee was free to reject a deal driven by SpaceX, which Musk controls."
       },
       {
         "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -736,18 +761,6 @@
         "summary": "Sen. John Kennedy said Sunday that Commerce Secretary Howard Lutnick could lose his authority over US export controls as Congress investigates how advanced Nvidia chips reached China despite restrictions. He contrasted Lutnick with Biden-era secretary Gina Raimondo, who he said was tougher on protecting US chips."
       },
       {
-        "title": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
-        "rewrite": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
-        "url": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-07T03:59:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing."
-      },
-      {
         "title": "Business secretary warns against laws to slow AI development",
         "rewrite": "Business secretary warns against laws to slow AI development",
         "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
@@ -760,6 +773,30 @@
         "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
       },
       {
+        "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
+        "rewrite": "'SNL U.K.' and 'FIFA World Cup' Among Royal Television Society Craft and Design Award Winners",
+        "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/",
+        "source": "Variety",
+        "published": "2026-12-08T11:55:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "“Saturday Night Live U.K.,” “FIFA World Cup” and “House of the Dragon” are among the Royal Television Society Craft & Design Award winners. The BBC led with 15 awards across both the scripted and unscripted categories."
+      },
+      {
+        "title": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
+        "rewrite": "'Culinary Class Wars' Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
+        "url": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
+        "source": "Variety",
+        "published": "2026-12-08T11:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "“Culinary Class Wars” will return to Netflix for a third season on Jan. 5, 2027. The new season drops the solo chef battles that made the show a global hit and replaces them with contests between restaurant teams."
+      },
+      {
         "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Returns to Top of Singles Chart With 23rd Week at No. 1",
         "rewrite": "Mariah Carey's 'All I Want for Christmas Is You' Returns to Top of Singles Chart With 23rd Week at No. 1",
         "url": "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/",
@@ -768,7 +805,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "‘Tis the season for holiday songs to stake their claim on the charts as Mariah Carey’s “All I Want for Christmas Is You” returns to No. 1 on the Billboard Hot 100, unseating Ella Langley’s record-setting “Choosin’ Texas.”"
       },
       {
@@ -780,19 +817,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Christopher Nolan's The Odyssey leads with nine nominations, including best drama film, director and best actor for Matt Damon. The Invite and La Bola Negra follow with seven each, and Beef tops TV with five. Winners are named in Los Angeles on 10 January, ahead of the Oscars in March."
-      },
-      {
-        "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-        "rewrite": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-        "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo",
-        "source": "BBC News",
-        "published": "2026-12-07T12:20:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false
       },
       {
         "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
@@ -817,30 +843,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007."
-      },
-      {
-        "title": "Antarctica Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
-        "rewrite": "Antarctica Romance 'Shiver,' Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
-        "url": "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479/",
-        "source": "Variety",
-        "published": "2026-12-07T06:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Netflix has unveiled first looks at “Shiver,” a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge (“Elvis”) and Xavier Samuel (“Blonde”) in the lead roles. The production filmed on location on the frozen continent. No Australian narrative feature had been shot there before."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+  "image_url": "https://live-production.wcms.abc-cdn.net.au/a5ef784992472611e644250b7fcf529a?impolicy=wcms_watermark_news&cropH=2374&cropW=4220&xPos=0&yPos=249&width=862&height=485&imformat=generic",
+  "image_source_url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
   "counts": {
-    "total": 68,
+    "total": 69,
     "featured": 4,
     "columns": {
-      "left": 19,
-      "center": 20,
-      "right": 24
+      "left": 22,
+      "center": 19,
+      "right": 23
     },
     "feeds_ok": 43,
     "feeds_failed": 7

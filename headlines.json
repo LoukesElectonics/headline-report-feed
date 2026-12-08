@@ -2,25 +2,35 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 08 December 2026",
-    "display": "Tuesday, December 8, 2026  12:08 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-08T12:08:08+11:00",
-    "time": "12:08 PM AEDT",
+    "display": "Tuesday, December 8, 2026  6:06 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-08T18:06:09+11:00",
+    "time": "6:06 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Suspected Chinese spy charged in Sydney",
-    "rewrite": "Suspected Chinese spy charged in Sydney",
-    "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
-    "source": "ABC News Australia",
-    "published": "2026-12-08T11:46:12+11:00",
+    "title": "Trump Says Tehran Is ‘Very Much at the End of the Road’ — ‘We Don’t Need to Deal with Iran Anymore’",
+    "rewrite": "Trump Says Tehran Is 'Very Much at the End of the Road' — 'We Don't Need to Deal with Iran Anymore'",
+    "url": "https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/",
+    "source": "Breitbart",
+    "published": "2026-12-08T14:53:34+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "AUSTRALIA",
-    "is_new": true,
-    "summary": "A 40-year-old Sydney man, a China-born Australian citizen since 2015, was arrested by the Counter Foreign Interference Task Force and charged with intentional foreign interference and supporting a foreign intelligence agency. He allegedly hired a private investigator to watch a Hong Kong democracy activist and was paid to spy on officials and a Buddhist leader. AFP details are due at midday."
+    "section": "WORLD",
+    "summary": "Speaking Monday at the Kennedy Center Honors, Trump said Iran has \"no money,\" its navy and army are \"gone\" and inflation is 301%. Treasury Secretary Scott Bessent says Iran will lose all oil income by month's end for the first time in 47 years, with a further sanctions update due Tuesday."
   },
   "featured": [
+    {
+      "title": "JD Vance: ‘Major Combat Operations’ Against Iran Not Justified — Trump Retains Military Options",
+      "rewrite": "JD Vance: 'Major Combat Operations' Against Iran Not Justified — Trump Retains Military Options",
+      "url": "https://www.breitbart.com/politics/2026/12/07/jd-vance-major-combat-operations-against-iran-not-justified-trump-retains-military-options/",
+      "source": "Breitbart",
+      "published": "2026-12-08T09:26:12+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "summary": "Vance said Monday that risks to US troops near the Strait of Hormuz don't yet warrant major combat, after an F-16 was lost near the strait on Friday; the pilot was rescued with minimal injuries. \"We are not in the stage of major combat operations,\" he said, adding that Trump can use military options to change that."
+    },
     {
       "title": "AOC publicly acknowledges murder of Jie Cai ‘Jacky’ Liang — after shaming by Daniel Penny",
       "rewrite": "AOC publicly acknowledges murder of Jie Cai 'Jacky' Liang — after shaming by Daniel Penny",
@@ -46,18 +56,6 @@
       "summary": "Mayor Zohran Mamdani said on Dec. 7 that President Trump granted his request for visas so Jacky Liang's family can travel to grieve, as a 17-year-old suspect was indicted on a murder charge. Liang, a 42-year-old Brooklyn chef, was attacked by three youths on Nov. 25 and died of head injuries on Dec. 4. China's foreign ministry has urged accountability."
     },
     {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "rewrite": "Nasa publishes first images of the Universe from new space telescope",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
-      "source": "BBC News",
-      "published": "2026-12-08T08:42:06+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "TECHNOLOGY",
-      "is_new": true,
-      "summary": "Nasa released the first images from the Nancy Grace Roman Space Telescope, including a Carina Nebula panorama showing 2.5 million stars, 100 days into its five-year mission. Administrator Jared Isaacman said the images are too detailed for any screen to show at full resolution. Roman will study why the Universe is expanding and hunt for planets beyond our Solar System."
-    },
-    {
       "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
       "rewrite": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
@@ -81,7 +79,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "With three transit murders over the past three months, the New York City subway system has become increasingly dangerous for straphangers."
       },
       {
@@ -93,7 +91,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Conservative justices on the U.S. Supreme Court appeared skeptical on Monday about a Washington state law that enables authorities to hide runaway, \"gender-confused\" minors from their parents."
       },
       {
@@ -105,7 +103,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Justice Elena Kagan pressed Gene Schaerr to name one injury during Supreme Court oral arguments over Washington state's child gender transition laws."
       },
       {
@@ -226,18 +224,6 @@
         "summary": "Leila Esera was arrested Thursday over the alleged assault of Utah Tech University’s Turning Point USA chapter president, Gali Contreras."
       },
       {
-        "title": "Letitia James’ longtime adviser urges her to run for Schumer’s seat — and give AOC a run for her money",
-        "rewrite": "Letitia James' longtime adviser urges her to run for Schumer's seat — and give AOC a run for her money",
-        "url": "https://nypost.com/2026/12/06/us-news/letitia-james-longtime-adviser-urges-her-to-run-for-schumers-seat/",
-        "source": "New York Post",
-        "published": "2026-12-07T05:44:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "An adviser to NY AG Letitia James is urging her to run for Chuck Schumer's Senate seat in 2028, creating a potential primary clash with AOC."
-      },
-      {
         "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
         "rewrite": "Schumer's retirement opens the door to a high-profile New York Senate race",
         "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
@@ -250,16 +236,40 @@
         "summary": "Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat."
       },
       {
-        "title": "Incoming press secretary Mike Waltz vows to bring ‘fighter’ mentality to briefing room",
-        "rewrite": "Incoming press secretary Mike Waltz vows to bring 'fighter' mentality to briefing room",
-        "url": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
-        "source": "Fox News",
-        "published": "2026-12-07T04:22:06+11:00",
+        "title": "Blumenthal: 'We Need to Consider Impeachment' of AG Blanche",
+        "rewrite": "Blumenthal: 'We Need to Consider Impeachment' of AG Blanche",
+        "url": "https://www.breitbart.com/clips/2026/12/07/blumenthal-we-need-to-consider-impeachment-of-ag-blanche/",
+        "source": "Breitbart",
+        "published": "2026-12-08T12:48:48+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists."
+        "is_new": true,
+        "summary": "Monday on MS NOW’s “The Weeknight,” Sen. Richard Blumenthal (D-CT) said Congress should consider impeaching Attorney General Todd Blanche. Blumenthal said, “There should be a criminal investigation ongoing. Right now, Todd Blanche is shirking his responsibility, acting more like Huang’s"
+      },
+      {
+        "title": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
+        "rewrite": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
+        "url": "https://www.breitbart.com/tech/2026/12/07/fundraiser-family-slain-brooklyn-chef-jacky-liang-reaches-6-million/",
+        "source": "Breitbart",
+        "published": "2026-12-08T13:53:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A fundraiser for the family of Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef who was fatally assaulted while returning home from work on Thanksgiving Eve, has reached over $6 million in donations."
+      },
+      {
+        "title": "Woolworths shuts down website and rewards program after cyber attack",
+        "rewrite": "Woolworths shuts down website and rewards program after cyber attack",
+        "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T15:11:24+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Woolworths halted online shopping and its Everyday Rewards program in Australia and New Zealand, also hitting BIG W, Milkrun, BWS and Dan Murphy's, while it investigates a \"further cyber security incident\". It follows Friday's disclosure that data on 14 million customers was breached, some of it now for sale on the dark web."
       },
       {
         "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -282,7 +292,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Consumers expected prices to rise 3.5 percent over the next 12 months, down from 3.9 percent in October."
       },
       {
@@ -345,7 +355,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Ukrainian leader touched down in the UK over the weekend as he met the Prince of Wales on Monday at Kensington Palace for the royal's first official audience with him."
       },
       {
@@ -357,7 +367,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iranian clerics have endorsed Supreme Leader Mojtaba Khamenei as a \"marja\" in Shiite Islam, granting authority to issue fatwas on war and jihad."
       },
       {
@@ -434,6 +444,18 @@
         "summary": "CIA Director John Ratcliffe says Iran's IRGC put Mojtaba Khamenei in power and can remove him, as his long absence fuels questions about his health."
       },
       {
+        "title": "Suspected Chinese spy charged in Sydney",
+        "rewrite": "Suspected Chinese spy charged in Sydney",
+        "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T11:46:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": false,
+        "summary": "A 40-year-old Sydney man, a China-born Australian citizen since 2015, was arrested by the Counter Foreign Interference Task Force and charged with intentional foreign interference and supporting a foreign intelligence agency. He allegedly hired a private investigator to watch a Hong Kong democracy activist and was paid to spy on officials and a Buddhist leader. AFP details are due at midday."
+      },
+      {
         "title": "Search for missing Malaysia Airlines flight MH370 resumes",
         "rewrite": "Search for missing Malaysia Airlines flight MH370 resumes",
         "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
@@ -455,8 +477,7 @@
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": false,
-        "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cbe3/live/39db7d00-f205-11f1-99b6-a35a62fa4264.jpg"
+        "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation."
       },
       {
         "title": "Pauline Hanson's One Nation pushes ahead of Labor in new poll - as voters warm up to Liberals under Angus Taylor",
@@ -479,7 +500,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Anthony Albanese and Pauline Hanson join sombre crowds at Bondi Beach - as the family of youngest terror attack victim speak out",
@@ -494,16 +515,41 @@
         "summary": "Thousands attended a free 'We Are One' concert at Bondi on Sunday night ahead of the first anniversary of the December 14, 2025 Hanukkah mass shooting that killed 15 people. Anthony Albanese, Pauline Hanson and Opposition Leader Angus Taylor were among the crowd."
       },
       {
-        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-        "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
-        "source": "Cointelegraph",
-        "published": "2026-12-06T10:40:00+00:00",
-        "rewrite": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+        "title": "Hundreds of miners return home as colliery reopens after almost two years",
+        "rewrite": "Hundreds of miners return home as colliery reopens after almost two years",
+        "url": "https://www.abc.net.au/news/2026-12-08/tahmoor-coalmine-reopens-after-two-years/107475668",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T17:41:08+11:00",
+        "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Hundreds of workers return to Tahmoor Colliery almost two years after operations were suspended, as its new owners set their sights on the Whyalla Steelworks."
+      },
+      {
+        "title": "Teenager accused of killing an innocent pregnant mother in a suspected high-speed street race can finally be revealed after he attempted to hide his identity",
+        "rewrite": "Teenager accused of killing an innocent pregnant mother in a suspected high-speed street race can finally...",
+        "url": "https://www.dailymail.com/news/article-16353039/melbourne-car-crash-pregnant-woman-zaki-yawari.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-08T17:59:00+11:00",
         "slot": "column",
-        "is_new": false,
-        "summary": "Meta has removed about 1.5 million teen accounts under Australia's under-16 social media ban, Reuters reports. The rules took effect last December over concerns about children's health."
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A teenager accused of killing a pregnant mum and her unborn child has lost a desperate bid to keep his identity secret."
+      },
+      {
+        "title": "Man accused of stealing three Melbourne Cups refused bail",
+        "rewrite": "Man accused of stealing three Melbourne Cups refused bail",
+        "url": "https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T15:55:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/3836a4af77797d43e39e3ee0e2d21e15?impolicy=wcms_watermark_news&cropH=405&cropW=720&xPos=0&yPos=48&width=862&height=485&imformat=generic",
+        "summary": "Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies."
       },
       {
         "title": "Victorian commuters face $28.50 weekly public transport hit as Jess Wilson axes half-price fares",
@@ -514,7 +560,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jess Wilson has confirmed the decision, admitting: ‘It will have to come to an end because the budget cannot afford it.’"
       },
       {
@@ -526,7 +572,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A coroner is set to investigate what Victoria Police knew about Dezi Freeman before they attended his Porepunkah residence, where two officers were shot dead."
       },
       {
@@ -538,33 +584,8 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Police say a gym at Altona was extensively damaged when multiple shots were fired into the building overnight.",
-        "image": "https://live-production.wcms.abc-cdn.net.au/08b47f2822b1e5b53ba92e06ecace4e3?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic"
-      },
-      {
-        "title": "Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne",
-        "rewrite": "Calls for urgent Victorian reform as illegal rubbish dumps swell across Melbourne",
-        "url": "https://www.abc.net.au/news/2026-12-08/victoria-illegal-dumping-sunbury-diggers-rest-epa/107354478",
-        "source": "ABC News Australia",
-        "published": "2026-12-08T05:22:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
         "is_new": false,
-        "summary": "Property owners and local residents are increasingly frustrated with illegal dumping on Melbourne's outskirts, with several accusing authorities of being too slow to intervene."
-      },
-      {
-        "title": "Man charged with murder after human remains found in Victoria's south-east",
-        "rewrite": "Man charged with murder after human remains found in Victoria's south-east",
-        "url": "https://www.abc.net.au/news/2026-12-07/man-charged-with-murder-after-human-remains-found-lang-lang/107468800",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T16:04:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A 34-year-old man has been charged with one count of murder after human remains were found on Saturday at a Lang Lang property, south-east of Melbourne."
+        "summary": "Police say a gym at Altona was extensively damaged when multiple shots were fired into the building overnight."
       }
     ],
     "right": [
@@ -630,6 +651,31 @@
         "summary": "Two men from Sierra Leone have been arrested on suspicion of manslaughter following the death of an 11-year-old girl during a small boat crossing over the English Channel. Kent Police confirmed the pair, aged 23 and 26, had been detained. Earlier this week, the force confirmed that a child died following an incident in a small boat while trying to cross the Channel."
       },
       {
+        "title": "Andy Burnham's licence to print money as PM plots shock raid on 2.6 million Britons",
+        "rewrite": "Andy Burnham's licence to print money as PM plots shock raid on 2.6 million Britons",
+        "url": "https://www.gbnews.com/politics/bbc-licence-fee-netflix-tax-andy-burnham-shock-raid",
+        "source": "GB News",
+        "published": "2026-12-08T17:00:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "More than 2.6 million Britons could be forced to buy a TV licence for the first time as part of plans to keep funding the BBC . The same number of hard-working taxpayers could be caught up in proposals to force those who use streaming services to pay for a TV licence, too. Some 3.7 million households have declared to the authorities that they do not need to pay £180 a year for a licence."
+      },
+      {
+        "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+        "rewrite": "Tuesday's big stock stories: What's likely to move the market in the next trading session",
+        "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+        "source": "CNBC",
+        "published": "2026-12-08T11:09:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "image": "https://image.cnbcfm.com/api/v1/image/108441926-1792588539537-gettyimages-2300686353-BOEING_737_APPROVAL.jpeg?v=1796686518&w=1920&h=1080",
+        "summary": "The S&P 500 lost 1% Monday, posting back-to-back declines, as Nvidia came under pressure and Tesla shares dropped."
+      },
+      {
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
         "rewrite": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
         "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
@@ -638,7 +684,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -689,16 +735,28 @@
         "summary": "Investors in major Asian financial hubs can now trade US shares during their own business hours as near round-the-clock trading of Wall Street stocks begins."
       },
       {
-        "title": "Data centre build out 'lacking in safeguards', ASX slips back — as it happened",
-        "rewrite": "Data centre build out 'lacking in safeguards', ASX slips back — as it happened",
-        "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T07:00:50+11:00",
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "rewrite": "Nasa publishes first images of the Universe from new space telescope",
+        "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+        "source": "BBC News",
+        "published": "2026-12-08T08:42:06+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
+        "section": "TECHNOLOGY",
         "is_new": false,
-        "summary": "The ASX ended a seven-session winning streak, while the authors of a new report warned the data centre build-out lacks adequate safeguards."
+        "summary": "Nasa released the first images from the Nancy Grace Roman Space Telescope, including a Carina Nebula panorama showing 2.5 million stars, 100 days into its five-year mission. Administrator Jared Isaacman said the images are too detailed for any screen to show at full resolution. Roman will study why the Universe is expanding and hunt for planets beyond our Solar System."
+      },
+      {
+        "title": "North Koreans told to use app to donate for warships",
+        "rewrite": "North Koreans told to use app to donate for warships",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+        "source": "BBC News",
+        "published": "2026-12-08T15:19:33+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
       },
       {
         "title": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI model with pirated books without paying for content",
@@ -761,16 +819,28 @@
         "summary": "Sen. John Kennedy said Sunday that Commerce Secretary Howard Lutnick could lose his authority over US export controls as Congress investigates how advanced Nvidia chips reached China despite restrictions. He contrasted Lutnick with Biden-era secretary Gina Raimondo, who he said was tougher on protecting US chips."
       },
       {
-        "title": "Business secretary warns against laws to slow AI development",
-        "rewrite": "Business secretary warns against laws to slow AI development",
-        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-        "source": "BBC News",
-        "published": "2026-12-07T01:43:37+11:00",
+        "title": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
+        "rewrite": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
+        "url": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/",
+        "source": "Variety",
+        "published": "2026-12-08T17:44:18+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "K-pop girl group NewJeans will return with a new album in the first half of 2027 featuring only two of its members, Haerin and Hyein, while Minji moves into acting and Hanni goes solo, the group’s label Ador said Tuesday. The announcement sets up the group’s first release under the NewJeans name since 2024."
+      },
+      {
+        "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
+        "rewrite": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
+        "url": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+        "source": "Variety",
+        "published": "2026-12-08T13:57:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California."
       },
       {
         "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
@@ -781,7 +851,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "“Saturday Night Live U.K.,” “FIFA World Cup” and “House of the Dragon” are among the Royal Television Society Craft & Design Award winners. The BBC led with 15 awards across both the scripted and unscripted categories."
       },
       {
@@ -793,7 +863,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "“Culinary Class Wars” will return to Netflix for a third season on Jan. 5, 2027. The new season drops the solo chef battles that made the show a global hit and replaces them with contests between restaurant teams."
       },
       {
@@ -819,42 +889,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Christopher Nolan's The Odyssey leads with nine nominations, including best drama film, director and best actor for Matt Damon. The Invite and La Bola Negra follow with seven each, and Beef tops TV with five. Winners are named in Los Angeles on 10 January, ahead of the Oscars in March."
-      },
-      {
-        "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
-        "rewrite": "Marlyne Barrett Remembered as a 'Truly Gifted Actor' By 'Chicago Med' Co-Stars and More: 'What a Gift It...",
-        "url": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/",
-        "source": "Variety",
-        "published": "2026-12-07T11:04:44+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48. Barrett starred as charge nurse Maggie Lockwood on NBC’s “Chicago Med” for 10 seasons, during which she guest-starred on “Chicago Fire” and “Chicago P.D.” for franchise crossovers."
-      },
-      {
-        "title": "Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
-        "rewrite": "Denis Villeneuve Says He's 'Meditating' on Florence Pugh's Request to Play a Bond Villain: 'One Thing at a...",
-        "url": "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
-        "source": "Variety",
-        "published": "2026-12-07T08:53:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007."
       }
     ]
   },
-  "image_url": "https://live-production.wcms.abc-cdn.net.au/a5ef784992472611e644250b7fcf529a?impolicy=wcms_watermark_news&cropH=2374&cropW=4220&xPos=0&yPos=249&width=862&height=485&imformat=generic",
-  "image_source_url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
+  "image_url": "https://media.breitbart.com/media/2026/07/july-14-2026-donald-trump-white-house-flickr-640x335.jpg",
+  "image_source_url": "https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/",
   "counts": {
-    "total": 69,
+    "total": 73,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 19,
-      "right": 23
+      "left": 23,
+      "center": 20,
+      "right": 25
     },
     "feeds_ok": 43,
     "feeds_failed": 7

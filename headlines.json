@@ -2,36 +2,60 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Wednesday, 09 December 2026",
-    "display": "Wednesday, December 9, 2026  6:00 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-09T06:00:58.385935+11:00",
-    "time": "6:00 AM AEDT",
+    "display": "Wednesday, December 9, 2026  12:03 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-09T12:03:54.891184+11:00",
+    "time": "12:03 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
-    "rewrite": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
-    "url": "https://www.foxnews.com/politics/alexandria-ocasio-cortez-announces-senate-campaign",
+    "title": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
+    "rewrite": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
+    "url": "https://www.foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
     "source": "Fox News",
-    "published": "2026-12-09T00:22:18+11:00",
+    "published": "2026-12-09T05:28:22+11:00",
     "slot": "top",
     "urgent": false,
     "section": "US",
-    "is_new": true,
-    "summary": "Ocasio-Cortez said in a social media video she will run in 2028 for the New York Senate seat Chuck Schumer is giving up, stepping back from a possible White House bid. Schumer announced on Sunday he would not seek another term; she plans to formally launch her campaign in the new year."
+    "is_new": false,
+    "summary": "The Senate Banking Committee has subpoenaed Commerce Secretary Howard Lutnick to testify on how Nvidia AI chips ended up in China. The congressional probe also covers Trump's pressure on Nvidia's board to reinstate Jensen Huang after his affair with an alleged Chinese spy; Nvidia's general counsel sat a closed-door interview last week."
   },
   "featured": [
     {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "rewrite": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-      "source": "BBC News",
-      "published": "2026-12-09T03:51:00+11:00",
-      "slot": "featured:1",
+      "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
+      "rewrite": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
+      "url": "https://www.foxnews.com/politics/alexandria-ocasio-cortez-announces-senate-campaign",
+      "source": "Fox News",
+      "published": "2026-12-09T00:22:18+11:00",
+      "slot": "featured",
       "urgent": false,
-      "section": "TECHNOLOGY",
-      "is_new": true,
-      "summary": "The US Justice Department has indicted Chinese national Shuwei 'Sam' Shao, who prosecutors say worked for Singapore's Megaspeed to get servers with Nvidia chips into China in breach of export rules. His own electronics firm is allegedly tied to China's military. Nvidia says it is cooperating with authorities."
+      "section": "US",
+      "is_new": false,
+      "summary": "Ocasio-Cortez said in a social media video she will run in 2028 for the New York Senate seat Chuck Schumer is giving up, stepping back from a possible White House bid. Schumer announced on Sunday he would not seek another term; she plans to formally launch her campaign in the new year."
+    },
+    {
+      "title": "Supreme Court appears poised to allow Arizona to limit noncitizens on voter rolls",
+      "rewrite": "Supreme Court appears poised to allow Arizona to limit noncitizens on voter rolls",
+      "url": "https://thepostmillennial.com/news/supreme-court-appears-poised-to-allow-arizona-to-limit-noncitizens-on-voter-rolls",
+      "source": "The Post Millennial",
+      "published": "2026-12-09T07:29:37+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Justices hearing Tuesday's arguments appeared inclined to uphold Arizona laws requiring proof of citizenship to register with the state form and allowing noncitizens to be purged from rolls up to 90 days before an election. The RNC argued lower courts had misread the National Voter Registration Act."
+    },
+    {
+      "title": "Bessent: Trump Has Brought Iran ‘to the Brink and the IRGC to a Panic’ — Warns Next 100 Days Will Be a ‘Reckoning’",
+      "rewrite": "Bessent: Trump Has Brought Iran 'to the Brink and the IRGC to a Panic' — Warns Next 100 Days Will Be a...",
+      "url": "https://www.breitbart.com/middle-east/2026/12/08/bessent-trump-has-brought-iran-to-the-brink-and-the-irgc-to-a-panic-warns-next-100-days-will-be-a-reckoning/",
+      "source": "Breitbart",
+      "published": "2026-12-09T08:47:11+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": false,
+      "summary": "Marking 100 days of 'Operation Economic Outcast', Bessent said Iran is in a depression, projected a 25% economic contraction in a year and said Iran has no oil on the water for the first time in a century. He said regime insiders are feeding Treasury details of associates' bank accounts."
     },
     {
       "title": "Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts",
@@ -39,50 +63,97 @@
       "url": "https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618",
       "source": "ABC News Australia",
       "published": "2026-12-09T02:25:32+11:00",
-      "slot": "featured:2",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Trump says a US government shutdown would force troops out of regions including Europe and end foreign aid, Ukraine included; a draft Hegseth memo seen by Reuters sets out the plan. Zelenskyy called for US-Europe unity, saying US deployments are a key bulwark against Russia."
-    },
-    {
-      "title": "Bessent vows Tehran won’t be able to sell oil due to US blockade: ‘USA: 2 billion; Iran: Zero’",
-      "rewrite": "Bessent vows Tehran won't be able to sell oil due to US blockade: 'USA: 2 billion; Iran: Zero'",
-      "url": "https://nypost.com/2026/12/08/us-news/bessent-vows-tehran-wont-be-able-to-sell-oil-due-to-us-blockade-usa-2-billion-iran-zero/",
-      "source": "New York Post",
-      "published": "2026-12-09T04:26:47+11:00",
-      "slot": "featured:3",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Treasury Secretary Scott Bessent said Iran has 'no oil on the water' and its revenues have collapsed, while more than 4,000 vessels carrying over 2 billion barrels of Gulf crude have crossed Hormuz under US protection. He also announced sanctions on a shipping network run by Russian national Viktor Baranskyi."
-    },
-    {
-      "title": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
-      "rewrite": "New York Times Sues Elon Musk's SpaceX Over Grok AI, Alleging Copyright Infringement",
-      "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/",
-      "source": "Variety",
-      "published": "2026-12-09T05:39:25+11:00",
-      "slot": "featured:4",
-      "urgent": false,
-      "section": "ENTERTAINMENT",
-      "is_new": true,
-      "summary": "The New York Times filed a 41-page copyright suit in federal court in Northern California against SpaceX's AI unit, alleging Grok was trained on and reproduces its stories without permission. It follows the paper's suit against OpenAI; SpaceX did not immediately comment."
     }
   ],
   "columns": {
     "left": [
       {
-        "title": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
-        "rewrite": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
-        "url": "https://www.foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
-        "source": "Fox News",
-        "published": "2026-12-09T05:28:22+11:00",
+        "title": "NYC subway crime victims, families back Trump’s offer to send in feds: ‘It has not gotten better’",
+        "rewrite": "NYC subway crime victims, families back Trump's offer to send in feds: 'It has not gotten better'",
+        "url": "https://nypost.com/2026/12/08/us-news/nyc-subway-crime-victims-kin-back-trumps-offer-to-send-in-the-feds-it-has-not-gotten-better/",
+        "source": "New York Post",
+        "published": "2026-12-09T10:35:41+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Jensen Huang faces a closed House Intelligence Committee session as Congress probes how NVIDIA's AI chips surfaced in China and eyes Howard Lutnick."
+        "summary": "Mayor Zohran Mamdani has not accepted help from the White House as subway murders spike, but did say he's deploying 100 more cops to the transit system."
+      },
+      {
+        "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
+        "rewrite": "Newsom draws criticism for addressing NYC chef's murder 13 days after brutal subway beating",
+        "url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+        "source": "Fox News",
+        "published": "2026-12-09T08:37:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "California Gov. Gavin Newsom faces backlash for taking 13 days to address Jacky Liang's Brooklyn subway killing, as critics blast his sympathy as fake."
+      },
+      {
+        "title": "Obama judge with long history of Trump rulings halts release of more USAID files",
+        "rewrite": "Obama judge with long history of Trump rulings halts release of more USAID files",
+        "url": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
+        "source": "Fox News",
+        "published": "2026-12-09T07:35:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Judge Amit P. Mehta, rebuked by the Supreme Court in President Donald Trump's records fight, issued an emergency order pausing USAID file releases."
+      },
+      {
+        "title": "Transgender pool player banned from women's game after judge says Supreme Court ruling on sex was 'fatal' for her case because her 'sex at birth was male'",
+        "rewrite": "Transgender pool player banned from women's game after judge says Supreme Court ruling on sex was 'fatal'...",
+        "url": "https://www.dailymail.com/news/article-16354481/Transgender-pool-player-Harriet-Haynes-Supreme-Court-English-Blackball-Pool-Federation.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-09T11:13:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Professional eight-ball pool player Harriet Haynes launched legal action against the English Blackball Pool Federation (EBPF) after it introduced rules that banned male-born competitors."
+      },
+      {
+        "title": "Mamdani reveals ‘tax the rich’ policy plan: What to know",
+        "rewrite": "Mamdani reveals 'tax the rich' policy plan: What to know",
+        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4826574/zohran-mamdani-new-york-city-tax-the-rich-plan-what-to-know/",
+        "source": "Washington Examiner",
+        "published": "2026-12-09T05:58:48+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New York City Mayor Zohran Mamdani announced his “tax the rich” policy plan on Tuesday ahead of a Brooklyn rally, where he will explain the latest development in his economic agenda. The socialist mayor proposes a 2-point increase in the city’s personal income tax rate for taxpayers earning between $1 million and $2.5 million annually."
+      },
+      {
+        "title": "Gavin Newsom’s odds of running for president jump after AOC Senate bid — and his PAC is already cashing in",
+        "rewrite": "Gavin Newsom's odds of running for president jump after AOC Senate bid — and his PAC is already cashing in",
+        "url": "https://nypost.com/2026/12/08/us-news/gavin-newsoms-2028-presidential-odds-jump-21-after-aoc-announces-senate-bid/",
+        "source": "New York Post",
+        "published": "2026-12-09T05:47:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Gov. Gavin Newsom’s odds of becoming the next president of the United States jumped following Rep. Alexandria Ocasio-Cortez’s decision to run for the U.S. Senate in 2028 — and the California governor’s political action committee is already looking to cash in."
+      },
+      {
+        "title": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
+        "rewrite": "Inside AOC's decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
+        "url": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/",
+        "source": "New York Post",
+        "published": "2026-12-09T01:40:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false
       },
       {
         "title": "AOC publicly acknowledges murder of Jie Cai ‘Jacky’ Liang — after shaming by Daniel Penny",
@@ -109,77 +180,6 @@
         "summary": "Mayor Zohran Mamdani said on Dec. 7 that President Trump granted his request for visas so Jacky Liang's family can travel to grieve, as a 17-year-old suspect was indicted on a murder charge. Liang, a 42-year-old Brooklyn chef, was attacked by three youths on Nov. 25 and died of head injuries on Dec. 4. China's foreign ministry has urged accountability."
       },
       {
-        "title": "Mamdani reveals ‘tax the rich’ policy plan: What to know",
-        "rewrite": "Mamdani reveals 'tax the rich' policy plan: What to know",
-        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4826574/zohran-mamdani-new-york-city-tax-the-rich-plan-what-to-know/",
-        "source": "Washington Examiner",
-        "published": "2026-12-09T05:58:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "New York City Mayor Zohran Mamdani announced his “tax the rich” policy plan on Tuesday ahead of a Brooklyn rally, where he will explain the latest development in his economic agenda. The socialist mayor proposes a 2-point increase in the city’s personal income tax rate for taxpayers earning between $1 million and $2.5 million annually."
-      },
-      {
-        "title": "The ‘Free’ Promise Mamdani Is Sticking To Even After Chef’s Deadly Subway Beating",
-        "rewrite": "The 'Free' Promise Mamdani Is Sticking To Even After Chef's Deadly Subway Beating",
-        "url": "https://www.dailywire.com/news/the-free-promise-mamdani-is-sticking-to-even-after-chefs-deadly-subway-beating",
-        "source": "Daily Wire",
-        "published": "2026-12-08T22:14:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "New York City democratic socialist Mayor Zohran Mamdani is focused on pushing his plan to make public buses “free,” even as violent crime remains a major issue in the city, including a deadly attack on a Brooklyn chef who was beaten by three teenagers."
-      },
-      {
-        "title": "Gavin Newsom’s odds of running for president jump after AOC Senate bid — and his PAC is already cashing in",
-        "rewrite": "Gavin Newsom's odds of running for president jump after AOC Senate bid — and his PAC is already cashing in",
-        "url": "https://nypost.com/2026/12/08/us-news/gavin-newsoms-2028-presidential-odds-jump-21-after-aoc-announces-senate-bid/",
-        "source": "New York Post",
-        "published": "2026-12-09T05:47:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Gov. Gavin Newsom’s odds of becoming the next president of the United States jumped following Rep. Alexandria Ocasio-Cortez’s decision to run for the U.S. Senate in 2028 — and the California governor’s political action committee is already looking to cash in."
-      },
-      {
-        "title": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
-        "rewrite": "Inside AOC's decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
-        "url": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/",
-        "source": "New York Post",
-        "published": "2026-12-09T01:40:34+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true
-      },
-      {
-        "title": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
-        "rewrite": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
-        "url": "https://www.theblaze.com/news/washington-state-will-help-transition-child-runaways-scotus-just-gave-opponents-some-hope",
-        "source": "The Blaze",
-        "published": "2026-12-08T08:20:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Conservative justices on the U.S. Supreme Court appeared skeptical on Monday about a Washington state law that enables authorities to hide runaway, \"gender-confused\" minors from their parents."
-      },
-      {
-        "title": "NYC transit system murders double in Mamdani’s first year – as mayor stays mum on Trump’s offer for help",
-        "rewrite": "NYC transit system murders double in Mamdani's first year – as mayor stays mum on Trump's offer for help",
-        "url": "https://nypost.com/2026/12/07/us-news/nyc-transit-system-murders-double-in-mamdanis-first-year-as-mayor-stays-mum-on-trumps-offer-for-help/",
-        "source": "New York Post",
-        "published": "2026-12-08T10:35:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "With three transit murders over the past three months, the New York City subway system has become increasingly dangerous for straphangers."
-      },
-      {
         "title": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
         "rewrite": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
         "url": "https://www.breitbart.com/tech/2026/12/07/fundraiser-family-slain-brooklyn-chef-jacky-liang-reaches-6-million/",
@@ -190,30 +190,6 @@
         "section": "US",
         "is_new": false,
         "summary": "A fundraiser for the family of Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef who was fatally assaulted while returning home from work on Thanksgiving Eve, has reached over $6 million in donations."
-      },
-      {
-        "title": "Alito flips the script on Kagan in Supreme Court showdown over transgender laws",
-        "rewrite": "Alito flips the script on Kagan in Supreme Court showdown over transgender laws",
-        "url": "https://www.foxnews.com/politics/alito-flips-script-kagan-supreme-court-showdown-over-transgender-laws",
-        "source": "Fox News",
-        "published": "2026-12-08T06:02:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Justice Elena Kagan pressed Gene Schaerr to name one injury during Supreme Court oral arguments over Washington state's child gender transition laws."
-      },
-      {
-        "title": "Daniel Penny blasts Mamdani, calls for ‘modern day’ Boston Tea Party after calling out AOC double standard",
-        "rewrite": "Daniel Penny blasts Mamdani, calls for 'modern day' Boston Tea Party after calling out AOC double standard",
-        "url": "https://nypost.com/2026/12/07/us-news/daniel-penny-blasts-mamdani-calls-for-modern-day-boston-tea-party-after-calling-out-aoc-double-standard/",
-        "source": "New York Post",
-        "published": "2026-12-08T05:16:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "On X, Daniel Penny attacked Mayor Zohran Mamdani for backing Gov. Kathy Hochul's tax-the-rich plan and urged a \"modern day Boston Tea Party\" against illegal street vendors on Canal Street. It came a day after he accused Rep. Alexandria Ocasio-Cortez of silence over the subway killing of chef Jacky Jie Cai Liang."
       },
       {
         "title": "Blumenthal: 'We Need to Consider Impeachment' of AG Blanche",
@@ -228,28 +204,52 @@
         "summary": "Monday on MS NOW’s “The Weeknight,” Sen. Richard Blumenthal (D-CT) said Congress should consider impeaching Attorney General Todd Blanche. Blumenthal said, “There should be a criminal investigation ongoing. Right now, Todd Blanche is shirking his responsibility, acting more like Huang’s"
       },
       {
-        "title": "Lunatic ex-cop stunningly admits to murdering NYC jogger moments before lawyer enters not guilty plea: ‘Did what I did’",
-        "rewrite": "Lunatic ex-cop stunningly admits to murdering NYC jogger moments before lawyer enters not guilty plea:...",
-        "url": "https://nypost.com/2026/12/07/us-news/lunatic-ex-cop-coldly-admits-to-murdering-nyc-jogger-as-victims-dad-breaks-down-in-court-i-did-what-i-did/",
+        "title": "NYC transit system murders double in Mamdani’s first year – as mayor stays mum on Trump’s offer for help",
+        "rewrite": "NYC transit system murders double in Mamdani's first year – as mayor stays mum on Trump's offer for help",
+        "url": "https://nypost.com/2026/12/07/us-news/nyc-transit-system-murders-double-in-mamdanis-first-year-as-mayor-stays-mum-on-trumps-offer-for-help/",
         "source": "New York Post",
-        "published": "2026-12-08T03:13:33+11:00",
+        "published": "2026-12-08T10:35:20+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "The lunatic public school staffer and ex-cop charged in the random stabbing of a beloved Brooklyn jogger stunned a courtroom Monday by confessing to the senseless slaying."
+        "summary": "With three transit murders over the past three months, the New York City subway system has become increasingly dangerous for straphangers."
       },
       {
-        "title": "Ruby Franke admits she treated her kids worse than Iranian prisoners at 1st parole hearing",
-        "rewrite": "Ruby Franke admits she treated her kids worse than Iranian prisoners at 1st parole hearing",
-        "url": "https://nypost.com/2026/12/07/us-news/ruby-franke-admits-she-treated-her-kids-worse-than-iranian-prisoners-at-1st-parole-hearing/",
-        "source": "New York Post",
-        "published": "2026-12-08T05:05:59+11:00",
+        "title": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
+        "rewrite": "Washington state law helps hide certain runaway kids from their parents — SCOTUS just gave parents some hope",
+        "url": "https://www.theblaze.com/news/washington-state-will-help-transition-child-runaways-scotus-just-gave-opponents-some-hope",
+        "source": "The Blaze",
+        "published": "2026-12-08T08:20:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Disgraced mommy influencer Ruby Franke said she treated her own kids worse than prisoners in Iran as she tried to convince a Utah parole board to let her out of prison Monday."
+        "summary": "Conservative justices on the U.S. Supreme Court appeared skeptical on Monday about a Washington state law that enables authorities to hide runaway, \"gender-confused\" minors from their parents."
+      },
+      {
+        "title": "Inside the $10B funding round for Jeff Bezos’ Blue Origin – and the big names backing it",
+        "rewrite": "Inside the $10B funding round for Jeff Bezos' Blue Origin – and the big names backing it",
+        "url": "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing",
+        "source": "Fox Business",
+        "published": "2026-12-09T08:08:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Blue Origin raised over $10 billion in its first external funding round, reaching a $140 billion valuation with backing from Amazon, Nvidia and OpenAI."
+      },
+      {
+        "title": "Borrowers pay an extra $68m a day after year of rate hikes",
+        "rewrite": "Borrowers pay an extra $68m a day after year of rate hikes",
+        "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+        "source": "ABC News Australia",
+        "published": "2026-12-09T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
       },
       {
         "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
@@ -264,18 +264,6 @@
         "summary": "Nvidia general counsel Tim Teter told a congressional committee he learned of Jensen Huang's affair with Alice Huang, a Megaspeed executive suspected of sharing intelligence with Beijing, only from media reports. His testimony undercut parts of Huang's own account, including on internal security and customers suspected of smuggling AI chips into China."
       },
       {
-        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "rewrite": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-        "source": "BBC News",
-        "published": "2026-12-08T04:49:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Nvidia shares fell as much as 7% on Monday, after a near-8% drop on Friday, once the chipmaker said its quarterly 10-Q filing was delayed by \"material weaknesses\" in internal controls linked to Jensen Huang's affair and other policy violations. It is also reviewing some controlled-product shipments in Taiwan. Huang faces a closed-door House Intelligence hearing on Thursday."
-      },
-      {
         "title": "Biggest surge in grocery inflation in almost four years ahead of Christmas",
         "rewrite": "Biggest surge in grocery inflation in almost four years ahead of Christmas",
         "url": "https://news.sky.com/story/grocery-inflation-surges-above-3-as-big-christmas-shop-looms-13621299",
@@ -284,20 +272,8 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "A closely-watched measure of inflation covering supermarket goods has recorded its biggest monthly spike since January 2023, just ahead of Christmas."
-      },
-      {
-        "title": "Borrowers pay an extra $68m a day after year of rate hikes",
-        "rewrite": "Borrowers pay an extra $68m a day after year of rate hikes",
-        "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-        "source": "ABC News Australia",
-        "published": "2026-12-09T05:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
       },
       {
         "title": "Inflation Expectations Fall as Spending Outlook Strengthens",
@@ -310,34 +286,68 @@
         "section": "BUSINESS",
         "is_new": false,
         "summary": "Consumers expected prices to rise 3.5 percent over the next 12 months, down from 3.9 percent in October."
-      },
-      {
-        "title": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Keeps Rising",
-        "rewrite": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Keeps Rising",
-        "url": "https://www.breitbart.com/middle-east/2026/12/07/iranian-truckers-persist-as-strike-enters-third-week-inflation-keeps-rising/",
-        "source": "Breitbart",
-        "published": "2026-12-08T03:42:49+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Monday marked the sixteenth day of an ongoing strike by truck drivers throughout Iran, the product of multiple economic calamities.",
-        "image": "https://media.breitbart.com/media/2026/12/Iran-trucker-strike-640x335.jpg"
-      },
-      {
-        "title": "More jobs to go and households to rein in spending in 2027, Treasury says",
-        "rewrite": "More jobs to go and households to rein in spending in 2027, Treasury says",
-        "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T17:00:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses."
       }
     ],
     "center": [
+      {
+        "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+        "rewrite": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+        "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
+        "source": "Fox News",
+        "published": "2026-12-09T10:38:07+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/russian-shadow-tanker-002.jpg",
+        "summary": "Treasury says Viktor Baranskyi's oil network used front companies to move Iranian oil for the IRGC as new sanctions hit Moldova, Hong Kong and the UK."
+      },
+      {
+        "title": "At least 14 US Navy members died by suicide and 120 others attempted to kill themselves since outbreak of Iran war, data shows",
+        "rewrite": "At least 14 US Navy members died by suicide and 120 others attempted to kill themselves since outbreak of...",
+        "url": "https://www.dailymail.com/news/article-16354097/Navy-members-suicide-Iran-war.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-09T09:43:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true
+      },
+      {
+        "title": "White House Denies Trump Waved Off Call From Netanyahu Amid Push For Iran War Escalation",
+        "rewrite": "White House Denies Trump Waved Off Call From Netanyahu Amid Push For Iran War Escalation",
+        "url": "https://dailycaller.com/2026/12/08/white-house-denies-trump-snubbed-netanyahu-iran-war",
+        "source": "Daily Caller",
+        "published": "2026-12-09T08:00:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true
+      },
+      {
+        "title": "Zelensky makes veiled swipe at Trump's relationship with Putin and lashes out at NATO's fears conflict could escalate saying 'This is already full-scale war!'",
+        "rewrite": "Zelensky makes veiled swipe at Trump's relationship with Putin and lashes out at NATO's fears conflict...",
+        "url": "https://www.dailymail.com/news/article-16354361/zelensky-trump-relationship-putin-nato-fears-ukraine-war-escalation.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-09T05:53:57+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "In a scathing series of posts, the Ukrainian leader questioned Trump's relationship with Vladimir Putin, whom the US president last month called his 'friend' during a summit in China."
+      },
+      {
+        "title": "Is France set to betray NATO? Two leading presidential candidates want the country to step back from alliance - as Zelensky admits: 'I'm worried'",
+        "rewrite": "Is France set to betray NATO? Two leading presidential candidates want the country to step back from...",
+        "url": "https://www.dailymail.com/news/article-16353209/Is-France-set-betray-NATO-Two-leading-presidential-candidates-want-country-step-alliance-Zelensky-admits-Im-worried.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-09T00:04:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Both candidates support withdrawing from NATO's integrated military command - as France did between 1966 and 2009 - with Mélenchon pushing to ultimately leave the alliance altogether."
+      },
       {
         "title": "Trump Says Tehran Is ‘Very Much at the End of the Road’ — ‘We Don’t Need to Deal with Iran Anymore’",
         "rewrite": "Trump Says Tehran Is 'Very Much at the End of the Road' — 'We Don't Need to Deal with Iran Anymore'",
@@ -360,44 +370,7 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "image": "https://media.breitbart.com/media/2026/12/GettyImages-2308214695-640x335.png",
         "summary": "Vance said Monday that risks to US troops near the Strait of Hormuz don't yet warrant major combat, after an F-16 was lost near the strait on Friday; the pilot was rescued with minimal injuries. \"We are not in the stage of major combat operations,\" he said, adding that Trump can use military options to change that."
-      },
-      {
-        "title": "Zelensky makes veiled swipe at Trump's relationship with Putin and lashes out at NATO's fears conflict could escalate saying 'This is already full-scale war!'",
-        "rewrite": "Zelensky makes veiled swipe at Trump's relationship with Putin and lashes out at NATO's fears conflict...",
-        "url": "https://www.dailymail.com/news/article-16354361/zelensky-trump-relationship-putin-nato-fears-ukraine-war-escalation.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-09T05:53:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "In a scathing series of posts, the Ukrainian leader questioned Trump's relationship with Vladimir Putin, whom the US president last month called his 'friend' during a summit in China."
-      },
-      {
-        "title": "Is France set to betray NATO? Two leading presidential candidates want the country to step back from alliance - as Zelensky admits: 'I'm worried'",
-        "rewrite": "Is France set to betray NATO? Two leading presidential candidates want the country to step back from...",
-        "url": "https://www.dailymail.com/news/article-16353209/Is-France-set-betray-NATO-Two-leading-presidential-candidates-want-country-step-alliance-Zelensky-admits-Im-worried.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-09T00:04:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Both candidates support withdrawing from NATO's integrated military command - as France did between 1966 and 2009 - with Mélenchon pushing to ultimately leave the alliance altogether."
-      },
-      {
-        "title": "Iran’s GDP decline worse than collapse of Soviet Union, Bessent says",
-        "rewrite": "Iran's GDP decline worse than collapse of Soviet Union, Bessent says",
-        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4826402/iran-gdp-decline-worse-collapse-soviet-union-scott-bessent/",
-        "source": "Washington Examiner",
-        "published": "2026-12-09T04:38:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Iran’s gross domestic product decline from March 2026 to March 2027 is projected to be worse than the GDP decline resulting from the Soviet Union’s collapse, Treasury Secretary Scott Bessent said Tuesday."
       },
       {
         "title": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
@@ -412,28 +385,17 @@
         "summary": "Iranian clerics have endorsed Supreme Leader Mojtaba Khamenei as a \"marja\" in Shiite Islam, granting authority to issue fatwas on war and jihad."
       },
       {
-        "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-        "rewrite": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-        "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
-        "source": "Fox News",
-        "published": "2026-12-08T05:00:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council."
-      },
-      {
-        "title": "Suspected Chinese spy charged in Sydney",
-        "rewrite": "Suspected Chinese spy charged in Sydney",
-        "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820",
+        "title": "Breaking: Suppression bid flagged in Chinese spying case, court told",
+        "rewrite": "Suppression bid flagged in Chinese spying case, court told",
+        "url": "https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290",
         "source": "ABC News Australia",
-        "published": "2026-12-08T11:46:12+11:00",
+        "published": "2026-12-09T11:11:13+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "A 40-year-old Sydney man, a China-born Australian citizen since 2015, was arrested by the Counter Foreign Interference Task Force and charged with intentional foreign interference and supporting a foreign intelligence agency. He allegedly hired a private investigator to watch a Hong Kong democracy activist and was paid to spy on officials and a Buddhist leader. AFP details are due at midday."
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/c3d483b557f5d808553356f2ac28f93e?impolicy=wcms_watermark_news&cropH=225&cropW=400&xPos=0&yPos=19&width=862&height=485&imformat=generic",
+        "summary": "Federal authorities will seek to suppress information in the case of Shen Yixin, a 40-year-old Sydney accountant charged on Tuesday with spying for China, a court heard. He is accused of being paid to gather information on figures including senior government officials."
       },
       {
         "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
@@ -444,7 +406,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
       },
       {
@@ -460,30 +422,6 @@
         "summary": "Hundreds of workers return to Tahmoor Colliery almost two years after operations were suspended, as its new owners set their sights on the Whyalla Steelworks."
       },
       {
-        "title": "Search for missing Malaysia Airlines flight MH370 resumes",
-        "rewrite": "Search for missing Malaysia Airlines flight MH370 resumes",
-        "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
-        "source": "ABC News Australia",
-        "published": "2026-12-07T23:50:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found."
-      },
-      {
-        "title": "What do Australian teenagers think of the social media ban one year on?",
-        "rewrite": "What do Australian teenagers think of the social media ban one year on?",
-        "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
-        "source": "BBC News",
-        "published": "2026-12-07T22:51:28+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation."
-      },
-      {
         "title": "Scepticism remains over no-parking strategy for Hobart ferry expansion",
         "rewrite": "Scepticism remains over no-parking strategy for Hobart ferry expansion",
         "url": "https://www.abc.net.au/news/2026-12-09/river-derwent-ferry-expansion-parking-sandy-bay-lindisfarne/107474238",
@@ -492,8 +430,32 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "New ferry terminals being proposed for Greater Hobart are expected to accommodate hundreds of passengers every day, but there are no plans to provide car parking."
+      },
+      {
+        "title": "Second commissioner to be appointed to Big Build royal commission",
+        "rewrite": "Second commissioner to be appointed to Big Build royal commission",
+        "url": "https://www.abc.net.au/news/2026-12-09/victorian-government-royal-commission-changes/107478270",
+        "source": "ABC News Australia",
+        "published": "2026-12-09T10:36:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The royal commission into corruption in Victoria's Big Build will be broadened to include more unions and greater coercive powers."
+      },
+      {
+        "title": "Jess Wilson's new government unleashes on Melbourne Lord Mayor over renewed push to change date of Australia Day: 'Focus on collecting rubbish'",
+        "rewrite": "Jess Wilson's new government unleashes on Melbourne Lord Mayor over renewed push to change date of...",
+        "url": "https://www.dailymail.com/news/article-16355063/jess-wilson-melbourne-australia-day.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-09T11:58:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The Wilson government has slammed a Melbourne Council for trying to move Australia Day."
       },
       {
         "title": "Teenager accused of killing an innocent pregnant mother in a suspected high-speed street race can finally be revealed after he attempted to hide his identity",
@@ -508,19 +470,6 @@
         "summary": "A teenager accused of killing a pregnant mum and her unborn child has lost a desperate bid to keep his identity secret."
       },
       {
-        "title": "Man accused of stealing three Melbourne Cups refused bail",
-        "rewrite": "Man accused of stealing three Melbourne Cups refused bail",
-        "url": "https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282",
-        "source": "ABC News Australia",
-        "published": "2026-12-08T15:55:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/3836a4af77797d43e39e3ee0e2d21e15?impolicy=wcms_watermark_news&cropH=405&cropW=720&xPos=0&yPos=48&width=862&height=485&imformat=generic",
-        "summary": "Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies."
-      },
-      {
         "title": "Victorian commuters face $28.50 weekly public transport hit as Jess Wilson axes half-price fares",
         "rewrite": "Victorian commuters face $28.50 weekly public transport hit as Jess Wilson axes half-price fares",
         "url": "https://7news.com.au/news/vic/vic-election-2026/victorian-commuters-face-2850-weekly-public-transport-hit-as-jess-wilson-axes-half-price-fares-c-23266784",
@@ -533,28 +482,17 @@
         "summary": "Jess Wilson has confirmed the decision, admitting: ‘It will have to come to an end because the budget cannot afford it.’"
       },
       {
-        "title": "What police knew: Court to probe Dezi Freeman timeline",
-        "rewrite": "What police knew: Court to probe Dezi Freeman timeline",
-        "url": "https://www.theage.com.au/national/victoria/what-police-knew-court-to-probe-dezi-freeman-timeline-20261208-p61kht.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-08T10:52:12+11:00",
+        "title": "Man accused of stealing three Melbourne Cups refused bail",
+        "rewrite": "Man accused of stealing three Melbourne Cups refused bail",
+        "url": "https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282",
+        "source": "ABC News Australia",
+        "published": "2026-12-08T15:55:16+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": false,
-        "summary": "A coroner is set to investigate what Victoria Police knew about Dezi Freeman before they attended his Porepunkah residence, where two officers were shot dead."
-      },
-      {
-        "title": "Tracing the players behind Melbourne's illegal dumping sites",
-        "rewrite": "Tracing the players behind Melbourne's illegal dumping sites",
-        "url": "https://www.abc.net.au/news/2026-12-09/illegal-dumping-tips-criminals-demolition-waste-disposal/107408524",
-        "source": "ABC News Australia",
-        "published": "2026-12-09T05:09:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "An ABC investigation can reveal links between illegal tips on the outskirts of Melbourne and convicted criminals, demolition companies and a large waste disposal firm."
+        "image": "https://live-production.wcms.abc-cdn.net.au/3836a4af77797d43e39e3ee0e2d21e15?impolicy=wcms_watermark_news&cropH=405&cropW=720&xPos=0&yPos=48&width=862&height=485&imformat=generic",
+        "summary": "Sama Mirzaagha was already on bail for other offences when police say he stole Makybe Diva's three consecutive Melbourne Cups, an Emirates Pavilion trophy and the 1948 Caulfield Cup in a spate of robberies."
       }
     ],
     "right": [
@@ -567,32 +505,8 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The UK received its first delivery of Qatari gas loaded since the start of the Iran war, as more ships have exited key shipping lane, the Strait of Hormuz."
-      },
-      {
-        "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-        "rewrite": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-        "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
-        "source": "BBC News",
-        "published": "2026-12-09T02:46:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
-      },
-      {
-        "title": "French military deployed for the first time to dismantle 'jungle' migrant camps",
-        "rewrite": "French military deployed for the first time to dismantle 'jungle' migrant camps",
-        "url": "https://www.gbnews.com/news/migrant-crisis-french-military-deployed-first-time-dismantle-migrant-camps",
-        "source": "GB News",
-        "published": "2026-12-08T20:51:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "The French military has been deployed for the first time in an attempt to tackle France's illegal migrant crisis. The Mayor of Loon-Plage, Eric Rommel, has called in military \"reinforcements\" to help in patrols of the beaches on the French border."
       },
       {
         "title": "Andy Burnham's licence to print money as PM plots shock raid on 2.6 million Britons",
@@ -619,29 +533,76 @@
         "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales."
       },
       {
-        "title": "RAF shot down drone heading towards UK's biggest warship",
-        "rewrite": "RAF shot down drone heading towards UK's biggest warship",
-        "url": "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo",
-        "source": "BBC News",
-        "published": "2026-12-07T22:01:10+11:00",
+        "title": "French military deployed for the first time to dismantle 'jungle' migrant camps",
+        "rewrite": "French military deployed for the first time to dismantle 'jungle' migrant camps",
+        "url": "https://www.gbnews.com/news/migrant-crisis-french-military-deployed-first-time-dismantle-migrant-camps",
+        "source": "GB News",
+        "published": "2026-12-08T20:51:22+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ca3b/live/7c221ed0-f237-11f1-99b6-a35a62fa4264.jpg"
+        "summary": "The French military has been deployed for the first time in an attempt to tackle France's illegal migrant crisis. The Mayor of Loon-Plage, Eric Rommel, has called in military \"reinforcements\" to help in patrols of the beaches on the French border."
       },
       {
-        "title": "'They hate you,' Zelensky warns UK about Russia",
-        "rewrite": "'They hate you,' Zelensky warns UK about Russia",
-        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+        "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+        "rewrite": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+        "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
         "source": "BBC News",
-        "published": "2026-12-07T16:49:18+11:00",
+        "published": "2026-12-09T02:46:32+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "In a Daily Telegraph interview during his UK visit, Zelensky said Russia sees Britain as an enemy and will step up hybrid attacks, including attempts to damage London's financial markets. He urged the release of frozen Russian assets for Ukraine. It comes days after MI6 chief Blaise Metreweli warned of Russian sabotage and a fake UK-France call transcript amplified by Moscow."
+        "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
+      },
+      {
+        "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+        "rewrite": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
+        "source": "Cointelegraph",
+        "published": "2026-12-09T10:35:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "GameStop has sold all of the Bitcoin it began buying less than 18 months ago. CEO Ryan Cohen had previously pitched Bitcoin as a hedge against inflation and global money printing."
+      },
+      {
+        "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+        "rewrite": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+        "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
+        "source": "Cointelegraph",
+        "published": "2026-12-08T17:01:59.000Z",
+        "section": "MARKETS",
+        "summary": "Bitcoin held near $47,000 ahead of the Federal Reserve's rate decision, with Talos warning that thin crypto liquidity could amplify volatility around the Fed's guidance.",
+        "slot": "column",
+        "urgent": false,
+        "is_new": true
+      },
+      {
+        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "rewrite": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+        "source": "Cointelegraph",
+        "published": "2026-12-08T18:14:25.000Z",
+        "section": "MARKETS",
+        "summary": "The US Labor Department finalised a rule setting out how retirement-plan fiduciaries should evaluate alternative investments, including crypto, in 401(k)s. Employers are not required to offer them.",
+        "slot": "column",
+        "urgent": false,
+        "is_new": true
+      },
+      {
+        "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+        "rewrite": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+        "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+        "source": "Cointelegraph",
+        "published": "2026-12-08T08:31:57.000Z",
+        "section": "MARKETS",
+        "summary": "US spot Bitcoin ETFs took in a net $214 million on Monday, as inflows to Fidelity's fund outweighed about $120 million of withdrawals from BlackRock's IBIT.",
+        "slot": "column",
+        "urgent": false,
+        "is_new": true
       },
       {
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -667,40 +628,40 @@
         "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends."
       },
       {
-        "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-        "rewrite": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-        "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
-        "source": "Cointelegraph",
-        "published": "2026-12-07T22:38:28+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses."
-      },
-      {
-        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-        "rewrite": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-        "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
-        "source": "Cointelegraph",
-        "published": "2026-12-07T19:40:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion."
-      },
-      {
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "rewrite": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "rewrite": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
         "source": "BBC News",
-        "published": "2026-12-07T15:25:00+11:00",
+        "published": "2026-12-09T03:51:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
+        "section": "TECHNOLOGY",
         "is_new": false,
-        "summary": "Investors in major Asian financial hubs can now trade US shares during their own business hours as near round-the-clock trading of Wall Street stocks begins."
+        "summary": "The US Justice Department has indicted Chinese national Shuwei 'Sam' Shao, who prosecutors say worked for Singapore's Megaspeed to get servers with Nvidia chips into China in breach of export rules. His own electronics firm is allegedly tied to China's military. Nvidia says it is cooperating with authorities."
+      },
+      {
+        "title": "China’s Semiconductor Export Value Explodes Despite Tame Growth In Shipping Volume",
+        "rewrite": "China's Semiconductor Export Value Explodes Despite Tame Growth In Shipping Volume",
+        "url": "https://dailycaller.com/2026/12/08/china-exported-just-3-more-chips-their-total-value-more-than-doubled",
+        "source": "Daily Caller",
+        "published": "2026-12-09T03:31:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "China’s chip export value more than doubled through November, even as Huawei said it couldn’t make enough AI computing equipment to meet demand at home."
+      },
+      {
+        "title": "Limit 'dangerous' AI, says Microsoft boss",
+        "rewrite": "Limit 'dangerous' AI, says Microsoft boss",
+        "url": "https://news.sky.com/story/limit-dangerous-ai-says-microsoft-boss-as-burnham-discusses-risks-with-openai-13621547",
+        "source": "Sky News UK",
+        "published": "2026-12-09T00:48:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "New laws are needed to ensure the most advanced AI models receive face compulsory safety testing, a senior Microsoft executive has said."
       },
       {
         "title": "North Koreans told to use app to donate for warships",
@@ -713,30 +674,6 @@
         "section": "TECHNOLOGY",
         "is_new": false,
         "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
-      },
-      {
-        "title": "China’s Semiconductor Export Value Explodes Despite Tame Growth In Shipping Volume",
-        "rewrite": "China's Semiconductor Export Value Explodes Despite Tame Growth In Shipping Volume",
-        "url": "https://dailycaller.com/2026/12/08/china-exported-just-3-more-chips-their-total-value-more-than-doubled",
-        "source": "Daily Caller",
-        "published": "2026-12-09T03:31:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "China’s chip export value more than doubled through November, even as Huawei said it couldn’t make enough AI computing equipment to meet demand at home."
-      },
-      {
-        "title": "Limit 'dangerous' AI, says Microsoft boss",
-        "rewrite": "Limit 'dangerous' AI, says Microsoft boss",
-        "url": "https://news.sky.com/story/limit-dangerous-ai-says-microsoft-boss-as-burnham-discusses-risks-with-openai-13621547",
-        "source": "Sky News UK",
-        "published": "2026-12-09T00:48:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "New laws are needed to ensure the most advanced AI models receive face compulsory safety testing, a senior Microsoft executive has said."
       },
       {
         "title": "Nasa publishes first images of the Universe from new space telescope",
@@ -763,28 +700,40 @@
         "summary": "The American tech giant has made the first payment following a record £1.1billion settlement of a copyright class action lawsuit in the US."
       },
       {
-        "title": "Innocent man was wrongly stopped by police after facial recognition technology mistakenly identified him",
-        "rewrite": "Innocent man was wrongly stopped by police after facial recognition technology mistakenly identified him",
-        "url": "https://www.dailymail.com/news/article-16351373/Innocent-police-facial-recognition-technology.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-08T02:29:14+11:00",
+        "title": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
+        "rewrite": "New York Times Sues Elon Musk's SpaceX Over Grok AI, Alleging Copyright Infringement",
+        "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/",
+        "source": "Variety",
+        "published": "2026-12-09T05:39:25+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
+        "section": "ENTERTAINMENT",
         "is_new": false,
-        "summary": "Police swooped on the man in Southampton, Hampshire, after cameras incorrectly identified him."
+        "summary": "The New York Times filed a 41-page copyright suit in federal court in Northern California against SpaceX's AI unit, alleging Grok was trained on and reproduces its stories without permission. It follows the paper's suit against OpenAI; SpaceX did not immediately comment."
       },
       {
-        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "rewrite": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
-        "source": "BBC News",
-        "published": "2026-12-08T01:50:45+11:00",
+        "title": "Mad Max director George Miller quits AFI to create new film body",
+        "rewrite": "Mad Max director George Miller quits AFI to create new film body",
+        "url": "https://www.abc.net.au/news/2026-12-09/george-miller-aacta-afi/107478418",
+        "source": "ABC News Australia",
+        "published": "2026-12-09T10:33:15+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "The two Musk-led companies said they could not agree terms, including valuation, ending talks that began in October; each is worth more than $1 trillion. Tesla shares fell 11.8% after the announcement. Analysts said Tesla's committee was free to reject a deal driven by SpaceX, which Musk controls."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "The Mad Max director says the Australian Film Institute in its current state is not \"effective\" or \"viable\"."
+      },
+      {
+        "title": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
+        "rewrite": "Warner Bros. Sets First-Look Deal With 'The Batman' Filmmaker Matt Reeves and His 6th & Idaho Banner",
+        "url": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+        "source": "Variety",
+        "published": "2026-12-09T10:24:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner. The production company, which Reeves runs with partner Lynn Harris, has a separate television deal with Warner Bros."
       },
       {
         "title": "Neon Acquires Julius Onah’s Jean-Michel Basquiat Biopic ‘Samo Lives’",
@@ -795,7 +744,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Neon has acquired worldwide rights to Julius Onah’s “Samo Lives,” which chronicles the life and career of artist Jean-Michel Basquiat. Onah directed the film and co-wrote the script with Peter Glanz."
       },
       {
@@ -807,32 +756,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said."
-      },
-      {
-        "title": "‘Outlander: Blood of My Blood’ Renewed for Season 3 at Starz",
-        "rewrite": "'Outlander: Blood of My Blood' Renewed for Season 3 at Starz",
-        "url": "https://variety.com/2026/tv/news/outlander-blood-of-my-blood-renewed-season-3-starz-1236968987/",
-        "source": "Variety",
-        "published": "2026-12-09T05:24:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "“Outlander: Blood of My Blood” has been renewed for Season 3 at Starz. The second season of the prequel series originally debuted in September, with the finale airing on Nov. 27. Production on the third season is slated to begin in 2027 in the Scottish Highlands."
-      },
-      {
-        "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-        "rewrite": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-        "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o",
-        "source": "BBC News",
-        "published": "2026-12-08T02:58:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
         "is_new": false,
-        "summary": "Christopher Nolan's The Odyssey leads with nine nominations, including best drama film, director and best actor for Matt Damon. The Invite and La Bola Negra follow with seven each, and Beef tops TV with five. Winners are named in Los Angeles on 10 January, ahead of the Oscars in March."
+        "summary": "Skydance is poised to spend some $30 billion on content in 2027 — but with respect to movies, the newly merged company will be writing checks with more “discipline,” chairman and CEO David Ellison said."
       },
       {
         "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
@@ -845,30 +770,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California."
-      },
-      {
-        "title": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in ‘The Corrections’ at Netflix",
-        "rewrite": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in 'The Corrections' at Netflix",
-        "url": "https://variety.com/2026/tv/news/alden-ehrenreich-the-corrections-netflix-1236969009/",
-        "source": "Variety",
-        "published": "2026-12-09T05:36:49+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Alden Ehrenreich has joined the cast of the upcoming Netflix series adaptation of “The Corrections.” Ehrenreich will star opposite previously announced leads Meryl Streep and Kevin Kline. Based on the novel of the same name by Jonathan Franzen, the series was originally announced with Streep attached back in April."
       }
     ]
   },
   "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ocasio-cortez-november.jpg",
   "image_source_url": "https://www.foxnews.com/politics/alexandria-ocasio-cortez-announces-senate-campaign",
   "counts": {
-    "total": 70,
+    "total": 63,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 18,
-      "right": 25
+      "left": 18,
+      "center": 17,
+      "right": 23
     },
     "feeds_ok": 43,
     "feeds_failed": 7

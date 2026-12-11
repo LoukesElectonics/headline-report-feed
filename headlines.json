@@ -2,36 +2,36 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Friday, 11 December 2026",
-    "display": "Friday, December 11, 2026  5:59 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-11T05:59:41.096344+11:00",
-    "time": "5:59 AM AEDT",
+    "display": "Friday, December 11, 2026  11:59 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-11T11:59:16.597741+11:00",
+    "time": "11:59 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed to boost defences in European exclave",
-    "rewrite": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed...",
-    "url": "https://www.dailymail.com/news/article-16360405/Putin-planning-station-40-000-troops-Kaliningrad-Zelensky-warns-hours-Russian-leader-vowed-boost-defences-European-exclave.html?ns_campaign=1490",
-    "source": "Daily Mail",
-    "published": "2026-12-11T04:50:56+11:00",
+    "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+    "rewrite": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+    "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+    "source": "Fox Business",
+    "published": "2026-12-11T06:52:40+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "WORLD",
-    "is_new": false,
-    "summary": "Zelensky said Ukrainian military intelligence obtained internal Russian documents showing plans for a new combined-arms army of more than 40,000 personnel in Kaliningrad, up from about 3,000 troops there now. His warning came hours after Putin used his annual televised Q&A to say Moscow would strengthen its military posture in the Baltic exclave."
+    "section": "MARKETS",
+    "is_new": true,
+    "summary": "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday as an AI-funding sell-off collided with fears of more Fed rate hikes. The S&P 500 slid 2.91% and the Nasdaq 3.03%, with Nvidia down 5.46% and Microsoft 3.56%."
   },
   "featured": [
     {
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "rewrite": "US inflation steady at 3.7% - here's what is happening with prices",
-      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-      "source": "BBC News",
-      "published": "2026-12-11T01:37:50+11:00",
+      "title": "House passes latest Iran war powers resolution in rebuke to Trump",
+      "rewrite": "House passes latest Iran war powers resolution in rebuke to Trump",
+      "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
+      "source": "Washington Examiner",
+      "published": "2026-12-11T10:18:06+11:00",
       "slot": "featured",
       "urgent": false,
-      "section": "BUSINESS",
-      "is_new": false,
-      "summary": "Annual US consumer price inflation held at 3.7% in the year to November, unchanged from the previous reading. Sharply lower petrol prices pulled prices down during the month itself. The figures follow the Federal Reserve's second rate rise this year, with inflation still well above its 2% target."
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "The House voted 213-208 on Thursday to direct President Trump to end the war with Iran, its fourth such resolution in the final weeks of the Republican-controlled Congress. Republicans Massie, Fitzpatrick, Mace and Davidson backed it, three fewer GOP defectors than last time."
     },
     {
       "title": "Government to cut spending by $13 billion, but almost none of it this year",
@@ -73,6 +73,66 @@
   "columns": {
     "left": [
       {
+        "title": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
+        "rewrite": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
+        "url": "https://nypost.com/2026/12/10/us-news/luigi-mangione-in-solitary-confinement-after-allegedly-smuggling-usb-drive-inside-notorious-brooklyn-jail/",
+        "source": "New York Post",
+        "published": "2026-12-11T10:27:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Confessed healthcare CEO killer Luigi Mangione was recently moved to solitary confinement at his notorious Brooklyn jail, sources told The Post."
+      },
+      {
+        "title": "Ex-NYC Mayor Adams fined $25K for using aide as his personal property manager on taxpayers’ dime",
+        "rewrite": "Ex-NYC Mayor Adams fined $25K for using aide as his personal property manager on taxpayers' dime",
+        "url": "https://nypost.com/2026/12/10/us-news/ex-nyc-mayor-adams-fined-25k-for-using-aide-as-property-manager/",
+        "source": "New York Post",
+        "published": "2026-12-11T10:24:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Gladys Miranda performed personal tasks that included cleaning Adams’ courtyard, collecting tenant rent checks and coordinating rat mitigation at his Bed-Stuy townhouse."
+      },
+      {
+        "title": "NYC attorneys push to delay trial for 15-year-old girl charged in subway attack",
+        "rewrite": "NYC attorneys push to delay trial for 15-year-old girl charged in subway attack",
+        "url": "https://www.washingtonexaminer.com/news/crime/4830591/attorneys-push-delay-trial-15-year-old-nyc-subway-murder/",
+        "source": "Washington Examiner",
+        "published": "2026-12-11T10:11:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New York City prosecutors are attempting to delay the trial for a 15-year-old girl charged in the deadly attack on a Brooklyn chef in family court on Thursday. Prosecutors asked for more time to obtain and review additional evidence — including the autopsy report, grand jury minutes, and subpoenaed records—before moving forward with the trial."
+      },
+      {
+        "title": "Trump administration asks Supreme Court to strike federal court’s revival of TPS for Venezuela",
+        "rewrite": "Trump administration asks Supreme Court to strike federal court's revival of TPS for Venezuela",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/",
+        "source": "Washington Examiner",
+        "published": "2026-12-11T09:21:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The Trump administration urged the Supreme Court on Thursday to halt a federal appeals court’s ruling earlier this week that would force them to revive temporary protected status for Venezuela, despite the high court ruling earlier this year that the administration’s termination of TPS is largely unreviewable by courts."
+      },
+      {
+        "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
+        "rewrite": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
+        "url": "https://www.foxnews.com/politics/kamala-harris-backs-aoc-senate-bid-vows-help-any-way-she-can",
+        "source": "Fox News",
+        "published": "2026-12-11T06:05:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Kamala Harris says she is ready to help Alexandria Ocasio-Cortez \"any way\" she can, urging donors to support AOC's campaign for Senate in New York."
+      },
+      {
         "title": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls disgusting insult at court... days after trying to punch Daily Mail photographer",
         "rewrite": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls disgusting insult...",
         "url": "https://www.dailymail.com/news/article-16360629/Mother-orange-haired-girl-15-charged-connection-NYC-subway-stomping-hurls-disgusting-insult-court-days-trying-punch-Daily-Mail-photographer.html?ns_campaign=1490",
@@ -81,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Mary Ann Gay drew fresh outrage at Brooklyn Family Court on Thursday, where her 15-year-old daughter faces an attempted assault charge over the subway attack on chef Jacky Liang. It came days after she tried to punch a Daily Mail photographer."
       },
       {
@@ -93,7 +153,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Trump said Thursday that Alexandria Ocasio-Cortez will 'most likely' win the New York Senate seat Chuck Schumer is vacating in 2028. The New York Democrat announced her Senate run earlier this week."
       },
       {
@@ -105,7 +165,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "NYC Mayor Zohran Mamdani apologised on Wednesday for waiting a week to condemn the killing of Jie Cai 'Jacky' Liang, who died after an assault on a Brooklyn subway. He had been criticised for not mentioning the attack at a 'Tax the Rich' rally."
       },
       {
@@ -117,7 +177,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Justice Samuel Alito warned deportation challenges 'could go on forever' if challengers prevail, as the Supreme Court weighs the Trump administration's policy of deporting migrants to third countries."
       },
       {
@@ -217,18 +277,6 @@
         "summary": "Megaspeed denies Shuwei Shao ever worked for the firm as the Justice Department alleges he shipped Nvidia GPUs to China, violating U.S. export controls."
       },
       {
-        "title": "Report suggests Zohran Mamdani is being urged to ‘stress-test’ 2028 bid: Is there any legal shot?",
-        "rewrite": "Report suggests Zohran Mamdani is being urged to 'stress-test' 2028 bid: Is there any legal shot?",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4828109/report-suggests-zohran-mamdani-urges-stress-test-for-legal-avenue-to-2028-bid/",
-        "source": "Washington Examiner",
-        "published": "2026-12-10T05:00:31+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York City Mayor Zohran Mamdani is reportedly fielding calls to test the waters on whether he could run for president, raising questions about the Constitution’s block on those not born U.S. citizens sitting in the White House."
-      },
-      {
         "title": "Family of boy, 16, who jumped to his death at elite NYC Catholic school sues over ‘recklessness and negligence’",
         "rewrite": "Family of boy, 16, who jumped to his death at elite NYC Catholic school sues over 'recklessness and...",
         "url": "https://nypost.com/2026/12/09/us-news/regis-high-school-sued-by-nyc-family-of-boy-who-died-after-jumping-from-5th-floor/",
@@ -241,52 +289,28 @@
         "summary": "The death was a \"direct result\" of the \"carelessness, recklessness, and negligence\" of the school and its staff, according to a lawsuit filed in Manhattan Supreme Court on Nov. 23."
       },
       {
-        "title": "Supreme Court issues key ruling over Blockbuster-era rental privacy law in first opinion of the term",
-        "rewrite": "Supreme Court issues key ruling over Blockbuster-era rental privacy law in first opinion of the term",
-        "url": "https://www.washingtonexaminer.com/news/supreme-court/4828002/supreme-court-key-ruling-blockbuster-era-rental-privacy-law-first-opinion-of-the-term/",
-        "source": "Washington Examiner",
-        "published": "2026-12-10T03:48:34+11:00",
+        "title": "Nvidia interim CEO gets handed $35m after stepping up into Jensen Huang's CEO seat for just 11 days",
+        "rewrite": "Nvidia interim CEO gets handed $35m after stepping up into Jensen Huang's CEO seat for just 11 days",
+        "url": "https://www.dailymail.com/news/article-16360779/Nvidia-interim-CEO-payout.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-11T09:17:37+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Supreme Court issued its first opinion of the term on Wednesday: a unanimous ruling that a 1988 law designed to protect the privacy of consumers’ video rental history from Blockbuster applies to people who…"
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Colette Kress has been Nvidia's interim CEO since Jensen Huang resigned on November 11 following revelations of extramarital affairs. The Daily Mail reports she is in line for a $35m payout after 11 days in the role."
       },
       {
-        "title": "AOC rakes in $2M overnight in bid to claim Schumer’s coveted New York Senate seat",
-        "rewrite": "AOC rakes in $2M overnight in bid to claim Schumer's coveted New York Senate seat",
-        "url": "https://www.foxnews.com/politics/aoc-rakes-2m-overnight-bid-claim-schumers-coveted-new-york-senate-seat",
-        "source": "Fox News",
-        "published": "2026-12-10T02:07:04+11:00",
+        "title": "US inflation steady at 3.7% - here's what is happening with prices",
+        "rewrite": "US inflation steady at 3.7% - here's what is happening with prices",
+        "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+        "source": "BBC News",
+        "published": "2026-12-11T01:37:50+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
+        "section": "BUSINESS",
         "is_new": false,
-        "summary": "Alexandria Ocasio-Cortez's Senate campaign says it raised $2 million in its first day, with donations from all 62 New York counties and 9,000 volunteers."
-      },
-      {
-        "title": "Democrat-appointed judges seemingly flout SCOTUS ruling to keep Venezuelans in US",
-        "rewrite": "Democrat-appointed judges seemingly flout SCOTUS ruling to keep Venezuelans in US",
-        "url": "https://www.theblaze.com/news/clinton-obama-and-biden-judges-flout-scotus-ruling-revive-temporary-protected-status-for-venezuelans",
-        "source": "The Blaze",
-        "published": "2026-12-10T02:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A three-judge 9th Circuit panel of Democrat appointees on Tuesday again delayed the end of temporary protected status for about 600,000 Venezuelans, keeping it alive into 2027. DHS general counsel James Percival said the court had defied the Supreme Court, which ruled in June that judges can't review non-constitutional challenges to TPS decisions."
-      },
-      {
-        "title": "DOJ seeks to dismiss Navarro conviction in blow to Trump adviser’s legal gambit",
-        "rewrite": "DOJ seeks to dismiss Navarro conviction in blow to Trump adviser's legal gambit",
-        "url": "https://www.washingtonexaminer.com/news/justice/4827303/doj-navarro-conviction-legal-gambit/",
-        "source": "Washington Examiner",
-        "published": "2026-12-09T12:42:44+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Justice Department moved Tuesday to vacate White House trade adviser Peter Navarro's contempt-of-Congress conviction, over his objections. Dismissal could end his bid for a Supreme Court ruling shielding presidential aides from congressional subpoenas."
+        "summary": "Annual US consumer price inflation held at 3.7% in the year to November, unchanged from the previous reading. Sharply lower petrol prices pulled prices down during the month itself. The figures follow the Federal Reserve's second rate rise this year, with inflation still well above its 2% target."
       },
       {
         "title": "Breaking: Albanese confirms M Resources as Whyalla preferred bidder",
@@ -315,6 +339,18 @@
     ],
     "center": [
       {
+        "title": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed to boost defences in European exclave",
+        "rewrite": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed...",
+        "url": "https://www.dailymail.com/news/article-16360405/Putin-planning-station-40-000-troops-Kaliningrad-Zelensky-warns-hours-Russian-leader-vowed-boost-defences-European-exclave.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-11T04:50:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Zelensky said Ukrainian military intelligence obtained internal Russian documents showing plans for a new combined-arms army of more than 40,000 personnel in Kaliningrad, up from about 3,000 troops there now. His warning came hours after Putin used his annual televised Q&A to say Moscow would strengthen its military posture in the Baltic exclave."
+      },
+      {
         "title": "Kyiv puts former Zelensky spokeswoman on wanted list on charges of treason",
         "rewrite": "Kyiv puts former Zelensky spokeswoman on wanted list on charges of treason",
         "url": "https://www.washingtonexaminer.com/news/world/4829650/kyiv-puts-former-zelensky-spokeswoman-wanted-list-treason/",
@@ -323,7 +359,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ukraine has put Iuliia Mendel, President Zelensky's former spokeswoman and once a prominent government ally, on its wanted list on treason charges. Mendel has been at odds with Kyiv since early 2025 and has grown increasingly outspoken."
       },
       {
@@ -335,7 +371,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Officials fear Iran-linked criminal networks are behind a growing wave of terror plots across Europe, with synagogues, Jewish communities and military sites among alleged targets. A 26-year-old Iraqi national was charged in Sweden on Tuesday with plotting attacks."
       },
       {
@@ -347,7 +383,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Russian government documents obtained by Fox News Digital show a directive to expand nuclear financing and oil and gas deals with Iran after the war began."
       },
       {
@@ -435,18 +471,6 @@
         "summary": "Iran ordered a nationwide one-day shutdown of government offices and public institutions on Wednesday, citing a flu surge and the need to conserve fuel. Schools and universities moved online. Gas shortages have worsened under sanctions and US-Israeli strikes on energy infrastructure, and Tehran warns winter will be worse."
       },
       {
-        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "rewrite": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-        "source": "BBC News",
-        "published": "2026-12-09T13:56:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "At least 13 people were injured when Riyadh's 300m Kingdom Tower was damaged in a Houthi attack on Tuesday night, Saudi authorities said. The Saudi-led coalition said two Houthi missiles were intercepted; it was not clear whether debris or another projectile hit the tower. The Houthis had warned they would target it."
-      },
-      {
         "title": "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
         "rewrite": "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
         "url": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540",
@@ -532,6 +556,30 @@
         "image": "https://live-production.wcms.abc-cdn.net.au/5ffb4d625cb9f2c959bbb56bdc19ed95?impolicy=wcms_watermark_news&cropH=1147&cropW=2039&xPos=793&yPos=1315&width=862&height=485&imformat=generic"
       },
       {
+        "title": "Police hunt for gunman after man shot during confrontation in Drouin, Victoria",
+        "rewrite": "Police hunt for gunman after man shot during confrontation in Drouin, Victoria",
+        "url": "https://7news.com.au/news/vic/police-hunt-for-gunman-after-man-shot-during-confrontation-in-drouin-victoria-c-23284031",
+        "source": "7News Victoria",
+        "published": "2026-12-11T10:50:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A 37-year-old man is in a serious but stable condition with upper-body injuries after being shot during a confrontation at a Longwarry Rd property in Drouin, about 100km east of Melbourne, at about 4.15am Friday. Police are hunting the gunman."
+      },
+      {
+        "title": "What Victoria's constitution says about privatising Melbourne's sewerage",
+        "rewrite": "What Victoria's constitution says about privatising Melbourne's sewerage",
+        "url": "https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024",
+        "source": "ABC News Australia",
+        "published": "2026-12-11T10:49:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The Victorian government's plan to privatise Melbourne's sewerage assets in a 90-year lease would likely require law reforms to ensure absolute clarity for any commercial arrangement, experts say."
+      },
+      {
         "title": "Two private schools, prestigious tennis club impacted by Glen Waverley rail line plan",
         "rewrite": "Two private schools, prestigious tennis club impacted by Glen Waverley rail line plan",
         "url": "https://www.theage.com.au/national/victoria/two-private-schools-prestigious-tennis-club-impacted-by-glen-waverley-rail-line-plan-20261211-p61kxw.html?ref=rss",
@@ -540,7 +588,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.ffx.io/images/$zoom_0.3026%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_41/t_crop_custom/q_86%2Cf_auto/55521bdd0e88b9e6e5b388a0db60c3a51b42152e",
         "summary": "A transport plan would merge Kooyong and Heyington stations on the Glen Waverley line into a single stop. St Kevin's College and Kooyong Lawn Tennis Club, each served by one of those stations now, would be among those affected."
       },
@@ -567,30 +615,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Australia’s highest court has found the Victorian government failed in its duties to public housing tenants when it made a sudden announcement to demolish their homes."
-      },
-      {
-        "title": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
-        "rewrite": "Fresh food runs out at Melbourne Woolworths as supermarket battles cyber crisis",
-        "url": "https://www.dailymail.com/news/article-16358133/woolworths-cyberattack-melbourne-stores-shelves.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-10T09:50:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Fresh food has started to run low at some Woolworths stores in Melbourne."
-      },
-      {
-        "title": "FBI agents wearing cyber taskforce uniforms raid house in Victoria's east",
-        "rewrite": "FBI agents wearing cyber taskforce uniforms raid house in Victoria's east",
-        "url": "https://www.abc.net.au/news/2026-12-10/fbi-raid-in-morwell-victoria-police-cyber-taskforce/107479554",
-        "source": "ABC News Australia",
-        "published": "2026-12-10T09:25:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Australian police and the FBI spent several hours searching the home but did not reveal the purpose or whether anyone was arrested."
       }
     ],
     "right": [
@@ -627,7 +651,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Nigel Farage vowed to block Prime Minister Andy Burnham's plan to fund the BBC with a universal household charge, which would add about £150 to council tax bills in place of the £180 licence fee. Reform UK has threatened a Supreme Court challenge."
       },
       {
@@ -668,6 +692,18 @@
         "summary": "Police were alerted on Friday to a girl receiving medical treatment following an incident on a small boat in the Channel"
       },
       {
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "rewrite": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+        "source": "Cointelegraph",
+        "published": "2026-12-11T08:29:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
+      },
+      {
         "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
         "rewrite": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
         "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
@@ -676,7 +712,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Nasdaq plans a tokenized stock trading venue for 2027 that would let listed companies decide whether and how their shares are tokenized while preserving shareholder rights."
       },
       {
@@ -688,7 +724,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin fell to about $47,000, erasing its pre-Fed rally to $51,000 as US inflation data and the Fed's outlook fuelled a broader sell-off across risk assets."
       },
       {
@@ -728,16 +764,16 @@
         "summary": "Donald Trump's devoted aide Natalie Harp emailed members of the Federal Reserve's board of governors over the weekend to demand an interest rate cut."
       },
       {
-        "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-        "rewrite": "Ethereum's post-quantum testnet hums along 18 hours after launch",
-        "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
-        "source": "Cointelegraph",
-        "published": "2026-12-09T16:44:07+11:00",
+        "title": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+        "rewrite": "Putin's cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+        "url": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+        "source": "Fox News",
+        "published": "2026-12-11T08:31:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Ethereum's post-quantum testnet has run smoothly for 18 hours since launch. Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing block finalisation."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities."
       },
       {
         "title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
@@ -748,7 +784,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Two analysts explain how the smuggling trade in advanced American AI chips works and why Chinese buyers go to extreme lengths to obtain them."
       },
       {
@@ -812,16 +848,16 @@
         "summary": "JPMorgan's Jamie Dimon, Goldman Sachs' David Solomon and IBM's chief executive are set to join Vice President JD Vance and Jay Clayton at a White House roundtable on AI security."
       },
       {
-        "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
-        "rewrite": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
-        "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
-        "source": "Fox News",
-        "published": "2026-12-09T13:53:09+11:00",
+        "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
+        "rewrite": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
+        "url": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/",
+        "source": "Variety",
+        "published": "2026-12-11T10:33:11+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "The CIA is reportedly sharing top-secret intelligence on China's AI advances and espionage threats with OpenAI, Anthropic, Google, Meta and xAI, a shift in how US spy agencies work with private tech firms."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "TelevisaUnivision has named its chief financial officer, Juan Pablo Newman, as CEO. He succeeds Daniel Alegre, who is stepping down."
       },
       {
         "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
@@ -832,7 +868,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary, but the filming turned out to be an elaborate TV prank. He says it left him angry and embarrassed."
       },
       {
@@ -844,7 +880,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "In a recent interview, director Quentin Tarantino complained that there are no 'real men' left in Hollywood."
       },
       {
@@ -882,28 +918,16 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "Scott Clifton is returning to “General Hospital,” reprising the role of Dillon Quartermaine nearly two decades after he last played it. Dillon became Clifton’s breakout role when he joined the cast of “General Hospital” in 2003."
-      },
-      {
-        "title": "Jeremy Leven, ‘The Notebook’ Screenwriter and ‘Don Juan DeMarco’ Writer-Director, Dies at 85",
-        "rewrite": "Jeremy Leven, 'The Notebook' Screenwriter and 'Don Juan DeMarco' Writer-Director, Dies at 85",
-        "url": "https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/",
-        "source": "Hollywood Reporter",
-        "published": "2026-12-09T16:39:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Jeremy Leven, who wrote 'The Notebook' and wrote and directed 'Don Juan DeMarco', has died at 85. His credits also included 'The Legend of Bagger Vance', 'My Sister's Keeper', 'Alex and Emma' and 'Real Steel'."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+  "image_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1",
+  "image_source_url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
   "counts": {
-    "total": 73,
+    "total": 75,
     "featured": 4,
     "columns": {
-      "left": 20,
+      "left": 22,
       "center": 23,
       "right": 25
     },

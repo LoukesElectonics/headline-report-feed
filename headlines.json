@@ -1,77 +1,102 @@
 {
   "title": "THE NEWS REPORT",
   "generated": {
-    "date": "Friday, 11 December 2026",
-    "display": "Friday, December 11, 2026  6:04 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-11T18:04:48.301469+11:00",
-    "time": "6:04 PM AEDT",
+    "date": "Saturday, 12 December 2026",
+    "display": "Saturday, December 12, 2026  6:05 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-12T06:05:08.946084+11:00",
+    "time": "6:05 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
-    "rewrite": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
-    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-    "source": "BBC News",
-    "published": "2026-12-11T08:51:00+11:00",
+    "title": "TRUMP: PUTIN AGREES TO NEW YEAR AND ORTHODOX CHRISTMAS CEASE-FIRES, 3,404-PRISONER SWAP",
+    "rewrite": "TRUMP: PUTIN AGREES TO NEW YEAR AND ORTHODOX CHRISTMAS CEASE-FIRES, 3,404-PRISONER SWAP",
+    "url": "https://nypost.com/2026/12/11/us-news/trump-announces-holiday-cease-fires-between-russia-ukraine-after-call-with-putin/",
+    "source": "New York Post",
+    "published": "2026-12-12T04:22:58+11:00",
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
     "is_new": true,
-    "summary": "Gadi Eisenkot, Israel's former military chief, has chaired his first cabinet meeting as prime minister, saying he would work for all citizens. His minority government won a Knesset confidence vote 58-50 on Thursday, ending Benjamin Netanyahu's run as Israel's longest-serving prime minister. Hundreds celebrated in Tel Aviv, and Donald Trump congratulated Eisenkot."
+    "summary": "Putin agreed to cease-fires from 31 Dec to 2 Jan and from 6 to 8 Jan after a 'very productive' call, Trump said, and a 3,404-person prisoner swap agreed in Abu Dhabi is finalised. Trump has also asked for a Western Christmas pause from 24 to 26 Dec, which he said both sides are considering."
   },
   "featured": [
     {
-      "title": "Mid-year budget delivers $13.2bn in savings, led by NDIS freeze",
-      "rewrite": "Mid-year budget delivers $13.2bn in savings, led by NDIS freeze",
-      "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244",
-      "source": "ABC News Australia",
-      "published": "2026-12-11T08:30:23+11:00",
-      "slot": "featured",
+      "title": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
+      "rewrite": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy's firm",
+      "url": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm",
+      "source": "Fox News",
+      "published": "2026-12-12T06:00:54+11:00",
+      "slot": "featured:1",
       "urgent": false,
-      "section": "AUSTRALIA",
+      "section": "US",
       "is_new": true,
-      "summary": "Treasurer Jim Chalmers's mid-year budget update delivers $13.2 billion in net savings, including $3.5 billion from freezing NDIS participant plans and price caps for one year. The home battery subsidy will be halved and then scrapped in 2030. Treasury forecasts inflation will stay above 3 per cent for all of 2027, and the update offers little new cost-of-living relief."
+      "summary": "Commerce did not blacklist Megaspeed, a Singapore firm accused of diverting Nvidia Blackwell chips to China, until about 17 months after Nvidia cut it off in June 2025. A former Commerce export-control official told Fox the delay under Howard Lutnick may have aimed to keep Nvidia from leaving the US."
     },
     {
-      "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-      "rewrite": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
-      "source": "Fox Business",
-      "published": "2026-12-11T06:52:40+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "MARKETS",
-      "is_new": false,
-      "summary": "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday as an AI-funding sell-off collided with fears of more Fed rate hikes. The S&P 500 slid 2.91% and the Nasdaq 3.03%, with Nvidia down 5.46% and Microsoft 3.56%."
-    },
-    {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in border systems breach",
-      "rewrite": "Harry, Meghan and ex-PMs' passports appear to have been exposed in border systems breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "rewrite": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
       "source": "BBC News",
-      "published": "2026-12-11T14:02:59+11:00",
-      "slot": "featured",
+      "published": "2026-12-12T05:47:24+11:00",
+      "slot": "featured:1",
       "urgent": false,
-      "section": "UK",
+      "section": "WORLD",
       "is_new": true,
-      "summary": "The UK government says it is urgently investigating after security researcher Eaton Zveare shared redacted documents that appear to include passports of the Duke and Duchess of Sussex, the Duke of Edinburgh and ex-PMs Tony Blair and Boris Johnson. He says he exploited flaws in six countries' immigration systems, now fixed. The BBC could not independently verify the documents."
+      "summary": "Officials now say 29 people were killed across Ukraine on Friday, including 20 on a bus hit by a Russian strike in Zaporizhzhia and three senior officers killed in a Kyiv car bombing. Hours later, Trump and Putin floated holiday ceasefires; Kyiv has not commented."
     },
     {
-      "title": "House passes latest Iran war powers resolution in rebuke to Trump",
-      "rewrite": "House passes latest Iran war powers resolution in rebuke to Trump",
-      "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
-      "source": "Washington Examiner",
-      "published": "2026-12-11T10:18:06+11:00",
-      "slot": "featured",
+      "title": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
+      "rewrite": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
+      "url": "https://www.breitbart.com/middle-east/2026/12/11/u-s-says-iran-lost-35-billion-in-oil-revenue-from-hormuz-blockade-so-far/",
+      "source": "Breitbart",
+      "published": "2026-12-12T03:30:10+11:00",
+      "slot": "featured:1",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "CENTCOM commander Adm. Brad Cooper says Iran has lost as much as $35 billion in oil revenue to the US blockade in the Strait of Hormuz. The rial has fallen to around 3 million per dollar and truckers are striking over inflation."
+    },
+    {
+      "title": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
+      "rewrite": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+      "source": "BBC News",
+      "published": "2026-12-11T08:51:00+11:00",
+      "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
       "is_new": false,
-      "summary": "The House voted 213-208 on Thursday to direct President Trump to end the war with Iran, its fourth such resolution in the final weeks of the Republican-controlled Congress. Republicans Massie, Fitzpatrick, Mace and Davidson backed it, three fewer GOP defectors than last time."
+      "summary": "Gadi Eisenkot, Israel's former military chief, has chaired his first cabinet meeting as prime minister, saying he would work for all citizens. His minority government won a Knesset confidence vote 58-50 on Thursday, ending Benjamin Netanyahu's run as Israel's longest-serving prime minister. Hundreds celebrated in Tel Aviv, and Donald Trump congratulated Eisenkot."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Joe Concha says AOC has ‘zero accomplishments’ and calls for Democratic challenger",
+        "rewrite": "Joe Concha says AOC has 'zero accomplishments' and calls for Democratic challenger",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4831204/aoc-zero-accomplishments-joe-concha/",
+        "source": "Washington Examiner",
+        "published": "2026-12-12T03:36:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/032426_WEX_OCASIO_CORTEZ-10.jpg?resize=1200,683",
+        "summary": "Washington Examiner columnist Joe Concha said on Fox News's Hannity that there 'really isn't much competition' for Alexandria Ocasio-Cortez in New York's Senate race, arguing Democrats should field a challenger given her 'zero accomplishments'."
+      },
+      {
+        "title": "Revealed: Abdul El-Sayed, in Deleted Posts, Slammed JD Vance for 'Pimping' Himself To Get Rich With a Memoir. Now the Senator-Elect Has a Multimillion-Dollar Book Deal.",
+        "rewrite": "Revealed: Abdul El-Sayed, in Deleted Posts, Slammed JD Vance for 'Pimping' Himself To Get Rich With a...",
+        "url": "https://freebeacon.com/democrats/revealed-abdul-el-sayed-in-deleted-posts-slammed-jd-vance-for-pimping-himself-to-get-rich-with-a-memoir-now-the-senator-elect-has-a-multimillion-dollar-book-deal/",
+        "source": "Washington Free Beacon",
+        "published": "2026-12-11T21:00:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Michigan's incoming Democratic senator Abdul El-Sayed has a book deal with a multimillion-dollar advance, the Free Beacon reports. In deleted posts he had attacked JD Vance for 'pimping' himself to make a fortune from his memoir, and he is now taking heat for the apparent double standard."
+      },
       {
         "title": "Shutdown threat dims as Senate poised to pass make-or-break funding bill before deadline",
         "rewrite": "Shutdown threat dims as Senate poised to pass make-or-break funding bill before deadline",
@@ -81,129 +106,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Senate is poised to pass a narrow House funding bill before Friday's deadline, which would avert a government shutdown. Republicans abandoned a larger package of year-end priorities after Senate Democrats blocked it, leaving the House-passed stopgap as the main option."
-      },
-      {
-        "title": "Rushdie's attacker praises Hezbollah before judge adds 10 years to his sentence",
-        "rewrite": "Rushdie's attacker praises Hezbollah before judge adds 10 years to his sentence",
-        "url": "https://nypost.com/2026/12/11/us-news/salman-rushdie-attacker-hadi-matar-praised-hezbollah-before-ny-federal-prison-sentencing/",
-        "source": "New York Post",
-        "published": "2026-12-11T12:32:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Hadi Matar, 29, was sentenced to an additional 10 years in federal prison, on top of his 25-year state sentence, for the 2022 stabbing of Salman Rushdie. Before sentencing he praised the Iran-backed group Hezbollah, saying it \"fights for freedom, liberty and justice\", and cast himself as a martyr."
-      },
-      {
-        "title": "Trump administration terminating deportation protections for migrants from Lebanon",
-        "rewrite": "Trump administration terminating deportation protections for migrants from Lebanon",
-        "url": "https://nypost.com/2026/12/10/us-news/trump-admin-terminating-deportation-protections-for-migrants-from-lebanon/",
-        "source": "New York Post",
-        "published": "2026-12-11T07:19:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Homeland Security Secretary Markwayne Mullin said TPS for Lebanese migrants will be revoked in 60 days, saying Lebanon no longer meets the law's requirements. DHS estimates about 727 Lebanese migrants currently hold the status, which gives temporary deportation protection and work authorisation."
-      },
-      {
-        "title": "Trump administration revokes American Bar Association's recognition as law school accreditor",
-        "rewrite": "Trump administration revokes American Bar Association's recognition as law school accreditor",
-        "url": "https://www.breitbart.com/politics/2026/12/10/trump-administration-revokes-federal-recognition-of-american-bar-association-as-law-school-accreditor/",
-        "source": "Breitbart",
-        "published": "2026-12-11T11:52:07+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "The Department of Education terminated federal recognition of the ABA's law school accreditation council, effective immediately. It cited more than two dozen instances of noncompliance with federal regulations and concerns over DEI policies, and said the council lacked enough independence from the wider ABA."
-      },
-      {
-        "title": "Gavin Newsom's former chief of staff sentenced to two years in prison for fraud",
-        "rewrite": "Gavin Newsom's former chief of staff sentenced to two years in prison for fraud",
-        "url": "https://www.dailymail.com/news/article-16360989/Gavin-Newsom-former-aide-prison.html",
-        "source": "Daily Mail",
-        "published": "2026-12-11T12:58:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Dana Williamson, who served as chief of staff to California Governor Gavin Newsom, was sentenced to two years in prison for fraud and stealing campaign funds. Republicans seized on the sentence as evidence of corruption in California's Democratic political establishment."
-      },
-      {
-        "title": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
-        "rewrite": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
-        "url": "https://nypost.com/2026/12/10/us-news/3-teens-busted-in-another-nyc-subway-attack-sources/",
-        "source": "New York Post",
-        "published": "2026-12-11T09:33:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A 23-year-old man was pushed to the ground and kicked, including in the chest, by three teenagers on the L train platform at First Avenue and 14th Street in Manhattan on Thursday afternoon. He was taken to hospital with chest pain and listed in stable condition. Police compared the attack to the deadly assault on chef Jacky Liang last month."
-      },
-      {
-        "title": "Haley Stevens says el Sayed book deal ‘slap in the face to my people’",
-        "rewrite": "Haley Stevens says el Sayed book deal ‘slap in the face to my people’",
-        "url": "https://www.washingtonexaminer.com/news/house/4830843/haley-stevens-el-sayed-book-deal/",
-        "source": "Washington Examiner",
-        "published": "2026-12-11T15:23:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/08/AP26217175872671.jpg?resize=1200,683",
-        "summary": "Outgoing Rep. Haley Stevens (D-MI) called Sen.-elect Abdul el Sayed's book deal a \"slap in the face\" and introduced a bill that would bar congressional officials from signing book advances unless they donate the profit to charity. Stevens lost to el Sayed in the Democratic primary and later endorsed Republican Mike Rogers for the Senate seat."
-      },
-      {
-        "title": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
-        "rewrite": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
-        "url": "https://nypost.com/2026/12/10/us-news/luigi-mangione-in-solitary-confinement-after-allegedly-smuggling-usb-drive-inside-notorious-brooklyn-jail/",
-        "source": "New York Post",
-        "published": "2026-12-11T10:27:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Confessed healthcare CEO killer Luigi Mangione was recently moved to solitary confinement at his notorious Brooklyn jail, sources told The Post."
-      },
-      {
-        "title": "Ex-NYC Mayor Adams fined $25K for using aide as his personal property manager on taxpayers’ dime",
-        "rewrite": "Ex-NYC Mayor Adams fined $25K for using aide as his personal property manager on taxpayers’ dime",
-        "url": "https://nypost.com/2026/12/10/us-news/ex-nyc-mayor-adams-fined-25k-for-using-aide-as-property-manager/",
-        "source": "New York Post",
-        "published": "2026-12-11T10:24:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Gladys Miranda performed personal tasks that included cleaning Adams’ courtyard, collecting tenant rent checks and coordinating rat mitigation at his Bed-Stuy townhouse."
-      },
-      {
-        "title": "NYC attorneys push to delay trial for 15-year-old girl charged in subway attack",
-        "rewrite": "NYC attorneys push to delay trial for 15-year-old girl charged in subway attack",
-        "url": "https://www.washingtonexaminer.com/news/crime/4830591/attorneys-push-delay-trial-15-year-old-nyc-subway-murder/",
-        "source": "Washington Examiner",
-        "published": "2026-12-11T10:11:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York City prosecutors are attempting to delay the trial for a 15-year-old girl charged in the deadly attack on a Brooklyn chef in family court on Thursday. Prosecutors asked for more time to obtain and review additional evidence — including the autopsy report, grand jury minutes, and subpoenaed records—before moving forward with the trial."
-      },
-      {
-        "title": "Trump administration asks Supreme Court to strike federal court’s revival of TPS for Venezuela",
-        "rewrite": "Trump administration asks Supreme Court to strike federal court’s revival of TPS for Venezuela",
-        "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/",
-        "source": "Washington Examiner",
-        "published": "2026-12-11T09:21:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The Trump administration urged the Supreme Court on Thursday to halt a federal appeals court’s ruling earlier this week that would force them to revive temporary protected status for Venezuela, despite the high court ruling earlier this year that the administration’s termination of TPS is largely unreviewable by courts."
       },
       {
         "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
@@ -218,18 +122,6 @@
         "summary": "Kamala Harris says she is ready to help Alexandria Ocasio-Cortez \"any way\" she can, urging donors to support AOC's campaign for Senate in New York."
       },
       {
-        "title": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls disgusting insult at court... days after trying to punch Daily Mail photographer",
-        "rewrite": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls disgusting insult at court... days after trying to punch Daily Mail photographer",
-        "url": "https://www.dailymail.com/news/article-16360629/Mother-orange-haired-girl-15-charged-connection-NYC-subway-stomping-hurls-disgusting-insult-court-days-trying-punch-Daily-Mail-photographer.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-11T05:29:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Mary Ann Gay drew fresh outrage at Brooklyn Family Court on Thursday, where her 15-year-old daughter faces an attempted assault charge over the subway attack on chef Jacky Liang. It came days after she tried to punch a Daily Mail photographer."
-      },
-      {
         "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
         "rewrite": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
         "url": "https://www.foxnews.com/politics/trump-predicts-aoc-most-likely-become-senator-gives-her-lot-credit",
@@ -242,40 +134,148 @@
         "summary": "Trump said Thursday that Alexandria Ocasio-Cortez will 'most likely' win the New York Senate seat Chuck Schumer is vacating in 2028. The New York Democrat announced her Senate run earlier this week."
       },
       {
-        "title": "Mamdani apologizes for late response to subway killing",
-        "rewrite": "Mamdani apologizes for late response to subway killing",
-        "url": "https://www.washingtonexaminer.com/news/crime/4829882/mamdani-apologizes-late-response-subway-killing/",
-        "source": "Washington Examiner",
-        "published": "2026-12-11T03:55:53+11:00",
+        "title": "Unearthed clip shows woke NYC mayor blaming Asians for worsening 'anti-black racism,' as anger mounts over Chinese chef's stomping murder on subway",
+        "rewrite": "Unearthed clip shows woke NYC mayor blaming Asians for worsening 'anti-black racism,' as anger mounts over...",
+        "url": "https://www.dailymail.com/news/article-16360057/Mamdani-clip-blaming-Asians-anti-black-racism-anger-Jacky-Liang-NYC-murder.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-11T15:06:09+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "NYC Mayor Zohran Mamdani apologised on Wednesday for waiting a week to condemn the killing of Jie Cai 'Jacky' Liang, who died after an assault on a Brooklyn subway. He had been criticised for not mentioning the attack at a 'Tax the Rich' rally."
+        "is_new": true,
+        "summary": "Critics are circulating an old clip of Mayor Zohran Mamdani discussing Asian Americans and anti-black racism, arguing he has long put black Americans' concerns ahead of Asian Americans'. It comes amid anger over the fatal subway stomping of Chinese chef Jacky Liang."
       },
       {
-        "title": "Alito warns deportation battles ‘could go on forever’ if challengers prevail",
-        "rewrite": "Alito warns deportation battles ‘could go on forever’ if challengers prevail",
-        "url": "https://www.foxnews.com/politics/alito-warns-deportation-battles-could-go-forever-if-challengers-prevail",
-        "source": "Fox News",
-        "published": "2026-12-11T03:22:39+11:00",
+        "title": "Man charged with punching baby in face in Brooklyn mall released on bail",
+        "rewrite": "Man charged with punching baby in face in Brooklyn mall released on bail",
+        "url": "https://thepostmillennial.com/news/man-charged-with-punching-baby-in-face-in-brooklyn-mall-released-on-bail",
+        "source": "The Post Millennial",
+        "published": "2026-12-12T03:08:36+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "Justice Samuel Alito warned deportation challenges 'could go on forever' if challengers prevail, as the Supreme Court weighs the Trump administration's policy of deporting migrants to third countries."
+        "is_new": true,
+        "summary": "Suspect Louissaint was released Tuesday after his arraignment, with a judge setting $10,000 cash bail and a $40,000 bond. He is charged over the alleged punch to a baby's face in a Brooklyn mall."
       },
       {
-        "title": "Vance says ‘I don’t know’ about 2028 run, details meeting with el Sayed",
-        "rewrite": "Vance says ‘I don’t know’ about 2028 run, details meeting with el Sayed",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4829251/vance-i-dont-know-2028-run-meeting-el-sayed/",
+        "title": "House passes latest Iran war powers resolution in rebuke to Trump",
+        "rewrite": "House passes latest Iran war powers resolution in rebuke to Trump",
+        "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
         "source": "Washington Examiner",
-        "published": "2026-12-10T14:32:24+11:00",
+        "published": "2026-12-11T10:18:06+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Asked by Sean Hannity on Fox News, Vance said \"I don't know\" about running in 2028 and that he will think about it seriously in the new year, weighing what is best for his four young children. He warned a Democratic win could bring open borders and defunded police, and described a \"polite conversation\" with Michigan Sen.-elect Abdul el Sayed."
+        "summary": "The House voted 213-208 on Thursday to direct President Trump to end the war with Iran, its fourth such resolution in the final weeks of the Republican-controlled Congress. Republicans Massie, Fitzpatrick, Mace and Davidson backed it, three fewer GOP defectors than last time."
+      },
+      {
+        "title": "SCOTUS Seems Tired of Lower Courts Meddling in Deportations",
+        "rewrite": "SCOTUS Seems Tired of Lower Courts Meddling in Deportations",
+        "url": "https://www.realclearpolitics.com/supreme-court/links/scotus-seems-tired-of-lower-courts-meddling-in-deportations-2026-12-11",
+        "source": "RealClearPolitics",
+        "published": "2026-12-12T01:26:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "At oral argument, Supreme Court justices questioned the Trump administration's deportation procedures but appeared more troubled that lower courts could delay third-country removals indefinitely, according to the DC Examiner analysis."
+      },
+      {
+        "title": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair erupts in dramatic NYC courtroom showdown over child support",
+        "rewrite": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair erupts in dramatic NYC...",
+        "url": "https://www.dailymail.com/news/article-16362841/Elon-Musk-Ashley-St-Clair-New-York-court-son.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T03:50:24+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Elon Musk, 55, appeared in Manhattan Supreme Court on Friday in his ongoing child-support dispute with Ashley St. Clair, the mother of his son."
+      },
+      {
+        "title": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls insult at court... days after trying to punch Daily Mail photographer",
+        "rewrite": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls insult at court......",
+        "url": "https://www.dailymail.com/news/article-16360629/Mother-orange-haired-girl-15-charged-connection-NYC-subway-stomping-hurls-disgusting-insult-court-days-trying-punch-Daily-Mail-photographer.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-11T18:33:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Mary Ann Gay drew fresh outrage at Brooklyn Family Court on Thursday, where her 15-year-old daughter faces an attempted assault charge over the subway attack on chef Jacky Liang. It came days after she tried to punch a Daily Mail photographer."
+      },
+      {
+        "title": "LA man opens fire on burglars trying to break into his Hollywood Hills home — as his mother calls 911",
+        "rewrite": "LA man opens fire on burglars trying to break into his Hollywood Hills home — as his mother calls 911",
+        "url": "https://nypost.com/2026/12/11/us-news/hollywood-hills-man-opens-fire-on-would-be-burglars-as-mother-calls-911/",
+        "source": "New York Post",
+        "published": "2026-12-12T02:45:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A homeowner fired at burglars trying to break into his Hollywood Hills home on Thursday night while his mother called police."
+      },
+      {
+        "title": "Rushdie's attacker praises Hezbollah before judge adds 10 years to his sentence",
+        "rewrite": "Rushdie's attacker praises Hezbollah before judge adds 10 years to his sentence",
+        "url": "https://nypost.com/2026/12/11/us-news/salman-rushdie-attacker-hadi-matar-praised-hezbollah-before-ny-federal-prison-sentencing/",
+        "source": "New York Post",
+        "published": "2026-12-11T12:32:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Hadi Matar, 29, was sentenced to an additional 10 years in federal prison, on top of his 25-year state sentence, for the 2022 stabbing of Salman Rushdie. Before sentencing he praised the Iran-backed group Hezbollah, saying it \"fights for freedom, liberty and justice\", and cast himself as a martyr."
+      },
+      {
+        "title": "Trump administration terminating deportation protections for migrants from Lebanon",
+        "rewrite": "Trump administration terminating deportation protections for migrants from Lebanon",
+        "url": "https://nypost.com/2026/12/10/us-news/trump-admin-terminating-deportation-protections-for-migrants-from-lebanon/",
+        "source": "New York Post",
+        "published": "2026-12-11T07:19:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Homeland Security Secretary Markwayne Mullin said TPS for Lebanese migrants will be revoked in 60 days, saying Lebanon no longer meets the law's requirements. DHS estimates about 727 Lebanese migrants currently hold the status, which gives temporary deportation protection and work authorisation."
+      },
+      {
+        "title": "Trump administration revokes American Bar Association's recognition as law school accreditor",
+        "rewrite": "Trump administration revokes American Bar Association's recognition as law school accreditor",
+        "url": "https://www.breitbart.com/politics/2026/12/10/trump-administration-revokes-federal-recognition-of-american-bar-association-as-law-school-accreditor/",
+        "source": "Breitbart",
+        "published": "2026-12-11T11:52:07+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The Department of Education terminated federal recognition of the ABA's law school accreditation council, effective immediately. It cited more than two dozen instances of noncompliance with federal regulations and concerns over DEI policies, and said the council lacked enough independence from the wider ABA."
+      },
+      {
+        "title": "Gavin Newsom's former chief of staff sentenced to two years in prison for fraud",
+        "rewrite": "Gavin Newsom's former chief of staff sentenced to two years in prison for fraud",
+        "url": "https://www.dailymail.com/news/article-16360989/Gavin-Newsom-former-aide-prison.html",
+        "source": "Daily Mail",
+        "published": "2026-12-11T12:58:52+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Dana Williamson, who served as chief of staff to California Governor Gavin Newsom, was sentenced to two years in prison for fraud and stealing campaign funds. Republicans seized on the sentence as evidence of corruption in California's Democratic political establishment."
+      },
+      {
+        "title": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
+        "rewrite": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
+        "url": "https://nypost.com/2026/12/10/us-news/3-teens-busted-in-another-nyc-subway-attack-sources/",
+        "source": "New York Post",
+        "published": "2026-12-11T09:33:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "A 23-year-old man was pushed to the ground and kicked, including in the chest, by three teenagers on the L train platform at First Avenue and 14th Street in Manhattan on Thursday afternoon. He was taken to hospital with chest pain and listed in stable condition. Police compared the attack to the deadly assault on chef Jacky Liang last month."
       },
       {
         "title": "AOC took campaign cash from accused 1983 Senate office bomber and Weather Underground founder Bill Ayers",
@@ -290,16 +290,28 @@
         "summary": "Disclosures first reported by the Free Beacon show Bill Ayers gave Ocasio-Cortez's campaigns $462 between 2020 and 2024, and Susan Rosenberg, once charged over the 1983 bombing of the Capitol's Senate wing, gave $225 in 2020. The report comes days after AOC announced a 2028 Senate run; her office did not immediately respond."
       },
       {
-        "title": "Nvidia interim CEO gets handed $35m after stepping up into Jensen Huang's CEO seat for just 11 days",
-        "rewrite": "Nvidia interim CEO gets handed $35m after stepping up into Jensen Huang's CEO seat for just 11 days",
-        "url": "https://www.dailymail.com/news/article-16360779/Nvidia-interim-CEO-payout.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-11T09:17:37+11:00",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "rewrite": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+        "source": "BBC News",
+        "published": "2026-12-10T21:10:25+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
         "is_new": false,
-        "summary": "Colette Kress has been Nvidia's interim CEO since Jensen Huang resigned on November 11 following revelations of extramarital affairs. The Daily Mail reports she is in line for a $35m payout after 11 days in the role."
+        "summary": "Filings show Huang's base pay cut from $1.5m to $1 with no bonuses until 2028 after his reinstatement, and that he forfeited $189m in share awards when he quit. Nvidia warned it may face large fines and restate past results over chip shipments, as probes focus on sales to Singapore's Megaspeed."
+      },
+      {
+        "title": "Mid-year budget shows there are no easy inflation remedies",
+        "rewrite": "Mid-year budget shows there are no easy inflation remedies",
+        "url": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "ABC analysis says the mid-year budget update was a fizzer rather than an inflation destroyer, but it probably isn't making inflation worse."
       },
       {
         "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -314,31 +326,43 @@
         "summary": "Annual US consumer price inflation held at 3.7% in the year to November, unchanged from the previous reading. Sharply lower petrol prices pulled prices down during the month itself. The figures follow the Federal Reserve's second rate rise this year, with inflation still well above its 2% target."
       },
       {
-        "title": "Breaking: Albanese confirms M Resources as Whyalla preferred bidder",
-        "rewrite": "Breaking: Albanese confirms M Resources as Whyalla preferred bidder",
-        "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
-        "source": "ABC News Australia",
-        "published": "2026-12-10T11:49:45+11:00",
+        "title": "Cyberattacks hit state unemployment websites nationwide — amid alleged increase in dead claimants",
+        "rewrite": "Cyberattacks hit state unemployment websites nationwide — amid alleged increase in dead claimants",
+        "url": "https://www.theblaze.com/news/unemployment-services-labor-dept-attack",
+        "source": "The Blaze",
+        "published": "2026-12-12T05:18:57+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Prime Minister Anthony Albanese has confirmed M Resources as the preferred bidder for the Whyalla steelworks."
+        "is_new": true,
+        "summary": "Unemployment websites went down across the US, and a government insider says the Labor Department learned this week of cyberattacks on its systems dating back to 4 December. The department has also allegedly seen a spike in claims made in the names of dead people."
       },
       {
-        "title": "Yale Study Finds Broad Support for Consumer Spending, Challenging ‘K-Shaped’ Narrative",
-        "rewrite": "Yale Study Finds Broad Support for Consumer Spending, Challenging ‘K-Shaped’ Narrative",
-        "url": "https://www.breitbart.com/economy/2026/12/09/yale-study-finds-broad-support-for-consumer-spending-challenging-k-shaped-narrative/",
-        "source": "Breitbart",
-        "published": "2026-12-10T05:21:12+11:00",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "rewrite": "US regulators push ahead with crypto rules before Democrats take control",
+        "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+        "source": "Cointelegraph",
+        "published": "2026-12-11T08:14:54+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": false,
-        "summary": "American consumer spending has been supported by households across the income distribution, according to a new Yale Budget Lab study that challenges claims the economy is increasingly being carried by the wealthy. The highest-income tenth of households accounts for nearly"
+        "is_new": true,
+        "summary": "US regulators are advancing rules on stablecoins, crypto custody and crypto in retirement investments before Democrats take control, as the industry faces an uncertain regulatory outlook for 2027."
       }
     ],
     "center": [
+      {
+        "title": "The secret Ukrainian drone that destroyed the Kerch Bridge: Inside the jet-powered kamikaze UAV that blew up Putin's $3.6bn link to Crimea",
+        "rewrite": "The secret Ukrainian drone that destroyed the Kerch Bridge: Inside the jet-powered kamikaze UAV that blew...",
+        "url": "https://www.dailymail.com/news/article-16362817/The-secret-Ukrainian-drone-destroyed-Kerch-Bridge-Inside-jet-powered-kamikaze-UAV-blew-Putins-3-6bn-link-Crimea.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T05:43:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "President Zelensky credited the jet-powered Palianytsia kamikaze drone with destroying Russia's $3.6bn bridge to Crimea. Almost nothing about the drone or its capabilities has been officially released."
+      },
       {
         "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi attacks rock kingdom",
         "rewrite": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi attacks rock kingdom",
@@ -348,7 +372,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Crown Prince Mohammed bin Salman will skip President Trump's G20 summit in Miami and stay in Saudi Arabia to oversee efforts to protect the kingdom amid attacks by Iran-backed Houthi militants. A Houthi strike on Riyadh's Kingdom Tower left 13 people injured."
       },
       {
@@ -360,7 +384,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Fourteen people died in Wednesday's Ukrainian drone strike on Taganrog in Russia's Rostov region, with nine still missing and 69 hospitalised, Governor Yuri Slyusar said. It is one of the deadliest Ukrainian strikes on Russia since the war began; Ukraine's military said its target was the Atlant-Aero drone plant."
       },
       {
@@ -413,64 +437,41 @@
         "summary": "Russian government documents obtained by Fox News Digital show a directive to expand nuclear financing and oil and gas deals with Iran after the war began."
       },
       {
-        "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
-        "rewrite": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
-        "url": "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones",
-        "source": "Fox News",
-        "published": "2026-12-10T12:04:22+11:00",
+        "title": "Higher taxes, NDIS freeze drive 'responsible' mid-year budget",
+        "rewrite": "Higher taxes, NDIS freeze drive 'responsible' mid-year budget",
+        "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244",
+        "source": "ABC News Australia",
+        "published": "2026-12-11T08:30:23+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
+        "section": "AUSTRALIA",
         "is_new": false,
-        "summary": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if."
+        "image": "https://live-production.wcms.abc-cdn.net.au/3f91047b9ef3da3c02e1385436945f29?impolicy=wcms_watermark_news&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "Treasurer Jim Chalmers's mid-year budget update delivers $13.2 billion in net savings, including $3.5 billion from freezing NDIS participant plans and price caps for one year. The home battery subsidy will be halved and then scrapped in 2030. Treasury forecasts inflation will stay above 3 per cent for all of 2027, and the update offers little new cost-of-living relief."
       },
       {
-        "title": "We don't hate British people, Russia insists after Zelensky's warning - but says 'UK government must change course'",
-        "rewrite": "We don't hate British people, Russia insists after Zelensky's warning - but says 'UK government must change course'",
-        "url": "https://www.dailymail.com/news/article-16357781/British-people-Russia-Zelensky-UK-government.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-10T10:19:39+11:00",
+        "title": "The $7 billion search for answers to Defence's drone problem",
+        "rewrite": "The $7 billion search for answers to Defence's drone problem",
+        "url": "https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T06:03:11+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The Ukrainian President said that the UK was Moscow's 'enemy', adding: 'When we speak on any level about [peace] negotiations...you have to know that first, Russia hates us. Hates me.'"
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Defence is testing newly developed high-powered lasers alongside old-fashioned machine guns on the Rockhampton coastline as it looks for ways to counter drones, part of a $7 billion effort."
       },
       {
-        "title": "Rep. Jason Crow introduces NDAA amendment to halt funding for Iran war",
-        "rewrite": "Rep. Jason Crow introduces NDAA amendment to halt funding for Iran war",
-        "url": "https://www.washingtonexaminer.com/news/house/4828827/jason-crow-ndaa-amendment-halt-funding-iran-war/",
-        "source": "Washington Examiner",
-        "published": "2026-12-10T09:46:55+11:00",
+        "title": "'Sick and tired' of inquiries, First Nations leaders want action on racism",
+        "rewrite": "'Sick and tired' of inquiries, First Nations leaders want action on racism",
+        "url": "https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T05:53:32+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Rep. Jason Crow (D-CO) introduced an amendment to the National Defense Authorization Act to cut off funding for the war with Iran, an issue left unaddressed by the current iteration. Democrats’ central complaint about the NDAA was the lack of restrictions on the Iran war, provisions Republicans rejected in negotiations."
-      },
-      {
-        "title": "Rubio slams Zelensky as ‘ungrateful’ over claim that US doesn’t want Ukraine to win",
-        "rewrite": "Rubio slams Zelensky as ‘ungrateful’ over claim that US doesn’t want Ukraine to win",
-        "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4828381/rubio-zelensky-ungrateful-us-ukraine-win/",
-        "source": "Washington Examiner",
-        "published": "2026-12-10T05:57:24+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Secretary of State Marco Rubio called Volodymyr Zelensky's remark that the US isn't rooting for Kyiv to win \"an ungrateful statement\" at a State Department briefing on Wednesday. Zelensky had told Politico that Washington is mistaken to think Putin can be brought to the negotiating table. Rubio also hit lawmakers who resist US military funding while demanding more aid for Ukraine."
-      },
-      {
-        "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
-        "rewrite": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
-        "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
-        "source": "Fox News",
-        "published": "2026-12-10T05:35:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "IAEA chief Rafael Grossi says inspectors have lost continuity of knowledge on Iran's enriched uranium, with Qatar and Pakistan mediating talks with Trump."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "First Nations leaders are demanding 'urgent' action on a racism inquiry's recommendations. Organisers of the Boorloo/Perth Invasion Day rally say it will go ahead next month and they 'will not be silenced'."
       },
       {
         "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
@@ -481,8 +482,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/034f/live/bf69fbd0-f50d-11f1-8182-3d078ed85d92.jpg",
+        "is_new": false,
         "summary": "Anthony Albanese has reassured Australians his government is well prepared to deal with cyber attacks after hacks targeted a government department and kept the country's largest supermarket offline. He said he will raise the issue with tech leaders at the G20 summit in Miami."
       },
       {
@@ -494,7 +494,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A register holding the personal information of family law practitioners, used to verify mediators for separating couples, has been hit in the latest of a wave of cyber attacks. The attorney-general's department is the latest target, and its response says practitioners may wish to review their existing safety arrangements."
       },
       {
@@ -506,7 +506,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "NT senator Jacinta Nampijinpa Price has been ordered to pay about $500,000 in legal costs to land council boss Lesley Turner, who successfully sued her for defamation. The Federal Court found she defamed him by accusing him of \"unprofessional conduct\" in a 2024 media release; with her own legal fees she could be out of pocket by more than $1 million."
       },
       {
@@ -518,44 +518,33 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Federal Court dismissed two appeals against the federal environment minister's approval of a 40-year extension of Woodside's North West Shelf gas project, which would keep it operating until 2070. Woodside says the judgment gives it certainty to keep supplying reliable energy, and attention now turns to its $30 billion bid to reach the Browse gas field."
       },
       {
-        "title": "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
-        "rewrite": "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
-        "url": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540",
-        "source": "ABC News Australia",
-        "published": "2026-12-10T16:35:46+11:00",
+        "title": "‘St Kilda would have done the same’: How Melbourne honoured Bondi victims one year on",
+        "rewrite": "'St Kilda would have done the same': How Melbourne honoured Bondi victims one year on",
+        "url": "https://www.theage.com.au/national/victoria/st-kilda-would-have-done-the-same-how-melbourne-honoured-bondi-victims-one-year-on-20261211-p61ljk.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-12-11T16:54:46+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Anthony Albanese prides himself on the unity of the Labor caucus, but some within the party are starting to reassess that approach, particularly around the issue of a tax on gas exports."
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://static.ffx.io/images/$zoom_0.2121%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/44e384b075782e4981f2f8e7d718d33f89eca342",
+        "summary": "About 250 people gathered at St Kilda beach on Friday, with hundreds more around Australia, to swim or paddle out in memory of those killed in the Bondi terror attack on 14 December last year. Organisers expect it to become a national tradition."
       },
       {
-        "title": "Former CFMEU boss accused of circumventing union ban",
-        "rewrite": "Former CFMEU boss accused of circumventing union ban",
-        "url": "https://www.abc.net.au/news/2026-12-10/qld-cfmeu-michael-ravbar-allegations-union-work-ban/107484304",
-        "source": "ABC News Australia",
-        "published": "2026-12-10T15:41:45+11:00",
+        "title": "How one Melbourne detective sparked a global sting that rescued 20 children",
+        "rewrite": "How one Melbourne detective sparked a global sting that rescued 20 children",
+        "url": "https://www.theage.com.au/national/victoria/how-one-melbourne-detective-sparked-a-global-sting-that-rescued-20-children-20261212-p61kzy.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-12-12T05:30:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Queensland's commission of inquiry into the CFMEU has heard Michael Ravbar used a \"simple contrivance\" to carry out work for another union while barred from doing so."
-      },
-      {
-        "title": "The ABC visited an alleged spy's office in Singapore. No-one was there",
-        "rewrite": "The ABC visited an alleged spy's office in Singapore. No-one was there",
-        "url": "https://www.abc.net.au/news/2026-12-10/alleged-spy-for-china-network-singapore-office-is-unoccupied/107478756",
-        "source": "ABC News Australia",
-        "published": "2026-12-10T11:03:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Within an office complex located in the historic heart of Singapore's finance hub sit two offices linked to separate spy allegations in Australia and America."
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A Melbourne detective's work exposed a TikTok 'philanthropist' who claimed to 50,000 followers that he saved disadvantaged children while allegedly selling infants to a global abuse network. The resulting international sting rescued 20 children."
       },
       {
         "title": "Bystanders disarm knife-wielding man on busy Coburg street in Melbourne's north",
@@ -566,7 +555,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bystanders disarmed a shirtless man wielding a knife on Moreland Road in Coburg about 2:15pm on Friday, after witnesses reported him acting erratically. The Islamic Council of Victoria supplied vision of the incident and said the bystanders were members of a nearby mosque who had been attending Friday prayers."
       },
       {
@@ -578,20 +567,8 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A 31-year-old Wyndham Vale man was found with critical injuries in a car park off Coburns Road in Harkness, near the Melton Football Netball Club, shortly before 8:30pm on Thursday, and died. Witnesses described injuries consistent with a severe bashing, and the Homicide Squad is treating the death as suspicious."
-      },
-      {
-        "title": "Pregnant 14-year-old avoids jail over fatal bashing of Sunshine grocer",
-        "rewrite": "Pregnant 14-year-old avoids jail over fatal bashing of Sunshine grocer",
-        "url": "https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416",
-        "source": "ABC News Australia",
-        "published": "2026-12-11T15:47:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "A pregnant 14-year-old girl was given a six-month youth supervision order over her role in the fatal bashing of Sunshine grocer Van Viet Truong, 60, who died in August after trying to stop youths robbing his friend's store. She pleaded guilty to theft and affray."
       },
       {
         "title": "Police hunt for gunman after man shot during confrontation in Drouin, Victoria",
@@ -604,22 +581,46 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "A 37-year-old man is in a serious but stable condition with upper-body injuries after being shot during a confrontation at a Longwarry Rd property in Drouin, about 100km east of Melbourne, at about 4.15am Friday. Police are hunting the gunman."
-      },
-      {
-        "title": "Two private schools, prestigious tennis club impacted by Glen Waverley rail line plan",
-        "rewrite": "Two private schools, prestigious tennis club impacted by Glen Waverley rail line plan",
-        "url": "https://www.theage.com.au/national/victoria/two-private-schools-prestigious-tennis-club-impacted-by-glen-waverley-rail-line-plan-20261211-p61kxw.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-11T05:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A transport plan would merge Kooyong and Heyington stations on the Glen Waverley line into a single stop. St Kevin's College and Kooyong Lawn Tennis Club, each served by one of those stations now, would be among those affected.",
-        "image": "https://static.ffx.io/images/$zoom_0.3026%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_41/t_crop_custom/q_86%2Cf_auto/55521bdd0e88b9e6e5b388a0db60c3a51b42152e"
       }
     ],
     "right": [
+      {
+        "title": "Lawyer representing Labour minister says defining a woman is 'impossible'",
+        "rewrite": "Lawyer representing Labour minister says defining a woman is 'impossible'",
+        "url": "https://www.gbnews.com/news/trans-lawyer-labour-defining-woman-impossible",
+        "source": "GB News",
+        "published": "2026-12-12T02:00:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://www.gbnews.com/media-library/belfast-high-court.png?id=68907892&width=1200&height=600&coordinates=0%2C43%2C0%2C57",
+        "summary": "Lawyers for Labour minister Sir Chris Bryant told Belfast High Court that defining a woman is 'impossible', warning the Government is being dragged into 'unchartered territory'."
+      },
+      {
+        "title": "US vice president JD Vance condemns 'socialist' NHS as 'worst' in the world saying patients are 'miserable'",
+        "rewrite": "US vice president JD Vance condemns 'socialist' NHS as 'worst' in the world saying patients are 'miserable'",
+        "url": "https://www.dailymail.com/news/article-16362185/US-vice-president-JD-Vance-condemns-socialist-NHS-worst-world-saying-patients-miserable.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T03:12:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "JD Vance, expected to run for president in 2028, called the NHS the 'worst' health system in the world and branded it 'socialism', saying its patients are 'miserable'."
+      },
+      {
+        "title": "Motorists 'bear the brunt' of fuel price rises as petrol retailers hike profits during Iran war",
+        "rewrite": "Motorists 'bear the brunt' of fuel price rises as petrol retailers hike profits during Iran war",
+        "url": "https://www.gbnews.com/lifestyle/cars/motorists-bear-brunt-fuel-price-rises-petrol-retailers-profits-iran-war",
+        "source": "GB News",
+        "published": "2026-12-11T14:41:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "The RAC says UK petrol retailers have 'sought to reward themselves with higher margins' as fuel prices climb during the Iran war, leaving motorists to bear the cost."
+      },
       {
         "title": "Streeting announces £3.85bn RAF Typhoon investment to make war 'less likely'",
         "rewrite": "Streeting announces £3.85bn RAF Typhoon investment to make war 'less likely'",
@@ -629,7 +630,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Defence Secretary Wes Streeting announced a decade-long £3.85 billion contract with BAE Systems to maintain RAF Typhoons, which he called a really important part of homeland security. The deal is expected to sustain 1,200 skilled jobs."
       },
       {
@@ -641,7 +642,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Senior British diplomats have raised with Iraqi counterparts the possible return of 10 Britons who are set to go on trial in Iraq for fighting for Islamic State. Nigel Farage said the fighters would be brought to the UK \"over my dead body\"."
       },
       {
@@ -653,7 +654,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "More than £9bn of the estimated £10.9bn lost to fraud and error during the Covid pandemic has yet to be recovered, the Commons public accounts committee said, adding that total losses are likely many billions higher. Chair Sir Geoffrey Clifton-Brown called for a full investigation into claims of corruption and favouritism in procurement contracts."
       },
       {
@@ -665,92 +666,56 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Home Office has blocked Eritrean nationals from visiting the UK, the first blanket visitor visa suspension against an entire country, though Eritreans can still apply for work, family and study visas. Home Secretary Shabana Mahmood said it responds to Eritrea's refusal to take back criminals and failed asylum seekers."
       },
       {
-        "title": "Russia calls for revenge attacks on Royal Navy ships in chilling threat",
-        "rewrite": "Russia calls for revenge attacks on Royal Navy ships in chilling threat",
-        "url": "https://www.gbnews.com/news/world/russia-revenge-attacks-royal-navy-ships-chilling-threat",
-        "source": "GB News",
-        "published": "2026-12-10T13:55:33+11:00",
+        "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+        "rewrite": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+        "source": "Fox Business",
+        "published": "2026-12-11T06:52:40+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
+        "section": "MARKETS",
         "is_new": false,
-        "summary": "The call came from Vladimir Solovyov, a leading host on Russian state TV, who claimed Britain's Special Boat Service runs Ukraine's maritime attacks and said any British-flagged vessel should be treated as a pirate ship and destroyed. He also urged attacks on Ukrainian naval vessels based in British ports, apparently minesweepers in Portsmouth."
+        "summary": "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday as an AI-funding sell-off collided with fears of more Fed rate hikes. The S&P 500 slid 2.91% and the Nasdaq 3.03%, with Nvidia down 5.46% and Microsoft 3.56%."
       },
       {
-        "title": "Nigel Farage vows to block Andy Burnham's BBC 'poll tax' as Reform UK threatens Supreme Court action",
-        "rewrite": "Nigel Farage vows to block Andy Burnham's BBC 'poll tax' as Reform UK threatens Supreme Court action",
-        "url": "https://www.gbnews.com/politics/nigel-farage-andy-burnhams-bbc-poll-tax",
-        "source": "GB News",
-        "published": "2026-12-10T11:53:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Nigel Farage vowed to block Prime Minister Andy Burnham's plan to fund the BBC with a universal household charge, which would add about £150 to council tax bills in place of the £180 licence fee. Reform UK has threatened a Supreme Court challenge."
-      },
-      {
-        "title": "Kemi Badenoch to force Commons vote on Labour's plans for 'Netflix tax' to fund BBC",
-        "rewrite": "Kemi Badenoch to force Commons vote on Labour's plans for 'Netflix tax' to fund BBC",
-        "url": "https://www.gbnews.com/politics/netflix-tax-kemi-badenoch-conservatives-commons-vote",
-        "source": "GB News",
-        "published": "2026-12-10T04:32:19+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Kemi Badenoch will trigger a Commons vote over Labour's plans to force streaming service subscribers to pay the BBC licence fee. The Conservatives have accused Labour of having a \"tax addiction\", as Culture Secretary Lisa Nandy admitted that the Government was now looking at other options, including a household levy, to keep the BBC afloat."
-      },
-      {
-        "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-        "rewrite": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-        "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
-        "source": "Cointelegraph",
-        "published": "2026-12-11T11:55:47+11:00",
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "rewrite": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+        "source": "BBC News",
+        "published": "2026-12-12T00:53:36+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
         "is_new": true,
-        "summary": "Volatility Shares launched triple-leveraged Bitcoin and Ether ETFs in the US on Thursday, and its Bitcoin fund fell 16.5% on its debut amid a broader crypto sell-off, including 8.5% in its first 30 minutes. The funds aim to deliver three times the daily performance of their crypto futures benchmarks."
+        "summary": "Benchmark oil prices fell to their lowest level since August as events in the US and Israel raised hopes that Middle East hostilities will ease."
       },
       {
-        "title": "Ledger users urged to update devices over suspected Bitcoin Taproot flaw",
-        "rewrite": "Ledger users urged to update devices over suspected Bitcoin Taproot flaw",
-        "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "rewrite": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
         "source": "Cointelegraph",
-        "published": "2026-12-11T11:11:47+11:00",
+        "published": "2026-12-12T04:05:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
         "is_new": true,
-        "summary": "Ledger users storing Bitcoin in Taproot addresses have been urged to update their devices after several reported funds drained from those wallets. Satflow co-founder Robert Clarke said devices running versions earlier than Ledger OS 2.6.0 could expose the private key for a Taproot address under certain conditions, and that he shared his findings with Ledger's security team."
+        "summary": "Goldman Sachs withdrew its Bitcoin income ETF filing eight days after completing its NEOS acquisition, as the Bitcoin funds it acquired face shrinking assets and payouts."
       },
       {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "rewrite": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+        "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+        "rewrite": "Ledger says Bitcoin Taproot flaw was patched in November",
+        "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
         "source": "Cointelegraph",
-        "published": "2026-12-11T08:29:16+11:00",
+        "published": "2026-12-11T22:52:08+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": false,
-        "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
-      },
-      {
-        "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-        "rewrite": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-        "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
-        "source": "Cointelegraph",
-        "published": "2026-12-11T04:56:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Nasdaq plans a tokenized stock trading venue for 2027 that would let listed companies decide whether and how their shares are tokenized while preserving shareholder rights."
+        "is_new": true,
+        "summary": "Ledger says a Bitcoin Taproot vulnerability was fixed in a November security update, but faces questions after acknowledging the flaw only following reports of stolen funds."
       },
       {
         "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
@@ -765,16 +730,52 @@
         "summary": "Bitcoin fell to about $47,000, erasing its pre-Fed rally to $51,000 as US inflation data and the Fed's outlook fuelled a broader sell-off across risk assets."
       },
       {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "rewrite": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-        "source": "BBC News",
-        "published": "2026-12-10T08:02:37+11:00",
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "rewrite": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+        "source": "Cointelegraph",
+        "published": "2026-12-11T08:29:16+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
         "is_new": false,
-        "summary": "The Fed raised its key rate a quarter point to a range of 4% to 4.25% and signalled more hikes are likely in 2027, with inflation at 3.8%, nearly double its 2% target. Chair Kevin Warsh said the vote was unanimous; Trump said the Fed was doing everything possible to kill the economy."
+        "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
+      },
+      {
+        "title": "Who is 'ethical hacker' behind apparent passport details leak?",
+        "rewrite": "Who is 'ethical hacker' behind apparent passport details leak?",
+        "url": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o",
+        "source": "BBC News",
+        "published": "2026-12-12T05:21:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked. The BBC looks at the self-described 'ethical hacker' behind the apparent breach."
+      },
+      {
+        "title": "Ominous global warnings as AI cracks security foundations of the internet",
+        "rewrite": "Ominous global warnings as AI cracks security foundations of the internet",
+        "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T05:32:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "After a bad week for Australians' online data, security agencies warn AI models with powerful code-breaking abilities could bring a 'potentially catastrophic' collapse in internet protections."
+      },
+      {
+        "title": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+        "rewrite": "Putin's cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+        "url": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+        "source": "Fox News",
+        "published": "2026-12-11T08:31:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities."
       },
       {
         "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -785,7 +786,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Jensen Huang told the House Intelligence Committee that Nvidia plans to overhaul how it supplies AI systems overseas, retaining ownership and monitoring where its chips are used, to \"stop diversion and better protect our national security\". The remarks came days after he admitted the firm's AI chips were smuggled into China."
       },
       {
@@ -797,20 +798,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Time magazine named Anthropic chief executive Dario Amodei its Person of the Year for 2026, citing his role in historic decisions about how AI will change the world. Time said he is \"forging ahead\" with AI despite knowing the risks."
-      },
-      {
-        "title": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
-        "rewrite": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
-        "url": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
-        "source": "Fox News",
-        "published": "2026-12-11T08:31:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
         "is_new": false,
-        "summary": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities."
+        "summary": "Time magazine named Anthropic chief executive Dario Amodei its Person of the Year for 2026, citing his role in historic decisions about how AI will change the world. Time said he is \"forging ahead\" with AI despite knowing the risks."
       },
       {
         "title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
@@ -825,40 +814,16 @@
         "summary": "Two analysts explain how the smuggling trade in advanced American AI chips works and why Chinese buyers go to extreme lengths to obtain them."
       },
       {
-        "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-        "rewrite": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-        "source": "BBC News",
-        "published": "2026-12-10T10:48:03+11:00",
+        "title": "‘ToeJam & Earl’ Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story Kitchen (EXCLUSIVE)",
+        "rewrite": "'ToeJam & Earl' Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story...",
+        "url": "https://variety.com/2026/film/news/toejam-and-earl-movie-rudy-mancuso-direct-amazon-1236972621/",
+        "source": "Variety",
+        "published": "2026-12-12T05:15:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Filings show Huang's base pay cut from $1.5m to $1 with no bonuses until 2028 after his reinstatement, and that he forfeited $189m in share awards when he quit. Nvidia warned it may face large fines and restate past results over chip shipments, as probes focus on sales to Singapore's Megaspeed."
-      },
-      {
-        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "rewrite": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-        "source": "BBC News",
-        "published": "2026-12-10T06:05:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
-      },
-      {
-        "title": "Investment giant Hargreaves Lansdown hit by cyber-attack: Millions of customers' details, including NI numbers stolen - days after Zelensky warned of Russian threat",
-        "rewrite": "Investment giant Hargreaves Lansdown hit by cyber-attack: Millions of customers' details, including NI numbers stolen - days after Zelensky warned of Russian threat",
-        "url": "https://www.dailymail.com/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-10T05:17:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Hackers accessed client names, National Insurance numbers, contact details and account values, the Daily Mail reports, in an attack that could affect millions of customers. The firm says the incident has been contained and that client money and investments are safe, and has told clients to be wary of unexpected contact."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "'Música' filmmaker and star Rudy Mancuso will write and direct Amazon's film adaptation of Sega's 'ToeJam & Earl' video game franchise, produced with Stephen Curry and Story Kitchen."
       },
       {
         "title": "Don McLean, 'American Pie' singer-songwriter, dead at 81",
@@ -869,7 +834,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Don McLean, the singer-songwriter best known for \"American Pie\", has died in California at 81, according to a statement on his official Instagram account. The song, released in 1971, chronicled changes in American society through the 1950s and '60s."
       },
       {
@@ -881,7 +846,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "\"Grand Theft Auto VI\" won game of the year at the 2026 Game Awards in Los Angeles, taking eight trophies from nine nominations. Combined with earlier wins, it now has 10 career Game Awards, passing the record of nine set by \"Clair Obscur: Expedition 33\", and it is Rockstar's first top prize."
       },
       {
@@ -893,7 +858,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "\"Ramayana: Part One\", the Ranbir Kapoor epic that has grossed more than $205 million worldwide, will arrive on JioHotstar on Dec. 17 as an extended cut, the first title the Indian streamer offers as a paid rental. It will be available in seven languages, including Bhojpuri for the first time."
       },
       {
@@ -905,20 +870,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "\"Hollow\", the Sleepy Hollow project starring Sydney Sweeney that Sony picked up, will open in theatres on February 11, 2028. Lindsey Anderson Beer is directing, producing and adapting the film from her debut novel."
-      },
-      {
-        "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
-        "rewrite": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
-        "url": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/",
-        "source": "Variety",
-        "published": "2026-12-11T10:33:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
         "is_new": false,
-        "summary": "TelevisaUnivision has named its chief financial officer, Juan Pablo Newman, as CEO. He succeeds Daniel Alegre, who is stepping down."
+        "summary": "\"Hollow\", the Sleepy Hollow project starring Sydney Sweeney that Sony picked up, will open in theatres on February 11, 2028. Lindsey Anderson Beer is directing, producing and adapting the film from her debut novel."
       },
       {
         "title": "TV presenter Eamonn Holmes dies aged 67",
@@ -934,15 +887,15 @@
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
   "counts": {
-    "total": 76,
+    "total": 72,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 23,
-      "right": 26
+      "left": 23,
+      "center": 19,
+      "right": 25
     },
     "feeds_ok": 42,
     "feeds_failed": 8

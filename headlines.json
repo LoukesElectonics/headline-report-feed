@@ -2,76 +2,161 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Saturday, 12 December 2026",
-    "display": "Saturday, December 12, 2026  6:05 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-12T06:05:08.946084+11:00",
-    "time": "6:05 AM AEDT",
+    "display": "Saturday, December 12, 2026  12:03 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-12T12:03:47.874595+11:00",
+    "time": "12:03 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "TRUMP: PUTIN AGREES TO NEW YEAR AND ORTHODOX CHRISTMAS CEASE-FIRES, 3,404-PRISONER SWAP",
-    "rewrite": "TRUMP: PUTIN AGREES TO NEW YEAR AND ORTHODOX CHRISTMAS CEASE-FIRES, 3,404-PRISONER SWAP",
-    "url": "https://nypost.com/2026/12/11/us-news/trump-announces-holiday-cease-fires-between-russia-ukraine-after-call-with-putin/",
-    "source": "New York Post",
-    "published": "2026-12-12T04:22:58+11:00",
+    "title": "UKRAINE AND RUSSIA SIGNAL SUPPORT FOR TRUMP'S HOLIDAY CEASEFIRES; 3,404-PRISONER SWAP PLANNED",
+    "rewrite": "UKRAINE AND RUSSIA SIGNAL SUPPORT FOR TRUMP'S HOLIDAY CEASEFIRES; 3,404-PRISONER SWAP PLANNED",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+    "source": "BBC News",
+    "published": "2026-12-12T09:08:16+11:00",
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
-    "is_new": true,
-    "summary": "Putin agreed to cease-fires from 31 Dec to 2 Jan and from 6 to 8 Jan after a 'very productive' call, Trump said, and a 3,404-person prisoner swap agreed in Abu Dhabi is finalised. Trump has also asked for a Western Christmas pause from 24 to 26 Dec, which he said both sides are considering."
+    "is_new": false,
+    "summary": "Zelensky said Ukraine supports the US-proposed ceasefires for 31 Dec-2 Jan and 6-8 Jan, after Trump said Putin had agreed to them; the Kremlin says Putin suggested the idea. Both leaders also discussed a 3,404-prisoner exchange, 1,702 from each side, which Zelensky called the war's largest. A 24-26 Dec pause is still under discussion."
   },
   "featured": [
+    {
+      "title": "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report",
+      "rewrite": "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report",
+      "url": "https://nypost.com/2026/12/11/us-news/lutnick-calling-gop-senators-to-accuse-bessent-of-letting-china-get-ai-chips-report/",
+      "source": "New York Post",
+      "published": "2026-12-12T09:47:04+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Lutnick has been lobbying Senate Banking Committee members and other Republicans to argue that Nvidia chips reached China under a trade strategy run by Treasury Secretary Bessent, Punchbowl News reported. Commerce called the claim 'a complete and total lie'; Treasury also rejected blame. The feud stems from the Megaspeed chip-smuggling case."
+    },
     {
       "title": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
       "rewrite": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy's firm",
       "url": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm",
       "source": "Fox News",
       "published": "2026-12-12T06:00:54+11:00",
-      "slot": "featured:1",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
       "is_new": true,
       "summary": "Commerce did not blacklist Megaspeed, a Singapore firm accused of diverting Nvidia Blackwell chips to China, until about 17 months after Nvidia cut it off in June 2025. A former Commerce export-control official told Fox the delay under Howard Lutnick may have aimed to keep Nvidia from leaving the US."
     },
     {
-      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
-      "rewrite": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "rewrite": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
       "source": "BBC News",
       "published": "2026-12-12T05:47:24+11:00",
-      "slot": "featured:1",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "Officials now say 29 people were killed across Ukraine on Friday, including 20 on a bus hit by a Russian strike in Zaporizhzhia and three senior officers killed in a Kyiv car bombing. Hours later, Trump and Putin floated holiday ceasefires; Kyiv has not commented."
+      "summary": "Officials say 29 people were killed across Ukraine on Friday, including 20 on a bus hit by a Russian strike in Zaporizhzhia and three senior officers killed in a Kyiv car bombing. Zelensky called the bus strike 'absolutely insane, savage'."
     },
     {
-      "title": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
-      "rewrite": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
-      "url": "https://www.breitbart.com/middle-east/2026/12/11/u-s-says-iran-lost-35-billion-in-oil-revenue-from-hormuz-blockade-so-far/",
-      "source": "Breitbart",
-      "published": "2026-12-12T03:30:10+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "CENTCOM commander Adm. Brad Cooper says Iran has lost as much as $35 billion in oil revenue to the US blockade in the Strait of Hormuz. The rial has fallen to around 3 million per dollar and truckers are striking over inflation."
-    },
-    {
-      "title": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
-      "rewrite": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-      "source": "BBC News",
-      "published": "2026-12-11T08:51:00+11:00",
-      "slot": "featured:1",
+      "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+      "rewrite": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+      "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+      "source": "Fox News",
+      "published": "2026-12-12T11:53:12+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": false,
-      "summary": "Gadi Eisenkot, Israel's former military chief, has chaired his first cabinet meeting as prime minister, saying he would work for all citizens. His minority government won a Knesset confidence vote 58-50 on Thursday, ending Benjamin Netanyahu's run as Israel's longest-serving prime minister. Hundreds celebrated in Tel Aviv, and Donald Trump congratulated Eisenkot."
+      "summary": "The US offered in recent days to help deliver up to $300 million of American-made medicine to Iran, Axios reported, but IRGC officials rejected it as an 'insult'. Iran's Foreign Ministry denied getting any offer, calling the report a 'shameful lie'. Trump backed sending medical supplies in October."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Supreme Court to weigh whether Trump’s US attorneys can serve without Senate confirmation",
+        "rewrite": "Supreme Court to weigh whether Trump's US attorneys can serve without Senate confirmation",
+        "url": "https://www.washingtonexaminer.com/news/justice/4831815/supreme-court-weigh-us-attorneys-serve-without-senate-confirmation/",
+        "source": "Washington Examiner",
+        "published": "2026-12-12T09:35:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The justices agreed Friday to decide whether Trump can keep his picks for two top federal prosecutor posts in place without Senate confirmation. The case lands weeks before Democrats take control of which of his nominees get a vote."
+      },
+      {
+        "title": "Kagan Halts Judicial Blockade Against Trump’s Bid To End Temporary Status For Venezuelans",
+        "rewrite": "Kagan Halts Judicial Blockade Against Trump's Bid To End Temporary Status For Venezuelans",
+        "url": "https://thefederalist.com/2026/12/11/kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans/",
+        "source": "The Federalist",
+        "published": "2026-12-12T09:20:51+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Justice Elena Kagan on Friday paused a lower-court order that had blocked the Trump administration from ending Temporary Protected Status for Venezuelans. The Supreme Court had already sided with the administration on the merits months ago."
+      },
+      {
+        "title": "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over ‘illegal orders’ video: ‘Sedition is sedition’",
+        "rewrite": "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over 'illegal orders' video:...",
+        "url": "https://nypost.com/2026/12/11/us-news/hegseth-vows-to-appeal-decision-blocking-pentagon-from-punishing-mark-kelly-over-illegal-orders-video-sedition-is-sedition/",
+        "source": "New York Post",
+        "published": "2026-12-12T10:26:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A federal appeals court ruled Friday that the Pentagon cannot punish Sen. Mark Kelly over a video urging troops to refuse 'illegal orders'. War Secretary Hegseth said he will appeal, declaring 'sedition is sedition'."
+      },
+      {
+        "title": "Youngest suspect in fatal beating of Jacky Liang staying in group home with cushy perks, called ‘model resident’ by NYC judge",
+        "rewrite": "Youngest suspect in fatal beating of Jacky Liang staying in group home with cushy perks, called 'model...",
+        "url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/",
+        "source": "New York Post",
+        "published": "2026-12-12T08:48:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A judge ruled Thursday that the 13-year-old charged with murdering Brooklyn chef Jacky Liang can stay in a non-secure group home, calling him a 'model resident' there. The decision has drawn anger given the subway beating's brutality."
+      },
+      {
+        "title": "Report: Leftist Abdul El-Sayed Lands $5 Million Book Deal After Criticizing JD Vance for 'Pimping' Himself for Memoir",
+        "rewrite": "Report: Leftist Abdul El-Sayed Lands $5 Million Book Deal After Criticizing JD Vance for 'Pimping' Himself...",
+        "url": "https://www.breitbart.com/politics/2026/12/11/report-leftist-abdul-el-sayed-lands-5-million-book-deal-after-criticizing-jd-vance-for-pimping-himself-for-memoir/",
+        "source": "Breitbart",
+        "published": "2026-12-12T04:27:28+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Senator-elect Abdul El-Sayed (D-MI) has reportedly signed a book deal with Crown, a Penguin Random House imprint, the Free Beacon reported, putting it at about $5 million. He had attacked JD Vance in deleted posts for cashing in on his own memoir.",
+        "image": "https://media.breitbart.com/media/2026/12/GettyImages-2303888110-640x335.png"
+      },
+      {
+        "title": "Some Republicans Think John Kennedy Will Run For President. He Has Some Thoughts Too.",
+        "rewrite": "Some Republicans Think John Kennedy Will Run For President. He Has Some Thoughts Too",
+        "url": "https://www.dailywire.com/news/some-republicans-think-john-kennedy-will-run-for-president-he-has-some-thoughts-too",
+        "source": "Daily Wire",
+        "published": "2026-12-12T00:53:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Some Republicans believe Sen. John Kennedy (R-LA) is preparing a 2028 presidential run, Semafor reported. The Louisiana senator's profile has risen after he grilled Nvidia CEO Jensen Huang at a widely watched Senate Banking hearing."
+      },
+      {
+        "title": "Zohran Mamdani celebrates Benjamin Netanyahu's loss in Israeli election",
+        "rewrite": "Zohran Mamdani celebrates Benjamin Netanyahu's loss in Israeli election",
+        "url": "https://www.foxnews.com/politics/zohran-mamdani-celebrates-benjamin-netanyahu-loss-israeli-election",
+        "source": "Fox News",
+        "published": "2026-12-12T06:13:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New York Mayor Zohran Mamdani said he was thankful Benjamin Netanyahu is out of office after Gadi Eisenkot's government won a 58-50 Knesset confidence vote."
+      },
       {
         "title": "Joe Concha says AOC has ‘zero accomplishments’ and calls for Democratic challenger",
         "rewrite": "Joe Concha says AOC has 'zero accomplishments' and calls for Democratic challenger",
@@ -82,20 +167,7 @@
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/032426_WEX_OCASIO_CORTEZ-10.jpg?resize=1200,683",
         "summary": "Washington Examiner columnist Joe Concha said on Fox News's Hannity that there 'really isn't much competition' for Alexandria Ocasio-Cortez in New York's Senate race, arguing Democrats should field a challenger given her 'zero accomplishments'."
-      },
-      {
-        "title": "Revealed: Abdul El-Sayed, in Deleted Posts, Slammed JD Vance for 'Pimping' Himself To Get Rich With a Memoir. Now the Senator-Elect Has a Multimillion-Dollar Book Deal.",
-        "rewrite": "Revealed: Abdul El-Sayed, in Deleted Posts, Slammed JD Vance for 'Pimping' Himself To Get Rich With a...",
-        "url": "https://freebeacon.com/democrats/revealed-abdul-el-sayed-in-deleted-posts-slammed-jd-vance-for-pimping-himself-to-get-rich-with-a-memoir-now-the-senator-elect-has-a-multimillion-dollar-book-deal/",
-        "source": "Washington Free Beacon",
-        "published": "2026-12-11T21:00:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Michigan's incoming Democratic senator Abdul El-Sayed has a book deal with a multimillion-dollar advance, the Free Beacon reports. In deleted posts he had attacked JD Vance for 'pimping' himself to make a fortune from his memoir, and he is now taking heat for the apparent double standard."
       },
       {
         "title": "Shutdown threat dims as Senate poised to pass make-or-break funding bill before deadline",
@@ -108,30 +180,6 @@
         "section": "US",
         "is_new": false,
         "summary": "The Senate is poised to pass a narrow House funding bill before Friday's deadline, which would avert a government shutdown. Republicans abandoned a larger package of year-end priorities after Senate Democrats blocked it, leaving the House-passed stopgap as the main option."
-      },
-      {
-        "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
-        "rewrite": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
-        "url": "https://www.foxnews.com/politics/kamala-harris-backs-aoc-senate-bid-vows-help-any-way-she-can",
-        "source": "Fox News",
-        "published": "2026-12-11T06:05:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Kamala Harris says she is ready to help Alexandria Ocasio-Cortez \"any way\" she can, urging donors to support AOC's campaign for Senate in New York."
-      },
-      {
-        "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
-        "rewrite": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
-        "url": "https://www.foxnews.com/politics/trump-predicts-aoc-most-likely-become-senator-gives-her-lot-credit",
-        "source": "Fox News",
-        "published": "2026-12-11T04:23:31+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Trump said Thursday that Alexandria Ocasio-Cortez will 'most likely' win the New York Senate seat Chuck Schumer is vacating in 2028. The New York Democrat announced her Senate run earlier this week."
       },
       {
         "title": "Unearthed clip shows woke NYC mayor blaming Asians for worsening 'anti-black racism,' as anger mounts over Chinese chef's stomping murder on subway",
@@ -230,18 +278,6 @@
         "summary": "Hadi Matar, 29, was sentenced to an additional 10 years in federal prison, on top of his 25-year state sentence, for the 2022 stabbing of Salman Rushdie. Before sentencing he praised the Iran-backed group Hezbollah, saying it \"fights for freedom, liberty and justice\", and cast himself as a martyr."
       },
       {
-        "title": "Trump administration terminating deportation protections for migrants from Lebanon",
-        "rewrite": "Trump administration terminating deportation protections for migrants from Lebanon",
-        "url": "https://nypost.com/2026/12/10/us-news/trump-admin-terminating-deportation-protections-for-migrants-from-lebanon/",
-        "source": "New York Post",
-        "published": "2026-12-11T07:19:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Homeland Security Secretary Markwayne Mullin said TPS for Lebanese migrants will be revoked in 60 days, saying Lebanon no longer meets the law's requirements. DHS estimates about 727 Lebanese migrants currently hold the status, which gives temporary deportation protection and work authorisation."
-      },
-      {
         "title": "Trump administration revokes American Bar Association's recognition as law school accreditor",
         "rewrite": "Trump administration revokes American Bar Association's recognition as law school accreditor",
         "url": "https://www.breitbart.com/politics/2026/12/10/trump-administration-revokes-federal-recognition-of-american-bar-association-as-law-school-accreditor/",
@@ -266,28 +302,28 @@
         "summary": "Dana Williamson, who served as chief of staff to California Governor Gavin Newsom, was sentenced to two years in prison for fraud and stealing campaign funds. Republicans seized on the sentence as evidence of corruption in California's Democratic political establishment."
       },
       {
-        "title": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
-        "rewrite": "3 teens busted in another NYC subway attack eerily similar to Jacky Liang's killing: sources",
-        "url": "https://nypost.com/2026/12/10/us-news/3-teens-busted-in-another-nyc-subway-attack-sources/",
+        "title": "AI boom, Wall St. help NYC tax revenues beat estimates by $7.5B — but Mamdani still pleads to ‘tax the rich’",
+        "rewrite": "AI boom, Wall St. help NYC tax revenues beat estimates by $7.5B — but Mamdani still pleads to 'tax the rich'",
+        "url": "https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/",
         "source": "New York Post",
-        "published": "2026-12-11T09:33:47+11:00",
+        "published": "2026-12-12T08:43:13+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A 23-year-old man was pushed to the ground and kicked, including in the chest, by three teenagers on the L train platform at First Avenue and 14th Street in Manhattan on Thursday afternoon. He was taken to hospital with chest pain and listed in stable condition. Police compared the attack to the deadly assault on chef Jacky Liang last month."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "A City Council analysis found NYC tax revenue running $7.5 billion above estimates, driven by the AI boom and Wall Street windfalls. The council says that lets the city balance its budget without the tax hikes Mayor Mamdani is pushing."
       },
       {
-        "title": "AOC took campaign cash from accused 1983 Senate office bomber and Weather Underground founder Bill Ayers",
-        "rewrite": "AOC took campaign cash from accused 1983 Senate office bomber and Weather Underground founder Bill Ayers",
-        "url": "https://nypost.com/2026/12/10/us-news/aoc-took-campaign-cash-from-accused-1983-senate-office-bomber-and-weather-underground-founder-bill-ayers/",
-        "source": "New York Post",
-        "published": "2026-12-11T02:08:28+11:00",
+        "title": "UK economy grinds to a halt under John Healey with no growth in October",
+        "rewrite": "UK economy grinds to a halt under John Healey with no growth in October",
+        "url": "https://www.gbnews.com/money/gdp-growth-uk-economy-october-john-healey",
+        "source": "GB News",
+        "published": "2026-12-11T18:14:05+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Disclosures first reported by the Free Beacon show Bill Ayers gave Ocasio-Cortez's campaigns $462 between 2020 and 2024, and Susan Rosenberg, once charged over the 1983 bombing of the Capitol's Senate wing, gave $225 in 2020. The report comes days after AOC announced a 2028 Senate run; her office did not immediately respond."
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Office for National Statistics data show UK GDP recorded zero growth in October. The flat reading is a blow to Chancellor John Healey."
       },
       {
         "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
@@ -352,6 +388,67 @@
     ],
     "center": [
       {
+        "title": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
+        "rewrite": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+        "source": "BBC News",
+        "published": "2026-12-11T08:51:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Gadi Eisenkot, Israel's former military chief, has chaired his first cabinet meeting as prime minister, saying he would work for all citizens. His minority government won a Knesset confidence vote 58-50 on Thursday, ending Benjamin Netanyahu's run as Israel's longest-serving prime minister. Hundreds celebrated in Tel Aviv, and Donald Trump congratulated Eisenkot."
+      },
+      {
+        "title": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
+        "rewrite": "U.S. Says Iran Lost $35 Billion in Oil Revenue from Hormuz Blockade So Far",
+        "url": "https://www.breitbart.com/middle-east/2026/12/11/u-s-says-iran-lost-35-billion-in-oil-revenue-from-hormuz-blockade-so-far/",
+        "source": "Breitbart",
+        "published": "2026-12-12T03:30:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "CENTCOM commander Adm. Brad Cooper says Iran has lost as much as $35 billion in oil revenue to the US blockade in the Strait of Hormuz. The rial has fallen to around 3 million per dollar and truckers are striking over inflation.",
+        "image": "https://media.breitbart.com/media/2026/12/hormuz-bloackade-640x335.jpg"
+      },
+      {
+        "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+        "rewrite": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+        "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+        "source": "Fox News",
+        "published": "2026-12-12T11:23:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "After a 50-minute call with Trump, Zelensky invited him to visit Ukraine so he could 'see and hear for himself' that Ukrainians want peace."
+      },
+      {
+        "title": "Zelensky says military pensioner with ties to Russia was behind car bombing that killed Ukrainian general - as Trump announces 'holiday ceasefire'",
+        "rewrite": "Zelensky says military pensioner with ties to Russia was behind car bombing that killed Ukrainian general...",
+        "url": "https://www.dailymail.com/news/article-16363867/Zelensky-military-pensioner-Russia-car-bombing-killed-general.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T10:55:35+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Zelensky said a military pensioner with ties to Russia carried out the Kyiv car bombing that killed Brigadier General Serhi Sirchenko."
+      },
+      {
+        "title": "Hezbollah Protests Shut Down Beirut, Lebanon",
+        "rewrite": "Hezbollah Protests Shut Down Beirut, Lebanon",
+        "url": "https://www.breitbart.com/middle-east/2026/12/11/hezbollah-protests-shut-down-beirut-lebanon/",
+        "source": "Breitbart",
+        "published": "2026-12-12T09:08:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Pre-Christmas Beirut has become a near ghost town as Iran-backed Hezbollah stages street demonstrations that have kept shoppers and pedestrians away, Breitbart reports."
+      },
+      {
         "title": "The secret Ukrainian drone that destroyed the Kerch Bridge: Inside the jet-powered kamikaze UAV that blew up Putin's $3.6bn link to Crimea",
         "rewrite": "The secret Ukrainian drone that destroyed the Kerch Bridge: Inside the jet-powered kamikaze UAV that blew...",
         "url": "https://www.dailymail.com/news/article-16362817/The-secret-Ukrainian-drone-destroyed-Kerch-Bridge-Inside-jet-powered-kamikaze-UAV-blew-Putins-3-6bn-link-Crimea.html?ns_campaign=1490",
@@ -388,30 +485,6 @@
         "summary": "Fourteen people died in Wednesday's Ukrainian drone strike on Taganrog in Russia's Rostov region, with nine still missing and 69 hospitalised, Governor Yuri Slyusar said. It is one of the deadliest Ukrainian strikes on Russia since the war began; Ukraine's military said its target was the Atlant-Aero drone plant."
       },
       {
-        "title": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed to boost defences in European exclave",
-        "rewrite": "Putin is planning to station 40,000 troops in Kaliningrad, Zelensky warns hours after Russian leader vowed to boost defences in European exclave",
-        "url": "https://www.dailymail.com/news/article-16360405/Putin-planning-station-40-000-troops-Kaliningrad-Zelensky-warns-hours-Russian-leader-vowed-boost-defences-European-exclave.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-11T04:50:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Zelensky said Ukrainian military intelligence obtained internal Russian documents showing plans for a new combined-arms army of more than 40,000 personnel in Kaliningrad, up from about 3,000 troops there now. His warning came hours after Putin used his annual televised Q&A to say Moscow would strengthen its military posture in the Baltic exclave."
-      },
-      {
-        "title": "Kyiv puts former Zelensky spokeswoman on wanted list on charges of treason",
-        "rewrite": "Kyiv puts former Zelensky spokeswoman on wanted list on charges of treason",
-        "url": "https://www.washingtonexaminer.com/news/world/4829650/kyiv-puts-former-zelensky-spokeswoman-wanted-list-treason/",
-        "source": "Washington Examiner",
-        "published": "2026-12-11T04:40:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Ukraine has put Iuliia Mendel, President Zelensky's former spokeswoman and once a prominent government ally, on its wanted list on treason charges. Mendel has been at odds with Kyiv since early 2025 and has grown increasingly outspoken."
-      },
-      {
         "title": "Europe hit by wave of terror plots led by 'Iranian criminal networks'",
         "rewrite": "Europe hit by wave of terror plots led by 'Iranian criminal networks'",
         "url": "https://www.gbnews.com/news/world/europe-terror-plots-iranian-criminal-networks-uk",
@@ -421,20 +494,19 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "summary": "Officials fear Iran-linked criminal networks are behind a growing wave of terror plots across Europe, with synagogues, Jewish communities and military sites among alleged targets. A 26-year-old Iraqi national was charged in Sweden on Tuesday with plotting attacks.",
-        "image": "https://www.gbnews.com/media-library/counter-terrorism-police.jpg?id=68898847&width=1200&height=600&coordinates=0%2C602%2C0%2C231"
+        "summary": "Officials fear Iran-linked criminal networks are behind a growing wave of terror plots across Europe, with synagogues, Jewish communities and military sites among alleged targets. A 26-year-old Iraqi national was charged in Sweden on Tuesday with plotting attacks."
       },
       {
-        "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
-        "rewrite": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
-        "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
-        "source": "Fox News",
-        "published": "2026-12-10T22:00:11+11:00",
+        "title": "What you need to know about the cuts to the home battery rebate",
+        "rewrite": "What you need to know about the cuts to the home battery rebate",
+        "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T06:11:21+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russian government documents obtained by Fox News Digital show a directive to expand nuclear financing and oil and gas deals with Iran after the war began."
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The Cheaper Home Batteries Program has been tightened to save $3 billion, with bigger rebate cuts for larger batteries. The ABC explains what changes and when."
       },
       {
         "title": "Higher taxes, NDIS freeze drive 'responsible' mid-year budget",
@@ -670,6 +742,42 @@
         "summary": "The Home Office has blocked Eritrean nationals from visiting the UK, the first blanket visitor visa suspension against an entire country, though Eritreans can still apply for work, family and study visas. Home Secretary Shabana Mahmood said it responds to Eritrea's refusal to take back criminals and failed asylum seekers."
       },
       {
+        "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+        "rewrite": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+        "source": "CNBC",
+        "published": "2026-12-12T06:52:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Chicago Fed President Austan Goolsbee said inflation may be 'getting worse', pointing to services prices and costs tied to the AI buildout. Governor Christopher Waller pressed the case for further rate hikes."
+      },
+      {
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "rewrite": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+        "source": "Cointelegraph",
+        "published": "2026-12-12T04:43:44+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin recovered early losses alongside US stocks, eyeing $45,000, as oil fell to its lowest level since early August."
+      },
+      {
+        "title": "Ledger finds 7 more apps affected by private key vulnerability",
+        "rewrite": "Ledger finds 7 more apps affected by private key vulnerability",
+        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+        "source": "Cointelegraph",
+        "published": "2026-12-12T06:59:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Ledger has extended security updates to seven more apps, including Kaspa and Qtum, after disclosing a Bitcoin Taproot private-key vulnerability."
+      },
+      {
         "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
         "rewrite": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
         "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
@@ -704,42 +812,6 @@
         "section": "MARKETS",
         "is_new": true,
         "summary": "Goldman Sachs withdrew its Bitcoin income ETF filing eight days after completing its NEOS acquisition, as the Bitcoin funds it acquired face shrinking assets and payouts."
-      },
-      {
-        "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-        "rewrite": "Ledger says Bitcoin Taproot flaw was patched in November",
-        "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
-        "source": "Cointelegraph",
-        "published": "2026-12-11T22:52:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Ledger says a Bitcoin Taproot vulnerability was fixed in a November security update, but faces questions after acknowledging the flaw only following reports of stolen funds."
-      },
-      {
-        "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-        "rewrite": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-        "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
-        "source": "Cointelegraph",
-        "published": "2026-12-11T03:45:07+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin fell to about $47,000, erasing its pre-Fed rally to $51,000 as US inflation data and the Fed's outlook fuelled a broader sell-off across risk assets."
-      },
-      {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "rewrite": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-        "source": "Cointelegraph",
-        "published": "2026-12-11T08:29:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
       },
       {
         "title": "Who is 'ethical hacker' behind apparent passport details leak?",
@@ -814,6 +886,30 @@
         "summary": "Two analysts explain how the smuggling trade in advanced American AI chips works and why Chinese buyers go to extreme lengths to obtain them."
       },
       {
+        "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+        "rewrite": "Gotye Sues Doechii for $10 Million Over 'Somebody That I Used to Know' Sample in 'Anxiety': I've 'Not...",
+        "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+        "source": "Variety",
+        "published": "2026-12-12T08:01:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Gotye has filed a $10 million copyright suit against Doechii, saying he has 'not received a single dollar' for her hit 'Anxiety', which samples his 2011 song 'Somebody That I Used to Know'."
+      },
+      {
+        "title": "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
+        "rewrite": "'Today' Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime,...",
+        "url": "https://variety.com/2026/tv/news/craig-melvin-today-show-attacker-guilty-hate-crime-1236972756/",
+        "source": "Variety",
+        "published": "2026-12-12T08:05:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Andrew Truelove, who rushed 'Today' anchor Craig Melvin on set and yelled a racial slur at him, has pleaded guilty to a hate crime and faces jail time."
+      },
+      {
         "title": "‘ToeJam & Earl’ Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story Kitchen (EXCLUSIVE)",
         "rewrite": "'ToeJam & Earl' Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story...",
         "url": "https://variety.com/2026/film/news/toejam-and-earl-movie-rudy-mancuso-direct-amazon-1236972621/",
@@ -862,18 +958,6 @@
         "summary": "\"Ramayana: Part One\", the Ranbir Kapoor epic that has grossed more than $205 million worldwide, will arrive on JioHotstar on Dec. 17 as an extended cut, the first title the Indian streamer offers as a paid rental. It will be available in seven languages, including Bhojpuri for the first time."
       },
       {
-        "title": "Sydney Sweeney movie 'Hollow' sets February 11, 2028 release date",
-        "rewrite": "Sydney Sweeney movie 'Hollow' sets February 11, 2028 release date",
-        "url": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/",
-        "source": "Deadline",
-        "published": "2026-12-11T09:08:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "\"Hollow\", the Sleepy Hollow project starring Sydney Sweeney that Sony picked up, will open in theatres on February 11, 2028. Lindsey Anderson Beer is directing, producing and adapting the film from her debut novel."
-      },
-      {
         "title": "TV presenter Eamonn Holmes dies aged 67",
         "rewrite": "TV presenter Eamonn Holmes dies aged 67",
         "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
@@ -887,15 +971,15 @@
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
   "counts": {
-    "total": 72,
+    "total": 79,
     "featured": 4,
     "columns": {
-      "left": 23,
-      "center": 19,
-      "right": 25
+      "left": 26,
+      "center": 22,
+      "right": 26
     },
     "feeds_ok": 42,
     "feeds_failed": 8

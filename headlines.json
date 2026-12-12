@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Saturday, 12 December 2026",
-    "display": "Saturday, December 12, 2026  12:03 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-12T12:03:47.874595+11:00",
-    "time": "12:03 PM AEDT",
+    "display": "Saturday, December 12, 2026  6:00 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-12T18:00:00.966195+11:00",
+    "time": "6:00 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -34,30 +34,6 @@
       "summary": "Lutnick has been lobbying Senate Banking Committee members and other Republicans to argue that Nvidia chips reached China under a trade strategy run by Treasury Secretary Bessent, Punchbowl News reported. Commerce called the claim 'a complete and total lie'; Treasury also rejected blame. The feud stems from the Megaspeed chip-smuggling case."
     },
     {
-      "title": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
-      "rewrite": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy's firm",
-      "url": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm",
-      "source": "Fox News",
-      "published": "2026-12-12T06:00:54+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Commerce did not blacklist Megaspeed, a Singapore firm accused of diverting Nvidia Blackwell chips to China, until about 17 months after Nvidia cut it off in June 2025. A former Commerce export-control official told Fox the delay under Howard Lutnick may have aimed to keep Nvidia from leaving the US."
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "rewrite": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-      "source": "BBC News",
-      "published": "2026-12-12T05:47:24+11:00",
-      "slot": "featured",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Officials say 29 people were killed across Ukraine on Friday, including 20 on a bus hit by a Russian strike in Zaporizhzhia and three senior officers killed in a Kyiv car bombing. Zelensky called the bus strike 'absolutely insane, savage'."
-    },
-    {
       "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
       "rewrite": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
       "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
@@ -68,10 +44,82 @@
       "section": "WORLD",
       "is_new": false,
       "summary": "The US offered in recent days to help deliver up to $300 million of American-made medicine to Iran, Axios reported, but IRGC officials rejected it as an 'insult'. Iran's Foreign Ministry denied getting any offer, calling the report a 'shameful lie'. Trump backed sending medical supplies in October."
+    },
+    {
+      "title": "South Korea Impeaches Chief Justice over 2024 Martial Law Crisis",
+      "rewrite": "South Korea Impeaches Chief Justice over 2024 Martial Law Crisis",
+      "url": "https://www.breitbart.com/asia/2026/12/11/south-korea-impeaches-chief-justice-over-2024-martial-law-crisis/",
+      "source": "Breitbart",
+      "published": "2026-12-12T06:30:57+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "summary": "The National Assembly, led by President Lee Jae-myung's Democratic Party, voted Thursday to impeach Chief Justice Jo Hee-de over his handling of martial-law cases and court nominations. Jo is suspended while the Constitutional Court hears the case; critics call it political revenge.",
+      "is_new": false
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "rewrite": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+      "source": "BBC News",
+      "published": "2026-12-12T05:47:24+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": false,
+      "summary": "Officials say 29 people were killed across Ukraine on Friday, including 20 on a bus hit by a Russian strike in Zaporizhzhia and three senior officers killed in a Kyiv car bombing. Zelensky called the bus strike 'absolutely insane, savage'."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
+        "rewrite": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy's firm",
+        "url": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm",
+        "source": "Fox News",
+        "published": "2026-12-12T06:00:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Commerce did not blacklist Megaspeed, a Singapore firm accused of diverting Nvidia Blackwell chips to China, until about 17 months after Nvidia cut it off in June 2025. A former Commerce export-control official told Fox the delay under Howard Lutnick may have aimed to keep Nvidia from leaving the US."
+      },
+      {
+        "title": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
+        "rewrite": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
+        "url": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
+        "source": "Fox News",
+        "published": "2026-12-12T13:24:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New York Attorney General Letitia James says she will skip the Senate race and stay focused on her current job. The decision avoids a Democratic primary clash with Rep. Alexandria Ocasio-Cortez, who has joined the race."
+      },
+      {
+        "title": "Kelly: Incompetent Hegseth Created a 'Disaster' in the Middle East",
+        "rewrite": "Kelly: Incompetent Hegseth Created a 'Disaster' in the Middle East",
+        "url": "https://www.breitbart.com/clips/2026/12/11/kelly-incompetent-hegseth-created-a-disaster-in-the-middle-east/",
+        "source": "Breitbart",
+        "published": "2026-12-12T15:30:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Sen. Mark Kelly (D-AZ) told MS NOW's 'The Last Word' that War Secretary Pete Hegseth's 'incompetence' had created a 'disaster' in the Middle East. It comes as Hegseth vows a Supreme Court appeal in his bid to punish Kelly over an 'illegal orders' video."
+      },
+      {
+        "title": "Iranian dual citizen living the high life in ritzy LA enclave learns fate for scheme to send millions to Tehran",
+        "rewrite": "Iranian dual citizen living the high life in ritzy LA enclave learns fate for scheme to send millions to...",
+        "url": "https://nypost.com/2026/12/11/us-news/bel-air-man-sentenced-to-prison-in-2-3m-iran-sanctions-plot/",
+        "source": "New York Post",
+        "published": "2026-12-12T12:58:33+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A Bel Air man was sentenced to prison over a $2.3 million Iran sanctions scheme. Prosecutors say he used a purported video game company to send money to benefit businesses in Iran."
+      },
       {
         "title": "Supreme Court to weigh whether Trump’s US attorneys can serve without Senate confirmation",
         "rewrite": "Supreme Court to weigh whether Trump's US attorneys can serve without Senate confirmation",
@@ -81,7 +129,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The justices agreed Friday to decide whether Trump can keep his picks for two top federal prosecutor posts in place without Senate confirmation. The case lands weeks before Democrats take control of which of his nominees get a vote."
       },
       {
@@ -93,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Justice Elena Kagan on Friday paused a lower-court order that had blocked the Trump administration from ending Temporary Protected Status for Venezuelans. The Supreme Court had already sided with the administration on the merits months ago."
       },
       {
@@ -105,7 +153,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A federal appeals court ruled Friday that the Pentagon cannot punish Sen. Mark Kelly over a video urging troops to refuse 'illegal orders'. War Secretary Hegseth said he will appeal, declaring 'sedition is sedition'."
       },
       {
@@ -117,7 +165,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A judge ruled Thursday that the 13-year-old charged with murdering Brooklyn chef Jacky Liang can stay in a non-secure group home, calling him a 'model resident' there. The decision has drawn anger given the subway beating's brutality."
       },
       {
@@ -129,9 +177,21 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Senator-elect Abdul El-Sayed (D-MI) has reportedly signed a book deal with Crown, a Penguin Random House imprint, the Free Beacon reported, putting it at about $5 million. He had attacked JD Vance in deleted posts for cashing in on his own memoir.",
         "image": "https://media.breitbart.com/media/2026/12/GettyImages-2303888110-640x335.png"
+      },
+      {
+        "title": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair is over...as lawyer declares 'She's happy'",
+        "rewrite": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair is over...as lawyer declares...",
+        "url": "https://www.dailymail.com/news/article-16362841/Elon-Musk-Ashley-St-Clair-New-York-court-son.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T14:01:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Elon Musk, 55, appeared in Manhattan Supreme Court on Friday in his legal dispute with Ashley St. Clair, mother of his son. Her lawyer now says the custody battle is over and she is 'happy'."
       },
       {
         "title": "Some Republicans Think John Kennedy Will Run For President. He Has Some Thoughts Too.",
@@ -142,7 +202,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Some Republicans believe Sen. John Kennedy (R-LA) is preparing a 2028 presidential run, Semafor reported. The Louisiana senator's profile has risen after he grilled Nvidia CEO Jensen Huang at a widely watched Senate Banking hearing."
       },
       {
@@ -154,7 +214,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York Mayor Zohran Mamdani said he was thankful Benjamin Netanyahu is out of office after Gadi Eisenkot's government won a 58-50 Knesset confidence vote."
       },
       {
@@ -166,7 +226,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Washington Examiner columnist Joe Concha said on Fox News's Hannity that there 'really isn't much competition' for Alexandria Ocasio-Cortez in New York's Senate race, arguing Democrats should field a challenger given her 'zero accomplishments'."
       },
       {
@@ -182,18 +242,6 @@
         "summary": "The Senate is poised to pass a narrow House funding bill before Friday's deadline, which would avert a government shutdown. Republicans abandoned a larger package of year-end priorities after Senate Democrats blocked it, leaving the House-passed stopgap as the main option."
       },
       {
-        "title": "Unearthed clip shows woke NYC mayor blaming Asians for worsening 'anti-black racism,' as anger mounts over Chinese chef's stomping murder on subway",
-        "rewrite": "Unearthed clip shows woke NYC mayor blaming Asians for worsening 'anti-black racism,' as anger mounts over...",
-        "url": "https://www.dailymail.com/news/article-16360057/Mamdani-clip-blaming-Asians-anti-black-racism-anger-Jacky-Liang-NYC-murder.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-11T15:06:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Critics are circulating an old clip of Mayor Zohran Mamdani discussing Asian Americans and anti-black racism, arguing he has long put black Americans' concerns ahead of Asian Americans'. It comes amid anger over the fatal subway stomping of Chinese chef Jacky Liang."
-      },
-      {
         "title": "Man charged with punching baby in face in Brooklyn mall released on bail",
         "rewrite": "Man charged with punching baby in face in Brooklyn mall released on bail",
         "url": "https://thepostmillennial.com/news/man-charged-with-punching-baby-in-face-in-brooklyn-mall-released-on-bail",
@@ -202,7 +250,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Suspect Louissaint was released Tuesday after his arraignment, with a judge setting $10,000 cash bail and a $40,000 bond. He is charged over the alleged punch to a baby's face in a Brooklyn mall."
       },
       {
@@ -226,20 +274,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "At oral argument, Supreme Court justices questioned the Trump administration's deportation procedures but appeared more troubled that lower courts could delay third-country removals indefinitely, according to the DC Examiner analysis."
-      },
-      {
-        "title": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair erupts in dramatic NYC courtroom showdown over child support",
-        "rewrite": "Elon Musk's bitter custody battle with blue-haired baby mama Ashley St. Clair erupts in dramatic NYC...",
-        "url": "https://www.dailymail.com/news/article-16362841/Elon-Musk-Ashley-St-Clair-New-York-court-son.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-12T03:50:24+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Elon Musk, 55, appeared in Manhattan Supreme Court on Friday in his ongoing child-support dispute with Ashley St. Clair, the mother of his son."
       },
       {
         "title": "Mother of orange haired girl, 15, charged in connection with NYC subway stomping hurls insult at court... days after trying to punch Daily Mail photographer",
@@ -262,7 +298,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A homeowner fired at burglars trying to break into his Hollywood Hills home on Thursday night while his mother called police."
       },
       {
@@ -310,7 +346,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "A City Council analysis found NYC tax revenue running $7.5 billion above estimates, driven by the AI boom and Wall Street windfalls. The council says that lets the city balance its budget without the tax hikes Mayor Mamdani is pushing."
       },
       {
@@ -322,20 +358,8 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Office for National Statistics data show UK GDP recorded zero growth in October. The flat reading is a blow to Chancellor John Healey."
-      },
-      {
-        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "rewrite": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-        "source": "BBC News",
-        "published": "2026-12-10T21:10:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
         "is_new": false,
-        "summary": "Filings show Huang's base pay cut from $1.5m to $1 with no bonuses until 2028 after his reinstatement, and that he forfeited $189m in share awards when he quit. Nvidia warned it may face large fines and restate past results over chip shipments, as probes focus on sales to Singapore's Megaspeed."
+        "summary": "Office for National Statistics data show UK GDP recorded zero growth in October. The flat reading is a blow to Chancellor John Healey."
       },
       {
         "title": "Mid-year budget shows there are no easy inflation remedies",
@@ -346,7 +370,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "ABC analysis says the mid-year budget update was a fizzer rather than an inflation destroyer, but it probably isn't making inflation worse."
       },
       {
@@ -370,7 +394,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Unemployment websites went down across the US, and a government insider says the Labor Department learned this week of cyberattacks on its systems dating back to 4 December. The department has also allegedly seen a spike in claims made in the names of dead people."
       },
       {
@@ -382,11 +406,35 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "US regulators are advancing rules on stablecoins, crypto custody and crypto in retirement investments before Democrats take control, as the industry faces an uncertain regulatory outlook for 2027."
       }
     ],
     "center": [
+      {
+        "title": "Zelensky says Ukraine has already had ‘some periods’ without US intelligence and missiles",
+        "rewrite": "Zelensky says Ukraine has already had 'some periods' without US intelligence and missiles",
+        "url": "https://www.washingtonexaminer.com/news/world/4832278/zelensky-ukraine-periods-without-us-intelligence-missiles/",
+        "source": "Washington Examiner",
+        "published": "2026-12-12T15:10:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Volodymyr Zelensky said Ukraine has already been through stretches of its war with Russia without US intelligence sharing and missile supplies, suggesting Kyiv could cope if support were paused again."
+      },
+      {
+        "title": "World's oldest person dies aged 117",
+        "rewrite": "World's oldest person dies aged 117",
+        "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T16:39:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "British great-grandmother Ethel Caterham died peacefully in her sleep at a Surrey care home aged 117, longevity database LongeviQuest announced. She was the longest-lived person in UK history."
+      },
       {
         "title": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
         "rewrite": "NETANYAHU OUSTED: EISENKOT CHAIRS FIRST CABINET AS ISRAEL'S NEW PM",
@@ -421,7 +469,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "After a 50-minute call with Trump, Zelensky invited him to visit Ukraine so he could 'see and hear for himself' that Ukrainians want peace."
       },
       {
@@ -433,7 +481,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Zelensky said a military pensioner with ties to Russia carried out the Kyiv car bombing that killed Brigadier General Serhi Sirchenko."
       },
       {
@@ -445,7 +493,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Pre-Christmas Beirut has become a near ghost town as Iran-backed Hezbollah stages street demonstrations that have kept shoppers and pedestrians away, Breitbart reports."
       },
       {
@@ -457,7 +505,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "President Zelensky credited the jet-powered Palianytsia kamikaze drone with destroying Russia's $3.6bn bridge to Crimea. Almost nothing about the drone or its capabilities has been officially released."
       },
       {
@@ -505,7 +553,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Cheaper Home Batteries Program has been tightened to save $3 billion, with bigger rebate cuts for larger batteries. The ABC explains what changes and when."
       },
       {
@@ -530,7 +578,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Defence is testing newly developed high-powered lasers alongside old-fashioned machine guns on the Rockhampton coastline as it looks for ways to counter drones, part of a $7 billion effort."
       },
       {
@@ -542,7 +590,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "First Nations leaders are demanding 'urgent' action on a racism inquiry's recommendations. Organisers of the Boorloo/Perth Invasion Day rally say it will go ahead next month and they 'will not be silenced'."
       },
       {
@@ -594,6 +642,54 @@
         "summary": "The Federal Court dismissed two appeals against the federal environment minister's approval of a 40-year extension of Woodside's North West Shelf gas project, which would keep it operating until 2070. Woodside says the judgment gives it certainty to keep supplying reliable energy, and attention now turns to its $30 billion bid to reach the Browse gas field."
       },
       {
+        "title": "Parkland trees gone but protesters vow to continue fight",
+        "rewrite": "Parkland trees gone but protesters vow to continue fight",
+        "url": "https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T17:41:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Contractors have removed nearly 300 trees in Adelaide's east parklands to lay new asphalt for the city's MotoGP debut in 2027. Protesters say they will keep fighting the works."
+      },
+      {
+        "title": "One Nation lands second seat in Victorian Parliament with win in Eureka",
+        "rewrite": "One Nation lands second seat in Victorian Parliament with win in Eureka",
+        "url": "https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T14:39:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Business owner and mortgage broker Paul Ballinger won the regional seat of Eureka with 57.2% after preferences, taking it from former Labor minister Michaela Settle. One Nation's candidate in Melton will seek a recount as that result hangs in the balance."
+      },
+      {
+        "title": "Treaty body vows to celebrate every anniversary despite Jess Wilson plan",
+        "rewrite": "Treaty body vows to celebrate every anniversary despite Jess Wilson plan",
+        "url": "https://www.abc.net.au/news/2026-12-12/victoria-treaty-anniversary-overshadowed-by-wilson-tear-up/107489196",
+        "source": "ABC News Australia",
+        "published": "2026-12-12T15:21:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Thousands attended a Melbourne celebration marking one year since Victoria signed its Treaty with First Peoples. The Treaty is now under threat from the Coalition government led by Premier Jess Wilson."
+      },
+      {
+        "title": "Judge praises pregnant teen for 'positive steps' as she avoids jail after Melbourne grocer's death",
+        "rewrite": "Judge praises pregnant teen for 'positive steps' as she avoids jail after Melbourne grocer's death",
+        "url": "https://www.dailymail.com/news/article-16364089/van-viet-truong-teen-sentenced-sunshine-shopkeeper-death.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-12T15:06:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A teen whose theft of a $17 pair of pants led to the fatal bashing of a Good Samaritan shopkeeper in Melbourne's west has been sentenced without jail time, with the judge praising her 'positive steps'."
+      },
+      {
         "title": "‘St Kilda would have done the same’: How Melbourne honoured Bondi victims one year on",
         "rewrite": "'St Kilda would have done the same': How Melbourne honoured Bondi victims one year on",
         "url": "https://www.theage.com.au/national/victoria/st-kilda-would-have-done-the-same-how-melbourne-honoured-bondi-victims-one-year-on-20261211-p61ljk.html?ref=rss",
@@ -602,7 +698,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.ffx.io/images/$zoom_0.2121%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/44e384b075782e4981f2f8e7d718d33f89eca342",
         "summary": "About 250 people gathered at St Kilda beach on Friday, with hundreds more around Australia, to swim or paddle out in memory of those killed in the Bondi terror attack on 14 December last year. Organisers expect it to become a national tradition."
       },
@@ -615,7 +711,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A Melbourne detective's work exposed a TikTok 'philanthropist' who claimed to 50,000 followers that he saved disadvantaged children while allegedly selling infants to a global abuse network. The resulting international sting rescued 20 children."
       },
       {
@@ -629,30 +725,6 @@
         "section": "VICTORIA",
         "is_new": false,
         "summary": "Bystanders disarmed a shirtless man wielding a knife on Moreland Road in Coburg about 2:15pm on Friday, after witnesses reported him acting erratically. The Islamic Council of Victoria supplied vision of the incident and said the bystanders were members of a nearby mosque who had been attending Friday prayers."
-      },
-      {
-        "title": "Homicide detectives probe death of 31-year-old man at Melton sports precinct",
-        "rewrite": "Homicide detectives probe death of 31-year-old man at Melton sports precinct",
-        "url": "https://www.theage.com.au/national/victoria/victim-seen-on-phone-in-ute-before-apparent-fatal-bashing-20261211-p61lqu.html",
-        "source": "The Age",
-        "published": "2026-12-11T14:15:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A 31-year-old Wyndham Vale man was found with critical injuries in a car park off Coburns Road in Harkness, near the Melton Football Netball Club, shortly before 8:30pm on Thursday, and died. Witnesses described injuries consistent with a severe bashing, and the Homicide Squad is treating the death as suspicious."
-      },
-      {
-        "title": "Police hunt for gunman after man shot during confrontation in Drouin, Victoria",
-        "rewrite": "Police hunt for gunman after man shot during confrontation in Drouin, Victoria",
-        "url": "https://7news.com.au/news/vic/police-hunt-for-gunman-after-man-shot-during-confrontation-in-drouin-victoria-c-23284031",
-        "source": "7News Victoria",
-        "published": "2026-12-11T10:50:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A 37-year-old man is in a serious but stable condition with upper-body injuries after being shot during a confrontation at a Longwarry Rd property in Drouin, about 100km east of Melbourne, at about 4.15am Friday. Police are hunting the gunman."
       }
     ],
     "right": [
@@ -665,7 +737,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.gbnews.com/media-library/belfast-high-court.png?id=68907892&width=1200&height=600&coordinates=0%2C43%2C0%2C57",
         "summary": "Lawyers for Labour minister Sir Chris Bryant told Belfast High Court that defining a woman is 'impossible', warning the Government is being dragged into 'unchartered territory'."
       },
@@ -678,7 +750,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "JD Vance, expected to run for president in 2028, called the NHS the 'worst' health system in the world and branded it 'socialism', saying its patients are 'miserable'."
       },
       {
@@ -690,7 +762,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The RAC says UK petrol retailers have 'sought to reward themselves with higher margins' as fuel prices climb during the Iran war, leaving motorists to bear the cost."
       },
       {
@@ -730,18 +802,6 @@
         "summary": "More than £9bn of the estimated £10.9bn lost to fraud and error during the Covid pandemic has yet to be recovered, the Commons public accounts committee said, adding that total losses are likely many billions higher. Chair Sir Geoffrey Clifton-Brown called for a full investigation into claims of corruption and favouritism in procurement contracts."
       },
       {
-        "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-        "rewrite": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-        "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
-        "source": "BBC News",
-        "published": "2026-12-10T21:46:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The Home Office has blocked Eritrean nationals from visiting the UK, the first blanket visitor visa suspension against an entire country, though Eritreans can still apply for work, family and study visas. Home Secretary Shabana Mahmood said it responds to Eritrea's refusal to take back criminals and failed asylum seekers."
-      },
-      {
         "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
         "rewrite": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
         "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
@@ -750,7 +810,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Chicago Fed President Austan Goolsbee said inflation may be 'getting worse', pointing to services prices and costs tied to the AI buildout. Governor Christopher Waller pressed the case for further rate hikes."
       },
       {
@@ -762,7 +822,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin recovered early losses alongside US stocks, eyeing $45,000, as oil fell to its lowest level since early August."
       },
       {
@@ -774,7 +834,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ledger has extended security updates to seven more apps, including Kaspa and Qtum, after disclosing a Bitcoin Taproot private-key vulnerability."
       },
       {
@@ -798,7 +858,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Benchmark oil prices fell to their lowest level since August as events in the US and Israel raised hopes that Middle East hostilities will ease."
       },
       {
@@ -810,8 +870,20 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Goldman Sachs withdrew its Bitcoin income ETF filing eight days after completing its NEOS acquisition, as the Bitcoin funds it acquired face shrinking assets and payouts."
+      },
+      {
+        "title": "Ryanair reports data breach affecting 500,000 passengers",
+        "rewrite": "Ryanair reports data breach affecting 500,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+        "source": "BBC News",
+        "published": "2026-12-12T11:28:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "About 500,000 Ryanair passengers are affected by the breach. UK sales platform Gumtree also reported a 'cyber-security incident' affecting private customer information."
       },
       {
         "title": "Who is 'ethical hacker' behind apparent passport details leak?",
@@ -822,7 +894,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked. The BBC looks at the self-described 'ethical hacker' behind the apparent breach."
       },
       {
@@ -834,7 +906,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "After a bad week for Australians' online data, security agencies warn AI models with powerful code-breaking abilities could bring a 'potentially catastrophic' collapse in internet protections."
       },
       {
@@ -886,6 +958,30 @@
         "summary": "Two analysts explain how the smuggling trade in advanced American AI chips works and why Chinese buyers go to extreme lengths to obtain them."
       },
       {
+        "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+        "rewrite": "'Cable Guy' Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
+        "source": "Variety",
+        "published": "2026-12-12T15:30:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Hulu won't take its comedy pilot inspired by 'The Cable Guy', starring Jake Johnson and Damon Wayans Jr., to series, Variety reports. The project was first reported in June."
+      },
+      {
+        "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
+        "rewrite": "Nickelodeon Sets New 'Cozy' Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
+        "url": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
+        "source": "Variety",
+        "published": "2026-12-12T14:41:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Trailmark Games and Nickelodeon announced 'Nickelodeon Cozy Adventures', a life-sim where players rebuild campgrounds after Rugrats' Reptar wrecks the grand opening, exploring islands, completing quests and playing minigames."
+      },
+      {
         "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
         "rewrite": "Gotye Sues Doechii for $10 Million Over 'Somebody That I Used to Know' Sample in 'Anxiety': I've 'Not...",
         "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
@@ -894,7 +990,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gotye has filed a $10 million copyright suit against Doechii, saying he has 'not received a single dollar' for her hit 'Anxiety', which samples his 2011 song 'Somebody That I Used to Know'."
       },
       {
@@ -906,7 +1002,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Andrew Truelove, who rushed 'Today' anchor Craig Melvin on set and yelled a racial slur at him, has pleaded guilty to a hate crime and faces jail time."
       },
       {
@@ -918,7 +1014,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "'Música' filmmaker and star Rudy Mancuso will write and direct Amazon's film adaptation of Sega's 'ToeJam & Earl' video game franchise, produced with Stephen Curry and Story Kitchen."
       },
       {
@@ -956,30 +1052,18 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "\"Ramayana: Part One\", the Ranbir Kapoor epic that has grossed more than $205 million worldwide, will arrive on JioHotstar on Dec. 17 as an extended cut, the first title the Indian streamer offers as a paid rental. It will be available in seven languages, including Bhojpuri for the first time."
-      },
-      {
-        "title": "TV presenter Eamonn Holmes dies aged 67",
-        "rewrite": "TV presenter Eamonn Holmes dies aged 67",
-        "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
-        "source": "BBC News",
-        "published": "2026-12-11T02:50:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "summary": "Belfast-born broadcaster Eamonn Holmes has died aged 67, his family said. He co-hosted GMTV from 1993 to 2005, presented Sky News' Sunrise, co-hosted This Morning with Ruth Langsford from 2006 to 2021 and had anchored GB News' breakfast show since 2022. He suffered a stroke in April."
       }
     ]
   },
   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
   "image_source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
   "counts": {
-    "total": 79,
+    "total": 86,
     "featured": 4,
     "columns": {
-      "left": 26,
-      "center": 22,
-      "right": 26
+      "left": 28,
+      "center": 26,
+      "right": 27
     },
     "feeds_ok": 42,
     "feeds_failed": 8

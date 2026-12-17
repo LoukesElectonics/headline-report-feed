@@ -3,9 +3,9 @@
   "lean": "centre-right",
   "generated": {
     "date": "Thursday, 17 December 2026",
-    "display": "Thursday, December 17, 2026  9:06 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-17T09:06:44.095146+11:00",
-    "time": "9:06 AM AEDT",
+    "display": "Thursday, December 17, 2026  12:06 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-17T12:06:54.752+11:00",
+    "time": "12:06 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "top": {
@@ -46,28 +46,28 @@
       "summary": "The Supreme Court said on Wednesday it will hear President Trump's appeal against the $83m defamation judgment E Jean Carroll won in 2024. The appeal, brought by the Justice Department, argues that a federal law shields officials such as Trump from personal liability for acts within their jobs."
     },
     {
-      "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
-      "rewrite": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
-      "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
+      "title": "SCOTUS Allows Two States to Display Ten Commandments in Public Schools",
+      "rewrite": "Supreme Court lets Texas, Louisiana Ten Commandments classroom laws stand",
+      "url": "https://www.breitbart.com/politics/2026/12/16/scotus-allows-two-states-display-ten-commandments-public-schools/",
       "source": "Breitbart",
-      "published": "2026-12-17T01:52:14+11:00",
+      "published": "2026-12-17T08:44:07+11:00",
       "slot": "featured:3",
       "urgent": false,
-      "section": "WORLD",
+      "section": "US",
       "is_new": true,
-      "summary": "OPEC reported that Saudi Arabia, its biggest producer, cut oil output by 10% in November. The report gave no reason, but analysts pointed to Iranian attacks on shipping in the Strait of Hormuz and Houthi missile and drone strikes on Saudi oil facilities."
+      "summary": "The justices declined to hear three challenges, leaving in place a Fifth Circuit ruling that upholds laws requiring the Ten Commandments to be posted in every public school classroom in both states. Louisiana AG Liz Murrill called the laws 'unquestionably constitutional'; the ACLU said families must now give up religious freedom as the price of public schooling."
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "rewrite": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-      "source": "BBC News",
-      "published": "2026-12-17T01:22:58+11:00",
+      "title": "Iran Claims to Seize Unmanned U.S. Vessel, Threatens to Steal Aircraft",
+      "rewrite": "Iran claims it seized U.S. sea drone in Hormuz, threatens to capture American aircraft",
+      "url": "https://www.breitbart.com/middle-east/2026/12/16/iran-claims-to-seize-unmanned-u-s-vessel-threatens-to-steal-aircraft/",
+      "source": "Breitbart",
+      "published": "2026-12-17T07:23:20+11:00",
       "slot": "featured:4",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "Russia and Ukraine exchanged 502 prisoners each on Wednesday, the second day of a swap in Belarus, bringing the two-day total to 2,004. It is the largest exchange since Russia's full-scale invasion began in 2022, and US envoys Steve Witkoff and Jared Kushner were there."
+      "summary": "The IRGC says it captured a U.S. Corsair unmanned surface vessel, hull number 307, while it guided merchant ships through the strait, which would be the third such seizure. CENTCOM has not confirmed it. Official Mohsen Rezaei also claimed Tehran could take control of U.S. planes and sink Navy ships as it tries to break the American blockade."
     }
   ],
   "columns": {
@@ -81,7 +81,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/alito-thomas.jpg",
         "summary": "Alito, joined by Thomas, issued a sharp dissent after the Supreme Court denied an emergency request from a high school wrestler and her mother. They say Washington's transgender sports policies allowed the girl to be sexually assaulted during a match against a transgender athlete."
       },
@@ -94,7 +94,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Supreme Court agreed on Wednesday to hear Davenport v. Association of New Jersey Rifle and Pistol Club. The case reviews a lower court ruling that struck down New Jersey's ban on magazines holding more than 10 rounds."
       },
       {
@@ -106,7 +106,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "On Wednesday the Supreme Court vacated a lower court ruling that sought to create two majority-minority districts in Alabama. The state had argued the ruling unconstitutionally sorted voters by race."
       },
       {
@@ -118,7 +118,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York Attorney General Letitia James has opened a civil investigation into what Nvidia's executives and board knew about CEO Jensen Huang's affair with an alleged Chinese spy, and when. Her office subpoenaed Nvidia in November."
       },
       {
@@ -130,7 +130,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Speaker Mike Johnson has until Jan. 3 to revive the stalled $1.15 trillion National Defense Authorization Act. Disputes over Trump's Iran war and chip exports to China have left military pay rises in limbo as the House heads out for Christmas."
       },
       {
@@ -142,7 +142,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The administration is suing Houston and Mayor John Whitmire, arguing that his executive order limiting Houston police cooperation with ICE conflicts with federal law."
       },
       {
@@ -154,7 +154,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Homeland Security Secretary Markwayne Mullin says Sudan no longer meets the requirements for Temporary Protected Status. The designation was first granted in 1997."
       },
       {
@@ -166,7 +166,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A watchdog report says the Biden administration loosened visa rules despite warnings, allowing more than 12 million nonimmigrant visas to be issued without interviews or fingerprints."
       },
       {
@@ -178,7 +178,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ocasio-Cortez said she used to take cabs home after late-night shifts because of fears on the NYC subway. Her comments came as new footage showed the suspects in the fatal beating of chef Jacky Liang harassing him beforehand."
       },
       {
@@ -190,7 +190,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Flames and black smoke rose from the LyondellBasell facility in Channelview, near Houston, on Wednesday. Harris County activated a shelter-in-place order."
       },
       {
@@ -202,7 +202,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Investigators say air traffic control warned the pilots of a storm about 100 miles ahead and that weather on their requested route looked bad, before the Learjet crashed in Florida, killing nine."
       },
       {
@@ -214,7 +214,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "China has handed over a US national suspected of trying to bomb an American military base, identified in reports as a plot against MacDill Air Force Base."
       },
       {
@@ -226,7 +226,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A House Ethics Committee investigation found Rep. Henry Cuellar (D-TX) likely broke chamber rules by accepting $600,000 in gifts from foreign entities, according to a report released Wednesday."
       },
       {
@@ -238,7 +238,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "In a new interview, Hillary Clinton backed expanding the Supreme Court to 13 justices, abolishing the filibuster and ending the Electoral College, pointing to her 2016 loss."
       },
       {
@@ -250,7 +250,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Pam Owens, 79, reached a $400,000 settlement with Tennessee after she was fired over social media posts about Charlie Kirk. She was one of many people who lost jobs or faced backlash over comments made after his death."
       },
       {
@@ -262,7 +262,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The exchange follows an interview in which Sen. Rand Paul accused Vice President JD Vance of promoting a conservative version of socialism. A Vance spokesman said Paul was lying about Vance's stance."
       },
       {
@@ -274,7 +274,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Kalshi asked the Supreme Court on Tuesday to overturn two appeals court losses. The fight is over whether federal or state regulators oversee Kalshi and other prediction markets."
       },
       {
@@ -286,8 +286,56 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A House Energy and Commerce Committee report claims the Biden EPA put equity scores ahead of financial warnings before rushing $20 billion in climate grants to Citibank."
+      },
+      {
+        "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+        "rewrite": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+        "url": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T09:32:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "An extra 200 officers will be sent into the subway system next week after commuter Jacky Liang, 42, was beaten to death at a Brooklyn station by a group of teenagers. The deployment is being fast-tracked amid pressure on Mayor Mamdani over subway violence."
+      },
+      {
+        "title": "NYPD unions blast Mamdani as they ask more cops to battle subway crime: ‘Putting a Band-Aid on it’",
+        "rewrite": "NYPD unions blast Mamdani as they ask more cops to battle subway crime: 'Putting a Band-Aid on it'",
+        "url": "https://nypost.com/2026/12/16/us-news/nypd-unions-call-for-more-cops-in-the-subway-blame-mamdani-putting-a-band-aid-on-it/",
+        "source": "New York Post",
+        "published": "2026-12-17T09:52:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Leaders of two of the NYPD's biggest unions said City Hall is ignoring the need for more officers as subway violence surges, calling the mayor's response a 'Band-Aid'. They want a larger permanent police presence underground."
+      },
+      {
+        "title": "Mamdani unveils $60M education plan that adds 256 more programs, merges under-enrolled schools",
+        "rewrite": "Mamdani unveils $60M education plan that adds 256 more programs, merges under-enrolled schools",
+        "url": "https://nypost.com/2026/12/16/us-news/mamdani-unveils-60m-schools-plan-that-will-add-256-more-programs-merge-schools/",
+        "source": "New York Post",
+        "published": "2026-12-17T10:13:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The $60 million plan adds 256 school programs and merges under-enrolled schools. Officials point to falling enrolment: public schools have lost nearly 180,000 students over 10 years, including 23,000 in the past school year."
+      },
+      {
+        "title": "Cruz likens left-wing Supreme Court expansion push to Hugo Chavez’s court packing: ‘Deliberate and hostile’",
+        "rewrite": "Cruz likens left-wing Supreme Court expansion push to Hugo Chavez's court packing: 'Deliberate and hostile'",
+        "url": "https://www.washingtonexaminer.com/news/senate/4836876/cruz-left-wing-supreme-court-expansion-hugo-chavez/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T11:11:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "At a Senate hearing on Wednesday, Ted Cruz accused Democrats of attempting a 'hostile takeover' of the Supreme Court by adding justices, comparing it to Hugo Chavez's packing of Venezuela's top court. Hillary Clinton has endorsed court expansion this week."
       },
       {
         "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -298,7 +346,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Office for National Statistics said lower diesel and petrol prices helped offset higher inflation in food and clothing.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
       },
@@ -311,7 +359,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "US retail sales came in much stronger than expected in November, suggesting households stayed confident and willing to spend as holiday shopping picked up."
       },
       {
@@ -323,7 +371,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Stellantis will temporarily pause assembly plants across North America in early 2027 to cut a buildup of vehicle inventory and support its dealers."
       },
       {
@@ -335,23 +383,46 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Official figures show private-sector wages, covering four-fifths of the UK workforce, rose just 3% in the three months to October, leaving workers worse off in real terms."
+      },
+      {
+        "title": "Is Sports Gambling Leading To Spike In Bankruptcies?",
+        "rewrite": "JPMorgan-flagged research links sports betting boom to 25% jump in bankruptcy risk",
+        "url": "https://dailycaller.com/2026/12/16/sports-betting-boom-linked-to-25-increase-in-bankruptcy-risk-jpmorgan-report-finds",
+        "source": "Daily Caller",
+        "published": "2026-12-17T07:45:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Research highlighted by JPMorgan links the spread of legal online sports betting to a 25% rise in quarterly bankruptcy risk, or about 30,000 extra US bankruptcy filings a year."
       }
     ],
     "center": [
       {
-        "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-        "rewrite": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-        "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
-        "source": "Fox News",
-        "published": "2026-12-16T12:58:26+11:00",
+        "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
+        "rewrite": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
+        "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
+        "source": "Breitbart",
+        "published": "2026-12-17T01:52:14+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/Mohsen-Rezaei.jpg",
-        "summary": "Iran said on Tuesday its armed forces had been ordered to break and 'neutralize' the US blockade of Iranian ports. It also warned it has new technology able to capture or shoot down enemy aircraft. Mohsen Rezaei of Iran's Supreme National Security Council made the announcement."
+        "is_new": false,
+        "summary": "OPEC reported that Saudi Arabia, its biggest producer, cut oil output by 10% in November. The report gave no reason, but analysts pointed to Iranian attacks on shipping in the Strait of Hormuz and Houthi missile and drone strikes on Saudi oil facilities."
+      },
+      {
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "rewrite": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+        "source": "BBC News",
+        "published": "2026-12-17T01:22:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Russia and Ukraine exchanged 502 prisoners each on Wednesday, the second day of a swap in Belarus, bringing the two-day total to 2,004. It is the largest exchange since Russia's full-scale invasion began in 2022, and US envoys Steve Witkoff and Jared Kushner were there."
       },
       {
         "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
@@ -362,7 +433,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring."
       },
       {
@@ -374,7 +445,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Trump's embrace of Russia at G20 was not welcomed by Europe",
@@ -385,7 +456,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Hungary and Slovakia block Ukraine, Moldova EU membership bids in last-minute standoff",
@@ -396,7 +467,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Hungary and Slovakia blocked the EU accession bids of Ukraine and Moldova, stalling the final negotiating clusters. EU experts are due to meet again on Thursday."
       },
       {
@@ -408,7 +479,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -419,7 +490,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Israeli military said Nepalese peacekeepers were killed when its artillery fire 'inadvertently' hit a UN position. The UN agency says four peacekeepers were killed."
       },
       {
@@ -431,7 +502,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Cuba says it will release more than 700 prisoners ahead of Christmas. Opposition media report only a handful have been freed so far, including some political prisoners."
       },
       {
@@ -443,7 +514,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "At the G20 summit, Trump told Erdogan that Turkey's F-35s are 'all set to go'. Congress and NATO allies could still block the sale; Turkey was expelled from the program seven years ago over a Russian arms deal."
       },
       {
@@ -455,7 +526,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Venezuela announced a blanket pardon for more than 1,000 political prisoners on Monday, and opposition leader Maria Corina Machado declared an 'infinite victory'."
       },
       {
@@ -467,8 +538,44 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The ABC visited the Al Shaab camp outside Aden, where 180 displaced families face grave threats after more than a decade of civil war in Yemen."
+      },
+      {
+        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "rewrite": "Blair was keen to build relationship with Putin, newly released 1999 files reveal",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+        "source": "BBC News",
+        "published": "2026-12-17T11:59:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Cabinet Office files released today include a 1999 call in which Tony Blair sought a personal relationship with Vladimir Putin, then newly installed as Russian prime minister. The papers shed light on Blair's early dealings with world leaders as Putin rose to power."
+      },
+      {
+        "title": "Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
+        "rewrite": "Unemployment eases to 4.8pc in November as part-time jobs rise",
+        "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+        "source": "ABC News Australia",
+        "published": "2026-12-17T11:49:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "The seasonally adjusted jobless rate eased to 4.8% in November from 4.9% in October, according to the ABS, with growth driven by part-time jobs."
+      },
+      {
+        "title": "New analysis predicts WA will have enough gas until 2037",
+        "rewrite": "New analysis predicts WA will have enough gas until 2037",
+        "url": "https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368",
+        "source": "ABC News Australia",
+        "published": "2026-12-17T11:37:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "AEMO now forecasts WA will have enough gas to meet demand until 2037, reversing last year's prediction of a shortfall by 2030. It credits new supply coming online and greater use of renewables."
       },
       {
         "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
@@ -479,7 +586,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg"
       },
       {
@@ -491,7 +598,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Woolworths CEO Amanda Bardwell briefed about 8,000 staff internally on Wednesday afternoon, telling them the situation remained 'live and dynamic'."
       },
       {
@@ -503,7 +610,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "As a wave of cyber breaches hits Australian organisations, the federal opposition and the Greens say the Labor government has been too slow to act on privacy reforms."
       },
       {
@@ -515,7 +622,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A US-based firm has become the majority shareholder of Santos, one of Australia's largest oil and gas producers, prompting warnings that the change may not be in the national interest."
       },
       {
@@ -527,7 +634,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Diphtheria outbreak spreads to Gulf of Carpentaria communities",
@@ -538,7 +645,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "There are 16 confirmed diphtheria cases in Mornington Island and Doomadgee, and health authorities fear there are more. Mass vaccinations are under way."
       },
       {
@@ -550,7 +657,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Australian rock band Temper Trap did not give permission for its music to be used to promote the Prime Minister's meeting about AI."
       },
       {
@@ -562,20 +669,45 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Cotality data show the total value of Australian homes fell from $12.2 trillion to $11.7 trillion in the year to November."
       },
       {
-        "title": "The ordinary men and women who spoke up to combat hate",
-        "rewrite": "The ordinary men and women who spoke up to combat hate",
-        "url": "https://www.abc.net.au/news/2026-12-17/bondi-terror-attack-royal-commission-antisemitism-final-report/107399158",
+        "title": "Labor fails to secure third party status as final Victorian upper house seats determined",
+        "rewrite": "Labor fails to secure third party status as final Victorian upper house seats determined",
+        "url": "https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504",
         "source": "ABC News Australia",
-        "published": "2026-12-17T06:29:08+11:00",
+        "published": "2026-12-17T11:07:14+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
+        "section": "VICTORIA",
         "is_new": true,
-        "summary": "As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, people who gave evidence reflect on what it achieved and whether it will bring lasting change."
+        "summary": "With the final upper house seats decided, Labor has failed to win enough to be the third party, leaving it with its worst-case result. Premier Jess Wilson now has three possible pathways to pass legislation through the Legislative Council."
+      },
+      {
+        "title": "Crime in Victoria drops but retail offences rise, according to new data",
+        "rewrite": "Crime in Victoria drops but retail offences rise, according to new data",
+        "url": "https://www.abc.net.au/news/2026-12-17/victorian-crime-statistics-retail/107510130",
+        "source": "ABC News Australia",
+        "published": "2026-12-17T11:39:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Crime Statistics Agency data shows Victoria's crime rate fell 4%, but retail offences rose. Victoria Police says overall offending remains too high."
+      },
+      {
+        "title": "Couple loses court battle against Victoria's largest gold mine",
+        "rewrite": "Couple loses court battle against Victoria's largest gold mine",
+        "url": "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012",
+        "source": "ABC News Australia",
+        "published": "2026-12-17T10:46:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "The Victorian Supreme Court dismissed a central Victorian couple's case claiming noise from the Fosterville gold mine, the state's largest, had made their home a 'living hell'.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/7fe5c0dc89576b4ea23e236c7d41cc51?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic"
       },
       {
         "title": "Sensitive patient data stolen as Victoria’s health system comes under attack",
@@ -586,7 +718,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A wave of cyber incidents has left Victorian health services reeling, and experts warn more attacks are on the way.",
         "image": "https://static.ffx.io/images/$zoom_0.4903%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/b6b3cbb67e0b458085a52e99830c11f140787ded43cd2727c3ec2d427ed75032"
       },
@@ -599,44 +731,8 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The redevelopment of Melbourne's arts precinct is now expected to cost $2 billion, above the $1.7 billion forecast by then-premier Daniel Andrews when he announced it."
-      },
-      {
-        "title": "Dozens of plaques stolen from Melbourne cemetery",
-        "rewrite": "Dozens of plaques stolen from Melbourne cemetery",
-        "url": "https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T06:06:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Police say the stolen cemetery plaques are worth about $40,000 but are 'irreplaceable' for grieving families."
-      },
-      {
-        "title": "Urgent plea to find missing girl, 17, who vanished without food, money or a phone: 'No idea where she is'",
-        "rewrite": "Urgent plea to find missing girl, 17, who vanished without food, money or a phone: 'No idea where she is'",
-        "url": "https://www.dailymail.com/news/article-16373867/missing-teenager-miley-ballarat-victoria-police-search-appeal.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-17T05:09:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Miley, 17, was last seen in north-west Ballarat in regional Victoria on Monday afternoon."
-      },
-      {
-        "title": "Victoria set to turn back to gas for energy mix",
-        "rewrite": "Victoria set to turn back to gas for energy mix",
-        "url": "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364",
-        "source": "ABC News Australia",
-        "published": "2026-12-16T05:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Victoria's Labor government pushed electrification, but the Coalition is now betting on gas, including scrapping the VNI West interconnector."
       }
     ],
     "right": [
@@ -649,7 +745,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Culture Secretary Lisa Nandy set out plans for every household to pay an annual £150 for the BBC from 2028, replacing the £180 TV licence, warning the BBC would otherwise 'die'. A £100 concessionary rate is planned, and next April's licence fee rise will be scrapped.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png"
       },
@@ -662,7 +758,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Reform UK leader predicted Prime Minister Andy Burnham would 'probably have to U-turn after a year' on the plan for a near-universal £150 BBC levy."
       },
       {
@@ -674,7 +770,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Former detective and whistleblower Maggie Oliver told the inquiry that authorities have 'run a mile' from the grooming gangs issue."
       },
       {
@@ -686,7 +782,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "A court heard that Ilyas Akhtar's preparations for terror attacks had 'reached an advanced stage and were near completion'."
       },
       {
@@ -698,7 +794,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The court found Robinson used 'bully-boy, intimidatory tactics' to frighten reporters Andrew Young and Jacob Dirnhuber."
       },
       {
@@ -710,7 +806,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The arrests follow claims that Evri defrauded couriers by manipulating how parcels were categorised."
       },
       {
@@ -722,7 +818,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Five-year-old Silver Gallagher disappeared at 10am on Tuesday from the Donnington Valley Hotel and Golf Course in Newbury, Berkshire."
       },
       {
@@ -734,7 +830,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Now civil service votes to strike over having to work in office TWO days a week",
@@ -745,8 +841,20 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "The vote is in Scotland, where SNP ministers have been accused of 'losing control of their own civil service' after staff backed industrial action over having to work in the office twice a week."
+      },
+      {
+        "title": "Interest rate vote on knife-edge ahead of decision",
+        "rewrite": "Bank of England rate vote on knife-edge, hike to 4.25pc expected",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+        "source": "BBC News",
+        "published": "2026-12-17T11:07:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Most analysts expect the Bank of England to lift its base rate from 4% to 4.25% at midday UK time, but with inflation steady at 3.6% and prices outpacing wages, a hike is not certain and the vote is expected to be split. It would follow November's first rise in over three years."
       },
       {
         "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -757,7 +865,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin has lost more than half its value this year. Investors pulled nearly $780 million from US spot Bitcoin ETFs and are bracing for further rate hikes."
       },
       {
@@ -769,7 +877,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gemini's proposed unsecured notes would fund margin lending and general corporate purposes. Its shares have fallen nearly 90% this year."
       },
       {
@@ -781,7 +889,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Williams said he expects inflation to keep drifting lower, but believes the Fed will need to keep raising rates.",
         "image": "https://image.cnbcfm.com/api/v1/image/108229868-1763741665578-108229868-1763730430401-gettyimages-2233025951-WILLIAMS_ECNY.jpeg?v=1797362798&w=1920&h=1080"
       },
@@ -794,20 +902,8 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday's close, pushing the sector into a bear market, as investors weighed a flattening Treasury yield curve and cybersecurity risks."
-      },
-      {
-        "title": "Oracle earnings beat the Street. What analysts are saying",
-        "rewrite": "Oracle earnings beat the Street. What analysts are saying",
-        "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
-        "source": "CNBC",
-        "published": "2026-12-15T23:45:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Oracle beat Wall Street's earnings and revenue estimates for its fiscal second quarter as cloud sales surged. Analysts were split on whether the stock's sell-off is a buying opportunity."
       },
       {
         "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
@@ -818,8 +914,32 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Strategy acknowledged overissuing its STRC preferred stock in 2026 and may use Bitcoin market indicators to guide how it allocates cash in future."
+      },
+      {
+        "title": "Trump allows Amazon and Microsoft to sign White House AI accord",
+        "rewrite": "Trump allows Amazon and Microsoft to sign White House AI accord",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T12:02:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Trump announced on Wednesday that Amazon and Microsoft are the latest Big Tech firms to sign the White House Accord on Super Intelligence."
+      },
+      {
+        "title": "DOJ targeted in AI-powered cyberattack exploiting Microsoft systems",
+        "rewrite": "DOJ targeted in AI-powered cyberattack exploiting Microsoft systems",
+        "url": "https://www.washingtonexaminer.com/policy/technology/4836997/doj-ai-cyberattack-microsoft-systems/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T10:38:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "The Justice Department is the latest federal agency hit by an AI-driven cyberattack exploiting a Microsoft vulnerability. The breach, disclosed Wednesday, happened over the past week and involved a crisis system used to send emergency alerts to staff."
       },
       {
         "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -830,7 +950,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Google also said schools will be allowed to use its search engine even if they ban its AI tools, a major reversal from its November announcement.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg"
       },
@@ -843,7 +963,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The states want safety measures mandated, including making AI companies liable for harms caused by their models."
       },
       {
@@ -855,7 +975,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "A multi-agency operation by Southern California police recovered Nvidia chips worth more than $200 million and arrested two men over the cargo theft earlier this month."
       },
       {
@@ -867,20 +987,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "MetLife told regulators this week that hackers broke into its systems and stole customers' personal information, potentially affecting millions of Americans."
-      },
-      {
-        "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-        "rewrite": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-        "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-        "source": "BBC News",
-        "published": "2026-12-16T23:01:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "The parent company of the UK high street retailers said an unauthorised third party accessed its systems."
       },
       {
         "title": "China says Trump told Xi US is 'willing to export more chips'",
@@ -891,20 +999,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Beijing claims Trump offered to export more US chips to China during their dinner at the G20 summit. The White House has not confirmed it."
-      },
-      {
-        "title": "Paris Hilton comes forward as deepfake porn victim, urges other targets to use voices to ‘help protect others’",
-        "rewrite": "Paris Hilton comes forward as deepfake porn victim, urges other targets to use voices to ‘help protect others’",
-        "url": "https://nypost.com/2026/12/16/us-news/paris-hilton-comes-forward-as-deepfake-ai-porn-victim-in-nyc-case/",
-        "source": "New York Post",
-        "published": "2026-12-17T07:07:19+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Hilton said her likeness was used without permission in a hyper-realistic sex video on a website the Manhattan District Attorney is investigating."
       },
       {
         "title": "Meta launches changes for teens in US following $18bn settlement",
@@ -915,19 +1011,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Under the changes, teens will be told to take screen breaks and parents will be able to partly control their feeds."
-      },
-      {
-        "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
-        "rewrite": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
-        "url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
-        "source": "Variety",
-        "published": "2026-12-17T08:31:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true
       },
       {
         "title": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
@@ -938,7 +1023,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Protesters targeted the London premiere of the new Harry Potter series over the author's statements. J.K. Rowling did not attend."
       },
       {
@@ -950,7 +1035,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Critics have questioned whether Marvel's multiverse crossover is the worst film the franchise has ever made.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg"
       },
@@ -963,7 +1048,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Avengers: Doomsday and Dune: Part Three have taken $612.5m in worldwide presales and are on track for a combined $1.1 billion global opening. Doomsday could beat the all-time US opening record of $400m."
       },
       {
@@ -975,7 +1060,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "ABC will keep Jimmy Kimmel Live on air through at least the end of the 2027-28 season, extending his one-year deal, but will cut the summer guest hosts."
       },
       {
@@ -987,20 +1072,44 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "The estate of Michael Crichton sued Warner Bros. on Wednesday in Los Angeles Superior Court, alleging it failed to pay millions in profit participation on ER. The estate is already fighting WBTV over The Pitt, which it calls an unauthorised ER knockoff."
+      },
+      {
+        "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+        "rewrite": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+        "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
+        "source": "BBC News",
+        "published": "2026-12-17T05:10:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Prosecutors have re-filed charges accusing Busfield of abusing child actors he worked with on the TV series The Cleaning Lady. He denies wrongdoing."
+      },
+      {
+        "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+        "rewrite": "Clark Gable Resurrected by AI to Star in Microdrama; Actor's Son Defends the Choice: 'A Great Way to Keep...",
+        "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+        "source": "Variety",
+        "published": "2026-12-17T11:48:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Gable, who died in 1960, will 'star' in a new microdrama recreated with AI. His son John Clark Gable backs the move, saying it will help a new generation get to know his father."
       }
     ]
   },
   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
   "image_source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
   "counts": {
-    "total": 81,
+    "total": 90,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 25,
-      "right": 29
+      "left": 27,
+      "center": 28,
+      "right": 30
     },
     "feeds_ok": 42,
     "feeds_failed": 8

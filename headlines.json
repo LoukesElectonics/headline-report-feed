@@ -1,84 +1,131 @@
 {
   "title": "THE NEWS REPORT",
-  "lean": "centre-right",
   "generated": {
-    "date": "Thursday, 17 December 2026",
-    "display": "Thursday, December 17, 2026  6:00 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-17T18:00:08.711745+11:00",
-    "time": "6:00 PM AEDT",
+    "date": "Friday, 18 December 2026",
+    "display": "Friday, December 18, 2026  6:06 AM AEDT (Australia/Sydney)",
+    "iso": "2026-12-18T06:06:31.954265+11:00",
+    "time": "6:06 AM AEDT",
     "timezone": "Australia/Sydney"
   },
+  "lean": "centre-right",
   "top": {
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-    "rewrite": "NVIDIA BOSS HUANG ADMITTED MORE SEXUAL ENCOUNTERS WITH FOREIGNERS DURING CLOSED HEARING",
-    "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-    "source": "BBC News",
-    "published": "2026-12-17T08:48:51+11:00",
+    "title": "Lutnick suggests Jensen Huang should be investigated over alleged Nvidia chip smuggling",
+    "rewrite": "Lutnick suggests Jensen Huang should be investigated over alleged Nvidia chip smuggling",
+    "url": "https://www.washingtonexaminer.com/news/senate/4838055/howard-lutnick-jensen-huang-should-be-investigated/",
+    "source": "Washington Examiner",
+    "published": "2026-12-18T04:42:36+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "UK",
-    "is_new": true,
-    "summary": "Jensen Huang admitted at a classified congressional hearing last week to sexual relationships with more foreign nationals than he had previously acknowledged, the BBC understands. The disclosure comes weeks after he was reinstated as Nvidia's chief executive, having resigned in November over an affair with an alleged Chinese spy. The New York Times first reported the additional encounters."
+    "section": "US",
+    "summary": "At a Senate Banking Committee hearing on Thursday, Commerce Secretary Howard Lutnick suggested Nvidia CEO Jensen Huang should be investigated over his affair with a suspected Chinese spy alleged to have smuggled Nvidia AI chips into China. The exchange came during heated questioning of Lutnick."
   },
   "featured": [
     {
-      "title": "Thursday’s Nvidia hearing ‘could be a very bad day’ for Howard Lutnick",
-      "rewrite": "Thursday’s Nvidia hearing ‘could be a very bad day’ for Howard Lutnick",
-      "url": "https://www.washingtonexaminer.com/news/white-house/4836010/thursdays-nvidia-hearing-could-be-a-very-bad-day-for-howard-lutnick/",
-      "source": "Washington Examiner",
-      "published": "2026-12-17T06:26:00+11:00",
-      "slot": "featured:1",
+      "title": "Alleged China spy Alice Huang to be charged soon, says Trump's commerce secretary",
+      "rewrite": "Alleged China spy Alice Huang to be charged soon, says Trump's commerce secretary",
+      "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
+      "source": "Sky News UK",
+      "published": "2026-12-18T01:34:00+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
-      "summary": "Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on Thursday to testify on the unfolding Nvidia scandal. He is expected to face tough questions over how long the Commerce Department took to blacklist Megaspeed."
+      "summary": "Commerce Secretary Howard Lutnick says Alice Huang, the businesswoman alleged to be a Chinese spy with whom Nvidia founder Jensen Huang admitted an affair, will soon be indicted in the US. No charges have been filed yet."
     },
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "rewrite": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
+      "rewrite": "How MI5 stopped an Iran 'assassination' plot in London",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o",
       "source": "BBC News",
-      "published": "2026-12-17T16:13:55+11:00",
+      "published": "2026-12-18T05:28:09+11:00",
       "slot": "featured",
       "urgent": false,
-      "summary": "Zelensky called Trump's G20 claim that Putin wants a deal but Ukraine does not 'nonsense', saying it shows Trump 'is taking Russia's side'. Putin addressed the Miami summit by video and denied the war was an invasion; Zelensky was not invited."
+      "section": "UK",
+      "summary": "Mostafa Sepahvand, 41, was jailed for nine years and Farhad Javadi Manesh, 46, for four after being convicted of assisting Iran's Revolutionary Guard in the UK. Authorities believe the plot targeted four UK-based Iranians; BBC News understands MI5 uncovered it by monitoring a senior IRGC officer."
     },
     {
-      "title": "Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912",
-      "rewrite": "Bessent Declares Iran's Regime 'Dead': No Iranian Oil on Water for First Time Since 1912",
-      "url": "https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/",
-      "source": "Breitbart",
-      "published": "2026-12-17T16:17:30+11:00",
+      "title": "Zelensky says Trump is taking Putin's side in peace talks following his G20 snub",
+      "rewrite": "Zelensky says Trump is taking Putin's side in peace talks following his G20 snub",
+      "url": "https://www.dailymail.com/news/article-16376317/Zelensky-says-Trump-taking-Putins-peace-talks-following-G20-snub.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-18T01:35:16+11:00",
       "slot": "featured",
       "urgent": false,
-      "summary": "Treasury Secretary Scott Bessent said Iran has no oil on the water for the first time since it began exporting in 1912, and China now buys none. He credited the US bombing campaign, naval blockade and sanctions, calling the regime effectively 'dead'."
+      "section": "WORLD",
+      "summary": "Volodymyr Zelensky has accused Donald Trump of siding with Vladimir Putin in talks to end the nearly five-year war, after Trump's G20 remarks that Ukraine does not want a peace deal."
     },
     {
-      "title": "SCOTUS Allows Two States to Display Ten Commandments in Public Schools",
-      "rewrite": "Supreme Court lets Texas, Louisiana Ten Commandments classroom laws stand",
-      "url": "https://www.breitbart.com/politics/2026/12/16/scotus-allows-two-states-display-ten-commandments-public-schools/",
-      "source": "Breitbart",
-      "published": "2026-12-17T08:44:07+11:00",
-      "slot": "featured:3",
+      "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+      "rewrite": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+      "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+      "source": "Fox News",
+      "published": "2026-12-17T13:39:07+11:00",
+      "slot": "featured",
       "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "The justices declined to hear three challenges, leaving in place a Fifth Circuit ruling that upholds laws requiring the Ten Commandments to be posted in every public school classroom in both states. Louisiana AG Liz Murrill called the laws 'unquestionably constitutional'; the ACLU said families must now give up religious freedom as the price of public schooling."
+      "section": "WORLD",
+      "summary": "Ukrainian MP Kira Rudik says Ukraine is ready to hold elections once a three-month ceasefire is in place, after Donald Trump pressed Volodymyr Zelensky to hold a vote during wartime. She challenged Putin to hold a genuine election first."
     }
   ],
   "columns": {
     "left": [
       {
-        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "rewrite": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-        "source": "BBC News",
-        "published": "2026-12-17T08:50:42+11:00",
+        "title": "Loud-mouthed Democrat ex-mayor federally charged for alleged embezzlement",
+        "rewrite": "Loud-mouthed Democrat ex-mayor federally charged for alleged embezzlement",
+        "url": "https://www.theblaze.com/news/loud-mouthed-democrat-ex-mayor-federally-charged-for-alleged-embezzlement",
+        "source": "The Blaze",
+        "published": "2026-12-17T22:30:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "The Supreme Court said on Wednesday it will hear President Trump's appeal against the $83m defamation judgment E Jean Carroll won in 2024. The appeal, brought by the Justice Department, argues that a federal law shields officials such as Trump from personal liability for acts within their jobs."
+        "is_new": true,
+        "summary": "Tiffany Henyard, the former mayor of Dolton, Illinois, has been federally charged with embezzlement. It follows her heavy defeat running as a Republican for a Fulton County, Georgia, commission seat in the November 3 midterms."
+      },
+      {
+        "title": "CBS's Esposito: Mamdani Doesn't Want to Hire More Cops and 'Faces Political Pressure from His Base' on That",
+        "rewrite": "CBS's Esposito: Mamdani Doesn't Want to Hire More Cops and 'Faces Political Pressure from His Base' on That",
+        "url": "https://www.breitbart.com/clips/2026/12/17/cbss-esposito-mamdani-doesnt-want-to-hire-more-cops-and-faces-political-pressure-from-his-base-on-that/",
+        "source": "Breitbart",
+        "published": "2026-12-17T22:30:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "CBS News law enforcement contributor Rich Esposito said Mayor Zohran Mamdani is reluctant to hire more police officers because of political pressure from his base, amid a debate over subway safety after the killing of chef Jacky Liang."
+      },
+      {
+        "title": "Attorney General Blanche says he has no knowledge of coming criminal charges against Alice Huang",
+        "rewrite": "Attorney General Blanche says he has no knowledge of coming criminal charges against Alice Huang",
+        "url": "https://justthenews.com/nation/crime/attorney-general-blanche-says-he-has-no-knowledge-coming-criminal-charges-against",
+        "source": "Just the News",
+        "published": "2026-12-17T11:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Attorney General Todd Blanche said he did not authorise Howard Lutnick's comments about coming charges, and could not say whether anyone else at the Justice Department had told Lutnick about possible criminal charges."
+      },
+      {
+        "title": "Court-Packing Is So Radical, Even Democrats’ Own Hearing Witness Disavowed It",
+        "rewrite": "Court-Packing Is So Radical, Even Democrats' Own Hearing Witness Disavowed It",
+        "url": "https://thefederalist.com/2026/12/17/court-packing-is-so-radical-even-democrats-own-hearing-witness-disavowed-it/",
+        "source": "The Federalist",
+        "published": "2026-12-17T23:26:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "At a Senate hearing on proposals to expand the Supreme Court, a witness called by Democrats disavowed court packing. Sen. Eric Schmitt said defending the court's independence was essential, not a theoretical debate."
+      },
+      {
+        "title": "AOC refuses to call Chinese chef Jacky Liang's killing a hate crime as she reveals her own subway horrors",
+        "rewrite": "AOC refuses to call Chinese chef Jacky Liang's killing a hate crime as she reveals her own subway horrors",
+        "url": "https://www.dailymail.com/news/article-16376111/AOC-Chinese-chef-Jacky-Liang-killing-hate-crime.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-18T01:56:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The progressive congresswoman admitted she was sometimes so frightened traveling on New York's subway after midnight that she would abandon her journey and take a cab."
       },
       {
         "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
@@ -89,7 +136,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Amazon says the delivery bill backed by Mayor Zohran Mamdani could cost about 5,000 New York City jobs and add a per-order fee for customers. The City Council is due to vote on it before Christmas."
       },
       {
@@ -101,7 +148,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Justice Rhonda Wood says her resignation takes effect on February 1, 2027, and she has notified Governor Sarah Huckabee Sanders."
       },
       {
@@ -113,164 +160,21 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Mike Waltz, UN ambassador and incoming White House press secretary, told Fox News that packing the Supreme Court would send the US down the road of socialist nations such as Argentina, Brazil and Venezuela."
       },
       {
-        "title": "Supreme Court vacates lower court decision pushing two majority-black districts in Alabama",
-        "rewrite": "Supreme Court vacates lower court decision pushing two majority-black districts in Alabama",
-        "url": "https://www.washingtonexaminer.com/news/supreme-court/4836350/supreme-court-decision-two-majority-black-districts-alabama/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T06:55:23+11:00",
+        "title": "SCOTUS To Hear Cases On Trump’s E. Jean Carroll Dispute, Gun Magazine Restrictions",
+        "rewrite": "SCOTUS To Hear Cases On Trump's E. Jean Carroll Dispute, Gun Magazine Restrictions",
+        "url": "https://thefederalist.com/2026/12/16/scotus-to-hear-cases-on-trumps-e-jean-carroll-dispute-gun-magazine-restrictions/",
+        "source": "The Federalist",
+        "published": "2026-12-17T04:31:21+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "On Wednesday the Supreme Court vacated a lower court ruling that sought to create two majority-minority districts in Alabama. The state had argued the ruling unconstitutionally sorted voters by race."
-      },
-      {
-        "title": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
-        "rewrite": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
-        "url": "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T06:31:07+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York Attorney General Letitia James has opened a civil investigation into what Nvidia's executives and board knew about CEO Jensen Huang's affair with an alleged Chinese spy, and when. Her office subpoenaed Nvidia in November."
-      },
-      {
-        "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
-        "rewrite": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
-        "url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
-        "source": "Fox News",
-        "published": "2026-12-17T06:32:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The administration is suing Houston and Mayor John Whitmire, arguing that his executive order limiting Houston police cooperation with ICE conflicts with federal law."
-      },
-      {
-        "title": "AOC recounts her own subway fears after opposing National Guard solution in wake of fatal chef beating",
-        "rewrite": "AOC recounts her own subway fears after opposing National Guard solution in wake of fatal chef beating",
-        "url": "https://www.foxnews.com/politics/aoc-recounts-subway-fears-opposing-national-guard-solution-fatal-chef-beating",
-        "source": "Fox News",
-        "published": "2026-12-17T07:26:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Ocasio-Cortez said she used to take cabs home after late-night shifts because of fears on the NYC subway. Her comments came as new footage showed the suspects in the fatal beating of chef Jacky Liang harassing him beforehand."
-      },
-      {
-        "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
-        "rewrite": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
-        "url": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory",
-        "source": "Fox News",
-        "published": "2026-12-17T07:39:26+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Flames and black smoke rose from the LyondellBasell facility in Channelview, near Houston, on Wednesday. Harris County activated a shelter-in-place order."
-      },
-      {
-        "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9",
-        "rewrite": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9",
-        "url": "https://nypost.com/2026/12/16/us-news/learjet-fell-over-50000-feet-per-minute-in-florida-crash-that-killed-9/",
-        "source": "New York Post",
-        "published": "2026-12-17T08:56:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Investigators say air traffic control warned the pilots of a storm about 100 miles ahead and that weather on their requested route looked bad, before the Learjet crashed in Florida, killing nine."
-      },
-      {
-        "title": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
-        "rewrite": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
-        "url": "https://dailycaller.com/2026/12/16/china-us-national-macdill-air-force-base-alen-zheng",
-        "source": "Daily Caller",
-        "published": "2026-12-17T08:10:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "China has handed over a US national suspected of trying to bomb an American military base, identified in reports as a plot against MacDill Air Force Base."
-      },
-      {
-        "title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
-        "rewrite": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
-        "url": "https://www.washingtonexaminer.com/policy/finance/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T08:01:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A House Ethics Committee investigation found Rep. Henry Cuellar (D-TX) likely broke chamber rules by accepting $600,000 in gifts from foreign entities, according to a report released Wednesday."
-      },
-      {
-        "title": "Hillary Clinton endorses court expansion, scrapping filibuster and ending Electoral College, citing 2016 loss",
-        "rewrite": "Hillary Clinton endorses court expansion, scrapping filibuster and ending Electoral College, citing 2016 loss",
-        "url": "https://www.foxnews.com/media/hillary-clinton-endorses-court-expansion-scrapping-filibuster-electoral-college-citing-2016-loss",
-        "source": "Fox News",
-        "published": "2026-12-17T08:13:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "In a new interview, Hillary Clinton backed expanding the Supreme Court to 13 justices, abolishing the filibuster and ending the Electoral College, pointing to her 2016 loss."
-      },
-      {
-        "title": "Tennessee woman reaches $400,000 settlement after state fired her over Charlie Kirk posts",
-        "rewrite": "Tennessee woman reaches $400,000 settlement after state fired her over Charlie Kirk posts",
-        "url": "https://nypost.com/2026/12/16/us-news/tennessee-woman-reaches-400000-settlement-after-state-fired-her-over-charlie-kirk-posts/",
-        "source": "New York Post",
-        "published": "2026-12-17T08:30:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Pam Owens, 79, reached a $400,000 settlement with Tennessee after she was fired over social media posts about Charlie Kirk. She was one of many people who lost jobs or faced backlash over comments made after his death."
-      },
-      {
-        "title": "Vance accuses Rand Paul of ‘doing the bidding’ of communist China",
-        "rewrite": "Vance accuses Rand Paul of ‘doing the bidding’ of communist China",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4836753/vance-accuses-rand-paul-doing-bidding-communist-china/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T08:00:02+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The exchange follows an interview in which Sen. Rand Paul accused Vice President JD Vance of promoting a conservative version of socialism. A Vance spokesman said Paul was lying about Vance's stance."
-      },
-      {
-        "title": "Kalshi asks Supreme Court to reverse lower-court losses in battle with state regulators",
-        "rewrite": "Kalshi asks Supreme Court to reverse lower-court losses in battle with state regulators",
-        "url": "https://www.washingtonexaminer.com/news/supreme-court/4835978/kalshi-asks-justices-reverse-lower-court-losses-vs-state-regulators/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T07:50:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Kalshi asked the Supreme Court on Tuesday to overturn two appeals court losses. The fight is over whether federal or state regulators oversee Kalshi and other prediction markets."
-      },
-      {
-        "title": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
-        "rewrite": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
-        "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
-        "source": "Fox News",
-        "published": "2026-12-17T08:13:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A House Energy and Commerce Committee report claims the Biden EPA put equity scores ahead of financial warnings before rushing $20 billion in climate grants to Citibank."
+        "is_new": true,
+        "image": "https://thefederalist.com/wp-content/uploads/2026/12/Supreme-Court.jpg",
+        "summary": "SCOTUS agreed on Wednesday to hear cases involving Donald Trump's E. Jean Carroll dispute and restrictions on large-capacity gun magazines."
       },
       {
         "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
@@ -309,104 +213,223 @@
         "summary": "The $60 million plan adds 256 school programs and merges under-enrolled schools. Officials point to falling enrolment: public schools have lost nearly 180,000 students over 10 years, including 23,000 in the past school year."
       },
       {
-        "title": "Cruz likens left-wing Supreme Court expansion push to Hugo Chavez’s court packing: ‘Deliberate and hostile’",
-        "rewrite": "Cruz likens left-wing Supreme Court expansion push to Hugo Chavez's court packing: 'Deliberate and hostile'",
-        "url": "https://www.washingtonexaminer.com/news/senate/4836876/cruz-left-wing-supreme-court-expansion-hugo-chavez/",
+        "title": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+        "rewrite": "Letitia James opens New York investigation into Nvidia and Jensen Huang scandal",
+        "url": "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
         "source": "Washington Examiner",
-        "published": "2026-12-17T11:11:12+11:00",
+        "published": "2026-12-17T06:31:07+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "At a Senate hearing on Wednesday, Ted Cruz accused Democrats of attempting a 'hostile takeover' of the Supreme Court by adding justices, comparing it to Hugo Chavez's packing of Venezuela's top court. Hillary Clinton has endorsed court expansion this week."
+        "summary": "New York Attorney General Letitia James has opened a civil investigation into what Nvidia's executives and board knew about CEO Jensen Huang's affair with an alleged Chinese spy, and when. Her office subpoenaed Nvidia in November."
       },
       {
-        "title": "Retrenchments are hitting office workers. Can they bounce back?",
-        "rewrite": "Retrenchments are hitting office workers. Can they bounce back?",
-        "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T12:38:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Retrenchments are rising, and the people losing jobs look different from a decade ago. New data shows which workers are most exposed and how well they recover."
-      },
-      {
-        "title": "Robinhood joins crypto firms seeking US national bank charters",
-        "rewrite": "Robinhood joins crypto firms seeking US national bank charters",
-        "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T10:54:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Robinhood is seeking a US national trust bank charter, following crypto exchange OKX and payments firm MoonPay, which have applied for similar charters in recent weeks."
-      },
-      {
-        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "rewrite": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-        "source": "BBC News",
-        "published": "2026-12-16T20:11:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "The Office for National Statistics said lower diesel and petrol prices helped offset higher inflation in food and clothing.",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
-      },
-      {
-        "title": "Core Retail Sales Much Stronger Than Expected in November",
-        "rewrite": "Core Retail Sales Much Stronger Than Expected in November",
-        "url": "https://www.breitbart.com/economy/2026/12/16/retail-sales-november-2026/",
-        "source": "Breitbart",
-        "published": "2026-12-17T00:58:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "US retail sales came in much stronger than expected in November, suggesting households stayed confident and willing to spend as holiday shopping picked up."
-      },
-      {
-        "title": "Stellantis to pause production at North American plants in early 2027",
-        "rewrite": "Stellantis to pause production at North American plants in early 2027",
-        "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
-        "source": "Fox Business",
-        "published": "2026-12-16T09:34:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Stellantis will temporarily pause assembly plants across North America in early 2027 to cut a buildup of vehicle inventory and support its dealers."
-      },
-      {
-        "title": "Workers now £172 worse off after a year of real-terms pay cuts",
-        "rewrite": "Workers now £172 worse off after a year of real-terms pay cuts",
-        "url": "https://www.dailymail.com/news/article-16372633/Workers-172-worse-year-real-terms-pay-cuts.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-16T12:55:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Official figures show private-sector wages, covering four-fifths of the UK workforce, rose just 3% in the three months to October, leaving workers worse off in real terms."
-      },
-      {
-        "title": "Is Sports Gambling Leading To Spike In Bankruptcies?",
-        "rewrite": "JPMorgan-flagged research links sports betting boom to 25% jump in bankruptcy risk",
-        "url": "https://dailycaller.com/2026/12/16/sports-betting-boom-linked-to-25-increase-in-bankruptcy-risk-jpmorgan-report-finds",
+        "title": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
+        "rewrite": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
+        "url": "https://dailycaller.com/2026/12/16/china-us-national-macdill-air-force-base-alen-zheng",
         "source": "Daily Caller",
-        "published": "2026-12-17T07:45:39+11:00",
+        "published": "2026-12-17T08:10:46+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "BUSINESS",
+        "section": "US",
         "is_new": false,
-        "summary": "Research highlighted by JPMorgan links the spread of legal online sports betting to a 25% rise in quarterly bankruptcy risk, or about 30,000 extra US bankruptcy filings a year."
+        "summary": "China has handed over a US national suspected of trying to bomb an American military base, identified in reports as a plot against MacDill Air Force Base."
+      },
+      {
+        "title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
+        "rewrite": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities",
+        "url": "https://www.washingtonexaminer.com/policy/finance/4836470/ethics-committee-finds-henry-cuellar-violated-house-conduct-for-accepting-600000-from-foreign-entities/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T08:01:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "A House Ethics Committee investigation found Rep. Henry Cuellar (D-TX) likely broke chamber rules by accepting $600,000 in gifts from foreign entities, according to a report released Wednesday."
+      },
+      {
+        "title": "Vance accuses Rand Paul of ‘doing the bidding’ of communist China",
+        "rewrite": "Vance accuses Rand Paul of ‘doing the bidding’ of communist China",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4836753/vance-accuses-rand-paul-doing-bidding-communist-china/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T08:00:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The exchange follows an interview in which Sen. Rand Paul accused Vice President JD Vance of promoting a conservative version of socialism. A Vance spokesman said Paul was lying about Vance's stance."
+      },
+      {
+        "title": "Kalshi asks Supreme Court to reverse lower-court losses in battle with state regulators",
+        "rewrite": "Kalshi asks Supreme Court to reverse lower-court losses in battle with state regulators",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4835978/kalshi-asks-justices-reverse-lower-court-losses-vs-state-regulators/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T07:50:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Kalshi asked the Supreme Court on Tuesday to overturn two appeals court losses. The fight is over whether federal or state regulators oversee Kalshi and other prediction markets."
+      },
+      {
+        "title": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
+        "rewrite": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
+        "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+        "source": "Fox News",
+        "published": "2026-12-17T08:13:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "A House Energy and Commerce Committee report claims the Biden EPA put equity scores ahead of financial warnings before rushing $20 billion in climate grants to Citibank."
+      },
+      {
+        "title": "Supreme Court vacates lower court decision pushing two majority-black districts in Alabama",
+        "rewrite": "Supreme Court vacates lower court decision pushing two majority-black districts in Alabama",
+        "url": "https://www.washingtonexaminer.com/news/supreme-court/4836350/supreme-court-decision-two-majority-black-districts-alabama/",
+        "source": "Washington Examiner",
+        "published": "2026-12-17T06:55:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "On Wednesday the Supreme Court vacated a lower court ruling that sought to create two majority-minority districts in Alabama. The state had argued the ruling unconstitutionally sorted voters by race."
+      },
+      {
+        "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
+        "rewrite": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
+        "url": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
+        "source": "Fox News",
+        "published": "2026-12-17T06:32:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The administration is suing Houston and Mayor John Whitmire, arguing that his executive order limiting Houston police cooperation with ICE conflicts with federal law."
+      },
+      {
+        "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+        "rewrite": "Interest rates held at 4% in knife-edge vote but February rise possible",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+        "source": "BBC News",
+        "published": "2026-12-18T02:34:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "The Bank of England held interest rates at 4% in a knife-edge vote. The hold surprised many analysts who had expected a rise to curb inflation, and a rise in February remains possible."
+      },
+      {
+        "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+        "rewrite": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+        "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+        "source": "Cointelegraph",
+        "published": "2026-12-18T04:35:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Bitcoin rose nearly 5% on Thursday to hold above $45,000 as tech stocks rallied, despite the European Central Bank raising rates and more than $1 billion of ETF outflows over five sessions."
+      },
+      {
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "rewrite": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "source": "CNBC",
+        "published": "2026-12-18T03:27:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Chicago Fed President Austan Goolsbee warned that AI is becoming a 'dangerous' inflation risk, while noting growing signs that price pressure from energy and tariffs is starting to ease."
+      },
+      {
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "rewrite": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+        "source": "CNBC",
+        "published": "2026-12-17T06:37:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday's close, pushing the sector into a bear market, as investors weighed a flattening Treasury yield curve and cybersecurity risks."
+      },
+      {
+        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "rewrite": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+        "source": "Cointelegraph",
+        "published": "2026-12-17T05:54:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Gemini's proposed unsecured notes would fund margin lending and general corporate purposes. Its shares have fallen nearly 90% this year."
+      },
+      {
+        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "rewrite": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
+        "source": "Cointelegraph",
+        "published": "2026-12-17T03:24:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Bitcoin has lost more than half its value this year. Investors pulled nearly $780 million from US spot Bitcoin ETFs and are bracing for further rate hikes."
       }
     ],
     "center": [
+      {
+        "title": "Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912",
+        "rewrite": "Bessent Declares Iran's Regime 'Dead': No Iranian Oil on Water for First Time Since 1912",
+        "url": "https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/",
+        "source": "Breitbart",
+        "published": "2026-12-17T16:17:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Treasury Secretary Scott Bessent said Iran has no oil on the water for the first time since it began exporting in 1912, and China now buys none. He credited the US bombing campaign, naval blockade and sanctions, calling the regime effectively 'dead'."
+      },
+      {
+        "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+        "rewrite": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+        "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+        "source": "Fox News",
+        "published": "2026-12-18T03:18:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "The State Department has warned Mali, Burkina Faso and Niger that they face secondary sanctions after striking a strategic deal with Iran, citing banking and energy risks."
+      },
+      {
+        "title": "'I'll press the button!' Belarus's Putin-puppet dictator says he is ready to launch Oreshnik missiles at NATO countries",
+        "rewrite": "'I'll press the button!' Belarus's Putin-puppet dictator says he is ready to launch Oreshnik missiles at...",
+        "url": "https://www.dailymail.com/news/article-16377159/Ill-press-button-Belaruss-Putin-puppet-dictator-says-ready-launch-Oreshnik-missiles-NATO-countries.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-18T02:12:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Belarusian President Alexander Lukashenko told journalists on Thursday he would personally press the button to launch nuclear weapons if needed, saying responsibility lies with whoever presses it."
+      },
+      {
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "rewrite": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+        "source": "BBC News",
+        "published": "2026-12-17T22:20:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "The Philippine Senate, sitting as an impeachment court, convicted Vice-President Sara Duterte, 48, over unexplained wealth, removing her from office and barring her from politics."
+      },
       {
         "title": "Iran Claims to Seize Unmanned U.S. Vessel, Threatens to Steal Aircraft",
         "rewrite": "Iran claims it seized U.S. sea drone in Hormuz, threatens to capture American aircraft",
@@ -428,77 +451,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iran asked citizens to lower their heating ahead of a cold snap as energy shortages force electricity rationing. The squeeze comes as the Trump administration steps up economic pressure on Tehran."
-      },
-      {
-        "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
-        "rewrite": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
-        "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
-        "source": "Breitbart",
-        "published": "2026-12-17T01:52:14+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "OPEC reported that Saudi Arabia, its biggest producer, cut oil output by 10% in November. The report gave no reason, but analysts pointed to Iranian attacks on shipping in the Strait of Hormuz and Houthi missile and drone strikes on Saudi oil facilities."
-      },
-      {
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "rewrite": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-        "source": "BBC News",
-        "published": "2026-12-17T01:22:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Russia and Ukraine exchanged 502 prisoners each on Wednesday, the second day of a swap in Belarus, bringing the two-day total to 2,004. It is the largest exchange since Russia's full-scale invasion began in 2022, and US envoys Steve Witkoff and Jared Kushner were there."
-      },
-      {
-        "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-        "rewrite": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-        "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
-        "source": "Fox News",
-        "published": "2026-12-17T01:15:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring."
-      },
-      {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "rewrite": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-        "source": "BBC News",
-        "published": "2026-12-16T21:02:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false
-      },
-      {
-        "title": "Trump's embrace of Russia at G20 was not welcomed by Europe",
-        "rewrite": "Trump's embrace of Russia at G20 was not welcomed by Europe",
-        "url": "https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T05:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false
-      },
-      {
-        "title": "New Israeli Government Goes Into Damage-Control Mode As Netanyahu’s Shadow Looms",
-        "rewrite": "New Israeli Government Goes Into Damage-Control Mode As Netanyahu’s Shadow Looms",
-        "url": "https://dailycaller.com/2026/12/16/israel-new-government-netanyahus-shadow",
-        "source": "Daily Caller",
-        "published": "2026-12-17T06:15:17+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false
       },
       {
         "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -537,20 +491,8 @@
         "summary": "At the G20 summit, Trump told Erdogan that Turkey's F-35s are 'all set to go'. Congress and NATO allies could still block the sale; Turkey was expelled from the program seven years ago over a Russian arms deal."
       },
       {
-        "title": "At Al Shaab camp, the human cost of Yemen's war is laid bare",
-        "rewrite": "At Al Shaab camp, the human cost of Yemen's war is laid bare",
-        "url": "https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T05:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The ABC visited the Al Shaab camp outside Aden, where 180 displaced families face grave threats after more than a decade of civil war in Yemen."
-      },
-      {
         "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-        "rewrite": "Blair was keen to build relationship with Putin, newly released 1999 files reveal",
+        "rewrite": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
         "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
         "source": "BBC News",
         "published": "2026-12-17T11:59:09+11:00",
@@ -561,6 +503,30 @@
         "summary": "Cabinet Office files released today include a 1999 call in which Tony Blair sought a personal relationship with Vladimir Putin, then newly installed as Russian prime minister. The papers shed light on Blair's early dealings with world leaders as Putin rose to power."
       },
       {
+        "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
+        "rewrite": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
+        "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
+        "source": "Breitbart",
+        "published": "2026-12-17T01:52:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "OPEC reported that Saudi Arabia, its biggest producer, cut oil output by 10% in November. The report gave no reason, but analysts pointed to Iranian attacks on shipping in the Strait of Hormuz and Houthi missile and drone strikes on Saudi oil facilities."
+      },
+      {
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "rewrite": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+        "source": "BBC News",
+        "published": "2026-12-17T01:22:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Russia and Ukraine exchanged 502 prisoners each on Wednesday, the second day of a swap in Belarus, bringing the two-day total to 2,004. It is the largest exchange since Russia's full-scale invasion began in 2022, and US envoys Steve Witkoff and Jared Kushner were there."
+      },
+      {
         "title": "Pauline Hanson lashes out as another $1.3billion is allocated towards refugees 'as Australian families struggle to afford Christmas'",
         "rewrite": "Pauline Hanson lashes out as another $1.3billion is allocated towards refugees 'as Australian families...",
         "url": "https://www.dailymail.com/news/article-16375795/Pauline-hanson-refugee-one-nation.html?ns_campaign=1490",
@@ -569,7 +535,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "One Nation leader Pauline Hanson attacked the Albanese government for setting aside $1.3 billion for Australia's refugee program while families struggle with the cost of Christmas."
       },
       {
@@ -581,7 +547,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Albanese insists there is still time to win back voters despite another bad poll, AI anxiety and cost-of-living pressure. He also faced questions over attending a dinner at Donald Trump's Mar-a-Lago resort."
       },
       {
@@ -593,7 +559,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Productivity Commission's final report says WA's GST deal should be scrapped, repeating an interim finding that WA Premier Roger Cook answered by calling the authors 'clowns'."
       },
       {
@@ -619,18 +585,6 @@
         "section": "AUSTRALIA",
         "is_new": false,
         "summary": "AEMO now forecasts WA will have enough gas to meet demand until 2037, reversing last year's prediction of a shortfall by 2030. It credits new supply coming online and greater use of renewables."
-      },
-      {
-        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "rewrite": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
-        "source": "BBC News",
-        "published": "2026-12-16T18:42:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg"
       },
       {
         "title": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
@@ -667,17 +621,6 @@
         "section": "AUSTRALIA",
         "is_new": false,
         "summary": "A US-based firm has become the majority shareholder of Santos, one of Australia's largest oil and gas producers, prompting warnings that the change may not be in the national interest."
-      },
-      {
-        "title": "Ferrari Formalwear collapses after 60 years with all stores to close immediately",
-        "rewrite": "Ferrari Formalwear collapses after 60 years with all stores to close immediately",
-        "url": "https://7news.com.au/news/ferrari-formalwear-collapses-after-60-years-with-all-stores-to-close-immediately-c-23307544",
-        "source": "7News Victoria",
-        "published": "2026-12-16T18:27:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false
       },
       {
         "title": "Diphtheria outbreak spreads to Gulf of Carpentaria communities",
@@ -725,47 +668,119 @@
         "urgent": false,
         "section": "VICTORIA",
         "is_new": false,
-        "summary": "The Victorian Supreme Court dismissed a central Victorian couple's case claiming noise from the Fosterville gold mine, the state's largest, had made their home a 'living hell'.",
-        "image": "https://live-production.wcms.abc-cdn.net.au/7fe5c0dc89576b4ea23e236c7d41cc51?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic"
+        "image": "https://live-production.wcms.abc-cdn.net.au/7fe5c0dc89576b4ea23e236c7d41cc51?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+        "summary": "The Victorian Supreme Court dismissed a central Victorian couple's case claiming noise from the Fosterville gold mine, the state's largest, had made their home a 'living hell'."
       },
       {
-        "title": "Sensitive patient data stolen as Victoria’s health system comes under attack",
-        "rewrite": "Sensitive patient data stolen as Victoria’s health system comes under attack",
-        "url": "https://www.theage.com.au/national/victoria/sensitive-patient-data-stolen-as-victoria-s-health-system-comes-under-attack-20261216-p61mzu.html?ref=rss",
+        "title": "Charity vows to soldier on after devastating pre-Christmas fire",
+        "rewrite": "Charity vows to soldier on after devastating pre-Christmas fire",
+        "url": "https://www.theage.com.au/national/victoria/charity-vows-to-soldier-on-after-devastating-pre-christmas-fire-20261218-p61n19.html?ref=rss",
         "source": "The Age",
-        "published": "2026-12-16T18:59:46+11:00",
+        "published": "2026-12-18T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": false,
-        "summary": "A wave of cyber incidents has left Victorian health services reeling, and experts warn more attacks are on the way.",
-        "image": "https://static.ffx.io/images/$zoom_0.4903%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/b6b3cbb67e0b458085a52e99830c11f140787ded43cd2727c3ec2d427ed75032"
+        "is_new": true,
+        "summary": "The Dandenong headquarters of the charity Kindness Community burned down this week, just before Christmas. Founder Danielle Ashley says the group will keep operating: 'You can't let things knock you down.'"
       },
       {
-        "title": "Melbourne’s new Fox-sponsored art gallery hit with $380 million cost blowout",
-        "rewrite": "Melbourne’s new Fox-sponsored art gallery hit with $380 million cost blowout",
-        "url": "https://www.theage.com.au/national/victoria/the-380-million-surprise-waiting-in-melbourne-s-arts-precinct-20261216-p61n2y.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-16T19:07:21+11:00",
+        "title": "Young arborist dies in horror workplace accident in Mount Egerton, Victoria",
+        "rewrite": "Young arborist dies in horror workplace accident in Mount Egerton, Victoria",
+        "url": "https://7news.com.au/news/young-arborist-dies-in-horror-workplace-accident-in-mount-egerton-victoria-c-23313677",
+        "source": "7News Victoria",
+        "published": "2026-12-17T18:33:35+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
+        "is_new": true,
+        "summary": "A 28-year-old arborist died while doing tree-lopping work at Mount Egerton, in Victoria's west."
+      },
+      {
+        "title": "Robinhood joins crypto firms seeking US national bank charters",
+        "rewrite": "Robinhood joins crypto firms seeking US national bank charters",
+        "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+        "source": "Cointelegraph",
+        "published": "2026-12-17T10:54:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
         "is_new": false,
-        "summary": "The redevelopment of Melbourne's arts precinct is now expected to cost $2 billion, above the $1.7 billion forecast by then-premier Daniel Andrews when he announced it."
+        "summary": "Robinhood is seeking a US national trust bank charter, following crypto exchange OKX and payments firm MoonPay, which have applied for similar charters in recent weeks."
+      },
+      {
+        "title": "Retrenchments are hitting office workers. Can they bounce back?",
+        "rewrite": "Retrenchments are hitting office workers. Can they bounce back?",
+        "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
+        "source": "ABC News Australia",
+        "published": "2026-12-17T12:38:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "Retrenchments are rising, and the people losing jobs look different from a decade ago. New data shows which workers are most exposed and how well they recover."
+      },
+      {
+        "title": "Is Sports Gambling Leading To Spike In Bankruptcies?",
+        "rewrite": "Is Sports Gambling Leading To Spike In Bankruptcies?",
+        "url": "https://dailycaller.com/2026/12/16/sports-betting-boom-linked-to-25-increase-in-bankruptcy-risk-jpmorgan-report-finds",
+        "source": "Daily Caller",
+        "published": "2026-12-17T07:45:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "Research highlighted by JPMorgan links the spread of legal online sports betting to a 25% rise in quarterly bankruptcy risk, or about 30,000 extra US bankruptcy filings a year."
+      },
+      {
+        "title": "Core Retail Sales Much Stronger Than Expected in November",
+        "rewrite": "Core Retail Sales Much Stronger Than Expected in November",
+        "url": "https://www.breitbart.com/economy/2026/12/16/retail-sales-november-2026/",
+        "source": "Breitbart",
+        "published": "2026-12-17T00:58:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "US retail sales came in much stronger than expected in November, suggesting households stayed confident and willing to spend as holiday shopping picked up."
+      },
+      {
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "rewrite": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+        "source": "BBC News",
+        "published": "2026-12-16T20:11:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "The Office for National Statistics said lower diesel and petrol prices helped offset higher inflation in food and clothing.",
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
       }
     ],
     "right": [
       {
-        "title": "Burnham is making us look even weaker than Starmer did, Kemi says: Badenoch blasts 'unserious' PM on Ukraine and shambles over leaked ambassadors memo - then Trump sinks his AI plans",
-        "rewrite": "Burnham is making us look even weaker than Starmer did, Kemi says: Badenoch blasts 'unserious' PM on...",
-        "url": "https://www.dailymail.com/news/article-16372639/Burnham-weaker-Starmer-Badenoch.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-16T18:08:13+11:00",
+        "title": "Two Iranian spies who targeted journalists in UK jailed",
+        "rewrite": "Two Iranian spies who targeted journalists in UK jailed",
+        "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088",
+        "source": "Sky News UK",
+        "published": "2026-12-18T03:09:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "summary": "Kemi Badenoch called PM Andy Burnham 'unserious' on Ukraine and over the leaked memo in which Britain's US ambassador called Donald Trump an 'angry bird' whose friendship with Putin is an obstacle to peace."
+        "summary": "Two Iranian nationals who entered the UK illegally and then spied on journalists for Iran's security service have been jailed."
+      },
+      {
+        "title": "Maybe she can pass the saving to the taxman? Andy Burnham jokes rail fare cut will save Angela Rayner £97 on train between seat and £800k second home at heart of stamp duty row",
+        "rewrite": "Maybe she can pass the saving to the taxman? Andy Burnham jokes rail fare cut will save Angela Rayner £97...",
+        "url": "https://www.dailymail.com/news/article-16376823/Andy-Burnham-jokes-rail-fare-cut-Angela-Rayner-second-home.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-17T23:30:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "Prime Minister Andy Burnham made the quip as he unveiled his 10-year Plan for Britain, which cuts some long-distance rail fares by more than £90."
       },
       {
         "title": "New BBC licence fee plan for every household set out by culture secretary",
@@ -779,18 +794,6 @@
         "is_new": false,
         "summary": "Culture Secretary Lisa Nandy set out plans for every household to pay an annual £150 for the BBC from 2028, replacing the £180 TV licence, warning the BBC would otherwise 'die'. A £100 concessionary rate is planned, and next April's licence fee rise will be scrapped.",
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png"
-      },
-      {
-        "title": "‘Modern-day Stasi!’ Nigel Farage lambasts Labour’s plan to make every single household cough up BBC licence fee",
-        "rewrite": "‘Modern-day Stasi!’ Nigel Farage lambasts Labour’s plan to make every single household cough up BBC licence fee",
-        "url": "https://www.gbnews.com/politics/bbc-licence-fee-nigel-farage-reaction",
-        "source": "GB News",
-        "published": "2026-12-17T08:58:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "The Reform UK leader predicted Prime Minister Andy Burnham would 'probably have to U-turn after a year' on the plan for a near-universal £150 BBC levy."
       },
       {
         "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
@@ -841,29 +844,6 @@
         "summary": "The arrests follow claims that Evri defrauded couriers by manipulating how parcels were categorised."
       },
       {
-        "title": "Body found in hunt for five-year-old after vanishing from golf resort",
-        "rewrite": "Body found in hunt for five-year-old after vanishing from golf resort",
-        "url": "https://www.gbnews.com/news/silver-gallagher-missing-body-found-berkshire-golf-course",
-        "source": "GB News",
-        "published": "2026-12-17T01:32:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Five-year-old Silver Gallagher disappeared at 10am on Tuesday from the Donnington Valley Hotel and Golf Course in Newbury, Berkshire."
-      },
-      {
-        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-        "rewrite": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo",
-        "source": "BBC News",
-        "published": "2026-12-16T22:21:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false
-      },
-      {
         "title": "Now civil service votes to strike over having to work in office TWO days a week",
         "rewrite": "Now civil service votes to strike over having to work in office TWO days a week",
         "url": "https://www.dailymail.com/news/article-16374935/Now-civil-service-votes-strike-having-work-office-TWO-days-week.html?ns_campaign=1490",
@@ -876,88 +856,64 @@
         "summary": "The vote is in Scotland, where SNP ministers have been accused of 'losing control of their own civil service' after staff backed industrial action over having to work in the office twice a week."
       },
       {
-        "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-        "rewrite": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-        "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T00:05:34+11:00",
+        "title": "Body found in hunt for five-year-old after vanishing from golf resort",
+        "rewrite": "Body found in hunt for five-year-old after vanishing from golf resort",
+        "url": "https://www.gbnews.com/news/silver-gallagher-missing-body-found-berkshire-golf-course",
+        "source": "GB News",
+        "published": "2026-12-17T01:32:30+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys, but it could challenge long-held cryptographic security assumptions."
+        "section": "UK",
+        "is_new": false,
+        "summary": "Five-year-old Silver Gallagher disappeared at 10am on Tuesday from the Donnington Valley Hotel and Golf Course in Newbury, Berkshire."
       },
       {
-        "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-        "rewrite": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-        "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T00:15:00+11:00",
+        "title": "Coles' November breach believed to be first known AI-assisted hack",
+        "rewrite": "Coles' November breach believed to be first known AI-assisted hack",
+        "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+        "source": "ABC News Australia",
+        "published": "2026-12-18T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
+        "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "Ethereum's staking exit queue has reached 1.52 million ETH. Staking provider Figment says the coming Glamsterdam upgrade could cut exit waits from 26 days to about a week."
+        "summary": "The ABC reports the hacker who broke into several Coles systems in November likely used AI to carry out a rapid attack, which caused more disruption than was publicly disclosed. It is believed to be the first known AI-assisted hack of its kind."
       },
       {
-        "title": "Interest rate vote on knife-edge ahead of decision",
-        "rewrite": "Bank of England rate vote on knife-edge, hike to 4.25pc expected",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "rewrite": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+        "source": "Cointelegraph",
+        "published": "2026-12-18T01:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Chainalysis says crypto theft hit a record $10 billion in 2026, with suspected North Korean hackers taking nearly $8 billion. New AI models coincided with a rise in code-related exploits."
+      },
+      {
+        "title": "All primary school children will be BANNED from smartphones in schools in latest tech crackdown",
+        "rewrite": "All primary school children will be BANNED from smartphones in schools in latest tech crackdown",
+        "url": "https://www.gbnews.com/politics/andy-burnhams-10-year-plan-primary-school-children-banned-owning-smartphones-latest-tech-crackdown",
+        "source": "GB News",
+        "published": "2026-12-17T22:17:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Prime Minister Andy Burnham's 10-year 'Hope for Britain' plan, unveiled this morning, will ban primary school children from having smartphones in schools."
+      },
+      {
+        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "rewrite": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
         "source": "BBC News",
-        "published": "2026-12-17T11:07:29+11:00",
+        "published": "2026-12-17T14:28:01+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Most analysts expect the Bank of England to lift its base rate from 4% to 4.25% at midday UK time, but with inflation steady at 3.6% and prices outpacing wages, a hike is not certain and the vote is expected to be split. It would follow November's first rise in over three years."
-      },
-      {
-        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-        "rewrite": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-        "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T03:24:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin has lost more than half its value this year. Investors pulled nearly $780 million from US spot Bitcoin ETFs and are bracing for further rate hikes."
-      },
-      {
-        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "rewrite": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T05:54:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Gemini's proposed unsecured notes would fund margin lending and general corporate purposes. Its shares have fallen nearly 90% this year."
-      },
-      {
-        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "rewrite": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-        "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-        "source": "CNBC",
-        "published": "2026-12-17T06:37:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday's close, pushing the sector into a bear market, as investors weighed a flattening Treasury yield curve and cybersecurity risks."
-      },
-      {
-        "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-        "rewrite": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-        "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
-        "source": "Cointelegraph",
-        "published": "2026-12-16T21:05:34+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Strategy acknowledged overissuing its STRC preferred stock in 2026 and may use Bitcoin market indicators to guide how it allocates cash in future."
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
       },
       {
         "title": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report",
@@ -968,20 +924,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "A six-month-old State Department cable reportedly named Nvidia's Blackwell Ultra chips among the AI accelerators being smuggled into China."
-      },
-      {
-        "title": "Trump allows Amazon and Microsoft to sign White House AI accord",
-        "rewrite": "Trump allows Amazon and Microsoft to sign White House AI accord",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
-        "source": "Washington Examiner",
-        "published": "2026-12-17T12:02:05+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
         "is_new": false,
-        "summary": "Trump announced on Wednesday that Amazon and Microsoft are the latest Big Tech firms to sign the White House Accord on Super Intelligence."
+        "summary": "A six-month-old State Department cable reportedly named Nvidia's Blackwell Ultra chips among the AI accelerators being smuggled into China."
       },
       {
         "title": "DOJ targeted in AI-powered cyberattack exploiting Microsoft systems",
@@ -1033,28 +977,28 @@
         "summary": "A multi-agency operation by Southern California police recovered Nvidia chips worth more than $200 million and arrested two men over the cargo theft earlier this month."
       },
       {
-        "title": "Metlife Confirms Hackers Stole U.S. Customer Data In Cyberattack",
-        "rewrite": "Metlife Confirms Hackers Stole U.S. Customer Data In Cyberattack",
-        "url": "https://www.breitbart.com/tech/2026/12/16/metlife-confirms-hackers-stole-u-s-customer-data-in-cyberattack/",
-        "source": "Breitbart",
-        "published": "2026-12-17T05:55:01+11:00",
+        "title": "Emma Watts Signs First-Look Producing Deal at Paramount",
+        "rewrite": "Emma Watts Signs First-Look Producing Deal at Paramount",
+        "url": "https://variety.com/2026/film/news/emma-watts-paramount-first-look-producing-deal-1236978056/",
+        "source": "Variety",
+        "published": "2026-12-18T05:02:01+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "MetLife told regulators this week that hackers broke into its systems and stole customers' personal information, potentially affecting millions of Americans."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Veteran producer Emma Watts is returning to Paramount with a first-look deal to develop and produce films under her Wattsco banner, following November's 'Ebenezer', which she produced for the studio."
       },
       {
-        "title": "China says Trump told Xi US is 'willing to export more chips'",
-        "rewrite": "China says Trump told Xi US is 'willing to export more chips'",
-        "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips",
-        "source": "Fox News",
-        "published": "2026-12-17T02:22:37+11:00",
+        "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
+        "rewrite": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix's 'Affairs of State'",
+        "url": "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
+        "source": "Variety",
+        "published": "2026-12-18T05:24:54+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Beijing claims Trump offered to export more US chips to China during their dinner at the G20 summit. The White House has not confirmed it."
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Matthew McConaughey and Rosamund Pike will play the US President and British Prime Minister in Netflix romantic comedy 'Affairs of State', directed by Emma Holly Jones from a script by former Obama staffer Pat Cunnane."
       },
       {
         "title": "Former Home and Away actor refused bail on rape and torture charges",
@@ -1065,7 +1009,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Daniel Alan Ewing appeared in Brisbane Magistrates Court on Thursday morning in prison greens after his arrest on Wednesday night, and was refused bail."
       },
       {
@@ -1077,7 +1021,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "The film is titled 'Window Between Us' and opens in Japanese cinemas in 2027. Crunchyroll, Toho, CoMix Wave Films and Story Inc. revealed the title with a teaser visual, synopsis and Japanese voice cast."
       },
       {
@@ -1089,7 +1033,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "The first full trailer for Greta Gerwig's 'Narnia: The Magician's Nephew' arrived Tuesday, and Meryl Streep's voicing of Aslan has drawn the most reaction. Gerwig called Streep's voice 'the source of everything'."
       },
       {
@@ -1154,17 +1098,17 @@
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-aluzvuefw-1797526906883-e1797529116731.jpg?1797511112&resize=1200,683",
+  "image_source_url": "https://www.washingtonexaminer.com/news/senate/4838055/howard-lutnick-jensen-huang-should-be-investigated/",
   "counts": {
-    "total": 95,
+    "total": 90,
     "featured": 4,
     "columns": {
-      "left": 28,
-      "center": 29,
-      "right": 33
+      "left": 26,
+      "center": 31,
+      "right": 28
     },
-    "feeds_ok": 42,
-    "feeds_failed": 8
+    "feeds_ok": 43,
+    "feeds_failed": 7
   }
 }

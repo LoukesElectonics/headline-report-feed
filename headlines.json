@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Friday, 18 December 2026",
-    "display": "Friday, December 18, 2026  11:56 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-18T11:56:42.087095+11:00",
-    "time": "11:56 AM AEDT",
+    "display": "Friday, December 18, 2026  6:02 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-18T18:02:18.831927+11:00",
+    "time": "6:02 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -14,59 +14,76 @@
     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
     "source": "BBC News",
     "published": "2026-12-18T10:22:33+11:00",
-    "slot": "featured:2",
+    "slot": "top",
     "urgent": false,
-    "is_new": true,
+    "section": "US",
+    "is_new": false,
     "summary": "Commerce Secretary Howard Lutnick rejected calls to resign during a three-hour Senate Banking Committee hearing over allegations he was too slow to blacklist Singapore-based Megaspeed for smuggling Nvidia AI chips to China. He said former Megaspeed head Alice Huang would be indicted \"very soon,\" though Attorney General Todd Blanche said he had no knowledge of pending charges."
   },
   "featured": [
     {
-      "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-      "rewrite": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-      "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
-      "source": "Fox News",
-      "published": "2026-12-17T13:39:07+11:00",
-      "slot": "featured:3",
+      "title": "NYC Council passes Mamdani-backed bill regulating Amazon deliveries",
+      "rewrite": "NYC Council passes Mamdani-backed bill regulating Amazon deliveries",
+      "url": "https://www.washingtonexaminer.com/news/business/4838912/nyc-passes-mamdani-bill-amazon-deliveries/",
+      "source": "Washington Examiner",
+      "published": "2026-12-18T13:43:06+11:00",
+      "slot": "featured",
       "urgent": false,
-      "is_new": false,
-      "summary": "Ukrainian MP Kira Rudik says Ukraine is ready to hold elections once a three-month ceasefire is in place, after Donald Trump pressed Volodymyr Zelensky to hold a vote during wartime. She challenged Putin to hold a genuine election first."
-    },
-    {
-      "title": "Newsom Asks California Supreme Court To Rehear His Death Penalty Commutations With More Justices",
-      "rewrite": "Newsom Asks California Supreme Court To Rehear His Death Penalty Commutations With More Justices",
-      "url": "https://thefederalist.com/2026/12/17/newsom-asks-california-supreme-court-to-rehear-his-death-penalty-commutations-with-more-justices/",
-      "source": "The Federalist",
-      "published": "2026-12-18T10:51:34+11:00",
-      "slot": "column",
-      "urgent": false,
+      "section": "US",
       "is_new": true,
-      "summary": "California Solicitor General Samuel Harbourt asked the state Supreme Court to rehear Gov. Gavin Newsom's bid to commute 382 death row sentences with a full seven-justice bench. On Dec. 14, five sitting justices fell one vote short of the four-justice constitutional threshold needed to approve commutations for inmates with multiple felony convictions."
+      "summary": "The NYC Council voted 41-8 Thursday to pass the Delivery Protection Act, sending it to Mayor Zohran Mamdani's desk. The law requires Amazon to directly employ subcontracted drivers or let third-party contractors set their own standards and obtain city licenses. Unions backed the bill, while Amazon warns it will slow deliveries and raise costs."
     },
     {
-      "title": "NYC Council Speaker Menin slams Mamdani’s refusal to hire more cops in wake of subway violence spike",
-      "rewrite": "NYC Council Speaker Menin slams Mamdani's refusal to hire more cops in wake of subway violence spike",
-      "url": "https://nypost.com/2026/12/17/us-news/nyc-council-speaker-julie-menin-slams-mamdanis-refusal-to-hire-more-nypd/",
+      "title": "Gavin Newsom makes desperate bid to stack state Supreme Court to clear death row",
+      "rewrite": "Gavin Newsom makes desperate bid to stack state Supreme Court to clear death row",
+      "url": "https://nypost.com/2026/12/17/us-news/gavin-newsom-pushes-to-salvage-california-death-row-commutations/",
       "source": "New York Post",
-      "published": "2026-12-18T11:35:08+11:00",
-      "slot": "column",
+      "published": "2026-12-18T12:10:18+11:00",
+      "slot": "featured",
       "urgent": false,
+      "section": "US",
       "is_new": true,
-      "summary": "New York City Council Speaker Julie Menin called Mayor Zohran Mamdani's refusal to add 580 NYPD officers a \"disservice\" to police amid rising subway violence. Menin noted New York remains a top terror target and said the NYPD has thwarted more than 50 terrorist plots since 9/11."
+      "summary": "In a 10-page filing Thursday, Gov. Gavin Newsom asked the California Supreme Court to seat two temporary justices or wait for his latest appointee to be confirmed. The move comes three days after the court blocked him from commuting nearly 400 of the state's 548 death sentences to life without parole, with less than three weeks left in his term."
     },
     {
-      "title": "How Tehran won the American midterms",
-      "rewrite": "How Tehran won the American midterms",
-      "url": "https://www.spectator.com.au/2026/12/how-tehran-won-the-american-midterms/",
-      "source": "The Spectator Australia",
-      "published": "2026-12-17T16:40:00+11:00",
-      "slot": "featured:4",
+      "title": "Angela Rayner was told about bombshell plan to scrap House of Lords just HOURS before it was announced",
+      "rewrite": "Angela Rayner was told about bombshell plan to scrap House of Lords just HOURS before it was announced",
+      "url": "https://www.gbnews.com/politics/angela-rayner-told-bombshell-plan-scrap-house-of-lords",
+      "source": "GB News",
+      "published": "2026-12-18T12:00:45+11:00",
+      "slot": "featured",
       "urgent": false,
+      "section": "UK",
       "is_new": true,
-      "summary": "Commentator Daniel McCarthy argues the US war in Iran helped swing the midterm elections to a friendlier Congress and could shape the 2028 presidential race. He warns Tehran's leverage over the Strait of Hormuz lets it drive up oil and consumer prices despite sweeping US sanctions."
+      "summary": "Former deputy PM Angela Rayner said she learned of Labour's plan to abolish the House of Lords only hours before its 10-year plan was published Thursday. PM Andy Burnham pledged to legislate to replace the upper chamber before the next election, prompting Buckingham Palace to raise rare concerns about safeguarding its existing strengths."
+    },
+    {
+      "title": "Canada Links Shootings at Toronto Synagogues, U.S. Consulate to Iran",
+      "rewrite": "Canada Links Shootings at Toronto Synagogues, U.S. Consulate to Iran",
+      "url": "https://www.breitbart.com/europe/2026/12/17/canada-links-shootings-at-toronto-synagogues-and-u-s-consulate-to-iran/",
+      "source": "Breitbart",
+      "published": "2026-12-17T21:03:50+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "CSIS Director Dan Rogers announced in his annual speech Wednesday that Canadian authorities have linked Iran to this year's shootings at Toronto synagogues and the U.S. consulate. Rogers said Iran, like Russia, recruits low-level criminals for violence abroad, and noted Iranian-linked actors also surveilled and intimidated Jewish communities in Australia."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "NYC Council Speaker Menin slams Mamdani’s refusal to hire more cops in wake of subway violence spike",
+        "rewrite": "NYC Council Speaker Menin slams Mamdani's refusal to hire more cops in wake of subway violence spike",
+        "url": "https://nypost.com/2026/12/17/us-news/nyc-council-speaker-julie-menin-slams-mamdanis-refusal-to-hire-more-nypd/",
+        "source": "New York Post",
+        "published": "2026-12-18T11:35:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New York City Council Speaker Julie Menin called Mayor Zohran Mamdani's refusal to add 580 NYPD officers a \"disservice\" to police amid rising subway violence. Menin noted New York remains a top terror target and said the NYPD has thwarted more than 50 terrorist plots since 9/11."
+      },
       {
         "title": "SCOTUS To Hear Cases On Trump’s E. Jean Carroll Dispute, Gun Magazine Restrictions",
         "rewrite": "SCOTUS To Hear Cases On Trump's E. Jean Carroll Dispute, Gun Magazine Restrictions",
@@ -81,64 +98,52 @@
         "summary": "SCOTUS agreed on Wednesday to hear cases involving Donald Trump's E. Jean Carroll dispute and restrictions on large-capacity gun magazines."
       },
       {
-        "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
-        "rewrite": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
-        "url": "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet",
-        "source": "Fox News",
-        "published": "2026-12-18T08:43:44+11:00",
+        "title": "15-year-old girl arrested in Jacky Liang murder released by family court judge",
+        "rewrite": "15-year-old girl arrested in Jacky Liang murder released by family court judge",
+        "url": "https://www.washingtonexaminer.com/news/crime/4838856/15-year-old-jacky-liang-murder-released-family-court/",
+        "source": "Washington Examiner",
+        "published": "2026-12-18T12:10:46+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Mayor Zohran Mamdani's Delivery Protection Act targets Amazon's last-mile contractors in New York City, with critics warning it threatens 5,000 jobs and higher delivery costs. The crackdown passed even as the city outsources a 150,000-student school bus fleet."
+        "summary": "A New York City family court judge released the 15-year-old girl arrested in connection with the murder of Brooklyn chef Jie Cai 'Jacky' Liang, who was beaten to death on a subway platform."
       },
       {
-        "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
-        "rewrite": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
-        "url": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court",
-        "source": "Fox News",
-        "published": "2026-12-18T07:15:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Montana Attorney General Austin Knudsen is urging the US Supreme Court to take up a legal challenge to New York City's ban on gas stoves. He argues federal law overrides the city's local appliance restrictions."
-      },
-      {
-        "title": "Michigan's Abdul El-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
-        "rewrite": "Michigan's Abdul El-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
-        "url": "https://www.foxnews.com/politics/michigans-abdul-el-sayed-absolutely-supports-reparations-past-comments-emerge-slavery",
-        "source": "Fox News",
-        "published": "2026-12-18T06:17:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Michigan Sen.-elect Abdul El-Sayed said he \"absolutely\" supports reparations for African American descendants of enslaved people as he prepares to take office."
-      },
-      {
-        "title": "Brooklyn Judge Releases 15-Year-Old Charged In Jacky Liang Murder",
-        "rewrite": "Brooklyn Judge Releases 15-Year-Old Charged In Jacky Liang Murder",
-        "url": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
-        "source": "Daily Wire",
-        "published": "2026-12-18T05:09:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Yana Jackson, a 15-year-old girl arrested over the fatal Brooklyn subway station attack on 42-year-old Chinese immigrant chef Jacky Liang last month, has been released from custody. She faces misdemeanor charges in the case."
-      },
-      {
-        "title": "'You have a problem with black excellence': Anti-white federal judge reaps whirlwind for racism, absenteeism",
-        "rewrite": "'You have a problem with black excellence': Anti-white federal judge reaps whirlwind for racism, absenteeism",
-        "url": "https://www.theblaze.com/news/you-have-a-problem-with-black-excellence-federal-judge-reaps-whirlwind-for-anti-white-racism-and-absenteeism",
+        "title": "Muslim health aide freed without bail in alleged hate crime attack on 86-year-old Jewish client: 'I will show you who God is'",
+        "rewrite": "Muslim health aide freed without bail in alleged hate crime attack on 86-year-old Jewish client: 'I will...",
+        "url": "https://www.theblaze.com/news/hate-crime-attack-new-york-city-antisemitic",
         "source": "The Blaze",
-        "published": "2026-12-18T04:30:00+11:00",
+        "published": "2026-12-18T11:05:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "The Fifth Circuit Judicial Council concluded Wednesday that US District Judge Ada Brown of Texas engaged in misconduct potentially warranting impeachment. The finding follows an anti-white courtroom rant against an attorney earlier this year and allegations of absenteeism."
+        "summary": "A New York City home health aide, 37, was arrested by the NYPD Hate Crimes Squad after allegedly attacking his 86-year-old Jewish client while making antisemitic remarks, according to a criminal complaint. The suspect was reportedly released without bail."
+      },
+      {
+        "title": "Arkansas Supreme Court loses second judge in a day as chief justice is suspended over growing scandal",
+        "rewrite": "Arkansas Supreme Court loses second judge in a day as chief justice is suspended over growing scandal",
+        "url": "https://www.dailymail.com/news/article-16378535/Arkansas-Supreme-Court-loses-second-judge-chief-justice-suspended-growing-scandal.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-18T17:06:08+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "US",
+        "is_new": true,
+        "summary": "Arkansas Chief Justice Karen Baker was suspended Thursday, one day after Associate Justice Rhonda Wood announced her resignation. The scandal centers on an alleged scheme to alter failing bar exam scores into passing grades for dozens of applicants, including Baker's own son."
+      },
+      {
+        "title": "Luigi Mangione's elusive parents make 11th hour rush to prison on eve of sentencing: Look on their faces says it all... as his Catholic father makes shock admission about evil forces that drove him to kill",
+        "rewrite": "Luigi Mangione's elusive parents make 11th hour rush to prison on eve of sentencing: Look on their faces...",
+        "url": "https://www.dailymail.com/news/article-16378269/luigi-mangione-parents-prison-sentencing-catholic-evil.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-18T11:55:26+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Exclusive Daily Mail photos showed Louis and Kathleen Mangione leaving Brooklyn's Metropolitan Detention Center on Thursday after visiting their son ahead of his sentencing."
       },
       {
         "title": "El-Sayed lays down progressive litmus test for 2028 as far-left faces leadership 'vacuum'",
@@ -149,7 +154,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Michigan Democratic Sen.-elect Abdul El-Sayed told MS NOW he wants a 2028 presidential contender who backs Medicare-for-all and removing big money from politics."
       },
       {
@@ -161,7 +166,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Former CIA officer Matt Osborne advised New York City subway riders to focus on \"awareness, not fear\" following the fatal platform beating of Brooklyn chef Jacky Liang."
       },
       {
@@ -173,7 +178,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "After Republicans lost ground with faith-based voters in last month's midterms, religion is already shaping early 2028 GOP positioning. Potential contender Sen. Josh Hawley (R-MO) said this week that the party has \"ignored Christians for a long time, too long.\""
       },
       {
@@ -185,59 +190,59 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York Rep. Alexandria Ocasio-Cortez said she may not be able to attend the Dec. 18 memorial service for Jie Cai \"Jacky\" Liang, who was killed in a Brooklyn subway attack."
       },
       {
-        "title": "Attorney General Blanche says he has no knowledge of coming criminal charges against Alice Huang",
-        "rewrite": "Attorney General Blanche says he has no knowledge of coming criminal charges against Alice Huang",
-        "url": "https://justthenews.com/index%2Ephp/nation/crime/attorney-general-blanche-says-he-has-no-knowledge-coming-criminal-charges-against",
-        "source": "Just the News",
-        "published": "2026-12-17T11:00:00+11:00",
+        "title": "Ken Burns: Woke Didn't Kill Anybody, But ICE Did",
+        "rewrite": "Ken Burns: Woke Didn't Kill Anybody, But ICE Did",
+        "url": "https://www.breitbart.com/clips/2026/12/17/ken-burns-woke-didnt-kill-anybody-but-ice-did/",
+        "source": "Breitbart",
+        "published": "2026-12-18T12:13:29+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Attorney General Todd Blanche said he did not authorize Commerce Secretary Howard Lutnick's claim that Alice Huang faces imminent indictment. Blanche added he could not say whether anyone else at the Justice Department had told Lutnick about potential charges."
+        "summary": "Appearing Thursday on MS NOW's 'Deadline,' documentary filmmaker Ken Burns remarked that 'woke didn't kill anybody,' while claiming Immigration and Customs Enforcement agents did."
       },
       {
-        "title": "Waltz Calls Democrat Efforts to Pack Supreme Court 'an Absolute Race to the Bottom'",
-        "rewrite": "Waltz Calls Democrat Efforts to Pack Supreme Court 'an Absolute Race to the Bottom'",
-        "url": "https://www.breitbart.com/clips/2026/12/16/waltz-calls-democrat-efforts-to-pack-supreme-court-an-absolute-race-to-the-bottom/",
-        "source": "Breitbart",
-        "published": "2026-12-17T13:54:30+11:00",
+        "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+        "rewrite": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+        "url": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court",
+        "source": "Fox News",
+        "published": "2026-12-18T07:15:38+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Mike Waltz, UN ambassador and incoming White House press secretary, told Fox News that packing the Supreme Court would send the US down the road of socialist nations such as Argentina, Brazil and Venezuela."
-      },
-      {
-        "title": "Koch Industries Demands Oregon Supreme Court Judge Recuse Herself From $51B Climate Lawsuit After She Participated in Green Activists' 'Judicial Education' Program",
-        "rewrite": "Koch Industries Demands Oregon Supreme Court Judge Recuse Herself From $51B Climate Lawsuit After She...",
-        "url": "https://freebeacon.com/courts/koch-industries-demands-oregon-supreme-court-judge-recuse-herself-from-51b-climate-lawsuit-after-she-participated-in-green-activists-judicial-education-program/",
-        "source": "Washington Free Beacon",
-        "published": "2026-12-17T21:00:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Koch Industries is seeking the recusal of Oregon Supreme Court Justice Rebecca Duncan from a $51 billion climate lawsuit. The company says she both attended and taught in a judicial education program run by environmental activists."
+        "summary": "Montana Attorney General Austin Knudsen is urging the US Supreme Court to take up a legal challenge to New York City's ban on gas stoves. He argues federal law overrides the city's local appliance restrictions."
       }
     ],
     "center": [
       {
-        "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-        "rewrite": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-        "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
+        "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+        "rewrite": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+        "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
         "source": "Fox News",
-        "published": "2026-12-16T12:58:26+11:00",
+        "published": "2026-12-17T13:39:07+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/Mohsen-Rezaei.jpg",
-        "summary": "Iran says its armed forces have been ordered to break the US blockade of ports in the Strait of Hormuz. Iranian official Mohsen Rezaei also touted new aircraft technology and warned Tehran could seize US warplanes."
+        "is_new": false,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/zelenskyy-trump-russian-oil-attacks.jpg",
+        "summary": "Ukrainian MP Kira Rudik says Ukraine is ready to hold elections once a three-month ceasefire is in place, after Donald Trump pressed Volodymyr Zelensky to hold a vote during wartime. She challenged Putin to hold a genuine election first."
+      },
+      {
+        "title": "How Tehran won the American midterms",
+        "rewrite": "How Tehran won the American midterms",
+        "url": "https://www.spectator.com.au/2026/12/how-tehran-won-the-american-midterms/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-17T16:40:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Commentator Daniel McCarthy argues the US war in Iran helped swing the midterm elections to a friendlier Congress and could shape the 2028 presidential race. He warns Tehran's leverage over the Strait of Hormuz lets it drive up oil and consumer prices despite sweeping US sanctions."
       },
       {
         "title": "Anti-Israel Wolves Start Eating Their Own — And Mamdani Is On The Menu",
@@ -248,20 +253,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Anti-Israel group Columbia University Apartheid Divest is targeting newly elected socialist lawmakers, accusing them of selling out the movement. Its latest target is Rep.-elect Darializa Avila Chevalier, with Mayor Zohran Mamdani also drawing fire."
-      },
-      {
-        "title": "Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912",
-        "rewrite": "Bessent Declares Iran's Regime 'Dead': No Iranian Oil on Water for First Time Since 1912",
-        "url": "https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/",
-        "source": "Breitbart",
-        "published": "2026-12-17T16:17:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
         "is_new": false,
-        "summary": "Treasury Secretary Scott Bessent said Iran has no oil on the water for the first time since it began exporting in 1912, and China now buys none. He credited the US bombing campaign, naval blockade and sanctions, calling the regime effectively 'dead'."
+        "summary": "Anti-Israel group Columbia University Apartheid Divest is targeting newly elected socialist lawmakers, accusing them of selling out the movement. Its latest target is Rep.-elect Darializa Avila Chevalier, with Mayor Zohran Mamdani also drawing fire."
       },
       {
         "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
@@ -272,7 +265,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ukrainian President Volodymyr Zelensky rejected President Trump's claim that Ukraine does not want a peace deal as \"nonsense.\" He said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side.\""
       },
       {
@@ -296,31 +289,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Argentine nuclear watchdog chief Rafael Grossi is emerging as a contender for the next UN secretary-general, a prospect Tehran strongly opposes. Grossi has taken a tougher line on Iran's nuclear program than rival candidates."
-      },
-      {
-        "title": "PETER VAN ONSELEN: It's beyond insulting Albo's govt is hosting this cheerleader for Israel to be 'wiped out from this world' - a Pakistani minister - one year after Bondi massacre",
-        "rewrite": "PETER VAN ONSELEN: It's beyond insulting Albo's govt is hosting this cheerleader for Israel to be 'wiped...",
-        "url": "https://www.dailymail.com/news/article-16378521/PVO-aqeel-malik-bondi.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-18T09:46:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true
-      },
-      {
-        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-        "rewrite": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
-        "source": "BBC News",
-        "published": "2026-12-17T11:59:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
         "is_new": false,
-        "summary": "Cabinet Office files released today include a 1999 call in which Tony Blair sought a personal relationship with Vladimir Putin, then newly installed as Russian prime minister. The papers shed light on Blair's early dealings with world leaders as Putin rose to power."
+        "summary": "Argentine nuclear watchdog chief Rafael Grossi is emerging as a contender for the next UN secretary-general, a prospect Tehran strongly opposes. Grossi has taken a tougher line on Iran's nuclear program than rival candidates."
       },
       {
         "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -335,40 +305,28 @@
         "summary": "The Philippine Senate, sitting as an impeachment court, convicted Vice-President Sara Duterte, 48, over unexplained wealth, removing her from office and barring her from politics."
       },
       {
-        "title": "Woman arrested over mother's death after alleged DV assault in remote NT",
-        "rewrite": "Woman arrested over mother's death after alleged DV assault in remote NT",
-        "url": "https://www.abc.net.au/news/2026-12-18/nt-woman-arrested-after-mother-dies-following-dv-incident/107515840",
+        "title": "Albanese defends intelligence funding as Coalition questions Bondi findings",
+        "rewrite": "Albanese defends intelligence funding as Coalition questions Bondi findings",
+        "url": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590",
         "source": "ABC News Australia",
-        "published": "2026-12-18T11:50:26+11:00",
+        "published": "2026-12-18T16:58:47+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Labor announced an extra $310 million for ASIO and accepted in principle all recommendations from the antisemitism royal commission. Prime Minister Anthony Albanese rejected claims the funding boost admits intelligence failures before the Bondi attack, while the Coalition challenged a key finding on whether the attack could have been prevented."
+      },
+      {
+        "title": "Australia Launches Criminal Probe into Cyberattack Spree",
+        "rewrite": "Australia Launches Criminal Probe into Cyberattack Spree",
+        "url": "https://www.breitbart.com/national-security/2026/12/17/australia-launches-criminal-probe-into-cyberattack-spree/",
+        "source": "Breitbart",
+        "published": "2026-12-18T11:16:46+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/6a9de35c8d756f7306d2fcb7ae12a71e?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-        "summary": "Police arrested a 35-year-old woman after her mother was found unresponsive in a remote East Arnhem community in the Northern Territory following an alleged domestic violence assault."
-      },
-      {
-        "title": "Australia’s forgotten formula for prosperity",
-        "rewrite": "Australia's forgotten formula for prosperity",
-        "url": "https://www.spectator.com.au/2026/12/australias-forgotten-formula-for-prosperity/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-17T10:13:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": true
-      },
-      {
-        "title": "Door still shut to WA GST shake-up despite another damning report",
-        "rewrite": "Door still shut to WA GST shake-up despite another damning report",
-        "url": "https://www.abc.net.au/news/2026-12-17/chalmers-rejects-wa-gst-changes-despite-productivity-commission/107511132",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T12:09:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "The Productivity Commission's final report says WA's GST deal should be scrapped, repeating an interim finding that WA Premier Roger Cook answered by calling the authors 'clowns'."
+        "summary": "Prime Minister Anthony Albanese announced a criminal investigation Wednesday into a wave of cyberattacks hitting major Australian corporations, including grocery chain Woolworths. Albanese suggested criminal gangs using AI tools could be behind the breaches."
       },
       {
         "title": "NSW local council bows to backlash, abandons 70pc rate hike",
@@ -379,33 +337,44 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "A New South Wales local council has scrapped a proposed 70 percent rate hike after community backlash. Under the abandoned plan, a farmer paying $3,400 a year in general rates would eventually have faced nearly $5,100."
       },
       {
-        "title": "Couple loses court battle against Victoria's largest gold mine",
-        "rewrite": "Couple loses court battle against Victoria's largest gold mine",
-        "url": "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T10:46:43+11:00",
+        "title": "Australia’s forgotten formula for prosperity",
+        "rewrite": "Australia's forgotten formula for prosperity",
+        "url": "https://www.spectator.com.au/2026/12/australias-forgotten-formula-for-prosperity/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-17T10:13:09+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/7fe5c0dc89576b4ea23e236c7d41cc51?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-        "summary": "The Victorian Supreme Court dismissed a central Victorian couple's case claiming noise from the Fosterville gold mine, the state's largest, had made their home a 'living hell'."
+        "section": "AUSTRALIA",
+        "is_new": false
       },
       {
-        "title": "Victorian council's decision to stop aged care services labelled 'cowardly'",
-        "rewrite": "Victorian council's decision to stop aged care services labelled 'cowardly'",
-        "url": "https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776",
+        "title": "Report shows buying a home is getting harder in regional Victoria",
+        "rewrite": "Report shows buying a home is getting harder in regional Victoria",
+        "url": "https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616",
         "source": "ABC News Australia",
-        "published": "2026-12-18T08:43:50+11:00",
+        "published": "2026-12-18T16:02:22+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "More than 50 Victorian local councils have exited aged care service delivery over the past five years, with the latest council pullout drawing criticism as \"cowardly.\""
+        "summary": "A new report finds rising home prices in regional Victoria are outpacing wage growth, making it increasingly difficult for locals to buy a house."
+      },
+      {
+        "title": "Union blasts hospital for withdrawing from paramedic training",
+        "rewrite": "Union blasts hospital for withdrawing from paramedic training",
+        "url": "https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150",
+        "source": "ABC News Australia",
+        "published": "2026-12-18T17:33:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/93d6ef5c35bee88a537e0dc2322a8bbf?impolicy=wcms_watermark_news&cropH=1134&cropW=2016&xPos=0&yPos=189&width=862&height=485&imformat=generic",
+        "summary": "Goulburn Valley Health in Shepparton suddenly withdrew from a paramedic practitioner program that was set to upskill eight paramedics. The Victorian Ambulance Union said the program would have eased hospital congestion and ambulance ramping, while the AMA warned it strains clinical capacity."
       },
       {
         "title": "Pedestrian dies in Victorian tourist town after car hits two in Port Campbell",
@@ -416,31 +385,30 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true
+        "is_new": false
       },
       {
-        "title": "Mum in tears as daughter's wedding day faces disaster - after Ferrari Formalwear shuts up shop without warning just before her big day",
-        "rewrite": "Mum in tears as daughter's wedding day faces disaster - after Ferrari Formalwear shuts up shop without...",
-        "url": "https://www.dailymail.com/news/article-16375883/ferrari-formalwear-collapse-melbourne-wedding-bride-groom.html?ns_campaign=1490",
+        "title": "Nightclub photographer's rape charge rocked Melbourne's rave scene... Inside the extraordinary 45-second hearing that saw the case against Calum Sim dropped",
+        "rewrite": "Nightclub photographer's rape charge rocked Melbourne's rave scene... Inside the extraordinary 45-second...",
+        "url": "https://www.dailymail.com/news/article-16376661/Calum-Sim-rape-charge-withdrawn-Melbourne-photographer-court.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-18T11:22:25+11:00",
+        "published": "2026-12-18T13:01:15+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Bridal and formalwear retailer Ferrari Formalwear has abruptly shut its doors, leaving a Melbourne mother fearing her daughter's upcoming wedding could be thrown into chaos."
+        "is_new": true
       },
       {
-        "title": "Retrenchments are hitting office workers. Can they bounce back?",
-        "rewrite": "Retrenchments are hitting office workers. Can they bounce back?",
-        "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
-        "source": "ABC News Australia",
-        "published": "2026-12-17T12:38:53+11:00",
+        "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+        "rewrite": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+        "url": "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet",
+        "source": "Fox News",
+        "published": "2026-12-18T08:43:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
         "is_new": false,
-        "summary": "Retrenchments are rising, and the people losing jobs look different from a decade ago. New data shows which workers are most exposed and how well they recover."
+        "summary": "Mayor Zohran Mamdani's Delivery Protection Act targets Amazon's last-mile contractors in New York City, with critics warning it threatens 5,000 jobs and higher delivery costs. The crackdown passed even as the city outsources a 150,000-student school bus fleet."
       },
       {
         "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -457,6 +425,18 @@
     ],
     "right": [
       {
+        "title": "Man fighting for his life after horror attack outside Parliament as police arrest two suspects",
+        "rewrite": "Man fighting for his life after horror attack outside Parliament as police arrest two suspects",
+        "url": "https://www.gbnews.com/news/westminster-man-fighting-his-life-after-horror-attack-outside-parliament",
+        "source": "GB News",
+        "published": "2026-12-18T13:33:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "summary": "A man in his 50s remains in hospital in critical condition with facial injuries after an altercation on Bridge Street near the Palace of Westminster late Wednesday night. Metropolitan Police arrested two men, aged 31 and 32, on suspicion of assault; both remain in custody."
+      },
+      {
         "title": "How MI5 stopped an Iran 'assassination' plot in London",
         "rewrite": "How MI5 stopped an Iran 'assassination' plot in London",
         "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o",
@@ -466,43 +446,56 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/066a/live/44ec2690-fa2f-11f1-83aa-1be806eb3ef7.png",
         "summary": "Mostafa Sepahvand, 41, was jailed for nine years and Farhad Javadi Manesh, 46, for four after being convicted of assisting Iran's Revolutionary Guard in the UK. Authorities believe the plot targeted four UK-based Iranians; BBC News understands MI5 uncovered it by monitoring a senior IRGC officer."
       },
       {
-        "title": "ALEX BRUMMER: Labour offers us no hope of slaying the inflation dragon",
-        "rewrite": "ALEX BRUMMER: Labour offers us no hope of slaying the inflation dragon",
-        "url": "https://www.dailymail.com/money/markets/article-16375007/Scant-hopes-slaying-inflation-dragon-Rayner-Powell-hold-sway-cabinet-ALEX-BRUMMER.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-17T21:17:56+11:00",
+        "title": "Illegal migrants who broke into Britain to spy for Iran and launch attacks jailed for total of 15 years",
+        "rewrite": "Illegal migrants who broke into Britain to spy for Iran and launch attacks jailed for total of 15 years",
+        "url": "https://www.gbnews.com/news/migrant-crisis-iranian-men-spy-islamic-republic-jailed",
+        "source": "GB News",
+        "published": "2026-12-18T03:16:22+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "summary": "The pound fell on currency markets after the latest UK inflation figures and signs of a softening economy led traders to trim bets on a Bank of England rate rise today."
+        "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were jailed for a combined 15 years after being convicted at Woolwich Crown Court last month. The two Iranian men were found guilty of spying on dissident journalists in Britain on behalf of Iranian intelligence."
       },
       {
-        "title": "Andy Burnham is the new Keir Starmer",
-        "rewrite": "Andy Burnham is the new Keir Starmer",
-        "url": "https://www.spectator.com.au/2026/12/andy-burnham-is-the-new-keir-starmer/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-17T17:20:28+11:00",
+        "title": "Keith Richards's Iraq war support among newly declassified UK files",
+        "rewrite": "Keith Richards's Iraq war support among newly declassified UK files",
+        "url": "https://www.abc.net.au/news/2026-12-18/keith-richards-tony-blair-iraq-war-letter-in-new-files/107516974",
+        "source": "ABC News Australia",
+        "published": "2026-12-18T15:43:31+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/b8d24c997c83f06b6105e927e48b6a79?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+        "summary": "Newly declassified UK files show Rolling Stones guitarist Keith Richards wrote to Prime Minister Tony Blair urging him to 'stick to yer guns' over the 2003 US-led invasion of Iraq. The release also includes British reactions to Vladimir Putin becoming Russia's acting president in 1999."
       },
       {
-        "title": "Live: Coles says 'shop early', US markets soar",
-        "rewrite": "Coles says 'shop early', US markets soar",
-        "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-        "source": "ABC News Australia",
-        "published": "2026-12-18T07:20:21+11:00",
+        "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+        "rewrite": "Crypto firms make case for flexibility in Ethereum's quantum upgrade",
+        "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+        "source": "Cointelegraph",
+        "published": "2026-12-18T15:43:46+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
         "is_new": true,
-        "summary": "Coles urged shoppers to buy early and only purchase what they need as US markets rallied. Separately, National Australia Bank customers reported an outage that the bank said was not caused by a cyber attack."
+        "summary": "Crypto firms warned that Ethereum developers' choices over which quantum-resistant signature schemes to support could create significant regulatory compliance and cost burdens."
+      },
+      {
+        "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+        "rewrite": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+        "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+        "source": "Cointelegraph",
+        "published": "2026-12-17T00:05:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "A new AI research paper outlines a classical algorithm that could challenge long-standing cryptographic assumptions, though it offers no practical shortcut to recovering Bitcoin private keys."
       },
       {
         "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -513,7 +506,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "S&P Global Ratings evaluated four major blockchains for DeFi lending, ranking Ethereum lowest risk ahead of Solana and Base. The agency highlighted concerns over network security, reliability and centralization amid market pressure."
       },
       {
@@ -529,18 +522,6 @@
         "summary": "Bitcoin rose nearly 5% on Thursday to hold above $45,000 as tech stocks rallied, despite the European Central Bank raising rates and more than $1 billion of ETF outflows over five sessions."
       },
       {
-        "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-        "rewrite": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-        "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-        "source": "Cointelegraph",
-        "published": "2026-12-17T00:05:34+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "A new AI research paper outlines a classical algorithm that could challenge long-standing cryptographic assumptions, though it offers no practical shortcut to recovering Bitcoin private keys."
-      },
-      {
         "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
         "rewrite": "Crypto lobby resets Washington strategy as Democrats take Congress",
         "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
@@ -549,8 +530,20 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "With sweeping crypto legislation unlikely to pass under a Democratic-led Congress, industry advocacy groups are shifting focus toward lawmaker education, bipartisan outreach and federal rulemaking."
+      },
+      {
+        "title": "Crypto thefts soar past $9bn to new high, researchers say",
+        "rewrite": "Crypto thefts soar past $9bn to new high, researchers say",
+        "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+        "source": "BBC News",
+        "published": "2026-12-18T13:13:28+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Researchers report global crypto thefts surpassed $9 billion to reach a new record, driven largely by an unprecedented $6.3 billion heist on the Binance exchange."
       },
       {
         "title": "NASA among nearly 80 more government agencies hit in massive cybersecurity breach",
@@ -559,9 +552,9 @@
         "source": "The Blaze",
         "published": "2026-12-18T08:23:01+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Hackers exploiting a flaw in Microsoft's ASP.NET and IIS web software hit or targeted nearly 80 federal, state and local US agencies, including NASA, the Energy Department and the Patent and Trademark Office. Microsoft urged immediate emergency patching, warning attackers are using automated AI tools to breach unpatched systems faster."
       },
       {
@@ -573,55 +566,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "North Korean hackers have stolen nearly $8 billion in cryptocurrency this year. Separately, Bybit's CEO warned that upcoming IPOs from DeepSeek and OpenAI could pull capital away from crypto over the next six months."
-      },
-      {
-        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-        "rewrite": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-        "source": "BBC News",
-        "published": "2026-12-17T14:28:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
-      },
-      {
-        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-        "rewrite": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-        "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
-        "source": "Cointelegraph",
-        "published": "2026-12-18T01:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Chainalysis says crypto theft hit a record $10 billion in 2026, with suspected North Korean hackers taking nearly $8 billion. New AI models coincided with a rise in code-related exploits."
-      },
-      {
-        "title": "Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85",
-        "rewrite": "Marva Nabili, Iranian American Director of 'The Sealed Soil,' Dies at 85",
-        "url": "https://variety.com/2026/film/news/marva-nabili-dead-sealed-soil-1236978404/",
-        "source": "Variety",
-        "published": "2026-12-18T09:44:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Tehran-born filmmaker, screenwriter, painter and poet Marva Nabili died at her New York City home on Nov. 21 at age 85. She was best known for directing the 1977 feature \"The Sealed Soil.\""
-      },
-      {
-        "title": "Supreme Court Acknowledges 'Die Hard' Is a Christmas Movie",
-        "rewrite": "Supreme Court Acknowledges 'Die Hard' Is a Christmas Movie",
-        "url": "https://www.breitbart.com/entertainment/2026/12/17/supreme-court-acknowledges-that-die-hard-is-a-christmas-movie/",
-        "source": "Breitbart",
-        "published": "2026-12-18T01:23:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true
       },
       {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
@@ -632,31 +578,58 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Industry figures hope this year's major blockbuster shoots, including new Avengers productions, will create fresh film-industry job opportunities for young workers in the UK."
       },
       {
-        "title": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
-        "rewrite": "'Gilded Age' Hits New Viewership High With Season 4 Penultimate Episode",
-        "url": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
+        "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+        "rewrite": "Robert Pattinson and Matt Reeves to Produce Remake of 'The Hidden' at New Line",
+        "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
         "source": "Variety",
-        "published": "2026-12-18T09:44:23+11:00",
+        "published": "2026-12-18T12:59:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "HBO's \"The Gilded Age\" hit a new series viewership record with Season 4 Episode 7, drawing 5.4 million US viewers across all platforms in its first three days."
+        "summary": "'The Batman' star Robert Pattinson and director Matt Reeves are reuniting to produce a remake of the 1987 sci-fi horror film 'The Hidden' for New Line. No director, writer, or cast members are attached yet."
+      },
+      {
+        "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+        "rewrite": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+        "url": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/",
+        "source": "Variety",
+        "published": "2026-12-18T17:58:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "PCCW's streaming service Viu plans to release more than 2,000 hours of microdramas and mid-form drama series in 2027, backed partly by new partnerships with two award-winning studios."
+      },
+      {
+        "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+        "rewrite": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+        "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074/",
+        "source": "Variety",
+        "published": "2026-12-18T14:30:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Blast will host the Las Vegas Major from Nov. 17 to Dec. 3, 2028, bringing three weeks of 'Counter-Strike' competition to the city in what it calls the largest esports event in North American history."
       }
     ]
   },
   "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
   "image_source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
   "counts": {
-    "total": 53,
-    "top": 1,
+    "total": 62,
     "featured": 4,
-    "left": 13,
-    "center": 19,
-    "right": 16
+    "columns": {
+      "left": 16,
+      "center": 18,
+      "right": 23
+    },
+    "feeds_ok": 43,
+    "feeds_failed": 7
   }
 }

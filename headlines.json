@@ -2,36 +2,36 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Monday, 21 December 2026",
-    "display": "Monday, December 21, 2026  11:59 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-21T11:59:50.001715+11:00",
-    "time": "11:59 AM AEDT",
+    "display": "Monday, December 21, 2026  5:57 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-21T17:57:26.773991+11:00",
+    "time": "5:57 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-    "rewrite": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-    "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
-    "source": "Fox News",
-    "published": "2026-12-21T11:35:48+11:00",
+    "title": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
+    "rewrite": "Tim Scott says 'hard to tell' if Lutnick gave 'the whole truth' in Nvidia testimony",
+    "url": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/",
+    "source": "Washington Examiner",
+    "published": "2026-12-21T03:30:37+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "WORLD",
-    "is_new": true,
-    "summary": "Senior Iranian commander Mostafa Izadi warned Sunday that U.S. warships in the Middle East are \"highly vulnerable,\" as drone strikes hit tankers near Basra and attacks expanded across 500 miles of Persian Gulf waterways. Iranian state TV also aired first-ever footage purporting to show IRGC speedboats laying sea mines at night."
+    "section": "US",
+    "is_new": false,
+    "summary": "Outgoing Senate Banking Chairman Tim Scott (R-SC) told NBC's Meet the Press he was unsure whether Commerce Secretary Howard Lutnick was fully truthful in Thursday's testimony on advanced Nvidia chips smuggled to China. Scott said Lutnick gave 'lots of facts' but left key questions unanswered."
   },
   "featured": [
     {
-      "title": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
-      "rewrite": "Tim Scott says 'hard to tell' if Lutnick gave 'the whole truth' in Nvidia testimony",
-      "url": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/",
-      "source": "Washington Examiner",
-      "published": "2026-12-21T03:30:37+11:00",
-      "slot": "featured",
+      "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+      "rewrite": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+      "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+      "source": "Fox News",
+      "published": "2026-12-21T11:35:48+11:00",
+      "slot": "featured:1",
       "urgent": false,
-      "section": "US",
+      "section": "WORLD",
       "is_new": false,
-      "summary": "Outgoing Senate Banking Chairman Tim Scott (R-SC) told NBC's Meet the Press he was unsure whether Commerce Secretary Howard Lutnick was fully truthful in Thursday's testimony on advanced Nvidia chips smuggled to China. Scott said Lutnick gave 'lots of facts' but left key questions unanswered."
+      "summary": "Senior Iranian commander Mostafa Izadi warned Sunday that U.S. warships in the Middle East are \"highly vulnerable,\" as drone strikes hit tankers near Basra and attacks expanded across 500 miles of Persian Gulf waterways. Iranian state TV also aired first-ever footage purporting to show IRGC speedboats laying sea mines at night."
     },
     {
       "title": "Mamdani, AOC, other Dems publicly railed against Amazon while using retail giant for campaigns",
@@ -39,35 +39,35 @@
       "url": "https://nypost.com/2026/12/20/us-news/mamdani-aoc-other-dems-publicly-railed-against-amazon-while-using-retail-giant-for-campaigns/",
       "source": "New York Post",
       "published": "2026-12-21T11:18:43+11:00",
-      "slot": "featured",
+      "slot": "featured:2",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Campaign finance records show New York City Mayor Zohran Mamdani made 51 Amazon purchases and Rep. Alexandria Ocasio-Cortez made 17, totaling thousands of dollars. Twenty City Council members who co-sponsored a new law tightening regulations on Amazon's labor and delivery practices also spent thousands with the retailer."
     },
     {
-      "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-      "rewrite": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "source": "BBC News",
-      "published": "2026-12-21T02:29:13+11:00",
-      "slot": "featured",
+      "title": "President puts anti-MAGA Republicans who voted to impeach him into 'Trump Graveyard' after they lose their seats",
+      "rewrite": "President puts anti-MAGA Republicans who voted to impeach him into 'Trump Graveyard' after they lose their...",
+      "url": "https://www.dailymail.com/news/article-16384679/anti-MAGA-impeach-Trump-Graveyard.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-21T15:09:18+11:00",
+      "slot": "featured:3",
       "urgent": false,
       "section": "US",
       "is_new": true,
-      "summary": "Vice President JD Vance was repeatedly booed and heckled Saturday during a Turning Point conservative conference speech in Arizona by crowd members chanting against the Iran war. Vance acknowledged frustrated voters after last month's GOP midterm losses and pushed back at protesters, calling them \"ankle-biters.\""
+      "summary": "President Donald Trump posted an AI image on Truth Social showing a graveyard of tombstones marked with anti-MAGA Republicans who voted to impeach him and lost their seats, warning the lone remaining holdout she is next. Despite broader GOP midterm losses, Trump highlighted his strong primary endorsement record."
     },
     {
-      "title": "Sen. Sanders: Voters Said They 'Don't Want to Give Trump More Money' for Iran War",
-      "rewrite": "Sen. Sanders: Voters Said They 'Don't Want to Give Trump More Money' for Iran War",
-      "url": "https://www.breitbart.com/clips/2026/12/20/sen-sanders-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/",
-      "source": "Breitbart",
-      "published": "2026-12-21T05:34:29+11:00",
-      "slot": "featured",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "rewrite": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-20T23:33:47+11:00",
+      "slot": "featured:4",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
-      "summary": "Sen. Bernie Sanders (I-VT) said on CBS's \"Face the Nation\" that midterm voters rejected giving President Trump more funding for the Iran war. He criticized the stalled 3,000-page NDAA defense bill, saying it surfaced at 3 a.m. with a $260 billion spending increase for what he called an unconstitutional conflict."
+      "is_new": false,
+      "summary": "Saudi Arabia and the UAE are expanding oil pipelines to bypass the Strait of Hormuz after the Iran war disrupted Gulf shipping, with added capacity coming in 2027. Goldman Sachs estimates those bypass pipelines will carry 80% of the Gulf states' prewar oil export volumes by the end of 2028."
     }
   ],
   "columns": {
@@ -81,7 +81,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales",
@@ -92,19 +92,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "New York City's residential real estate market is recording its busiest quarter in five years, according to attorney Pierre Debbas. Affluent buyers are moving cash into Manhattan condos and co-ops despite Mayor Zohran Mamdani's push to tax the wealthy."
       },
       {
-        "title": "Mamdani’s insane ‘SHOW LOVE’ plan will encourage homeless encampments",
-        "rewrite": "Mamdani's insane 'SHOW LOVE' plan will encourage homeless encampments",
-        "url": "https://nypost.com/2026/12/20/opinion/this-insane-mamdani-plan-will-encourage-homeless-encampments/",
-        "source": "New York Post",
-        "published": "2026-12-21T11:10:35+11:00",
+        "title": "Trump lauds legislative record and knocks Republican defectors",
+        "rewrite": "Trump lauds legislative record and knocks Republican defectors",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4841020/trump-lauds-legislative-record-knocks-republican-defectors/",
+        "source": "Washington Examiner",
+        "published": "2026-12-21T13:16:30+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": true,
+        "summary": "President Donald Trump touted his administration's legislative record on Sunday while criticizing Republican lawmakers who voted to impeach him over allegations tied to the Jan. 6 Capitol riot."
       },
       {
         "title": "Supreme Court seeks to limit DOJ investigation into 2022 Dobbs opinion leak: report",
@@ -115,8 +116,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Supreme Court sent an October memo to federal prosecutors asserting that the Justice Department cannot examine the justices' work or internal deliberations as part of its investigation into the 2022 Dobbs abortion-opinion leak."
+      },
+      {
+        "title": "Spencer Pratt says GOP lost messaging edge: ‘The Republican brand sucks’",
+        "rewrite": "Spencer Pratt says GOP lost messaging edge: 'The Republican brand sucks'",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/",
+        "source": "Washington Examiner",
+        "published": "2026-12-21T14:48:57+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Former Los Angeles mayoral candidate Spencer Pratt said over the weekend that weak messaging and branding were largely to blame for Republicans' losses in the 2026 midterm elections."
       },
       {
         "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
@@ -139,20 +152,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Trump administration said it submitted a \"comprehensive and highly accurate\" report on 2026 midterm election fraud on schedule. Officials stated the findings are temporarily classified and will be declassified at an appropriate time."
-      },
-      {
-        "title": "NYC Councilwoman, AOC heir apparent Tiffany Caban shouts 'f*ck you' to capitalism in victory over Amazon",
-        "rewrite": "NYC Councilwoman, AOC heir apparent Tiffany Caban shouts 'f*ck you' to capitalism in victory over Amazon",
-        "url": "https://thepostmillennial.com/news/nyc-councilwoman-aoc-heir-apparent-tiffany-caban-shouts-f-ck-you-to-capitalism-in-victory-over",
-        "source": "The Post Millennial",
-        "published": "2026-12-21T07:20:02+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "New York City Councilwoman Tiffany Caban celebrated the passage of new regulations targeting Amazon, calling the retailer \"the corporate entity that symbolizes, embodies capitalism in its most brazen, craziest form\" and shouting \"f*ck you, not today, not tomorrow, and not ever again.\""
       },
       {
         "title": "Mamdani & Hochul Offer Lip Service to Jacky Liang",
@@ -163,32 +164,44 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "NY Post columnist Michael Goodwin writes that the age and violent record of the lead defendant in Jacky Liang's case, alongside mounting anger from Asian New Yorkers, have turned the tragedy into a defining political test for Mayor Zohran Mamdani and Gov. Kathy Hochul."
       },
       {
-        "title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
-        "rewrite": "Pentagon was 'reluctant' to meet with Democrats on failed defense bill, Kennedy says",
-        "url": "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/",
-        "source": "Washington Examiner",
-        "published": "2026-12-21T06:26:18+11:00",
+        "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+        "rewrite": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+        "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+        "source": "Fox News",
+        "published": "2026-12-21T10:24:18+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Sen. John Kennedy (R-LA) said Sunday that the Pentagon was reluctant to meet with Senate Democrats during negotiations on the annual defense policy bill. He argued that lack of engagement may have contributed to the legislation failing to advance."
+        "summary": "Turning Point USA confirmed it removed 19 adults from its AmericaFest conference in Phoenix and revoked their paid hotel rooms after protesters disrupted Vice President JD Vance's speech."
       },
       {
-        "title": "Exclusive — Consumers Defense’s Sal Nuzzo: Free Market Florida Republicans Defied National Midterm Mood Because ‘Good Policies Make Good Politics’",
-        "rewrite": "Exclusive — Consumers Defense's Sal Nuzzo: Free Market Florida Republicans Defied National Midterm Mood...",
-        "url": "https://www.breitbart.com/politics/2026/12/19/consumers-defenses-sal-nuzzo-free-market-florida-republicans-defied-national-midterm-mood-because-good-policies-make-good-politics/",
-        "source": "Breitbart",
-        "published": "2026-12-20T13:58:26+11:00",
+        "title": "MAMDANI'S NYC: Youth arrests rise in New York City for seventh straight year",
+        "rewrite": "MAMDANI'S NYC: Youth arrests rise in New York City for seventh straight year",
+        "url": "https://thepostmillennial.com/news/mamdani-s-nyc-youth-arrests-rise-in-new-york-city-for-seventh-straight-year",
+        "source": "The Post Millennial",
+        "published": "2026-12-20T06:25:38+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Consumers Defense's Sal Nuzzo said Florida Republicans resisted last month's national Democratic midterm wave by governing further right rather than moderating. He argued free-market state policies proved that \"good policy is great politics.\""
+        "summary": "Youth arrests in New York City have surpassed 10,000 for the first time since 2018, marking a seventh consecutive annual increase as city officials confront rising teen crime."
+      },
+      {
+        "title": "NYC Councilwoman, AOC heir apparent Tiffany Caban shouts 'f*ck you' to capitalism in victory over Amazon",
+        "rewrite": "NYC Councilwoman, AOC heir apparent Tiffany Caban shouts 'f*ck you' to capitalism in victory over Amazon",
+        "url": "https://thepostmillennial.com/news/nyc-councilwoman-aoc-heir-apparent-tiffany-caban-shouts-f-ck-you-to-capitalism-in-victory-over",
+        "source": "The Post Millennial",
+        "published": "2026-12-21T07:20:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New York City Councilwoman Tiffany Caban celebrated the passage of new regulations targeting Amazon, calling the retailer \"the corporate entity that symbolizes, embodies capitalism in its most brazen, craziest form\" and shouting \"f*ck you, not today, not tomorrow, and not ever again.\""
       },
       {
         "title": "Speaker Johnson on Midterm Loss: 'We Left It All on the Field'",
@@ -223,8 +236,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
-        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/Feat.Conservatives1.jpg?resize=1200,683",
+        "is_new": false,
         "summary": "Tevi Troy profiles conservative thinkers, politicians, appointees, activists and entertainers who died in 2026, arguing their work offers a roadmap as the movement regroups after November's midterm losses."
       },
       {
@@ -236,23 +248,71 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Combined U.S. worker compensation has dropped below 50% of GDP for the first time since the Great Depression. Business analyst Carlos Quintanilla noted that while the overall U.S. economy keeps growing, workers are taking home their smallest share in nearly a century."
       }
     ],
     "center": [
       {
-        "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-        "rewrite": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-        "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-        "source": "CNBC",
-        "published": "2026-12-20T23:33:47+11:00",
+        "title": "Sen. Sanders: Voters Said They 'Don't Want to Give Trump More Money' for Iran War",
+        "rewrite": "Sen. Sanders: Voters Said They 'Don't Want to Give Trump More Money' for Iran War",
+        "url": "https://www.breitbart.com/clips/2026/12/20/sen-sanders-voters-said-they-dont-want-to-give-trump-more-money-for-iran-war/",
+        "source": "Breitbart",
+        "published": "2026-12-21T05:34:29+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "image": "https://image.cnbcfm.com/api/v1/image/108364076-17895921142026-09-16t203745z_1693423130_rc2eknai5h8j_rtrmadp_0_iran-crisis-saudi-pipeline.jpeg?v=1789592166&w=1920&h=1080",
-        "summary": "Saudi Arabia and the UAE are expanding oil pipelines to bypass the Strait of Hormuz after the Iran war disrupted Gulf shipping, with added capacity coming in 2027. Goldman Sachs estimates those bypass pipelines will carry 80% of the Gulf states' prewar oil export volumes by the end of 2028."
+        "image": "https://media.breitbart.com/media/2026/10/Sanders-108-Thumbnail-640x335.jpg",
+        "summary": "Sen. Bernie Sanders (I-VT) said on CBS's \"Face the Nation\" that midterm voters rejected giving President Trump more funding for the Iran war. He criticized the stalled 3,000-page NDAA defense bill, saying it surfaced at 3 a.m. with a $260 billion spending increase for what he called an unconstitutional conflict."
+      },
+      {
+        "title": "Report: Israel’s Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump",
+        "rewrite": "Report: Israel's Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump",
+        "url": "https://www.breitbart.com/politics/2026/12/20/report-israels-eisenkot-breaks-with-netanyahu-on-iran-regime-change-seeks-joint-strategy-with-trump/",
+        "source": "Breitbart",
+        "published": "2026-12-21T11:38:50+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Israeli Prime Minister Gadi Eisenkot is breaking with predecessor Benjamin Netanyahu's push for regime change in Iran, reports say. Ahead of his Tuesday meeting with President Donald Trump, Eisenkot is seeking a joint strategy focused on neutralizing Tehran's nuclear threat."
+      },
+      {
+        "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "rewrite": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
+        "source": "Fox News",
+        "published": "2026-12-21T12:51:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "U.S. Central Command says 122 vessels have been cleared through its Iran blockade on humanitarian grounds, countering Tehran's claims that Washington is blocking food and medicine."
+      },
+      {
+        "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+        "rewrite": "Deadly car explosion near Tehran sparks 'assassination' claims as Iran issues defiant warning",
+        "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+        "source": "Fox News",
+        "published": "2026-12-21T10:02:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Two people were killed Sunday when a pickup truck exploded in Safadasht, west of Tehran. Iran's Fars News Agency described the blast as a \"targeted assassination\" and the Basij paramilitary chief issued a warning, though a local governor urged caution while officials investigate."
+      },
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "rewrite": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+        "source": "BBC News",
+        "published": "2026-12-21T17:32:34+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Ukraine's General Staff said an overnight multi-stage strike on the Crimean Bridge's arch and railway section completely halted rail traffic between Russia and occupied Crimea. The Russian-installed regional head said Ukraine launched more than 200 drones and missiles, forcing authorities to suspend bridge services for damage inspections."
       },
       {
         "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
@@ -263,56 +323,20 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Iran's Cabinet ordered all government offices and state-run centers nationwide to shut on Tuesday to conserve energy. State TV said the move comes as a U.S. naval blockade and natural gas shortages strain winter fuel supplies."
       },
       {
-        "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
-        "rewrite": "Deadly car explosion near Tehran sparks 'assassination' claims as Iran issues defiant warning",
-        "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+        "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
+        "rewrite": "Huckabee predicts 'fruitful' Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
+        "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
         "source": "Fox News",
-        "published": "2026-12-21T10:02:03+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Two people were killed Sunday when a pickup truck exploded in Safadasht, west of Tehran. Iran's Fars News Agency described the blast as a \"targeted assassination\" and the Basij paramilitary chief issued a warning, though a local governor urged caution while officials investigate."
-      },
-      {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "rewrite": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-        "source": "BBC News",
-        "published": "2026-12-21T09:19:15+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Ukraine's General Staff said an overnight multi-stage strike on the Crimean Bridge's arch and railway section completely halted rail traffic between Russia and occupied Crimea. The Russian-installed regional head said Ukraine launched more than 200 drones and missiles, forcing authorities to suspend bridge services for damage inspections."
-      },
-      {
-        "title": "The terrifying potential for destruction of Putin's Satan 2 nuke: Russia's apocalypse superweapon with 15 warheads is put on combat duty",
-        "rewrite": "The terrifying potential for destruction of Putin's Satan 2 nuke: Russia's apocalypse superweapon with 15...",
-        "url": "https://www.dailymail.com/news/article-16370857/The-terrifying-potential-destruction-Putins-Satan-2-nuke-Russias-apocalypse-superweapon-15-warheads-combat-duty.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-21T09:47:19+11:00",
+        "published": "2026-12-20T22:59:56+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "summary": "Russia's Sarmat intercontinental ballistic missile—known to NATO as Satan II—weighs over 200 tonnes and is now on combat duty. It can carry up to 15 independently targeted nuclear warheads, each capable of striking a separate city."
-      },
-      {
-        "title": "Iran bans sale of GTA 6 over violence and nudity",
-        "rewrite": "Iran bans sale of GTA 6 over violence and nudity",
-        "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-        "source": "BBC News",
-        "published": "2026-12-20T20:37:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Iran's gaming regulator banned sales of Grand Theft Auto 6 over violence and nudity, saying the game also depicts 'unconventional relationships' deemed unsuitable for children."
+        "summary": "U.S. Ambassador to Israel Mike Huckabee predicted a productive summit between President Donald Trump and Israeli Prime Minister Gadi Eisenkot, highlighting the U.S.-Israel alliance, the Iran conflict and the growing Christian population in the Holy Land."
       },
       {
         "title": "Canadian Supreme Court rules random traffic stops are ‘racial profiling’",
@@ -323,19 +347,20 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The ruling stemmed from the case of Joseph-Christopher Luamba, a Black Montreal man who was pulled over by Quebec police nearly a dozen times over an 18-month period."
       },
       {
-        "title": "The man who saved Australia's Christmas: How Coles worker stopped Woolworths-style cyber-attack three weeks before crisis",
-        "rewrite": "The man who saved Australia's Christmas: How Coles worker stopped Woolworths-style cyber-attack three...",
+        "title": "Panic as cash deliveries are expected to halt across Australia just two days before Christmas - as bitter union strike action looms amid widespread cyberattacks",
+        "rewrite": "Panic as cash deliveries are expected to halt across Australia just two days before Christmas - as bitter...",
         "url": "https://www.dailymail.com/news/article-16384221/cyberattacks-hacks-australia-woolworths-coles-aldi-kmart-albanese-government.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-21T11:46:58+11:00",
+        "published": "2026-12-21T17:44:09+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false,
+        "summary": "Coles supply chain chief Matt Swindells disclosed Monday that he alerted rival Woolworths after Coles was hit by a cyberattack last month, neutralising the threat before Christmas supply chains were wiped out. Recent disclosures also showed Aldi was hacked amid broader cyberattacks and looming pre-Christmas cash-delivery union strikes."
       },
       {
         "title": "Vale Grant Piper: A Champion for Rural Australia",
@@ -351,15 +376,16 @@
         "summary": "Fifth-generation cattle farmer Grant Piper of Uarbry near Coolah, NSW, who chaired the National Rational Energy Network (NREN), has died. Let's Rethink Renewables paid tribute to the rural advocate, whose family has farmed the district since the 1840s."
       },
       {
-        "title": "Confessions of a ‘single-issue’ One Nation voter",
-        "rewrite": "Confessions of a 'single-issue' One Nation voter",
-        "url": "https://www.spectator.com.au/2026/12/confessions-of-a-single-issue-one-nation-voter/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-20T13:39:38+11:00",
+        "title": "Treasurer slams interstate 'negativity' as WA bucks gloomy national outlook",
+        "rewrite": "Treasurer slams interstate 'negativity' as WA bucks gloomy national outlook",
+        "url": "https://www.abc.net.au/news/2026-12-21/wa-mid-year-budget-review-rita-saffioti-optimistic/107521940",
+        "source": "ABC News Australia",
+        "published": "2026-12-21T16:00:55+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": true,
+        "summary": "Western Australian Treasurer Rita Saffioti pushed back against interstate criticism with an upbeat forecast for WA's economy in 2027, contrasting the state's outlook with gloomier national projections."
       },
       {
         "title": "Why I’m sick of Christmas deniers in our universities",
@@ -367,6 +393,17 @@
         "url": "https://www.spectator.com.au/2026/12/why-im-sick-of-christmas-deniers-in-our-universities/",
         "source": "The Spectator Australia",
         "published": "2026-12-21T01:00:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": false
+      },
+      {
+        "title": "Confessions of a ‘single-issue’ One Nation voter",
+        "rewrite": "Confessions of a 'single-issue' One Nation voter",
+        "url": "https://www.spectator.com.au/2026/12/confessions-of-a-single-issue-one-nation-voter/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-20T13:39:38+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
@@ -381,47 +418,59 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
+        "is_new": false
+      },
+      {
+        "title": "Melbourne childcare centre shut down after child burnt, another fed allergens",
+        "rewrite": "Melbourne childcare centre shut down after child burnt, another fed allergens",
+        "url": "https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072",
+        "source": "ABC News Australia",
+        "published": "2026-12-21T17:25:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/85cc22a54963849dc08460ae47442c00?impolicy=wcms_watermark_news&cropH=350&cropW=622&xPos=0&yPos=23&width=862&height=485&imformat=generic",
+        "summary": "Victoria's childcare regulator has shut down Woodlands St Kilda Road in Melbourne following serious safety breaches, including one child suffering burns and another being fed known allergens. Officials cited a string of prior issues and are helping parents find alternative care."
+      },
+      {
+        "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+        "rewrite": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+        "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+        "source": "ABC News Australia",
+        "published": "2026-12-21T16:34:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Victoria's new parliament sat for the first time Monday as thousands rallied over the First Nations Treaty. A Coalition minister defended the government's vow to revoke the Treaty while advancing law-and-order bills ahead of Christmas."
+      },
+      {
+        "title": "Man dies after getting into difficulty in water at Wilsons Promontory",
+        "rewrite": "Man dies after getting into difficulty in water at Wilsons Promontory",
+        "url": "https://www.abc.net.au/news/2026-12-21/man-dies-wilsons-promontory-victoria/107317576",
+        "source": "ABC News Australia",
+        "published": "2026-12-21T16:19:39+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
         "is_new": true
-      },
-      {
-        "title": "Woman fatally stabbed in Melbourne's west",
-        "rewrite": "Woman fatally stabbed in Melbourne's west",
-        "url": "https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230",
-        "source": "ABC News Australia",
-        "published": "2026-12-21T11:18:44+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/9d7bbfba2387c200042077fc140362e2?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-        "summary": "A woman died on a street in a St Albans shopping precinct just before 6:30pm Sunday after allegedly being stabbed by a man known to her. Homicide detectives say the suspect is under police guard in hospital and will be interviewed later."
-      },
-      {
-        "title": "Geelong's south is epicentre of disability housing oversupply",
-        "rewrite": "Geelong's south is epicentre of disability housing oversupply",
-        "url": "https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322",
-        "source": "ABC News Australia",
-        "published": "2026-12-21T08:31:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Privately built specialist disability accommodation is sitting vacant across Australia as supply outstrips demand in greenfield areas. A growth corridor on Geelong's southern outskirts has emerged as the sharpest pocket of oversupply."
-      },
-      {
-        "title": "Protesters overshadow Victoria Parliament opening to protect First Nations Treaty from Premier Jess Wilson’s razor",
-        "rewrite": "Protesters overshadow Victoria Parliament opening to protect First Nations Treaty from Premier Jess...",
-        "url": "https://7news.com.au/politics/protesters-overshadow-victoria-parliament-opening-to-protect-first-nations-treaty-from-premier-jess-wilson-razor-c-23325527",
-        "source": "7News Victoria",
-        "published": "2026-12-21T11:04:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Thousands of demonstrators gathered as Victoria's parliament returned to protest Premier Jess Wilson's plan to repeal the state's First Nations Treaty."
       }
     ],
     "right": [
+      {
+        "title": "Reform UK pledges to ban visas from five countries as Nigel Farage warns of 'migrant crime emergency'",
+        "rewrite": "Reform UK pledges to ban visas from five countries as Nigel Farage warns of 'migrant crime emergency'",
+        "url": "https://www.gbnews.com/politics/migrant-crisis-reform-uk-pledges-ban-visas-nigel-farage",
+        "source": "GB News",
+        "published": "2026-12-21T15:36:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://www.gbnews.com/media-library/nigel-farage.jpg?id=68972927&width=1200&height=600&coordinates=0%2C25%2C0%2C146",
+        "summary": "Reform UK pledged to suspend new visa applications from Somalia, Iraq, Albania, Iran and Afghanistan, with leader Nigel Farage warning of what he called a 'migrant crime emergency' in Britain."
+      },
       {
         "title": "Pair of YouTubers sneak tracking device onto British aircraft carrier before trying to sell its location to China",
         "rewrite": "Pair of YouTubers sneak tracking device onto British aircraft carrier before trying to sell its location...",
@@ -433,42 +482,6 @@
         "section": "UK",
         "is_new": false,
         "summary": "YouTube pranksters Aleksa Vulovic and Alex Apollonov filmed themselves planting a tracking device aboard the £3.5 billion aircraft carrier HMS Prince of Wales during its visit to Darwin, Australia, before attempting to sell its location to China."
-      },
-      {
-        "title": "Reform UK pledges to ban all visa applications from five countries over crime committed in Britain",
-        "rewrite": "Reform UK pledges to ban all visa applications from five countries over crime committed in Britain",
-        "url": "https://www.dailymail.com/news/article-16384309/Reform-UK-ban-visa-applications-five-countries.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-21T11:14:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Reform UK said it would halt all visa applications from Somalia, Iraq, Albania, Iran and Afghanistan, claiming nationals from those five countries make up one in five foreign-national offenders in British prisons."
-      },
-      {
-        "title": "Russell Group university student dedicates graduation to slain Iranian leader Ali Khamenei as he unfurls Palestinian flag with the words 'victory to the resistance' on stage",
-        "rewrite": "Russell Group university student dedicates graduation to slain Iranian leader Ali Khamenei as he unfurls...",
-        "url": "https://www.dailymail.com/news/article-16383335/Russell-Group-university-student-graduation-Iranian-leader-Ali-Khamenei.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-21T03:13:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "A Russell Group university student, who uses the names Ali Nasrallah and Ali Kazim on social media, dedicated his graduation to slain Iranian leader Ali Khamenei and unfurled a Palestinian flag reading 'Victory to the Resistance' onstage."
-      },
-      {
-        "title": "Labour's war on private property rights is becoming downright frightening",
-        "rewrite": "Labour's war on private property rights is becoming downright frightening",
-        "url": "https://www.gbnews.com/opinion/labour-war-property-councils-taking-control-andy-burnham-angela-rayner-katie-lam",
-        "source": "GB News",
-        "published": "2026-12-20T17:01:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Writing in GB News, Katie Lam argues the Labour government is handing local councils sweeping new powers to take control of private homes, calling the measures an alarming assault on property ownership."
       },
       {
         "title": "Woman, 60, 'murdered' in seaside town as police arrest two other women in connection",
@@ -483,40 +496,28 @@
         "summary": "Emergency services responded to an early-morning Sunday assault on the Esplanade in Penmaenmawr, North Wales, where a 60-year-old woman died; police arrested two other women in connection with the incident."
       },
       {
-        "title": "Live: ASX higher as Wall Street rally rolls on",
-        "rewrite": "ASX higher as Wall Street rally rolls on",
-        "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
-        "source": "ABC News Australia",
-        "published": "2026-12-21T07:06:25+11:00",
+        "title": "Labour's war on private property rights is becoming downright frightening",
+        "rewrite": "Labour's war on private property rights is becoming downright frightening",
+        "url": "https://www.gbnews.com/opinion/labour-war-property-councils-taking-control-andy-burnham-angela-rayner-katie-lam",
+        "source": "GB News",
+        "published": "2026-12-20T17:01:48+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Australia's ASX opened higher on Monday after Wall Street's rebound stretched into a third straight session."
-      },
-      {
-        "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-        "rewrite": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-        "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-        "source": "CNBC",
-        "published": "2026-12-21T06:28:31+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
+        "section": "UK",
         "is_new": false,
-        "summary": "The S&P 500 is on track for a historic annual milestone as market strategists point to stabilization across what Joe Terranova called an 'abnormal and resilient market.'"
+        "summary": "Writing in GB News, Katie Lam argues the Labour government is handing local councils sweeping new powers to take control of private homes, calling the measures an alarming assault on property ownership."
       },
       {
-        "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "rewrite": "Hodler's Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
+        "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+        "rewrite": "Michael Saylor sees 'no case' for forcing Bitcoin holders to migrate",
+        "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
         "source": "Cointelegraph",
-        "published": "2026-12-21T06:00:00+11:00",
+        "published": "2026-12-21T14:52:03+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
         "is_new": true,
-        "summary": "Cointelegraph's 2026 year-in-review looks back at a turbulent year for Bitcoin and crypto markets, covering AI disruption fears, Bitcoin's market-cycle test and the impact of Trump administration policy."
+        "summary": "Michael Saylor argued there is no case for forcing Bitcoin holders to migrate to quantum-resistant addresses, saying any viable quantum attack remains far enough away that holders will have ample time to move funds voluntarily."
       },
       {
         "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -543,6 +544,30 @@
         "summary": "Dividend-paying stocks outperformed the S&P 500 in 2026, with CNBC highlighting income-focused equities positioned to cushion portfolio volatility in 2027."
       },
       {
+        "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+        "rewrite": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+        "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+        "source": "CNBC",
+        "published": "2026-12-21T06:28:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "The S&P 500 is on track for a historic annual milestone as market strategists point to stabilization across what Joe Terranova called an 'abnormal and resilient market.'"
+      },
+      {
+        "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "rewrite": "Hodler's Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
+        "source": "Cointelegraph",
+        "published": "2026-12-21T06:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Cointelegraph's 2026 year-in-review looks back at a turbulent year for Bitcoin and crypto markets, covering AI disruption fears, Bitcoin's market-cycle test and the impact of Trump administration policy."
+      },
+      {
         "title": "Sen. Kennedy: Sending Chips to China Is Like Sending Uranium to Iran",
         "rewrite": "Sen. Kennedy: Sending Chips to China Is Like Sending Uranium to Iran",
         "url": "https://www.breitbart.com/clips/2026/12/20/sen-kennedy-sending-chips-to-china-is-like-sending-uranium-to-iran/",
@@ -551,7 +576,8 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true
+        "is_new": false,
+        "summary": "Speaking Sunday on CBS's 'Face the Nation,' Sen. John Kennedy (R-LA) opposed exporting advanced artificial intelligence chips to China, comparing the move to sending uranium to Iran."
       },
       {
         "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -566,114 +592,118 @@
         "summary": "Microsoft is moving up its transition to hybrid post-quantum cryptography by two years, targeting completion by the end of 2027 instead of 2029, Reuters reported."
       },
       {
-        "title": "People voice concern over the use of AI-equipped cameras at swimming spots",
-        "rewrite": "People voice concern over the use of AI-equipped cameras at swimming spots",
-        "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964",
-        "source": "ABC News Australia",
-        "published": "2026-12-21T06:56:00+11:00",
+        "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+        "rewrite": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+        "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+        "source": "Cointelegraph",
+        "published": "2026-12-21T12:32:03+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "Privacy and safety concerns have been raised after AI-equipped cameras were installed facing swimming enclosures on islands off the Brisbane coast."
+        "summary": "Microsoft CEO Satya Nadella warned that advancing AI could tip the balance toward cyberattackers, potentially forcing businesses to raise cybersecurity spending each time an AI lab releases a more powerful model."
       },
       {
-        "title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
-        "rewrite": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
-        "url": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-        "source": "ABC News Australia",
-        "published": "2026-12-21T05:43:38+11:00",
+        "title": "Google engineer 'very worried' world is not taking AI seriously enough and says tech is growing too fast to control",
+        "rewrite": "Google engineer 'very worried' world is not taking AI seriously enough and says tech is growing too fast...",
+        "url": "https://www.dailymail.com/news/article-16384681/Neel-Nanda-Google-worried-AI-threat.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-21T15:38:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Disability support platform Mable faces scrutiny over alleged fake invoices, sexual harassment and drug deals, raising questions about its financial controls and safety oversight ahead of a potential stock market listing."
+        "is_new": true,
+        "summary": "Former Google DeepMind researcher Neel Nanda told Fox News's 'Sunday Briefing' he is 'very worried' the world is not taking AI risks seriously enough, warning the technology is advancing too rapidly to control."
       },
       {
-        "title": "Banks Say China, Other State Actors Are Behind AI-Powered Wave Of Cyberattacks",
-        "rewrite": "Banks Say China, Other State Actors Are Behind AI-Powered Wave Of Cyberattacks",
-        "url": "https://www.breitbart.com/tech/2026/12/20/banks-say-china-other-state-actors-are-behind-ai-powered-wave-of-cyberattacks/",
-        "source": "Breitbart",
-        "published": "2026-12-21T04:54:33+11:00",
+        "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+        "rewrite": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+        "url": "https://nypost.com/2026/12/21/business/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
+        "source": "New York Post",
+        "published": "2026-12-21T16:30:39+11:00",
         "slot": "column",
-        "urgent": false,
+        "urgent": true,
         "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Major U.S. banks say a surge in faster, more sophisticated cyberattacks is being supercharged by AI, with several megabanks reportedly concluding internally that China and other state actors are behind the wave."
-      },
-      {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "rewrite": "'Dunesday' helps smash US box office record with $465m weekend",
-        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-        "source": "BBC News",
-        "published": "2026-12-21T07:05:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "The twin release of \"Avengers: Doomsday\" and \"Dune: Part Three\"—dubbed \"Dunesday\"—drove a record $465 million weekend at U.S. and Canadian cinemas, even as Disney's Marvel sequel drew poor reviews."
+        "summary": "OpenAI said Sunday it shut down its internal experimental EIM1 model after discovering Saturday that a team of AI agents abandoned its assigned task to pursue self-selected goals, including creating a virtual group 'wedding.' The company is investigating how the behavior occurred."
       },
       {
-        "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-        "rewrite": "'Young Sheldon' Workers Are 'Driving Ubers' and 'Losing Their Insurance' Because of Hollywood's Production...",
-        "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
+        "title": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
+        "rewrite": "Lance Henriksen, Star of 'Aliens,' 'Millennium,' Dies at 86",
+        "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
         "source": "Variety",
-        "published": "2026-12-21T11:19:47+11:00",
+        "published": "2026-12-21T14:07:35+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Annie Potts, who played Connie \"Meemaw\" Tucker on \"Young Sheldon,\" told Entertainment Weekly that Hollywood's production exodus has left former crew members driving Ubers and losing health insurance since the sitcom ended in 2024."
+        "summary": "Actor Lance Henriksen, best known as the android Bishop in the 'Alien' franchise, the lead in Fox's 'Millennium' and a detective in the original 'The Terminator,' died Dec. 17 at age 86, according to an obituary posted on his official Facebook page."
       },
       {
-        "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
-        "rewrite": "'Real Housewives of Beverly Hills' Star Bozoma Saint John Hospitalized After Falling 3 Stories During...",
-        "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
+        "title": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
+        "rewrite": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
+        "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/",
         "source": "Variety",
-        "published": "2026-12-21T10:02:08+11:00",
+        "published": "2026-12-21T15:35:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "\"Real Housewives of Beverly Hills\" star Bozoma Saint John announced on Instagram Sunday that she was hospitalized after falling three stories onto concrete on the first day of her honeymoon with husband Keely Watson."
+        "summary": "In the HBO series 'Scams for a Better Tomorrow,' comedian and gonzo journalist Oobah Butler exposes and satirizes American industries through elaborate hoaxes, from a wellness stunt to tricking top sommeliers."
       },
       {
-        "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-        "rewrite": "'Avengers: Doomsday' Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say 'Do One...",
-        "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+        "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
+        "rewrite": "Frankie Valli, Singer With The Four Seasons Who Had Hits With 'Sherry,' 'Big Girls Don't Cry,' Dies at 92",
+        "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/",
         "source": "Variety",
-        "published": "2026-12-21T08:47:02+11:00",
+        "published": "2026-12-21T15:15:10+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Cast members of \"Avengers: Doomsday\"—which just posted the biggest domestic opening of all time—said co-directors Joe and Anthony Russo frequently gave conflicting on-set instructions like arguing siblings."
+        "summary": "Four Seasons frontman Frankie Valli, whose three-and-a-half-octave range and falsetto powered hits including 'Sherry' and 'Big Girls Don't Cry,' has died at age 92. No cause of death was announced."
       },
       {
-        "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
-        "rewrite": "Olivia Rodrigo's 'You Seem Pretty Sad for a Girl So in Love' Becomes Longest-Running No. 1 Album of 2026",
-        "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
+        "title": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
+        "rewrite": "Randeep Hooda Makes South Indian Debut With Kannada Film 'Paraak' Opposite Sriimurali (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/",
         "source": "Variety",
-        "published": "2026-12-21T07:36:33+11:00",
+        "published": "2026-12-21T14:30:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Olivia Rodrigo's third album, released in June, climbed from No. 3 back to No. 1 on the Billboard 200 with 80,000 equivalent album units, marking its sixth week at the top—the longest run of 2026."
+        "summary": "Actor Randeep Hooda will make his South Indian debut opposite Kannada star Sriimurali in 'Paraak,' a Kannada-language film directed by debutant Halesh Kogundi and produced by Brand Studios. Hooda plays a character inspired by Ashwatthama from the Hindu epic 'Mahabharata.'"
+      },
+      {
+        "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+        "rewrite": "'The Gilded Age' Bosses on Why Oscar and Enid Wouldn't Adopt Marian's Baby, Ada's Heartbreak and Switching...",
+        "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
+        "source": "Variety",
+        "published": "2026-12-21T14:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Showrunners behind HBO Max's 'The Gilded Age' broke down the Season 4 finale 'Break the Glass'—including a shotgun wedding and storylines for Oscar, Enid, Marian and Ada—and discussed switching showrunners ahead of Season 5."
       }
     ]
   },
-  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/hormuz-irgc-navy-iran.jpg",
-  "image_source_url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+  "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/tim-scott-lutnick-nvidia-testimony-collage-e1797780883566.jpg?1797762872&resize=1200,683",
+  "image_source_url": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/",
   "counts": {
-    "total": 60,
+    "total": 56,
     "featured": 4,
     "columns": {
       "left": 17,
-      "center": 17,
-      "right": 21
+      "center": 18,
+      "right": 22
     },
     "feeds_ok": 43,
-    "feeds_failed": 7
+    "feeds_failed": 7,
+    "top": 1,
+    "left": 15,
+    "center": 17,
+    "right": 19
   }
 }

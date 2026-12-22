@@ -2,25 +2,49 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 22 December 2026",
-    "display": "Tuesday, December 22, 2026  12:02 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-22T12:02:41.512570+11:00",
-    "time": "12:02 PM AEDT",
+    "display": "Tuesday, December 22, 2026  5:55 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-22T17:55:41.217229+11:00",
+    "time": "5:55 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "rewrite": "China vows measures against US laws to restrict AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "rewrite": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
     "source": "BBC News",
-    "published": "2026-12-22T02:54:41+11:00",
-    "slot": "top",
+    "published": "2026-12-22T17:54:51+11:00",
+    "slot": "featured:4",
     "urgent": false,
     "section": "TECHNOLOGY",
-    "is_new": false,
-    "summary": "Beijing pledged 'resolute measures' as US Congress votes on legislation to tighten restrictions on China's access to advanced AI chips following the Nvidia scandal. The bill would impose controls on countries building equipment with US AI chips and require semiconductor tracking to curb smuggling."
+    "is_new": true,
+    "summary": "US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent smuggling. The vote follows a scandal after Nvidia CEO Jensen Huang admitted an affair with a suspected Chinese spy. China's Commerce Ministry warned of countermeasures."
   },
   "featured": [
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "rewrite": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "source": "BBC News",
+      "published": "2026-12-22T02:54:41+11:00",
+      "slot": "top",
+      "urgent": false,
+      "section": "TECHNOLOGY",
+      "is_new": false,
+      "summary": "Beijing pledged 'resolute measures' as US Congress votes on legislation to tighten restrictions on China's access to advanced AI chips following the Nvidia scandal. The bill would impose controls on countries building equipment with US AI chips and require semiconductor tracking to curb smuggling."
+    },
+    {
+      "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
+      "rewrite": "Netanyahu warns Iran 'buying time' for WMDs as IRGC vows 'multifaceted' Hormuz operation",
+      "url": "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation",
+      "source": "Fox News",
+      "published": "2026-12-22T09:14:44+11:00",
+      "slot": "featured:3",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": false,
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu warned Iran is stalling to build lethal capabilities and weapons of mass destruction. IRGC spokesperson Brig. Gen. Mohebbi separately claimed Tehran has prepared a combined operation to break the U.S. blockade in the Strait of Hormuz."
+    },
     {
       "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
       "rewrite": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
@@ -34,28 +58,16 @@
       "summary": "Senior Iranian commander Mostafa Izadi warned Sunday that U.S. warships in the Middle East are \"highly vulnerable,\" as drone strikes hit tankers near Basra and attacks expanded across 500 miles of Persian Gulf waterways. Iranian state TV also aired first-ever footage purporting to show IRGC speedboats laying sea mines at night."
     },
     {
-      "title": "House sends crackdown on AI chip smuggling to Trump’s desk",
-      "rewrite": "House sends crackdown on AI chip smuggling to Trump's desk",
-      "url": "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
-      "source": "Washington Examiner",
-      "published": "2026-12-22T08:49:32+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "TECHNOLOGY",
-      "is_new": true,
-      "summary": "The U.S. House passed a three-bill package Monday after Senate approval over the weekend, sending it to President Trump for signature. It tightens export controls and congressional oversight on advanced AI chips amid a national security scandal involving Nvidia and tech smuggling to China."
-    },
-    {
-      "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
-      "rewrite": "Netanyahu warns Iran 'buying time' for WMDs as IRGC vows 'multifaceted' Hormuz operation",
-      "url": "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation",
-      "source": "Fox News",
-      "published": "2026-12-22T09:14:44+11:00",
-      "slot": "featured:3",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "rewrite": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "source": "BBC News",
+      "published": "2026-12-21T20:41:29+11:00",
+      "slot": "column",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "Former Israeli Prime Minister Benjamin Netanyahu warned Iran is stalling to build lethal capabilities and weapons of mass destruction. IRGC spokesperson Brig. Gen. Mohebbi separately claimed Tehran has prepared a combined operation to break the U.S. blockade in the Strait of Hormuz."
+      "summary": "Ukraine's General Staff said a multi-stage weekend strike on the Crimean Bridge's arch and railway section completely halted rail traffic to occupied Crimea. Russian-installed regional head Sergei Aksyonov said Ukraine launched more than 200 drones, and services remain suspended while officials inspect the bridge for damage."
     }
   ],
   "columns": {
@@ -69,32 +81,9 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "image": "https://media.breitbart.com/media/2026/12/AOC-and-Kathy-Hochul-640x335.jpg",
         "summary": "New York Gov. Kathy Hochul announced on X that she looks forward to having Rep. Alexandria Ocasio-Cortez as a partner in the U.S. Senate. The endorsement follows Ocasio-Cortez's December 8 confirmation that she will run for the Senate in 2028."
-      },
-      {
-        "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
-        "rewrite": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
-        "url": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
-        "source": "Fox News",
-        "published": "2026-12-22T09:09:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "The Democratic Socialists of America criticized NYC Mayor Zohran Mamdani and Gov. Kathy Hochul for partnering with the Trump administration to target repeat subway offenders. The group cited concerns over mass incarceration in breaking with Mamdani."
-      },
-      {
-        "title": "Hasan Piker, Jennifer Welch go ‘reverse birther,’ claim Mamdani will be President of the United States",
-        "rewrite": "Hasan Piker, Jennifer Welch go 'reverse birther,' claim Mamdani will be President of the United States",
-        "url": "https://thepostmillennial.com/news/hasan-piker-jennifer-welch-go-reverse-birther-claim-mamdani-will-be-president-of-the-united",
-        "source": "The Post Millennial",
-        "published": "2026-12-22T04:45:33+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false
       },
       {
         "title": "AOC Just Made 2028 Look a Lot Like 2020",
@@ -125,24 +114,93 @@
         "rewrite": "Science teacher at elite New York City private school accused of raping student, 13, in horror lawsuit......",
         "url": "https://www.dailymail.com/news/article-16377915/packer-collegiate-institute-brooklyn-heights-new-york-david-thesenga-jack-ryan.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-22T10:44:15+11:00",
+        "published": "2026-12-22T15:26:39+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A lawsuit filed Wednesday by the family of the alleged victim, Jack Ryan, names 56-year-old science teacher David Thesenga. The civil filing accuses Thesenga of sexually assaulting the 13-year-old student before the boy's death."
       },
       {
-        "title": "SCOTUS Refuses To Protect Women in Sports",
-        "rewrite": "SCOTUS Refuses To Protect Women in Sports",
-        "url": "https://www.realclearpolitics.com/supreme-court/links/scotus-refuses-to-protect-women-in-sports-2026-12-21",
+        "title": "Democrat Elissa Slotkin introduces bill to limit Supreme Court justices to 18-year terms, or until they turn 75",
+        "rewrite": "Democrat Elissa Slotkin introduces bill to limit Supreme Court justices to 18-year terms, or until they...",
+        "url": "https://www.dailymail.com/news/article-16387103/Elissa-Slotkin-bill-limit-Supreme-Court-justices.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-22T14:24:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
+        "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
+        "rewrite": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
+        "url": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
+        "source": "Fox News",
+        "published": "2026-12-22T09:09:13+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "The Democratic Socialists of America criticized NYC Mayor Zohran Mamdani and Gov. Kathy Hochul for partnering with the Trump administration to target repeat subway offenders. The group cited concerns over mass incarceration in breaking with Mamdani."
+      },
+      {
+        "title": "Hasan Piker, Jennifer Welch go ‘reverse birther,’ claim Mamdani will be President of the United States",
+        "rewrite": "Hasan Piker, Jennifer Welch go 'reverse birther,' claim Mamdani will be President of the United States",
+        "url": "https://thepostmillennial.com/news/hasan-piker-jennifer-welch-go-reverse-birther-claim-mamdani-will-be-president-of-the-united",
+        "source": "The Post Millennial",
+        "published": "2026-12-22T04:45:33+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false
+      },
+      {
+        "title": "Mamdani Openly Lining DSA Pockets With Public Funds",
+        "rewrite": "Mamdani Openly Lining DSA Pockets With Public Funds",
+        "url": "https://www.realclearpolitics.com/democratic-party/links/mamdani-openly-lining-dsa-pockets-with-public-funds-2026-12-21",
         "source": "RealClearPolitics",
-        "published": "2026-12-22T06:33:09+11:00",
+        "published": "2026-12-21T23:50:09+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Washington Times columnist Robert Knight criticizes the Supreme Court's stance on transgender participation in women's athletics. The commentary argues that U.S. legal and cultural institutions have failed to uphold protections for female athletes."
+        "summary": "Tascha Van Auken and Arielle Swernoff moved directly from paid organizing roles for the Democratic Socialists of America to taxpayer-funded salaries at Mayor Mamdani's Office of Mass Engagement, according to the New York Post."
+      },
+      {
+        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+        "rewrite": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+        "url": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+        "source": "Fox News",
+        "published": "2026-12-22T02:38:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false
+      },
+      {
+        "title": "El-Sayed Groupie Was Behind Fake Polling Operation That Submarined His Primary Opponent",
+        "rewrite": "El-Sayed Groupie Was Behind Fake Polling Operation That Submarined His Primary Opponent",
+        "url": "https://www.dailywire.com/news/el-sayed-groupie-was-behind-fake-polling-operation-that-submarined-his-primary-opponent",
+        "source": "Daily Wire",
+        "published": "2026-12-22T02:25:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "One of two people behind the fake polling firm Wedgewood was actively supporting Michigan Democratic Senator-elect Abdul El-Sayed. The operation targeted primary opponent Mallory McMorrow during the race."
+      },
+      {
+        "title": "Trump taps brains behind 2024 outreach to young men for White House communications job",
+        "rewrite": "Trump taps brains behind 2024 outreach to young men for White House communications job",
+        "url": "https://www.theblaze.com/news/trump-taps-brains-behind-2024-outreach-to-young-men-for-white-house-communications-job",
+        "source": "The Blaze",
+        "published": "2026-12-22T03:45:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Alex Bruesewitz, 29, is set to join the White House in January as a special adviser focused on communications, according to Politico. The move follows West Wing staffing shakeups and midterm losses among young male voters."
       },
       {
         "title": "Medicare For All ‘Feels So Right’ Until You Look At Data, Ex-Leftist Tells Joe Rogan",
@@ -164,43 +222,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Democratic Socialists of America called for U.S. reparations to Cuba over decades of sanctions and blockades. The group also demanded prosecutions of Secretary of State Marco Rubio, Treasury Secretary Scott Bessent, and Defense Secretary Pete Hegseth."
-      },
-      {
-        "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-        "rewrite": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-        "url": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
-        "source": "Fox News",
-        "published": "2026-12-22T02:38:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true
-      },
-      {
-        "title": "El-Sayed Groupie Was Behind Fake Polling Operation That Submarined His Primary Opponent",
-        "rewrite": "El-Sayed Groupie Was Behind Fake Polling Operation That Submarined His Primary Opponent",
-        "url": "https://www.dailywire.com/news/el-sayed-groupie-was-behind-fake-polling-operation-that-submarined-his-primary-opponent",
-        "source": "Daily Wire",
-        "published": "2026-12-22T02:25:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "One of two people behind the fake polling firm Wedgewood was actively supporting Michigan Democratic Senator-elect Abdul El-Sayed. The operation targeted primary opponent Mallory McMorrow during the race."
-      },
-      {
-        "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
-        "rewrite": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
-        "url": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year",
-        "source": "Fox News",
-        "published": "2026-12-22T06:18:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Vice President JD Vance won Turning Point USA's AmericaFest 2028 GOP presidential straw poll with 44% support, down by half from last year. Secretary of State Marco Rubio surged into contention in the same poll."
       },
       {
         "title": "Three of the 'Cornell 7' file to dismiss Jane Doe's gang rape allegations against them",
@@ -211,8 +234,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Scott Norris, Scott Kretzschmar, and Gillio Lopes filed motions in Manhattan Supreme Court last week to dismiss the civil claims against them. The three are among the defendants named in Jane Doe's lawsuit."
+      },
+      {
+        "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+        "rewrite": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+        "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+        "source": "Cointelegraph",
+        "published": "2026-12-22T14:36:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "A Delaware judge awarded BitGo $100 million against Galaxy Digital over their collapsed merger. The court rejected Galaxy's argument that BitGo's financial statements failed to comply with SEC accounting guidance."
       },
       {
         "title": "Christmas tree indicator points to cautious consumer spending",
@@ -223,7 +258,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "A late surge in Christmas tree purchases helped offset a slow start to the season. Even with the rebound, retailers say buying patterns point to more cautious year-end consumer spending."
       },
       {
@@ -241,6 +276,55 @@
     ],
     "center": [
       {
+        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "rewrite": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+        "source": "BBC News",
+        "published": "2026-12-22T17:00:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
+        "summary": "Human rights groups report Iran has intensified torture and executions of detainees following its January crackdown on protesters. Iranians who spoke to the BBC described escalating brutality aimed at intimidating a generation."
+      },
+      {
+        "title": "Trump Says Iran ‘Desperate to Surrender,’ Dems Handed Tehran ‘Hope Certificate’ by Blocking Defense Bill",
+        "rewrite": "Trump Says Iran 'Desperate to Surrender,' Dems Handed Tehran 'Hope Certificate' by Blocking Defense Bill",
+        "url": "https://www.breitbart.com/politics/2026/12/21/trump-says-iran-desperate-to-surrender-democrats-handed-tehran-hope-certificate-by-blocking-defense-bill/",
+        "source": "Breitbart",
+        "published": "2026-12-22T11:48:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "President Trump declared Monday that Iran is nearing defeat and accused Democrats of throwing Tehran a lifeline by blocking the annual defense bill, warning their obstruction would cost time and lives."
+      },
+      {
+        "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+        "rewrite": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+        "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+        "source": "Fox News",
+        "published": "2026-12-22T11:27:07+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Tehran ordered government offices closed and school classes suspended for Tuesday, its third nationwide shutdown amid severe gas shortages and rolling blackouts. Officials say the closures could save up to 30 million cubic meters of gas a day, while Treasury Secretary Scott Bessent blasted the regime's priorities."
+      },
+      {
+        "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+        "rewrite": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+        "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+        "source": "Fox News",
+        "published": "2026-12-22T11:18:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Kuwait's military said its air defenses intercepted incoming missiles and drones Monday as sirens sounded nationwide. Iran's Revolutionary Guard claimed it targeted Ali Al Salem Air Base, while President Trump said the U.S. is prepared for additional strikes."
+      },
+      {
         "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
         "rewrite": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
         "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
@@ -249,20 +333,31 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Three Iranians were killed in a drone strike along the Baghdad-Basra highway in southern Iraq. Reuters reported that Iraqi authorities have opened an investigation, with the United States suspected of carrying out the attack."
       },
       {
-        "title": "US not close to resolving war with Iran as attacks in Strait of Hormuz continue, Rubio says",
-        "rewrite": "US not close to resolving war with Iran as attacks in Strait of Hormuz continue, Rubio says",
-        "url": "https://justthenews.com/world/middle-east/us-not-close-resolving-war-iran-attacks-strait-hormuz-continue-rubio-says",
-        "source": "Just the News",
-        "published": "2026-12-21T11:00:00+11:00",
+        "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
+        "rewrite": "Iran's regime under pressure as Bessent backs striking truckers amid Trump's economic crackdown",
+        "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
+        "source": "Fox News",
+        "published": "2026-12-22T09:03:14+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "summary": "Secretary of State Marco Rubio told Fox News 'no' when asked whether the US is close to resolving the war with Iran. The US assisted 100 vessel transits through the Strait of Hormuz over the past 72 hours, down from a historical average of about 138."
+        "summary": "A truckers' strike in Iran has reached day 30 across 30 cities as labor unrest spreads nationwide. U.S. Treasury Secretary Scott Bessent voiced solidarity with the striking drivers amid the Trump administration's economic crackdown."
+      },
+      {
+        "title": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
+        "rewrite": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
+        "url": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
+        "source": "Fox News",
+        "published": "2026-12-21T22:39:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true
       },
       {
         "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
@@ -274,180 +369,117 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "image": "https://image.cnbcfm.com/api/v1/image/108364076-17895921142026-09-16t203745z_1693423130_rc2eknai5h8j_rtrmadp_0_iran-crisis-saudi-pipeline.jpeg?v=1789592166&w=1920&h=1080",
         "summary": "Saudi Arabia and the UAE are expanding oil pipelines to bypass the Strait of Hormuz after the Iran war disrupted Gulf shipping, with added capacity coming in 2027. Goldman Sachs estimates those bypass pipelines will carry 80% of the Gulf states' prewar oil export volumes by the end of 2028."
       },
       {
-        "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
-        "rewrite": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
-        "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
-        "source": "Fox News",
-        "published": "2026-12-22T11:27:07+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Tehran ordered government offices closed and school classes suspended for Tuesday, its third nationwide shutdown amid severe gas shortages and rolling blackouts. Officials say the closures could save up to 30 million cubic meters of gas a day, while Treasury Secretary Scott Bessent blasted the regime's priorities."
-      },
-      {
-        "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
-        "rewrite": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
-        "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
-        "source": "Fox News",
-        "published": "2026-12-22T11:18:08+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Kuwait's military said its air defenses intercepted incoming missiles and drones Monday as sirens sounded nationwide. Iran's Revolutionary Guard claimed it targeted Ali Al Salem Air Base, while President Trump said the U.S. is prepared for additional strikes."
-      },
-      {
-        "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
-        "rewrite": "Iran's regime under pressure as Bessent backs striking truckers amid Trump's economic crackdown",
-        "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
-        "source": "Fox News",
-        "published": "2026-12-22T09:03:14+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "A truckers' strike in Iran has reached day 30 across 30 cities as labor unrest spreads nationwide. U.S. Treasury Secretary Scott Bessent voiced solidarity with the striking drivers amid the Trump administration's economic crackdown."
-      },
-      {
-        "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-        "rewrite": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-        "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-        "source": "Fox News",
-        "published": "2026-12-22T04:27:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Israeli Prime Minister Benjamin Netanyahu told the Knesset that Gadi Eisenkot and Avigdor Lieberman canceled a planned major strike on Iran ahead of Eisenkot's meeting with Donald Trump. Eisenkot's party dismissed the allegation as a lie."
-      },
-      {
-        "title": "Iran-Backed Houthi Terrorists Attack Saudi Gas Company",
-        "rewrite": "Iran-Backed Houthi Terrorists Attack Saudi Gas Company",
-        "url": "https://www.breitbart.com/middle-east/2026/12/21/iran-backed-houthi-terrorists-attack-saudi-gas-company/",
-        "source": "Breitbart",
-        "published": "2026-12-22T08:03:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Yemen's Iran-backed Houthis launched a drone attack Sunday against a Saudi gas facility in the Red Sea port city of Jeddah. The strike came a day after the group threatened to escalate attacks on Jeddah in retaliation for Saudi strikes on Houthi fuel imports."
-      },
-      {
-        "title": "Government raises tax and calls it ‘savings’",
-        "rewrite": "Government raises tax and calls it 'savings'",
-        "url": "https://www.spectator.com.au/2026/12/government-raises-tax-and-calls-it-savings/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-22T01:00:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "image": "https://www.spectator.com.au/wp-content/uploads/2026/05/GettyImages-2271056702.jpg",
-        "summary": "The Australian government touted $13 billion in 'savings' over four years in last week's mini-budget, but The Spectator Australia argues the bottom line relies on higher taxes rather than genuine spending cuts."
-      },
-      {
-        "title": "Firefighting helicopters return to Canberra ahead of bushfire season",
-        "rewrite": "Firefighting helicopters return to Canberra ahead of bushfire season",
-        "url": "https://www.abc.net.au/news/2026-12-22/firefighting-helicopters-return-to-act-ahead-of-bushfire-season/107526452",
+        "title": "Australians urged to buy only what they need after wave of cyber attacks",
+        "rewrite": "Australians urged to buy only what they need after wave of cyber attacks",
+        "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
         "source": "ABC News Australia",
-        "published": "2026-12-22T11:43:44+11:00",
+        "published": "2026-12-22T13:42:25+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/4d2d3e8e4d205878482228cf2cb7c0e2?impolicy=wcms_watermark_news&cropH=3934&cropW=6994&xPos=624&yPos=208&width=862&height=485&imformat=generic",
+        "summary": "Prime Minister Anthony Albanese urged Australians not to panic-buy at supermarkets after National Cabinet met over a wave of cyber attacks. Intelligence agencies say criminal gangs, not foreign state actors, are behind the breaches, and leaders urged the public to take practical steps to protect their data."
+      },
+      {
+        "title": "Anthony Albanese backs Tony Burke to juggle Home Affairs and Cyber Security portfolios after national cabinet - as Aussies are warned to brace for a second wave of attacks",
+        "rewrite": "Anthony Albanese backs Tony Burke to juggle Home Affairs and Cyber Security portfolios after national...",
+        "url": "https://www.dailymail.com/news/article-16387225/albanese-cyber-attack-national-cabinet-woolworths.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-22T14:44:04+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": true,
-        "summary": "Two aircraft—a specialist intelligence-gathering helicopter and a medium firefighting chopper—have arrived in the ACT. They are now stationed in Canberra to support bushfire operations for the coming season."
+        "summary": "Prime Minister Anthony Albanese convened an emergency National Cabinet meeting to address a major cyber attack on Woolworths and backed Tony Burke to hold both the Home Affairs and Cyber Security portfolios as authorities warn of a possible second wave."
       },
       {
-        "title": "More than 330 older Victorians stranded in hospital",
-        "rewrite": "More than 330 older Victorians stranded in hospital",
-        "url": "https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792",
-        "source": "ABC News Australia",
-        "published": "2026-12-22T09:57:57+11:00",
+        "title": "Pauline Hanson blasts Anthony Albanese and Tony Burke over Australia's cyber chaos as major retailers suffer data breaches",
+        "rewrite": "Pauline Hanson blasts Anthony Albanese and Tony Burke over Australia's cyber chaos as major retailers...",
+        "url": "https://www.dailymail.com/news/article-16387547/pauline-hanson-albanese-burke-australia-cyberattack.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-22T17:48:52+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "More than 330 elderly patients remain stuck in Victorian hospitals awaiting aged care placements. Rural aged care providers say high demand is forcing them to decide which patients receive available beds."
-      },
-      {
-        "title": "Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path",
-        "rewrite": "Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path",
-        "url": "https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846",
-        "source": "ABC News Australia",
-        "published": "2026-12-22T07:49:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/7eaee2e173e6500823370d6195b4a6a2?impolicy=wcms_watermark_news&cropH=2082&cropW=3701&xPos=71&yPos=78&width=862&height=485&imformat=generic",
-        "summary": "As Jess Wilson begins her term as Victoria's 51st premier leading a majority Coalition government, analysts point to the Northern Territory's Country Liberal Party as a potential blueprint. The CLP took office in 2024 on a similar crime-focused platform after years of Labor rule."
-      },
-      {
-        "title": "Police investigate fatal shooting in Geelong",
-        "rewrite": "Police investigate fatal shooting in Geelong",
-        "url": "https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396",
-        "source": "ABC News Australia",
-        "published": "2026-12-22T07:08:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
+        "section": "AUSTRALIA",
         "is_new": true
       },
       {
-        "title": "Good Samaritans face murder probe after they took down 'aggressive' man at a holiday park - as city cops launch two homicide investigations within hours of each other",
-        "rewrite": "Good Samaritans face murder probe after they took down 'aggressive' man at a holiday park - as city cops...",
-        "url": "https://www.dailymail.com/news/article-16387109/geelong-holiday-park-belmont-man-dies-restrained-bystanders.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-22T11:38:14+11:00",
+        "title": "This Christmas, give the gift of supporting small business",
+        "rewrite": "This Christmas, give the gift of supporting small business",
+        "url": "https://www.spectator.com.au/2026/12/this-christmas-give-the-gift-of-supporting-small-business/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-22T15:24:17+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Victoria Police are investigating the death of a man who became aggressive and was restrained by bystanders at Geelong Holiday Park in Belmont. It is one of two homicide probes launched in the city within hours of each other."
+        "section": "AUSTRALIA",
+        "is_new": true
       },
       {
-        "title": "Fans flock to beloved Melbourne Chinese takeaway for one last dimmy",
-        "rewrite": "Fans flock to beloved Melbourne Chinese takeaway for one last dimmy",
-        "url": "https://www.theage.com.au/national/victoria/fans-flock-to-beloved-melbourne-chinese-takeaway-for-one-last-dimmy-20261222-p61miy.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-22T12:01:28+11:00",
+        "title": "Authorities fear property losses likely as fires near Ballarat spread",
+        "rewrite": "Authorities fear property losses likely as fires near Ballarat spread",
+        "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
+        "source": "ABC News Australia",
+        "published": "2026-12-22T14:00:37+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Two fast-running grassfires are burning out of control near Dereel, 30 kilometres south of Ballarat, with residents urged to evacuate immediately ahead of strong winds. Authorities warn property losses are likely and have issued a separate watch and act warning for surrounding areas."
+      },
+      {
+        "title": "Cool change won't hit Melbourne until after midnight",
+        "rewrite": "Cool change won't hit Melbourne until after midnight",
+        "url": "https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722",
+        "source": "ABC News Australia",
+        "published": "2026-12-22T17:13:28+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "The Preston takeaway, famous for its home-made dim sims, will close on Christmas Eve after five decades in business. Regulars have been lining up to grab a final order before the doors shut."
+        "image": "https://live-production.wcms.abc-cdn.net.au/b10b8ed5cf282c85446153e5d316cca7?impolicy=wcms_watermark_news&cropH=659&cropW=1171&xPos=0&yPos=156&width=862&height=485&imformat=generic",
+        "summary": "The Bureau of Meteorology forecasts a significant temperature drop across Victoria in the early hours of Wednesday after one of the state's hottest days of the year, coinciding with the summer solstice. Aerial firefighting ramped up in the north-east as bushfires broke out across central and south-west Victoria."
+      },
+      {
+        "title": "Cummins confident he will be 'good to go' in Boxing Day Test",
+        "rewrite": "Cummins confident he will be 'good to go' in Boxing Day Test",
+        "url": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+        "source": "ABC News Australia",
+        "published": "2026-12-22T14:43:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Australian captain Pat Cummins and pace bowler Josh Hazlewood were put through fitness tests in Melbourne as both aim to prove they are ready for the Boxing Day Test at the MCG."
+      },
+      {
+        "title": "What is Welcome to Country? After political message delivered to Victorian Parliament, here’s what it means",
+        "rewrite": "What is Welcome to Country? After political message delivered to Victorian Parliament, here's what it means",
+        "url": "https://7news.com.au/news/vic/what-is-welcome-to-country-after-political-message-delivered-to-victorian-parliament-heres-what-it-means-c-23329968",
+        "source": "7News Victoria",
+        "published": "2026-12-22T14:07:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Debate over Welcome to Country ceremonies has reignited in Victoria after an Indigenous leader used the address in Victorian Parliament to deliver a political message criticising the state's new Premier."
       }
     ],
     "right": [
       {
-        "title": "Thousands of high-risk migrants including potential killers and rapists living in taxpayer-funded housing",
-        "rewrite": "Thousands of high-risk migrants including potential killers and rapists living in taxpayer-funded housing",
-        "url": "https://www.gbnews.com/news/migrant-crisis-housing-asylum-accommodation-crime-rates",
-        "source": "GB News",
-        "published": "2026-12-21T21:27:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "image": "https://www.gbnews.com/media-library/bell-hotel.png?id=68973654&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
-        "summary": "Home Office data cited by GB News indicates the UK government is aware that thousands of high-risk migrants housed at taxpayer expense pose documented safety risks to local communities."
-      },
-      {
-        "title": "British man is found naked with a gunshot wound in Benidorm street as Spanish police arrest 'UK national who shot victim when he refused to be tied up'",
-        "rewrite": "British man is found naked with a gunshot wound in Benidorm street as Spanish police arrest 'UK national...",
-        "url": "https://www.dailymail.com/news/article-16385645/British-man-naked-gunshot-wound-Benidorm-street-Spanish-cops-arrest-UK-national-shot-victim-refused-tied-up.html?ns_campaign=1490",
+        "title": "Burnham dodges on whether he has apologised to King over 'unelected monarch' briefing - as PM pledges 'action' but Rayner hints culprit WON'T be sacked",
+        "rewrite": "Burnham dodges on whether he has apologised to King over 'unelected monarch' briefing - as PM pledges...",
+        "url": "https://www.dailymail.com/news/article-16384969/Angela-Rayner-King-sacked-House-Lords-Burnham-Labour.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-22T11:57:12+11:00",
+        "published": "2026-12-22T02:55:36+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "summary": "Spanish police arrested a UK national suspected of shooting the British victim in Benidorm after he allegedly refused to be tied up. Officers said the wounded man was under the influence of drugs and alcohol when they arrived to assist him."
+        "summary": "Andy Burnham confirmed an investigation is under way and pledged action against whoever briefed against the King as an 'unelected monarch', though he dodged questions on whether he had personally apologised."
       },
       {
         "title": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
@@ -459,6 +491,30 @@
         "urgent": false,
         "section": "UK",
         "is_new": false
+      },
+      {
+        "title": "Thousands of high-risk migrants including potential killers and rapists living in taxpayer-funded housing",
+        "rewrite": "Thousands of high-risk migrants including potential killers and rapists living in taxpayer-funded housing",
+        "url": "https://www.gbnews.com/news/migrant-crisis-housing-asylum-accommodation-crime-rates",
+        "source": "GB News",
+        "published": "2026-12-21T21:27:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Home Office data cited by GB News indicates the UK government is aware that thousands of high-risk migrants housed at taxpayer expense pose documented safety risks to local communities."
+      },
+      {
+        "title": "British man is found naked with a gunshot wound in Benidorm street as Spanish police arrest 'UK national who shot victim when he refused to be tied up'",
+        "rewrite": "British man is found naked with a gunshot wound in Benidorm street as Spanish police arrest 'UK national...",
+        "url": "https://www.dailymail.com/news/article-16385645/British-man-naked-gunshot-wound-Benidorm-street-Spanish-cops-arrest-UK-national-shot-victim-refused-tied-up.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-22T11:57:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Spanish police arrested a UK national suspected of shooting the British victim in Benidorm after he allegedly refused to be tied up. Officers said the wounded man was under the influence of drugs and alcohol when they arrived to assist him."
       },
       {
         "title": "Reform UK pledges to ban visas from five countries as Nigel Farage warns of 'migrant crime emergency'",
@@ -481,20 +537,8 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Cambridge University faces its second major crisis of the year over controversy surrounding Chancellor Lord Chris Smith. The former Labour Cabinet minister is under fire after kissing a male student nearly four decades his junior."
-      },
-      {
-        "title": "Live: Santa rally hopes for ASX as Wall Street gains",
-        "rewrite": "Santa rally hopes for ASX as Wall Street gains",
-        "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
-        "source": "ABC News Australia",
-        "published": "2026-12-22T07:23:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Australia's ASX is on track for a fourth straight session of gains following an upbeat day on Wall Street. Markets advanced despite a pullback in shares of AI firm Anthropic."
       },
       {
         "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -505,7 +549,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin dropped toward $45,000 as escalating Iran tensions drove oil prices higher. Traders are also pricing in the prospect of another U.S. interest rate hike in January."
       },
       {
@@ -517,7 +561,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Casa warned users to watch for phishing after a breach exposed customer email addresses and subscription details. The wallet provider said phone numbers and physical addresses were not compromised."
       },
       {
@@ -533,27 +577,16 @@
         "summary": "Strategy tripled its weekly Bitcoin purchases to 1,500 BTC after buying 500 BTC in each of the prior two weeks. The company raised $630 million from stock sales and also spent $328.3 million on preferred share buybacks."
       },
       {
-        "title": "Elizabeth Warren, Chuck Schumer Among Democrats Championing Timothee Chalamet's 'SNL' Call to Regulate AI",
-        "rewrite": "Elizabeth Warren, Chuck Schumer Among Democrats Championing Timothee Chalamet's 'SNL' Call to Regulate AI",
-        "url": "https://www.breitbart.com/entertainment/2026/12/21/politicians-champion-timothee-chalamets-call-to-regulate-ai/",
-        "source": "Breitbart",
-        "published": "2026-12-22T06:21:06+11:00",
+        "title": "RBA warns of challenging 2027 — as it happened",
+        "rewrite": "RBA warns of challenging 2027 — as it happened",
+        "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+        "source": "ABC News Australia",
+        "published": "2026-12-22T07:23:51+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true
-      },
-      {
-        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "rewrite": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-        "source": "BBC News",
-        "published": "2026-12-22T07:46:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Microsoft CEO Satya Nadella criticized leading AI-focused companies over the security burden of rapid model rollouts. He argued they are creating more cybersecurity problems than they solve."
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Australia's ASX is on track for a fourth straight session of gains following an upbeat day on Wall Street. Markets advanced despite a pullback in shares of AI firm Anthropic."
       },
       {
         "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
@@ -564,8 +597,31 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "A European Central Bank official warned that rapid advances in AI are making cyberattacks against European banks more sophisticated. The official called for a dedicated EU cybersecurity authority as incidents doubled."
+      },
+      {
+        "title": "Elizabeth Warren, Chuck Schumer Among Democrats Championing Timothee Chalamet's 'SNL' Call to Regulate AI",
+        "rewrite": "Elizabeth Warren, Chuck Schumer Among Democrats Championing Timothee Chalamet's 'SNL' Call to Regulate AI",
+        "url": "https://www.breitbart.com/entertainment/2026/12/21/politicians-champion-timothee-chalamets-call-to-regulate-ai/",
+        "source": "Breitbart",
+        "published": "2026-12-22T06:21:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false
+      },
+      {
+        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "rewrite": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+        "source": "BBC News",
+        "published": "2026-12-22T07:46:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "Microsoft CEO Satya Nadella criticized leading AI-focused companies over the security burden of rapid model rollouts. He argued they are creating more cybersecurity problems than they solve."
       },
       {
         "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -580,74 +636,58 @@
         "summary": "Microsoft is moving up its transition to hybrid post-quantum cryptography by two years, targeting completion by the end of 2027 instead of 2029, Reuters reported."
       },
       {
+        "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+        "rewrite": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+        "url": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+        "source": "Variety",
+        "published": "2026-12-22T14:38:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "The first trailer for Jay-Z's upcoming Super Bowl Halftime Show is narrated by his and Beyoncé's 9-year-old daughter, Rumi Carter."
+      },
+      {
         "title": "Richard Portnow, Prolific Character Actor Seen on ‘The Sopranos,’ Dies at 79",
         "rewrite": "Richard Portnow, Prolific Character Actor Seen on 'The Sopranos,' Dies at 79",
-        "url": "https://www.hollywoodreporter.com/news/general-news/richard-portnow-dead-the-sopranos-actor-79-1236781781/",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/richard-portnow-dead-the-sopranos-actor-79-1236781781/",
         "source": "Hollywood Reporter",
         "published": "2026-12-22T11:41:35+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "The Brooklyn-born character actor died at 79 after a screen career spanning more than four decades. He was best known to TV audiences as defense attorney Harold Melvoin on HBO's 'The Sopranos.'"
+        "summary": "Brooklyn-born character actor Richard Portnow, best known for playing attorney Harold Melvoin on HBO's 'The Sopranos', has died at 79 after a screen career spanning more than four decades."
       },
       {
-        "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
-        "rewrite": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
-        "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494",
-        "source": "ABC News Australia",
-        "published": "2026-12-22T07:58:52+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Character actor Lance Henriksen has died at 86. Over a long career in film and television, he played the android Bishop in the 'Alien' franchise, a homicide detective in 'The Terminator,' and a former FBI agent in 'Millennium.'"
-      },
-      {
-        "title": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-        "rewrite": "Daniel Radcliffe Says 'I Don't Want to Be' Harry Potter Again: 'I Just Don't Have the Desire' to Return...",
-        "url": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
+        "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+        "rewrite": "'Avengers: Doomsday' Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+        "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
         "source": "Variety",
-        "published": "2026-12-22T09:32:47+11:00",
+        "published": "2026-12-22T12:33:26+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "While several original 'Harry Potter' film cast members have returned to their roles in the Broadway staging of 'Harry Potter and the Cursed Child,' Daniel Radcliffe ruled out joining them. He said he has no desire to play the character again."
-      },
-      {
-        "title": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
-        "rewrite": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for 'Business Purposes': 'I Wish...",
-        "url": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
-        "source": "Variety",
-        "published": "2026-12-22T10:49:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Spears spoke out in defense of Justin Timberlake following the Apple TV documentary series 'Timberlake,' saying she wrote her memoir for business purposes. She asked the public to stop hating on him."
-      },
-      {
-        "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
-        "rewrite": "'Star Wars: Knights of the Old Republic' Remake Team on Player Character Changes, 'Very Difficult 24...",
-        "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
-        "source": "Variety",
-        "published": "2026-12-22T08:53:37+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Developers behind the 'Star Wars: Knights of the Old Republic' remake addressed player character changes after a leak ahead of the Game Awards. Despite the pre-show leak, the official unveiling remained one of the event's biggest announcements."
+        "summary": "Marvel's 'Avengers: Doomsday' has added its post-credit scene to all cinema screenings after previously keeping it exclusive to Disney's premium large-format Infinity Vision theatres."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+  "image_source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
   "counts": {
-    "featured": 3,
-    "left": 15,
-    "center": 15,
-    "right": 18,
-    "total": 52
+    "total": 55,
+    "featured": 4,
+    "columns": {
+      "left": 19,
+      "center": 16,
+      "right": 23
+    },
+    "feeds_ok": 43,
+    "feeds_failed": 7,
+    "top": 1,
+    "left": 17,
+    "center": 16,
+    "right": 17
   }
 }

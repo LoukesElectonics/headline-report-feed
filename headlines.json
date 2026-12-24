@@ -2,23 +2,23 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Thursday, 24 December 2026",
-    "display": "Thursday, December 24, 2026  12:00 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-24T12:00:26.709033+11:00",
-    "time": "12:00 PM AEDT",
+    "display": "Thursday, December 24, 2026  6:00 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-24T18:00:42.560600+11:00",
+    "time": "6:00 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "US Congress passes export control bill to lock down AI chips after Jensen Huang Nvidia 'spy' affair",
-    "rewrite": "US Congress passes export control bill to lock down AI chips after Jensen Huang Nvidia 'spy' affair",
-    "url": "https://www.gbnews.com/politics/us/us-congress-export-control-bill-ai-chips-jensen-huang-nvidia-spy-affair",
-    "source": "GB News",
-    "published": "2026-12-22T14:50:19+11:00",
+    "title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
+    "rewrite": "'I let you down': Inside Jensen Huang's year-end message to Nvidia staff",
+    "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff",
+    "source": "Fox Business",
+    "published": "2026-12-23T06:51:02+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "US",
+    "section": "WORLD",
     "is_new": true,
-    "summary": "The House passed the bipartisan chip-export package 331-0 a day after unanimous Senate approval, combining parts of the AI Overwatch, Chip Security and Match acts. It mandates chip tracking to stop smuggling, presses allies to curb equipment sales to China, and expands congressional oversight; the EU criticized its extraterritorial reach and President Trump has not said whether he will sign."
+    "summary": "Following his reinstatement as Nvidia CEO, Jensen Huang sent a \"Happy Holidays\" letter to staff vowing to regain employee trust after personal failings. He outlined new compliance, security and board oversight leadership while touting open AI."
   },
   "featured": [
     {
@@ -30,20 +30,8 @@
       "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
+      "is_new": false,
       "summary": "U.S. intelligence agencies found commercial Nvidia Jetson Orin and Jetson Thor chips inside Iranian drones recovered in the Middle East, according to The New York Times. The findings raise questions over how Tehran bypassed the U.S. chip embargo in place since 1995, though defenders noted the chips are widely sold on retail sites like Amazon and eBay."
-    },
-    {
-      "title": "U.S. And China Extend Trade Truce Until July",
-      "rewrite": "U.S. And China Extend Trade Truce Until July",
-      "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
-      "source": "Daily Wire",
-      "published": "2026-12-24T04:22:31+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced Wednesday that the U.S. and China extended the Busan Agreement by six months through July 10, 2027. The trade truce had been set to expire January 10, and officials said the extension avoids economic disruption even as Washington tightens tech export controls."
     },
     {
       "title": "Democrat Senator Hatches Plan To Force Out Three Conservative SCOTUS Justices",
@@ -51,11 +39,23 @@
       "url": "https://www.dailywire.com/news/democrat-senator-hatches-plan-to-force-out-three-conservative-scotus-justices",
       "source": "Daily Wire",
       "published": "2026-12-22T21:05:05+11:00",
+      "slot": "featured:2",
+      "urgent": false,
+      "section": "US",
+      "is_new": false,
+      "summary": "Sen. Elissa Slotkin (D-MI) introduced the Reform the Court Act, which would cap Supreme Court justices at 18 years on the bench or age 75. The limits would target conservative Justices Clarence Thomas (35 years), John Roberts (21) and Samuel Alito (20) on a two-year replacement cycle, with liberal justices eventually affected too."
+    },
+    {
+      "title": "U.S. And China Extend Trade Truce Until July",
+      "rewrite": "U.S. And China Extend Trade Truce Until July",
+      "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+      "source": "Daily Wire",
+      "published": "2026-12-24T04:22:31+11:00",
       "slot": "featured:3",
       "urgent": false,
       "section": "US",
-      "is_new": true,
-      "summary": "Sen. Elissa Slotkin (D-MI) introduced the Reform the Court Act, which would cap Supreme Court justices at 18 years on the bench or age 75. The limits would target conservative Justices Clarence Thomas (35 years), John Roberts (21) and Samuel Alito (20) on a two-year replacement cycle, with liberal justices eventually affected too."
+      "is_new": false,
+      "summary": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced Wednesday that the U.S. and China extended the Busan Agreement by six months through July 10, 2027. The trade truce had been set to expire January 10, and officials said the extension avoids economic disruption even as Washington tightens tech export controls."
     },
     {
       "title": "Abdul el Sayed gains early traction with college students as Left searches for 2028 candidate",
@@ -66,24 +66,12 @@
       "slot": "featured:4",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "An Axios and Generation Lab survey of college students found Sen.-elect Abdul el Sayed (D-MI) outperforming national Democrats including former Vice President Kamala Harris and California Gov. Gavin Newsom in a hypothetical 2028 presidential primary. El Sayed has not yet cast a vote in Congress."
     }
   ],
   "columns": {
     "left": [
-      {
-        "title": "Pete Hegseth goes scorched earth on Tucker Carlson after 'shameless' claim about his wife Jennifer",
-        "rewrite": "Pete Hegseth goes scorched earth on Tucker Carlson after 'shameless' claim about his wife Jennifer",
-        "url": "https://www.dailymail.com/news/article-16391199/pete-hegseth-tucker-carlson-jennifer-hegseth.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T04:09:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Defense Secretary Pete Hegseth blasted Tucker Carlson after Carlson alleged Hegseth was pushing to escalate the Iran conflict because his wife, Jennifer, worked for Miriam Adelson."
-      },
       {
         "title": "El-Sayed brushes off Vance attacks, says 'he has to swear me in' regardless of feud",
         "rewrite": "El-Sayed brushes off Vance attacks, says 'he has to swear me in' regardless of feud",
@@ -98,16 +86,28 @@
         "summary": "Michigan Sen.-elect Abdul El-Sayed said on Ana Navarro's show that Vice President JD Vance 'can hate my guts' after calling him 'evil' and a 'psychopath,' but still must swear him in on Jan. 3, when El-Sayed plans to take his oath on the Quran."
       },
       {
-        "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterm election",
-        "rewrite": "Mike Lawler slams 'Trump-deranged souls' who voted against him in midterm election",
-        "url": "https://www.washingtonexaminer.com/news/house/4843754/mike-lawler-trump-deranged-souls-grievances-festivus/",
-        "source": "Washington Examiner",
-        "published": "2026-12-24T07:24:04+11:00",
+        "title": "Judicial Watch sues State Department under FOIA over NYC officials’ meeting with Iranian diplomat",
+        "rewrite": "Judicial Watch sues State Department under FOIA over NYC officials' meeting with Iranian diplomat",
+        "url": "https://justthenews.com/government/courts-law/judicial-watch-sues-state-department-under-foia-over-nyc-officials-meeting",
+        "source": "Just the News",
+        "published": "2026-12-23T11:00:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Outgoing Rep. Mike Lawler (R-NY) used his annual December 23 Festivus 'airing of grievances' to attack constituents who voted for Rep.-elect Cait Conley (D-NY), who defeated him in the 2026 midterms."
+        "summary": "The lawsuit seeks State Department records on an expected July 7 Manhattan meeting between Ana Maria Archila, commissioner of NYC Mayor Zohran Mamdani's Office of International Affairs, and Iranian UN ambassador Amir-Saeid Iravani."
+      },
+      {
+        "title": "Pete Hegseth goes scorched earth on Tucker Carlson after 'shameless' claim about his wife Jennifer",
+        "rewrite": "Pete Hegseth goes scorched earth on Tucker Carlson after 'shameless' claim about his wife Jennifer",
+        "url": "https://www.dailymail.com/news/article-16391199/pete-hegseth-tucker-carlson-jennifer-hegseth.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T04:09:09+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Defense Secretary Pete Hegseth blasted Tucker Carlson after Carlson alleged Hegseth was pushing to escalate the Iran conflict because his wife, Jennifer, worked for Miriam Adelson."
       },
       {
         "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
@@ -122,16 +122,16 @@
         "summary": "Senate Minority Leader Chuck Schumer's decision to retire in 2028 has sparked debate over whether Rep. Alexandria Ocasio-Cortez's rise drove the move. Democrats acknowledged an appetite for new leadership, while Sen. Ted Cruz claimed a primary challenge would have crushed Schumer."
       },
       {
-        "title": "Serious crimes on New York City's subway have become more common under woke mayor Mamdani, new data shows, as country still reels from brutal murder of Chinese chef",
-        "rewrite": "Serious crimes on New York City's subway have become more common under woke mayor Mamdani, new data shows,...",
-        "url": "https://www.dailymail.com/news/article-16390937/Serious-crimes-New-York-Citys-subway-common-woke-mayor-Mamdani-new-data-shows-country-reels-brutal-murder-Chinese-chef.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T08:55:25+11:00",
+        "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterm election",
+        "rewrite": "Mike Lawler slams 'Trump-deranged souls' who voted against him in midterm election",
+        "url": "https://www.washingtonexaminer.com/news/house/4843754/mike-lawler-trump-deranged-souls-grievances-festivus/",
+        "source": "Washington Examiner",
+        "published": "2026-12-24T07:24:04+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
-        "summary": "New transit data shows serious crimes on New York City's subway have risen under Mayor Zohran Mamdani, with violent assaults increasing and the number of subway killings doubling over the past year."
+        "is_new": false,
+        "summary": "Outgoing Rep. Mike Lawler (R-NY) used his annual December 23 Festivus 'airing of grievances' to attack constituents who voted for Rep.-elect Cait Conley (D-NY), who defeated him in the 2026 midterms."
       },
       {
         "title": "The Trump Administration’s Energy Agenda Has A Surprising New Champion",
@@ -146,28 +146,16 @@
         "summary": "Commerce Secretary Howard Lutnick has taken a leading role on climate and energy issues alongside his trade and congressional duties. His department oversees the National Oceanic and Atmospheric Administration, positioning him to shape the Trump administration's energy agenda."
       },
       {
-        "title": "Out-of-control teen girls pummel 54-year-old mom of three on NYC subway in latest transit attack",
-        "rewrite": "Out-of-control teen girls pummel 54-year-old mom of three on NYC subway in latest transit attack",
-        "url": "https://nypost.com/2026/12/23/us-news/teen-girls-pummel-54-year-old-mom-of-3-on-nyc-subway-in-latest-transit-attack/",
-        "source": "New York Post",
-        "published": "2026-12-24T09:04:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A 54-year-old Brooklyn mother of three said a group of teenage girls beat her aboard an F train. The assault has renewed calls for more police officers on New York City subways."
-      },
-      {
-        "title": "WATCH: El-Sayed Is 'Hustlin' for 'TrumpCare' Universal Healthcare Cards",
-        "rewrite": "El-Sayed Is 'Hustlin' for 'TrumpCare' Universal Healthcare Cards",
-        "url": "https://www.breitbart.com/health/2026/12/23/watch-el-sayed-is-hustlin-for-trumpcare-universal-healthcare-cards/",
+        "title": "Trump: Iranian Regime Is ‘Dying’ — Further Strikes Not Urgent After ‘Great Meeting’ with Eisenkot",
+        "rewrite": "Trump: Iranian Regime Is 'Dying' — Further Strikes Not Urgent After 'Great Meeting' with Eisenkot",
+        "url": "https://www.breitbart.com/politics/2026/12/23/trump-iranian-regime-is-dying-further-strikes-not-urgent-after-great-meeting-with-eisenkot/",
         "source": "Breitbart",
-        "published": "2026-12-24T06:39:42+11:00",
+        "published": "2026-12-24T10:13:28+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Sen.-elect Abdul El-Sayed (D-MI) is promoting a universal healthcare proposal under the 'TrumpCare' label, showing mock-ups of gold cards bearing the president's name in a bid to win his backing."
+        "summary": "President Donald Trump said Wednesday the Iranian regime is \"dying\" and saw no urgency for further military strikes against Iran after what he called a \"great meeting\" with Israeli Prime Minister Gadi Eisenkot."
       },
       {
         "title": "El-Sayed Will Swear On Quran, Which Demands State-Enforced Religion",
@@ -178,19 +166,43 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
+        "is_new": false
       },
       {
-        "title": "BREAKING: Biden judge BLOCKS Trump admin from plan to deport Somali refugees",
-        "rewrite": "Biden judge BLOCKS Trump admin from plan to deport Somali refugees",
-        "url": "https://thepostmillennial.com/news/breaking-federal-judge-blocks-trump-admin-from-plan-to-deport-somali-refugees",
-        "source": "The Post Millennial",
-        "published": "2026-12-24T06:27:46+11:00",
+        "title": "Mamdani Honors Islamist Criminal Rapper While Rest Of America Mourns Clint Eastwood",
+        "rewrite": "Mamdani Honors Islamist Criminal Rapper While Rest Of America Mourns Clint Eastwood",
+        "url": "https://www.dailywire.com/news/mamdani-honors-islamist-criminal-rapper-while-rest-of-america-mourns-clint-eastwood",
+        "source": "Daily Wire",
+        "published": "2026-12-24T06:54:20+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "A federal judge blocked the Trump administration's removal plan for Somali refugees after DHS announced Tuesday they had until February 15 to self-deport or face immediate ICE arrest under Secretary of State Marco Rubio's order."
+        "summary": "NYC Mayor Zohran Mamdani praised a Queensbridge rapper with a history of provocative racial and political lyrics on Wednesday as an embodiment of the city's \"grit and genius,\" while making no mention of Clint Eastwood's death."
+      },
+      {
+        "title": "Serious crimes on New York City's subway have become more common under woke mayor Mamdani, new data shows, as country still reels from brutal murder of Chinese chef",
+        "rewrite": "Serious crimes on New York City's subway have become more common under woke mayor Mamdani, new data shows,...",
+        "url": "https://www.dailymail.com/news/article-16390937/Serious-crimes-New-York-Citys-subway-common-woke-mayor-Mamdani-new-data-shows-country-reels-brutal-murder-Chinese-chef.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T08:55:25+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New transit data shows serious crimes on New York City's subway have risen under Mayor Zohran Mamdani, with violent assaults increasing and the number of subway killings doubling over the past year."
+      },
+      {
+        "title": "DOJ to seek unredacted Texas voter roll over midterm registration concerns",
+        "rewrite": "DOJ to seek unredacted Texas voter roll over midterm registration concerns",
+        "url": "https://www.washingtonexaminer.com/news/justice/4844200/doj-texas-voter-rolls-midterm-registration/",
+        "source": "Washington Examiner",
+        "published": "2026-12-24T14:05:38+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "The Justice Department plans to request Texas's unredacted voter roll next week over concerns that more than 500,000 midterm voter registration applications were backlogged."
       },
       {
         "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
@@ -205,51 +217,28 @@
         "summary": "Federal prosecutors investigating the Supreme Court Dobbs leak are facing limits after the court reportedly invoked judicial deliberative privilege in an October memo. The dispute centers on who has authority to decide what court staff can disclose to the Justice Department."
       },
       {
-        "title": "Musk's $20B Gift Looks Like Damage Control",
-        "rewrite": "Musk's $20B Gift Looks Like Damage Control",
-        "url": "https://www.realclearpolitics.com/uncategorized/links/musks-20b-gift-looks-like-damage-control-2026-12-23",
-        "source": "RealClearPolitics",
-        "published": "2026-12-24T07:02:09+11:00",
+        "title": "Teen Girls Target Mother Of Three In Latest NYC Subway Beating",
+        "rewrite": "Teen Girls Target Mother Of Three In Latest NYC Subway Beating",
+        "url": "https://www.dailywire.com/news/teen-girls-target-mother-of-three-in-latest-nyc-subway-beating",
+        "source": "Daily Wire",
+        "published": "2026-12-24T06:20:27+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Opinion columnist Hayes Brown argues Elon Musk's $20 billion donation is an effort to repair his standing at year's end after spending half a billion dollars in the midterms and seeing a potential merger collapse."
+        "summary": "A 54-year-old Brooklyn mother of three was beaten by a group of teenage girls on a New York City subway train this week, the latest violent transit attack since the fatal beating of chef Jacky Liang."
       },
       {
-        "title": "10 Top Wacky Expenditures in Rand Paul's Annual Festivus Report",
-        "rewrite": "10 Top Wacky Expenditures in Rand Paul's Annual Festivus Report",
-        "url": "https://www.breitbart.com/politics/2026/12/23/10-top-wacky-expenditures-in-rand-pauls-annual-festivus-report/",
+        "title": "Dem Rep. Moskowitz: Trump Is Trying to Get Us to 'Impeach Him Early'",
+        "rewrite": "Dem Rep. Moskowitz: Trump Is Trying to Get Us to 'Impeach Him Early'",
+        "url": "https://www.breitbart.com/clips/2026/12/23/dem-rep-moskowitztrump-trying-to-get-us-to-impeach-him-early/",
         "source": "Breitbart",
-        "published": "2026-12-24T07:58:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true
-      },
-      {
-        "title": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
-        "rewrite": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
-        "url": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
-        "source": "National Review",
-        "published": "2026-12-23T22:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The National Review commentary argues state laws have improperly expanded the federal 340B drug-pricing program and urges the Supreme Court to affirm federal supremacy over it."
-      },
-      {
-        "title": "Republican leadership crisis explodes: JD Vance's 'a** up' meltdown and 'blood' on Marco Rubio's hands... as dark horse mobbed by fans drops a 2028 hint",
-        "rewrite": "Republican leadership crisis explodes: JD Vance's 'a** up' meltdown and 'blood' on Marco Rubio's hands......",
-        "url": "https://www.dailymail.com/news/us-politics/article-16380887/republican-party-identity-crisis-arizona.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T09:28:28+11:00",
+        "published": "2026-12-24T09:49:38+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "The four-day Turning Point USA AmericaFest in Arizona exposed deepening rifts among potential 2028 Republican contenders, including Vice President JD Vance and Secretary of State Marco Rubio, with President Trump remaining the main unifying figure."
+        "summary": "Speaking Wednesday on \"The MeidasTouch Podcast,\" Rep. Jared Moskowitz (D-FL) claimed President Donald Trump is trying \"to do everything he can to invite impeachment\" early in the Democratic-controlled Congress."
       },
       {
         "title": "NYC’s prices grew much faster than US average — but one city’s inflation was even worse",
@@ -260,7 +249,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "U.S. Consumer Price Index inflation ran about 3.7% year over year as of November, with New York City outpacing the national rate and another U.S. metro posting even steeper price increases."
       },
       {
@@ -276,16 +265,17 @@
         "summary": "UK veterinary practices will be required to publish itemized price lists under a watchdog clampdown after an inquiry found pet care fees rising at twice the rate of inflation. Regulators cited high charges and limited consumer choice across the sector."
       },
       {
-        "title": "Nexfibre launches legal challenge after £2bn broadband takeover blocked",
-        "rewrite": "Nexfibre launches legal challenge after £2bn broadband takeover blocked",
-        "url": "https://news.sky.com/story/nexfibre-launches-legal-challenge-after-2bn-broadband-takeover-blocked-13627050",
-        "source": "Sky News UK",
-        "published": "2026-12-23T22:20:00+11:00",
+        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+        "rewrite": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+        "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
+        "source": "Cointelegraph",
+        "published": "2026-12-23T06:22:24+11:00",
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Nexfibre, a UK broadband network operator owned by Virgin Media O2's shareholders, is launching a legal challenge after regulators blocked its £2 billion takeover of a rival network."
+        "is_new": true,
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png",
+        "summary": "Parent company Bullish has internally discussed a potential sale of CoinDesk three years after acquiring it, sources told Cointelegraph. The crypto outlet has cut jobs and is eyeing a paywall as Bullish takes on over $1.8 billion in debt for its $4.2 billion Equiniti deal."
       }
     ],
     "center": [
@@ -298,7 +288,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/gadi-eisenkot-donald-trump.jpg",
         "summary": "Advisor Lianne Pollak-David said Israeli Prime Minister Gadi Eisenkot discussed shifting beyond purely military action at Mar-a-Lago with President Trump, targeting Iran with economic leverage and new trade routes to reduce the Strait of Hormuz's importance."
       },
@@ -311,8 +301,20 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Tucker Carlson claimed Defense Secretary Pete Hegseth favors striking Iran's civilian energy sites, describing him as 'more hawkish on Iran than the prime minister of Israel.'"
+      },
+      {
+        "title": "Putin's Christmas blitz: Ceasefire begins just hours after 20 killed in Ukraine",
+        "rewrite": "Putin's Christmas blitz: Ceasefire begins just hours after 20 killed in Ukraine",
+        "url": "https://www.dailymail.com/news/article-16392001/Putins-Christmas-blitz-killed-Ukraine-ceasefire.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T12:46:12+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Russian missile strikes killed at least 20 people and injured two dozen across Kyiv, Zaporizhzhia and Dnipro hours before the first of three 48-hour Christmas ceasefires. At least six died in Kyiv, where power and heating were knocked out in near-freezing cold, and seven were killed in Zaporizhzhia."
       },
       {
         "title": "BBC appeals to UN against Iran after being called 'military target'",
@@ -323,56 +325,32 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The BBC appealed to the United Nations after Iran labeled the broadcaster a 'military target,' saying journalists at BBC Persian and their families face escalating threats."
       },
       {
-        "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-        "rewrite": "Mysterious killing of Iranian scientist puts Tehran's suspected chemical weapons program in spotlight",
-        "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-        "source": "Fox News",
-        "published": "2026-12-24T07:56:53+11:00",
+        "title": "Retired Army International Law Expert Torches Jeffries’ Crusade Against 2,000-Pound Bombs For Israel",
+        "rewrite": "Retired Army International Law Expert Torches Jeffries' Crusade Against 2,000-Pound Bombs For Israel",
+        "url": "https://www.dailywire.com/news/retired-army-international-law-expert-torches-jeffries-crusade-against-2000-pound-bombs-for-israel",
+        "source": "Daily Wire",
+        "published": "2026-12-24T03:57:30+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "summary": "The unexplained killing of an Iranian scientist has drawn scrutiny to Tehran's suspected chemical weapons program. President Trump and Israeli PM Gadi Eisenkot reportedly agreed to widen their Iran strategy beyond nuclear sites, with Eisenkot warning chemical weapons use will carry a price."
+        "summary": "A retired Army international law expert rejected incoming House Speaker Hakeem Jeffries's push to block 2,000-pound bombs for Israel, arguing Jeffries cited the wrong law and ignored how the munitions can be used to spare civilians."
       },
       {
-        "title": "Trump says no immediate plans for fresh Iran strikes following meeting with new Israeli PM Gadi Eisenkot",
-        "rewrite": "Trump says no immediate plans for fresh Iran strikes following meeting with new Israeli PM Gadi Eisenkot",
-        "url": "https://www.dailymail.com/news/article-16390875/donald-trump-no-immediate-plans-strike-iran-meeting-gadi-eisenkot.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T04:12:01+11:00",
+        "title": "Lebanon: Christmas Tree Burned in Beirut as Hezbollah Continues Demonstrations",
+        "rewrite": "Lebanon: Christmas Tree Burned in Beirut as Hezbollah Continues Demonstrations",
+        "url": "https://www.breitbart.com/middle-east/2026/12/23/lebanon-christmas-tree-burned-in-beirut-as-hezbollah-continues-demonstrations/",
+        "source": "Breitbart",
+        "published": "2026-12-24T11:14:42+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "summary": "Meeting new Israeli Prime Minister Gadi Eisenkot in Florida for the first time, President Trump said Iran was 'doing very poorly' and that he has 'no immediate plan' to order new strikes."
-      },
-      {
-        "title": "Vladimir Putin blamed for Serbia mega explosion that killed 20 and injured more than 1,700",
-        "rewrite": "Vladimir Putin blamed for Serbia mega explosion that killed 20 and injured more than 1,700",
-        "url": "https://www.gbnews.com/news/world/serbia-explosion-vladimir-putin-blamed",
-        "source": "GB News",
-        "published": "2026-12-24T05:20:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Western officials blamed Moscow for the December 12 explosion at Serbia's Prva Iskra military factory, which killed 20 people and injured more than 1,700."
-      },
-      {
-        "title": "Putin's Christmas blitz: 20 killed in Ukraine just hours before ceasefire",
-        "rewrite": "Putin's Christmas blitz: 20 killed in Ukraine just hours before ceasefire",
-        "url": "https://www.dailymail.com/news/article-16392001/Putins-Christmas-blitz-killed-Ukraine-ceasefire.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T10:36:15+11:00",
-        "slot": "column",
-        "urgent": true,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Russian missile strikes killed at least 20 people and injured two dozen across Kyiv, Zaporizhzhia and Dnipro hours before the first of three 48-hour Christmas ceasefires. At least six died in Kyiv, where power and heating were knocked out in near-freezing cold, and seven were killed in Zaporizhzhia."
+        "summary": "A Christmas tree in central Beirut's Martyr's Square was set alight Wednesday as Hezbollah supporters entered a third week of protests against Lebanese government orders for the Iran-backed group to disarm."
       },
       {
         "title": "You can’t meme your way to a better Australia",
@@ -383,43 +361,9 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.spectator.com.au/wp-content/uploads/2021/12/christmas-australia-sand-santa.jpg",
         "summary": "The commentary examines Senator Matt Canavan's 'Life after Net Zero' video featuring nostalgic Australian pop-culture clips, arguing that memes alone cannot rebuild national confidence or policy."
-      },
-      {
-        "title": "A Baltic Christmas, and the crimes we forgot",
-        "rewrite": "A Baltic Christmas, and the crimes we forgot",
-        "url": "https://www.spectator.com.au/2026/12/a-baltic-christmas-and-the-crimes-we-forgot/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-24T01:00:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": true
-      },
-      {
-        "title": "The ceiling changed its position on Albanese",
-        "rewrite": "The ceiling changed its position on Albanese",
-        "url": "https://www.spectator.com.au/2026/12/the-ceiling-changed-its-position-on-albanese/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-23T13:45:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "A ceiling panel fell during Prime Minister Anthony Albanese's livestreamed press conference at Trump National Doral Miami, prompting sharp Spectator Australia criticism of his leadership."
-      },
-      {
-        "title": "The death of the elderly volunteer",
-        "rewrite": "The death of the elderly volunteer",
-        "url": "https://www.spectator.com.au/2026/12/the-death-of-the-elderly-volunteer/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-23T20:56:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": true
       },
       {
         "title": "Where is the tsar for ex-Muslims like me?",
@@ -434,103 +378,99 @@
         "summary": "Writing on the 15th anniversary of Christopher Hitchens's death, the author recalls discovering his work as a teenager in Iran and questions why Australian policymakers appoint envoys for other communities while overlooking ex-Muslims."
       },
       {
-        "title": "Jess Wilson’s new bail laws, tax relief and police powers face resistance as One Nation, Greens push back before Christmas",
-        "rewrite": "Jess Wilson's new bail laws, tax relief and police powers face resistance as One Nation, Greens push back...",
-        "url": "https://7news.com.au/politics/vic/jess-wilsons-new-bail-laws-tax-relief-and-police-powers-face-resistance-as-one-nation-greens-push-back-before-christmas-c-23334951",
-        "source": "7News Victoria",
-        "published": "2026-12-23T13:48:18+11:00",
+        "title": "PM and Opposition leader wish Australians a Merry Christmas",
+        "rewrite": "PM and Opposition leader wish Australians a Merry Christmas",
+        "url": "https://www.abc.net.au/news/2026-12-24/pm-and-opposition-leader-wish-australians-merry-christmas/107534934",
+        "source": "ABC News Australia",
+        "published": "2026-12-24T16:11:16+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Premier Jess Wilson's Victorian government is trying to pass six bills before Christmas, including bail laws, police powers and tax changes affecting businesses, schools and GPs, amid resistance from One Nation and the Greens."
+        "section": "AUSTRALIA",
+        "is_new": true
       },
       {
-        "title": "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament",
-        "rewrite": "Victorian Coalition's adult crime, adult time laws pass parliament",
-        "url": "https://www.abc.net.au/news/2026-12-24/vic-spring-street-walk-out-adult-crime-adult-time/107534420",
+        "title": "'Where is Albo?' Dozens of critical government services remain offline amid hacking crisis including ATO and ASIC",
+        "rewrite": "'Where is Albo?' Dozens of critical government services remain offline amid hacking crisis including ATO...",
+        "url": "https://www.dailymail.com/news/article-16392095/australia-government-cyberattacks-ato-asic-albanese.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T14:16:54+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "More than 100 federal services, including the ATO, ASIC, Department of Finance, Job Access Service and Business.gov.au, have been shut down until January 4 amid a wave of cyberattacks. Agencies say the Christmas Eve suspension is a precautionary measure, not a breach."
+      },
+      {
+        "title": "Christmas Eve tragedy: Three children found dead after fishing boat overturns off Bicheno, Tasmania",
+        "rewrite": "Christmas Eve tragedy: Three children found dead after fishing boat overturns off Bicheno, Tasmania",
+        "url": "https://7news.com.au/news/tas/major-christmas-eve-search-two-men-three-children-missing-off-tasmanian-coast-near-bicheno-c-23337943",
+        "source": "7News",
+        "published": "2026-12-24T09:32:18+11:00",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Three children's bodies were recovered Thursday morning during a major air and sea search off Bicheno on Tasmania's east coast after a fishing boat overturned. Rescuers are still searching for two missing adults who failed to return from Wednesday's trip."
+      },
+      {
+        "title": "Victoria passes adult crime legislation during Christmas Eve sitting",
+        "rewrite": "Victoria passes adult crime legislation during Christmas Eve sitting",
+        "url": "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
         "source": "ABC News Australia",
         "published": "2026-12-24T11:40:04+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
         "image": "https://live-production.wcms.abc-cdn.net.au/471b12bf37d5c86badffb7138ec0191a?impolicy=wcms_watermark_news&cropH=1213&cropW=2157&xPos=0&yPos=1&width=862&height=485&imformat=generic",
-        "summary": "Victoria's upper house passed the Coalition's youth justice bill unamended, 25 to 15 with One Nation support, marking the first legislation passed by Premier Jess Wilson's government. The law allows juveniles to be tried in the County Court as adults for 32 serious offences."
+        "summary": "Victoria's parliament passed Coalition youth justice laws on Christmas Eve expanding offences for which juveniles can be tried as adults, alongside retail-worker protections and Aidan's law. However, Labor, the Greens and One Nation delayed bail and move-on bills until next year."
       },
       {
-        "title": "Windy start to Victoria's Christmas with Gippsland warned of more to come",
-        "rewrite": "Windy start to Victoria's Christmas with Gippsland warned of more to come",
-        "url": "https://www.abc.net.au/news/2026-12-24/wild-winds-whack-victoria-on-christmas-eve-gippsland-warning/107534098",
+        "title": "Patient data stolen from dental clinic linked to the University of Melbourne",
+        "rewrite": "Patient data stolen from dental clinic linked to the University of Melbourne",
+        "url": "https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284",
         "source": "ABC News Australia",
-        "published": "2026-12-24T11:20:42+11:00",
+        "published": "2026-12-24T13:03:17+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "Victoria's State Emergency Service has fielded more than 500 calls for help in 24 hours as damaging winds sweep the state, with further wild weather forecast for Gippsland."
+        "summary": "The Melbourne Dental Clinic, linked to the University of Melbourne, said its patient data breach was caused by two former employees rather than an external cyberattack."
       },
       {
-        "title": "What Victoria can learn from sewerage privatisation in the UK",
-        "rewrite": "What Victoria can learn from sewerage privatisation in the UK",
-        "url": "https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722",
-        "source": "ABC News Australia",
-        "published": "2026-12-24T07:53:07+11:00",
-        "slot": "column",
+        "title": "Man who hid body in fridge for six weeks avoids murder conviction",
+        "rewrite": "Man who hid body in fridge for six weeks avoids murder conviction",
+        "url": "https://www.theage.com.au/national/victoria/man-who-hid-body-in-fridge-for-six-weeks-avoids-murder-conviction-20261224-p61ojv.html",
+        "source": "The Age",
+        "published": "2026-12-24T11:38:46+11:00",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "Victoria's new government plans to privatise Melbourne's sewerage network to pay down state debt, prompting critics to point to England's privatised water sector as a warning."
+        "summary": "Delivery driver Marat Ganiev, 55, pleaded guilty Thursday to attempting to pervert the course of justice after hiding 19-year-old Isla Bell's body in a fridge and moving it across Melbourne. Prosecutors withdrew murder charges, though he still faces jail."
+      },
+      {
+        "title": "Victorian Police crackdown as reckless Melbourne jet ski riders at St Kilda Pier filmed, man critically injured in Altona",
+        "rewrite": "Victorian Police crackdown as reckless Melbourne jet ski riders at St Kilda Pier filmed, man critically injured in Altona",
+        "url": "https://7news.com.au/news/melbourne/victorian-police-crackdown-as-reckless-melbourne-jet-ski-riders-at-st-kilda-pier-filmed-man-critically-injured-in-altona-c-23338618",
+        "source": "7News Victoria",
+        "published": "2026-12-24T13:50:59+11:00",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Victoria Police are cracking down on reckless jet ski riders across Melbourne after a serious collision in Altona left a man critically injured and a boy hurt, and riders were filmed tearing near St Kilda Pier."
       }
     ],
     "right": [
-      {
-        "title": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from prison under Labour's early release scheme",
-        "rewrite": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from...",
-        "url": "https://www.dailymail.com/news/article-16391073/Mother-Henry-Nowaks-killer-loses-initial-bid-challenge-deportation-India-freed-prison-Labours-early-release-scheme.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T04:22:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Kiran Kaur, 53, lost her initial bid to block deportation to India after being released early from prison under Labour's scheme. She still has further avenues to appeal the Home Office's planned January 9 removal."
-      },
       {
         "title": "Burnham and new Israeli PM Eisenkot discuss Gaza, the West Bank and Iran in their first phone call",
         "rewrite": "Burnham and new Israeli PM Eisenkot discuss Gaza, the West Bank and Iran in their first phone call",
         "url": "https://www.dailymail.com/news/article-16391977/Burnham-Israeli-Eisenkot-Gaza-West-Bank-Iran-phone.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-24T09:41:19+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "UK leader Andy Burnham held his first phone call with new Israeli Prime Minister Gadi Eisenkot on Wednesday, raising the Gaza crisis, Iran and demands for action against settler violence in the West Bank."
-      },
-      {
-        "title": "Immigration tribunal ruling which granted Iranian arms smuggler asylum overturned after judges branded it 'divorced from reality'",
-        "rewrite": "Immigration tribunal ruling which granted Iranian arms smuggler asylum overturned after judges branded it...",
-        "url": "https://www.dailymail.com/news/article-16388419/Immigration-tribunal-ruling-granted-Iranian-arms-smuggler-asylum-overturned-judges-branded-divorced-reality.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T07:49:13+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Appeal Court judges overturned an immigration tribunal's decision to grant asylum to an Iranian arms smuggler, calling the earlier ruling 'divorced from reality' and clearing the way for potential deportation."
-      },
-      {
-        "title": "Police arrest 2,687 in major shoplifting crackdown as retail crime surges across Scotland",
-        "rewrite": "Police arrest 2,687 in major shoplifting crackdown as retail crime surges across Scotland",
-        "url": "https://www.dailymail.com/news/article-16391465/Police-arrest-2-687-major-shoplifting-crackdown-retail-crime-surges-Scotland.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T04:23:31+11:00",
+        "published": "2026-12-24T12:01:42+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "Police in Scotland have arrested 2,687 people during a major crackdown on shoplifting as retail crime continues to climb across the country."
+        "summary": "UK leader Andy Burnham held his first phone call with new Israeli Prime Minister Gadi Eisenkot on Wednesday, raising the Gaza crisis, Iran and demands for action against settler violence in the West Bank."
       },
       {
         "title": "Andy Burnham warned his plan to scrap House of Lords is 'misconceived' and 'fraught with danger'",
@@ -554,8 +494,32 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Housing Secretary Angela Rayner joked during a radio interview that 'the rules don't apply' on December 25 while sipping a chilli mango BuzzBall pre-mixed cocktail."
+      },
+      {
+        "title": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from prison under Labour's early release scheme",
+        "rewrite": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from...",
+        "url": "https://www.dailymail.com/news/article-16391073/Mother-Henry-Nowaks-killer-loses-initial-bid-challenge-deportation-India-freed-prison-Labours-early-release-scheme.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T04:22:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Kiran Kaur, 53, lost her initial bid to block deportation to India after being released early from prison under Labour's scheme. She still has further avenues to appeal the Home Office's planned January 9 removal."
+      },
+      {
+        "title": "Police arrest 2,687 in major shoplifting crackdown as retail crime surges across Scotland",
+        "rewrite": "Police arrest 2,687 in major shoplifting crackdown as retail crime surges across Scotland",
+        "url": "https://www.dailymail.com/news/article-16391465/Police-arrest-2-687-major-shoplifting-crackdown-retail-crime-surges-Scotland.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-24T04:23:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Police in Scotland have arrested 2,687 people during a major crackdown on shoplifting as retail crime continues to climb across the country."
       },
       {
         "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -571,15 +535,40 @@
         "summary": "Ukrainian President Volodymyr Zelenskyy signed a crypto regulation law taking effect in July 2027 that imposes a 23% tax on individual crypto gains. The framework introduces business authorization rules modeled on the EU's MiCA regime."
       },
       {
-        "title": "Live: ASX rises after strong results on Wall Street",
-        "rewrite": "ASX rises after strong results on Wall Street",
+        "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "rewrite": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+        "source": "Cointelegraph",
+        "published": "2026-12-23T23:30:44+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Ethereum developers backed PQ Orbit, a consensus upgrade that would introduce quantum-resistant validator signatures, though smaller validators could see wider fluctuations in staking rewards."
+      },
+      {
+        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "rewrite": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+        "source": "Cointelegraph",
+        "published": "2026-12-23T20:00:17+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Chinese regulators proposed broadening their crypto-mining ban to explicitly cover the production, storage and repair of mining rigs as well as mining pool operations."
+      },
+      {
+        "title": "ASX rose after strong results on Wall Street — as it happened",
+        "rewrite": "ASX rose after strong results on Wall Street — as it happened",
         "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
         "source": "ABC News Australia",
         "published": "2026-12-24T07:42:37+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true
+        "is_new": false,
+        "summary": "Australian shares posted solid gains in Christmas Eve trading following a strong Wall Street session, led by Basic Materials and Retail stocks while crude oil traded near US$90 a barrel."
       },
       {
         "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
@@ -592,18 +581,6 @@
         "section": "MARKETS",
         "is_new": false,
         "summary": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 models drew praise on Wall Street while keeping per-token pricing unchanged from prior versions. Analysts are watching whether the upgrades can revive slowing AI adoption and revenue growth."
-      },
-      {
-        "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-        "rewrite": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-        "source": "Cointelegraph",
-        "published": "2026-12-24T04:40:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin is trading near $47,000 as rising US core inflation pushes traders to price in an 85% chance of a January interest rate hike. Meanwhile, US spot Bitcoin ETFs have recorded $2 billion in net outflows in December."
       },
       {
         "title": "Democrats Built an AI-Powered Election Machine to Steamroll 2026 Midterms",
@@ -619,18 +596,6 @@
         "summary": "Democratic election lawyer Marc Elias assembled a research team using an AI-powered database that ran 20,000 daily checks on government websites during the 2026 midterms to spot local election administration breakdowns."
       },
       {
-        "title": "Sam Altman proposes federal agency to limit AI progress",
-        "rewrite": "Sam Altman proposes federal agency to limit AI progress",
-        "url": "https://www.washingtonexaminer.com/policy/technology/4844060/sam-altman-proposes-federal-agency-limit-progress-artificial-intelligence/",
-        "source": "Washington Examiner",
-        "published": "2026-12-24T09:48:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "OpenAI CEO Sam Altman proposed Wednesday creating a federal agency to oversee leading companies developing frontier AI systems capable of causing catastrophic harm."
-      },
-      {
         "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "rewrite": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
@@ -639,57 +604,67 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "SpaceX said it restricted Starlink satellite service in Ukraine after alleging Ukrainian forces engaged in 'extensive' unauthorised drone activity."
       },
       {
-        "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
-        "rewrite": "China could turn US chip crackdown against America's own military by cutting off rare earths",
-        "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
-        "source": "Fox News",
-        "published": "2026-12-24T06:30:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Beijing is threatening a rare earth export ban after Congress tightened U.S. AI chip export controls, with experts warning China refines 91% of the world's magnet rare earth elements."
-      },
-      {
-        "title": "SpaceX employee dies by suicide after 80-hour work weeks forced him to miss doctor’s appointments: lawsuit",
-        "rewrite": "SpaceX employee dies by suicide after 80-hour work weeks forced him to miss doctor's appointments: lawsuit",
-        "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
+        "title": "OpenAI’s Sam Altman urgently calls for new federal AI regulation agency, warns models are already smarter than humans",
+        "rewrite": "OpenAI's Sam Altman urgently calls for new federal AI regulation agency, warns models are already smarter...",
+        "url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/",
         "source": "New York Post",
-        "published": "2026-12-24T09:43:53+11:00",
+        "published": "2026-12-24T14:13:05+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "A lawsuit alleges 24-year-old SpaceX employee Elijah Dale Barclay died by suicide after 80-hour work weeks prevented him from attending medical appointments for debilitating axial spondyloarthritis."
+        "summary": "OpenAI CEO Sam Altman urged the federal government Wednesday to create a dedicated AI regulatory agency, warning that rapidly advancing models have already surpassed human intelligence in some areas."
       },
       {
-        "title": "Clint Eastwood's biggest hits and where to watch them",
-        "rewrite": "Clint Eastwood's biggest hits and where to watch them",
-        "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
-        "source": "ABC News Australia",
-        "published": "2026-12-24T09:38:37+11:00",
+        "title": "Poll: 48 Percent of Democrats Strongly Disapprove of Free SpaceX Stock for Children",
+        "rewrite": "Poll: 48 Percent of Democrats Strongly Disapprove of Free SpaceX Stock for Children",
+        "url": "https://www.breitbart.com/politics/2026/12/23/poll-48-percent-of-democrats-strongly-disapprove-of-free-spacex-stock-for-children/",
+        "source": "Breitbart",
+        "published": "2026-12-24T11:54:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "A YouGov survey found Democrats strongly disapprove of Elon Musk and SpaceX giving two shares of company stock to American children by a 48% to 6% margin."
+      },
+      {
+        "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+        "rewrite": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+        "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+        "source": "Cointelegraph",
+        "published": "2026-12-24T13:53:07+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Singapore police and stablecoin issuer Tether recovered $3.8 million in stolen cryptocurrency within six hours. Tether said it has frozen more than $3.7 billion in illicit assets this year."
+      },
+      {
+        "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+        "rewrite": "'Emily in Paris' Star Ashley Park Says Season 6 'Doesn't Feel Like the End': 'There's Always Potential for...",
+        "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
+        "source": "Variety",
+        "published": "2026-12-24T16:18:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true
+      },
+      {
+        "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+        "rewrite": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already 'Perfect'...",
+        "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
+        "source": "Variety",
+        "published": "2026-12-24T14:51:12+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/98046d4c4e75ee9070010bb235fba07d?impolicy=wcms_watermark_news&cropH=2025&cropW=3600&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-        "summary": "A retrospective of Clint Eastwood's career highlights his four Academy Awards, four Golden Globes and notable acting and directing roles, along with where to stream them."
-      },
-      {
-        "title": "How Acting With Horses Changed The Way Clint Eastwood Directed Films",
-        "rewrite": "How Acting With Horses Changed The Way Clint Eastwood Directed Films",
-        "url": "https://www.dailywire.com/news/how-acting-with-horses-changed-the-way-clint-eastwood-directed-filmed",
-        "source": "Daily Wire",
-        "published": "2026-12-24T04:05:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Actors directed by Clint Eastwood have credited his unusually calm film sets to habits he formed early in his spaghetti Western career, when working around horses required quiet control."
+        "summary": "Before creating \"Yellowstone,\" writer-producer Taylor Sheridan worked as a Los Angeles acting coach and refunded a teenage Jennifer Lawrence's class fee, telling her she was already ready and would win an Oscar within five years."
       },
       {
         "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
@@ -700,27 +675,15 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "'A Kingfisher Christmas,' the spinoff holiday movie from 'Heated Rivalry' centered on characters Scott Hunter and Kip Grady, has finished filming."
       },
       {
-        "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-        "rewrite": "'Frisco King' Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-        "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-        "source": "Variety",
-        "published": "2026-12-24T10:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Taylor Sheridan's 'Tulsa King' spinoff 'Frisco King,' starring Samuel L. Jackson, drew 4.8 million global viewers in its first three days on Paramount+. Skydance said that makes it the streamer's No. 4 most-watched original series launch ever."
-      },
-      {
-        "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
-        "rewrite": "Matthew Mercer on 'Critical Role' Live-Action Movie Script, Unique 'Warframe' Role and What Disney IP He...",
-        "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
-        "source": "Variety",
-        "published": "2026-12-24T09:15:00+11:00",
+        "title": "‘Heated Rivalry’ Boss Promises the “Same Smutty Show” for Highly Anticipated Season 2",
+        "rewrite": "'Heated Rivalry' Boss Promises the \"Same Smutty Show\" for Highly Anticipated Season 2",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/",
+        "source": "Hollywood Reporter",
+        "published": "2026-12-24T15:53:12+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
@@ -728,12 +691,16 @@
       }
     ]
   },
-  "image_url": "https://www.gbnews.com/media-library/congress-with-inset-of-jensen-huang-and-nvidia.png?id=68978650&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
-  "image_source_url": "https://www.gbnews.com/politics/us/us-congress-export-control-bill-ai-chips-jensen-huang-nvidia-spy-affair",
+  "image_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/jensen-huang-gtc-2026.jpg?ve=1&tl=1",
+  "image_source_url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff",
   "counts": {
-    "total": 59,
+    "total": 63,
     "featured": 4,
-    "columns": 54,
+    "columns": {
+      "left": 19,
+      "center": 18,
+      "right": 21
+    },
     "feeds_ok": 43,
     "feeds_failed": 7
   }

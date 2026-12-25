@@ -1,93 +1,72 @@
 {
   "title": "THE NEWS REPORT",
-  "generated": {
-    "date": "Friday, 25 December 2026",
-    "display": "Friday, December 25, 2026  11:58 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-25T11:58:53.015707+11:00",
-    "time": "11:58 AM AEDT",
-    "timezone": "Australia/Sydney"
-  },
+  "generated": "2026-12-25T07:07:21Z",
   "lean": "centre-right",
   "top": {
     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+    "rewrite": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
     "source": "Fox News",
     "published": "2026-12-25T10:59:05+11:00",
+    "slot": "column",
     "urgent": false,
     "summary": "Speaking to reporters at Mar-a-Lago after NORAD Santa-tracking calls on Christmas Eve, President Trump warned Tehran it 'better behave' and called Cuba a 'failed nation' in a 'very weakened state.' He noted US troop numbers are expanding at Guantanamo Bay, said Marco Rubio has been speaking with Havana, and also discussed Ukraine ceasefire efforts."
   },
   "featured": [
     {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
       "source": "BBC News",
-      "published": "2026-12-25T04:14:35+11:00",
+      "published": "2026-12-25T05:56:40Z",
       "urgent": false,
-      "summary": "Presidents Volodymyr Zelensky and Vladimir Putin both said the 48-hour Christmas ceasefire is largely holding despite smaller drone attacks, shelling and gunfire. Zelensky said there had been no major aerial strikes though some were killed or injured, while Kyiv and European allies pushed to extend the pause."
+      "summary": "Pope Leo XIV led Christmas Eve Mass at the Vatican praying for global peace as a 48-hour Russia-Ukraine ceasefire entered its final day. President Zelenskyy reported no major Russian air strikes, though smaller drone and shelling attacks caused casualties; Putin cited only minor violations."
     },
     {
-      "title": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
-      "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china",
-      "source": "Daily Caller",
-      "published": "2026-12-24T05:58:04+11:00",
+      "title": "Jensen Huang's Christmas Message to Nvidia Employees Doubles Down on Open Weight AI, Promises Stronger Controls",
+      "url": "https://www.breitbart.com/tech/2026/12/24/jensen-huangs-christmas-message-to-nvidia-employees-doubles-down-on-open-weight-ai-promises-stronger-controls/",
+      "source": "Breitbart",
+      "published": "2026-12-25T02:16:45+11:00",
       "urgent": false,
-      "summary": "U.S. intelligence agencies found commercial Nvidia Jetson Orin and Jetson Thor chips inside Iranian drones recovered in the Middle East, according to The New York Times. The findings raise questions over how Tehran bypassed the U.S. chip embargo in place since 1995, though defenders noted the chips are widely sold on retail sites like Amazon and eBay."
+      "summary": "In a Christmas email to staff, Nvidia CEO Jensen Huang apologized again for personal conduct linked to his brief ouster and reinstatement. He promised new board oversight and tighter export controls while reaffirming support for open-weight AI models as Nvidia shares remain well below their October peak."
     },
     {
-      "title": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
-      "url": "https://nypost.com/2026/12/24/us-news/pentagon-vows-to-go-on-offense-in-cyberwarfare-enlisting-us-companies-and-ai/",
+      "title": "Mamdani aides, activists meet after feud over working with Trump — it doesn’t end well",
+      "rewrite": "Mamdani aides, activists meet after feud over working with Trump — it doesn't end well",
+      "url": "https://nypost.com/2026/12/24/us-news/mamdani-aides-activists-meet-after-feud-over-working-with-trump-it-doesnt-end-well/",
       "source": "New York Post",
-      "published": "2026-12-25T08:45:54+11:00",
+      "published": "2026-12-25T10:42:23+11:00",
+      "slot": "featured:3",
       "urgent": false,
-      "summary": "The Pentagon unveiled a new Christmas Eve cyber strategy signed by Defense Secretary Pete Hegseth that shifts the US military from defense to offensive cyber operations, with China squarely in its sights. Under the plan, the military will enlist private US firms to deliver cyber mission results and deploy AI to hunt intruders at machine speed."
+      "section": "US",
+      "is_new": false,
+      "summary": "Top aides to NYC Mayor Zohran Mamdani met with progressive criminal justice reform groups after the Democratic Socialists of America criticized his administration for cooperating with federal authorities on subway crime. The meeting ended poorly, with the activist groups walking out in a huff."
     },
     {
       "title": "U.S. And China Extend Trade Truce Until July",
+      "rewrite": "U.S. And China Extend Trade Truce Until July",
       "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
       "source": "Daily Wire",
       "published": "2026-12-24T04:22:31+11:00",
+      "slot": "featured:2",
       "urgent": false,
+      "section": "US",
+      "is_new": false,
       "summary": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced Wednesday that the U.S. and China extended the Busan Agreement by six months through July 10, 2027. The trade truce had been set to expire January 10, and officials said the extension avoids economic disruption even as Washington tightens tech export controls."
     }
   ],
   "columns": {
     "left": [
       {
-        "title": "Democrats dust off old scheme to try and remove Justices Thomas, Alito, and Roberts from SCOTUS",
-        "rewrite": "Democrats dust off old scheme to try and remove Justices Thomas, Alito, and Roberts from SCOTUS",
-        "url": "https://www.theblaze.com/news/dems-dust-off-old-scheme-to-remove-justices-thomas-alito-and-roberts-from-scotus",
-        "source": "The Blaze",
-        "published": "2026-12-24T01:00:00+11:00",
+        "title": "NYC Marks 11th Subway Murder In Mamdani’s First Year As Mayor",
+        "rewrite": "NYC Marks 11th Subway Murder In Mamdani's First Year As Mayor",
+        "url": "https://dailycaller.com/2026/12/24/nyc-marks-11th-subway-murder-in-mamdanis-first-year-as-mayor",
+        "source": "Daily Caller",
+        "published": "2026-12-25T12:33:10+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "image": "https://www.theblaze.com/media-library/image.jpg?id=68988675&width=1200&height=600&coordinates=0%2C85%2C0%2C86",
-        "summary": "Democrats are reviving a proposal targeting conservative Supreme Court Justices Clarence Thomas, Samuel Alito and Chief Justice John Roberts in an effort to push them off the bench. Critics argue the plan is potentially unconstitutional and aimed at creating openings for liberal appointees."
-      },
-      {
-        "title": "Mamdani aides, activists meet after feud over working with Trump — it doesn’t end well",
-        "rewrite": "Mamdani aides, activists meet after feud over working with Trump — it doesn't end well",
-        "url": "https://nypost.com/2026/12/24/us-news/mamdani-aides-activists-meet-after-feud-over-working-with-trump-it-doesnt-end-well/",
-        "source": "New York Post",
-        "published": "2026-12-25T10:42:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Top aides to NYC Mayor Zohran Mamdani met with progressive criminal justice reform groups after the Democratic Socialists of America criticized his administration for cooperating with federal authorities on subway crime. The meeting ended poorly, with the activist groups walking out in a huff."
-      },
-      {
-        "title": "NYC records 11th subway homicide of the year after passenger dies from punch to the head",
-        "rewrite": "NYC records 11th subway homicide of the year after passenger dies from punch to the head",
-        "url": "https://www.washingtonexaminer.com/news/crime/4844446/nyc-11th-subway-homicide-of-2026-passenger-dead-punch-to-head/",
-        "source": "Washington Examiner",
-        "published": "2026-12-25T07:56:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Authorities have ruled the death of a 53-year-old man who was punched in the head at a Brooklyn subway station a homicide. The fatality brings New York City's total to 11 subway killings so far in 2026."
+        "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/GettyImages-2058650246-2800x1200.jpg"
       },
       {
         "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
@@ -98,7 +77,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Congress failed to pass the annual defense authorization bill for the first time in 65 years after divisions over the conflict in Iran stalled negotiations. Troops are still set to receive a 3% pay raise, while procedural rules prevent lawmakers from being recalled to finish the legislation."
       },
       {
@@ -110,7 +89,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Florida Democratic Rep. Jared Moskowitz warned that President Trump is trying to bait House Democrats into launching an early impeachment push. Moskowitz urged his party not to take the bait and to keep its focus on affordability instead."
       },
       {
@@ -138,16 +117,16 @@
         "summary": "Senate Minority Leader Chuck Schumer's decision to retire in 2028 has sparked debate over whether Rep. Alexandria Ocasio-Cortez's rise drove the move. Democrats acknowledged an appetite for new leadership, while Sen. Ted Cruz claimed a primary challenge would have crushed Schumer."
       },
       {
-        "title": "DOJ to Seek Unredacted Texas Voter Rolls, 500,000 Voter Records",
-        "rewrite": "DOJ to Seek Unredacted Texas Voter Rolls, 500,000 Voter Records",
-        "url": "https://www.breitbart.com/politics/2026/12/24/doj-to-seek-unredacted-texas-voter-rolls-500000-voter-records/",
+        "title": "Hegseth Helps DHS Mullin Accelerate Deportations",
+        "rewrite": "Hegseth Helps DHS Mullin Accelerate Deportations",
+        "url": "https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/",
         "source": "Breitbart",
-        "published": "2026-12-25T05:00:34+11:00",
+        "published": "2026-12-25T12:21:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "The Justice Department plans to formally request unredacted Texas voter registration data from the November midterm elections on December 30, covering roughly 500,000 records. The request follows concerns that a statewide backlog may have affected how voter registration applications were processed."
+        "summary": "Defense Secretary Pete Hegseth is lending military aircraft and personnel to Homeland Security Secretary Markwayne Mullin to speed up federal deportation operations, according to The Hill."
       },
       {
         "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
@@ -174,16 +153,16 @@
         "summary": "House Democrats have tapped litigator David O'Neil to lead their legal team, signaling plans for investigations, subpoenas and court challenges against the Trump White House."
       },
       {
-        "title": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-        "rewrite": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-        "url": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington",
-        "source": "Fox News",
-        "published": "2026-12-25T07:28:08+11:00",
+        "title": "Oregon Sheriff Counters Pro-Gun Control Ruling by Handing out 30-Round AR-15 Magazines",
+        "rewrite": "Oregon Sheriff Counters Pro-Gun Control Ruling by Handing out 30-Round AR-15 Magazines",
+        "url": "https://www.breitbart.com/2nd-amendment/2026/12/24/oregon-sheriff-counters-pro-gun-control-ruling-by-handing-out-30-round-ar-15-magazines/",
+        "source": "Breitbart",
+        "published": "2026-12-25T01:44:47+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "King County Sheriff's deputies in North Bend, Washington, arrested a man wearing a full Santa Claus suit on suspicion of DUI after a snowy two-car crash. Body-camera footage released by the sheriff's office captured the holiday arrest."
+        "summary": "Sherman County Sheriff James Burgett responded to the Oregon Supreme Court's gun-control ruling by announcing his office will distribute standard-capacity 30-round magazines to concealed handgun license holders this month."
       },
       {
         "title": "Ashley Moody: Slotkin Age, Term Limit Proposal a 'Scare Tactic Against Conservative Justices'",
@@ -196,6 +175,18 @@
         "section": "US",
         "is_new": false,
         "summary": "Sen. Ashley Moody (R-FL) criticized a proposal by Sen. Elissa Slotkin (D-MI) to impose age and term limits on Supreme Court justices during an appearance on Fox News's 'Hannity,' calling it a scare tactic aimed at conservative justices."
+      },
+      {
+        "title": "Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35%",
+        "rewrite": "Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35%",
+        "url": "https://www.breitbart.com/politics/2026/12/24/poll-gop-primary-voters-pick-vance-over-rubio-51-to-35/",
+        "source": "Breitbart",
+        "published": "2026-12-25T12:14:16+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "New J.L. Partners polling shows Vice President JD Vance leading Secretary of State Marco Rubio 51% to 35% in a hypothetical 2028 head-to-head matchup among likely Republican primary voters."
       },
       {
         "title": "Mamdani Honors Islamist Criminal Rapper While Rest Of America Mourns Clint Eastwood",
@@ -220,57 +211,55 @@
         "section": "US",
         "is_new": false,
         "summary": "Commerce Secretary Howard Lutnick has taken a leading role on climate and energy issues alongside his trade and congressional duties. His department oversees the National Oceanic and Atmospheric Administration, positioning him to shape the Trump administration's energy agenda."
-      },
-      {
-        "title": "Trump's billionaire buddy sows private doubts about JD Vance at Mar-a-Lago dinner … as president again withholds 2028 endorsement",
-        "rewrite": "Trump's billionaire buddy sows private doubts about JD Vance at Mar-a-Lago dinner … as president again...",
-        "url": "https://www.dailymail.com/news/article-16393001/Trumps-billionaire-buddy-sows-private-doubts-JD-Vance-Mar-Lago-dinner-president-withholds-2028-endorsement.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-25T04:21:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "At a Mar-a-Lago dinner, a billionaire donor privately voiced doubts to President Trump about whether Vice President JD Vance has what it takes to win the presidency. The remarks came as Trump again declined to offer an early 2028 endorsement."
       }
     ],
     "center": [
       {
-        "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
-        "rewrite": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
-        "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
-        "source": "Fox News",
-        "published": "2026-12-24T06:18:36+11:00",
+        "title": "Trump praises potential 2028 GOP candidate John McEntee — but urges him to ‘change’ Iran stance",
+        "rewrite": "Trump praises potential 2028 GOP candidate John McEntee — but urges him to 'change' Iran stance",
+        "url": "https://nypost.com/2026/12/24/us-news/trump-praises-potential-2028-gop-candidate-john-mcentee/",
+        "source": "New York Post",
+        "published": "2026-12-25T14:50:44+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": false,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/gadi-eisenkot-donald-trump.jpg",
-        "summary": "Advisor Lianne Pollak-David said Israeli Prime Minister Gadi Eisenkot discussed shifting beyond purely military action at Mar-a-Lago with President Trump, targeting Iran with economic leverage and new trade routes to reduce the Strait of Hormuz's importance."
+        "is_new": true
       },
       {
-        "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-        "rewrite": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-        "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
-        "source": "Fox News",
-        "published": "2026-12-24T02:19:55+11:00",
+        "title": "Israel’s Security Agency Warns Iran Seeks to ‘Instigate Violent Acts’ Amid Anti-Government Protests",
+        "rewrite": "Israel's Security Agency Warns Iran Seeks to 'Instigate Violent Acts' Amid Anti-Government Protests",
+        "url": "https://www.breitbart.com/politics/2026/12/24/israels-security-agency-warns-iran-seeks-to-instigate-violent-acts-amid-anti-government-protests/",
+        "source": "Breitbart",
+        "published": "2026-12-25T11:17:58+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": false,
-        "summary": "Russian missile strikes killed civilians in Ukraine hours before the planned Christmas ceasefire took effect, drawing sharp condemnation from President Volodymyr Zelenskyy against Vladimir Putin."
+        "is_new": true,
+        "summary": "Israel's domestic security agency, the Shin Bet, warned Thursday that Iranian operatives are covertly targeting Israel's anti-government protest movement to deepen social divisions and incite violence under the cover of legitimate demonstrations."
       },
       {
-        "title": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran’s Civilian Energy Sites",
-        "rewrite": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
-        "url": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites",
-        "source": "Daily Caller",
-        "published": "2026-12-24T06:59:43+11:00",
+        "title": "Iran’s Shiite Militia Proxies in Iraq Refuse to Disarm Despite Government Orders",
+        "rewrite": "Iran's Shiite Militia Proxies in Iraq Refuse to Disarm Despite Government Orders",
+        "url": "https://www.breitbart.com/middle-east/2026/12/24/irans-shiite-militia-proxies-in-iraq-refuse-to-disarm-despite-government-orders/",
+        "source": "Breitbart",
+        "published": "2026-12-25T11:09:08+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": false,
-        "summary": "Tucker Carlson claimed Defense Secretary Pete Hegseth favors striking Iran's civilian energy sites, describing him as 'more hawkish on Iran than the prime minister of Israel.'"
+        "is_new": true,
+        "summary": "Iran-backed Shiite militias in Iraq are defying Baghdad's orders to disarm, joining Tehran's other regional paramilitary proxies—Hamas in Gaza, Hezbollah in Lebanon, and Yemen's Houthis—in refusing local government demands to lay down arms."
+      },
+      {
+        "title": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
+        "rewrite": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
+        "url": "https://www.breitbart.com/middle-east/2026/12/24/hezbollah-suspends-protests-against-lebanese-government-christmas/",
+        "source": "Breitbart",
+        "published": "2026-12-25T03:01:20+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "The Iran-backed militant group Hezbollah announced it is temporarily suspending its street-blocking demonstrations against the Lebanese government for the Christmas holiday."
       },
       {
         "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
@@ -285,6 +274,39 @@
         "summary": "Ukrainian President Volodymyr Zelenskyy reported Russian ceasefire violations, including drone strikes and shelling, as the Trump-brokered holiday truce began."
       },
       {
+        "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+        "rewrite": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+        "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
+        "source": "Fox News",
+        "published": "2026-12-24T06:18:36+11:00",
+        "slot": "featured:1",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Advisor Lianne Pollak-David said Israeli Prime Minister Gadi Eisenkot discussed shifting beyond purely military action at Mar-a-Lago with President Trump, targeting Iran with economic leverage and new trade routes to reduce the Strait of Hormuz's importance."
+      },
+      {
+        "title": "Breaking: Electrolux e-commerce sites latest to be hacked by card-skimmers",
+        "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+        "source": "ABC News Australia",
+        "published": "2026-12-25T06:14:39Z",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "Malicious credit-card skimming code has been found on five Australian e-commerce websites operated by Electrolux and four of its subsidiary brands. Electrolux disabled online payment gateways while investigating; cybersecurity experts say the code was active on at least one site since November 30.",
+        "section": "AUSTRALIA",
+        "urgent": true
+      },
+      {
+        "title": "Five people dead in Tasmanian boating accident, including three children, as two more bodies found",
+        "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+        "source": "ABC News Australia",
+        "published": "2026-12-25T01:04:36Z",
+        "is_new": true,
+        "summary": "The bodies of two men washed ashore on Tasmania's east coast on Christmas morning, bringing the confirmed death toll from the Bicheno boating accident to five, including three children. The group had departed Bicheno in a 5.1-metre aluminium boat around 6:45am Wednesday.",
+        "section": "AUSTRALIA",
+        "urgent": false
+      },
+      {
         "title": "Bob Katter's bizarre Christmas message about 'good bloke' Jesus Christ 'born at the back of the pub' - while Albanese and Taylor deliver traditional festive wishes",
         "rewrite": "Bob Katter's bizarre Christmas message about 'good bloke' Jesus Christ 'born at the back of the pub' -...",
         "url": "https://www.dailymail.com/news/article-16392475/bob-katter-christmas-message-jesus-albanese-taylor.html?ns_campaign=1490",
@@ -297,16 +319,25 @@
         "summary": "Wearing a Santa hat in a Thursday social media video, MP Bob Katter sang 'Joy to the World' and praised Jesus Christ as a 'good bloke' born 'at the back of the pub,' contrasting with traditional Christmas messages from Anthony Albanese and Angus Taylor."
       },
       {
-        "title": "Christmas Day weather forecast Australia: Bureau of Meteorology reveals final outlook as wild weather threatens millions",
-        "rewrite": "Christmas Day weather forecast Australia: Bureau of Meteorology reveals final outlook as wild weather...",
-        "url": "https://7news.com.au/news/weather/christmas-day-weather-forecast-australia-bureau-of-meteorology-reveals-final-outlook-as-wild-weather-threatens-millions-c-23338398",
-        "source": "7News Victoria",
-        "published": "2026-12-24T17:17:50+11:00",
+        "title": "You can’t meme your way to a better Australia",
+        "rewrite": "You can't meme your way to a better Australia",
+        "url": "https://www.spectator.com.au/2026/12/you-cant-meme-your-way-to-a-better-australia/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-24T01:00:24+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
+        "is_new": true
+      },
+      {
+        "title": "Man drowns at Cowes, Phillip Island, on Christmas Day",
+        "url": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
+        "source": "ABC News Australia",
+        "published": "2026-12-25T05:03:54Z",
         "is_new": true,
-        "summary": "The Bureau of Meteorology's final Christmas Day forecast points to sharply contrasting conditions across Australia, with hot, sunny weather in some regions and dangerous storms threatening millions in others."
+        "summary": "A man died after getting into trouble while swimming about 150 metres offshore near Cowes on Phillip Island around 1:30pm on Christmas Day. Members of the public pulled him from the water and performed CPR, but he could not be revived.",
+        "section": "VICTORIA",
+        "urgent": false
       },
       {
         "title": "The Coalition wanted to pass six bills before Christmas. It managed three",
@@ -317,21 +348,9 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Victorian Premier Jess Wilson's Coalition government passed three of the six bills it aimed to clear in its first parliamentary sitting week before Christmas. Labor, the Greens and One Nation blocked rapid passage of the remaining crime and tax proposals in the upper house."
-      },
-      {
-        "title": "What do Pete Hegseth, a blunt spoon and a $20,000 souvlaki have in common?",
-        "rewrite": "What do Pete Hegseth, a blunt spoon and a $20,000 souvlaki have in common?",
-        "url": "https://www.theage.com.au/national/victoria/what-do-pete-hegseth-a-blunt-spoon-and-a-20-000-souvlaki-have-in-common-20261224-p61o0f.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-24T19:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
         "is_new": false,
-        "image": "https://static.ffx.io/images/$zoom_0.45797653255135506%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/t_metro_analysis_no_age_social_wm/c1de098041e1549033c244223a8f9b479b8808cd",
-        "summary": "The Age's John Silvester hands out his annual Naked City awards reviewing the year's heroes, criminals and biggest blunders of 2026."
+        "image": "https://live-production.wcms.abc-cdn.net.au/821afa5e9ff0b4f83b6aeccf10f3310d?impolicy=wcms_watermark_news&cropH=1687&cropW=2999&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "Victorian Premier Jess Wilson's Coalition government passed three of the six bills it aimed to clear in its first parliamentary sitting week before Christmas. Labor, the Greens and One Nation blocked rapid passage of the remaining crime and tax proposals in the upper house."
       },
       {
         "title": "Children to face adult courts after Christmas Eve crime bill rush, but bail changes deferred",
@@ -346,55 +365,32 @@
         "summary": "Victorian young offenders will face adult courts for a broader list of crimes after a Christmas Eve legislative rush, though One Nation blocked Jess Wilson's push to pass bail reforms before the holiday."
       },
       {
-        "title": "Collapse of Victorian energy company referred to federal police",
-        "rewrite": "Collapse of Victorian energy company referred to federal police",
-        "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
-        "source": "ABC News Australia",
-        "published": "2026-12-25T05:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": false,
-        "summary": "Melbourne-based energy firm Cyanergy, placed into administration in March, has been referred to the Australian Federal Police by creditors owed about $17 million. Liquidators reported $1.4 million was sent overseas alongside loans to director Saddam Hossain Naiem, who disputes their findings."
-      },
-      {
-        "title": "Man allegedly breaks into family home on Christmas eve after suspicious footstep heard on roof",
-        "rewrite": "Man allegedly breaks into family home on Christmas eve after suspicious footstep heard on roof",
-        "url": "https://7news.com.au/news/vic/man-allegedly-breaks-into-family-home-on-christmas-eve-after-suspicious-footstep-heard-on-roof-c-23340207",
-        "source": "7News Victoria",
-        "published": "2026-12-25T09:49:55+11:00",
+        "title": "From overwhelming joy to mental health episodes, this is Christmas in a busy hospital",
+        "rewrite": "From overwhelming joy to mental health episodes, this is Christmas in a busy hospital",
+        "url": "https://www.theage.com.au/national/victoria/from-overwhelming-joy-to-mental-health-episodes-this-is-christmas-in-a-busy-hospital-20261225-p61opk.html?ref=rss",
+        "source": "The Age",
+        "published": "2026-12-25T17:54:10+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "A suspected Christmas Eve break-in at a Victorian family home took a bizarre turn after residents heard footsteps on the roof. Police later found the alleged burglar wedged between two garages."
-      },
-      {
-        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-        "rewrite": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-        "source": "BBC News",
-        "published": "2026-12-25T02:28:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Imperial Brands, owner of Davidoff cigarettes and Blu Vapes, is set to exit the FTSE 100 in a £30 billion takeover, becoming the latest major company to leave the London market."
-      },
-      {
-        "title": "Vets must publish lists breaking down costs in major clampdown after watchdog probe into pet rip-offs found prices rising at twice rate of inflation",
-        "rewrite": "Vets must publish lists breaking down costs in major clampdown after watchdog probe into pet rip-offs...",
-        "url": "https://www.dailymail.com/news/article-16390367/vet-bills-cap-today-watchdog-prices-rising-twice-inflation.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-23T23:42:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "UK veterinary practices will be required to publish itemized price lists under a watchdog clampdown after an inquiry found pet care fees rising at twice the rate of inflation. Regulators cited high charges and limited consumer choice across the sector."
+        "summary": "While most Victorians celebrated Christmas lunch at home, frontline hospital staff across the state worked through the holiday handling emergencies ranging from newborn deliveries and acute mental health episodes to critical care."
       }
     ],
     "right": [
+      {
+        "title": "Labour is waging a war on the very things that make Christmas special",
+        "rewrite": "Labour is waging a war on the very things that make Christmas special",
+        "url": "https://www.gbnews.com/opinion/labour-andy-burnham-war-christmas-lucy-powell-angela-rayner-church-katie-lam",
+        "source": "GB News",
+        "published": "2026-12-25T00:26:22+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "image": "https://www.gbnews.com/media-library/andy-burnham.jpg?id=68979597&width=1200&height=600&coordinates=0%2C46%2C0%2C287",
+        "summary": "Britain's Shadow Housing Secretary argues in a GB News column that Labour policies affecting brass bands, church repairs, seasonal jobs and office parties are undermining traditional Christmas life."
+      },
       {
         "title": "Russia putting me on trial for terrorism on Xmas Eve shows how desperate Putin is, says Tory ex-minister Ben Wallace - as he warns Kremlin will step up attacks on the West in 2027",
         "rewrite": "Russia putting me on trial for terrorism on Xmas Eve shows how desperate Putin is, says Tory ex-minister...",
@@ -420,41 +416,40 @@
         "summary": "Police named the 17-year-old fatally stabbed inside a crashed car in London as Archie Cruxton, found in the early hours of Tuesday morning, and arrested a 19-year-old on suspicion of murder."
       },
       {
-        "title": "Labour is waging a war on the very things that make Christmas special",
-        "rewrite": "Labour is waging a war on the very things that make Christmas special",
-        "url": "https://www.gbnews.com/opinion/labour-andy-burnham-war-christmas-lucy-powell-angela-rayner-church-katie-lam",
-        "source": "GB News",
-        "published": "2026-12-25T00:26:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "image": "https://www.gbnews.com/media-library/andy-burnham.jpg?id=68979597&width=1200&height=600&coordinates=0%2C46%2C0%2C287",
-        "summary": "Britain's Shadow Housing Secretary argues in a GB News column that Labour policies affecting brass bands, church repairs, seasonal jobs and office parties are undermining traditional Christmas life."
-      },
-      {
-        "title": "Andy Burnham warned his plan to scrap House of Lords is 'misconceived' and 'fraught with danger'",
-        "rewrite": "Andy Burnham warned his plan to scrap House of Lords is 'misconceived' and 'fraught with danger'",
-        "url": "https://www.gbnews.com/news/andy-burnham-lords-plan-fraught-with-danger",
-        "source": "GB News",
-        "published": "2026-12-24T01:13:12+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "Former Supreme Court deputy president Lord Hope of Craighead warned that Andy Burnham's proposal to abolish the House of Lords is 'wholly misconceived' and a move Britain could 'live to regret.'"
-      },
-      {
-        "title": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from prison under Labour's early release scheme",
-        "rewrite": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from...",
-        "url": "https://www.dailymail.com/news/article-16391073/Mother-Henry-Nowaks-killer-loses-initial-bid-challenge-deportation-India-freed-prison-Labours-early-release-scheme.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-24T04:22:40+11:00",
+        "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+        "rewrite": "Mother of Henry Nowak's killer refused major deportation appeal",
+        "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
+        "source": "BBC News",
+        "published": "2026-12-24T00:38:37+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "summary": "Kiran Kaur, 53, has lost her initial legal bid to block the Home Office from deporting her to India on January 9 after she was freed under Labour's early prison release scheme. She still has further avenues to appeal the removal order."
+        "summary": "Kiran Kaur, the mother of convicted killer Vickrum Digwa, has lost her latest appeal against removal from the UK and has been informed she is scheduled to be deported on January 9."
+      },
+      {
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "rewrite": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+        "source": "BBC News",
+        "published": "2026-12-25T02:28:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "Imperial Brands, owner of Davidoff cigarettes and Blu Vapes, is set to exit the FTSE 100 in a £30 billion takeover, becoming the latest major company to leave the London market."
+      },
+      {
+        "title": "Vets must publish lists breaking down costs in major clampdown after watchdog probe into pet rip-offs found prices rising at twice rate of inflation",
+        "rewrite": "Vets must publish lists breaking down costs in major clampdown after watchdog probe into pet rip-offs...",
+        "url": "https://www.dailymail.com/news/article-16390367/vet-bills-cap-today-watchdog-prices-rising-twice-inflation.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-23T23:42:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "UK veterinary practices will be required to publish itemized price lists under a watchdog clampdown after an inquiry found pet care fees rising at twice the rate of inflation. Regulators cited high charges and limited consumer choice across the sector."
       },
       {
         "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -502,20 +497,32 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin and Asian equities climbed higher after Washington and Beijing agreed to extend their trade truce by six months. The deal eased investor fears of another imminent round of tariff hikes."
       },
       {
-        "title": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
-        "rewrite": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
-        "url": "https://www.foxnews.com/tech/ai-newsletter-tech-leaders-doomsday-retreats",
-        "source": "Fox News",
-        "published": "2026-12-25T05:45:04+11:00",
+        "title": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals' Favor",
+        "rewrite": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals' Favor",
+        "url": "https://www.breitbart.com/tech/2026/12/24/microsoft-ceo-satya-nadella-warns-ai-tilts-cybersecurity-battle-in-criminals-favor/",
+        "source": "Breitbart",
+        "published": "2026-12-25T02:02:42+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": true,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/openai-sam-altman.jpg"
+        "image": "https://media.breitbart.com/media/2026/12/Satya-Nadella-Microsoft-boss-talks-AI-640x335.jpg",
+        "summary": "Responding to JPMorgan CEO Jamie Dimon on X and LinkedIn, Microsoft CEO Satya Nadella warned that AI makes cyberattacks cheaper to launch and far costlier to defend against, asking whether rapid AI advances are 'breaking more things than we're building.'"
+      },
+      {
+        "title": "The US is tightening its grip on AI chips. Here's what it means",
+        "rewrite": "The US is tightening its grip on AI chips. Here's what it means",
+        "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+        "source": "ABC News Australia",
+        "published": "2026-12-25T13:45:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true
       },
       {
         "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
@@ -542,52 +549,41 @@
         "summary": "Writing in Semafor, Reed Albergotti outlines the argument that open-weight AI models can strengthen rather than weaken AI safety."
       },
       {
-        "title": "Vance's AI Vision Is Less Radical Than It Sounds",
-        "rewrite": "Vance's AI Vision Is Less Radical Than It Sounds",
-        "url": "https://www.realclearpolitics.com/jobs-and-labor/links/vances-ai-vision-is-less-radical-than-it-sounds-2026-12-24",
-        "source": "RealClearPolitics",
-        "published": "2026-12-25T00:12:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false
-      },
-      {
-        "title": "What keeps It’s a Wonderful Life sparkling, 80 years on?",
-        "rewrite": "What keeps It's a Wonderful Life sparkling, 80 years on?",
-        "url": "https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418",
-        "source": "ABC News Australia",
-        "published": "2026-12-25T05:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": false,
-        "image": "https://live-production.wcms.abc-cdn.net.au/6068afc33bb99d97f88f34641d2163b3?impolicy=wcms_watermark_news&cropH=1792&cropW=3186&xPos=0&yPos=213&width=862&height=485&imformat=generic",
-        "summary": "Frank Capra's Christmas classic 'It's a Wonderful Life,' which debuted on December 20, 1946, remains one of the season's most-watched films 80 years after its release."
-      },
-      {
-        "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
-        "rewrite": "'Frieren' Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki's 'Otaku Vampire's Love Bite'...",
-        "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
-        "source": "Variety",
-        "published": "2026-12-25T10:00:00+11:00",
+        "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+        "rewrite": "Clint Eastwood's son breaks silence following legendary actor's death",
+        "url": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
+        "source": "Fox News",
+        "published": "2026-12-25T17:21:08+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Viz Media announced on December 24 that voice actor Ichinose Kana, known for 'Frieren: Beyond Journey's End' and 'Mobile Suit Gundam: The Witch from Mercury,' will lead the TV anime adaptation of Julietta Suzuki's manga 'Otaku Vampire's Love Bite.'"
+        "summary": "Actor Scott Eastwood posted his first public tribute on Christmas Eve following the death of his father, Oscar-winning actor and director Clint Eastwood, at age 96, thanking fans for their support while Hollywood figures including Gary Sinise honored his career."
       },
       {
-        "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
-        "rewrite": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the...",
-        "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
-        "source": "Variety",
-        "published": "2026-12-25T06:30:00+11:00",
+        "title": "Pregnant 'Selling the City' star Jade Chan loses vision in left eye after NYC bleach attack, prosecutors say",
+        "rewrite": "Pregnant 'Selling the City' star Jade Chan loses vision in left eye after NYC bleach attack, prosecutors say",
+        "url": "https://www.foxnews.com/entertainment/pregnant-selling-city-star-jade-chan-loses-vision-left-eye-nyc-bleach-attack-prosecutors-say",
+        "source": "Fox News",
+        "published": "2026-12-25T13:35:56+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Comedian Gabriel Iglesias released his 10th stand-up special, 'Lone Star Fluffy,' on Netflix for Christmas, filmed in San Antonio. In an interview, he discussed keeping his act out of politics and a joke about the Epstein files."
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/giselle-meneses-nunez-jade-chan-netflix.jpg",
+        "summary": "Manhattan prosecutors say repeat-offender suspect Davina Baldwin, 24, threw bleach into the face of pregnant 'Selling the City' star Jade Chan on Monday, leaving Chan blind in her left eye. Baldwin was indicted Thursday on felony assault charges and held without bail."
+      },
+      {
+        "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
+        "rewrite": "When and Where to Watch 'Harry Potter and the Philosopher's Stone' TV Reboot",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+        "source": "Hollywood Reporter",
+        "published": "2026-12-25T13:56:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "HBO's new 'Harry Potter and the Philosopher's Stone' television reboot debuts with a two-part premiere on December 25 on HBO and HBO Max."
       },
       {
         "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
@@ -598,37 +594,17 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "Veteran entertainment journalist and television critic Rick Du Brow has died at age 94. Over a decades-long career, he wrote for United Press International for 20 years before joining the Los Angeles Herald Examiner and the Los Angeles Times."
-      },
-      {
-        "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
-        "rewrite": "'Artificial' Gets Real In Buzzy Limited Opening – Specialty Preview",
-        "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
-        "source": "Deadline",
-        "published": "2026-12-25T10:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Specialty releases opening this holiday weekend include 'Artificial' and Mubi's 'Coward' in limited runs, while Focus Features' 'Werwulf' opens wide. Meanwhile, A24's 'The Debut,' directed by Jesse Eisenberg, expands to 1,227 theaters."
       }
     ]
   },
   "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/trump-melania-NORAD-calls-reporters.jpg",
   "image_source_url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
   "counts": {
-    "total": 51,
-    "featured": 4,
-    "columns": {
-      "left": 16,
-      "center": 16,
-      "right": 21
-    },
-    "feeds_ok": 42,
-    "feeds_failed": 8,
-    "left": 15,
-    "center": 13,
+    "total": 50,
+    "left": 13,
+    "center": 14,
     "right": 18
   }
 }

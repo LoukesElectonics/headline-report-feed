@@ -2,48 +2,60 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Saturday, 26 December 2026",
-    "display": "Saturday, December 26, 2026  11:57 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-26T11:57:52.052214+11:00",
-    "time": "11:57 AM AEDT",
+    "display": "Saturday, December 26, 2026  5:56 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-26T17:56:44.782896+11:00",
+    "time": "5:56 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-    "rewrite": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-    "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-    "source": "Fox News",
-    "published": "2026-12-26T10:22:46+11:00",
+    "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+    "rewrite": "US warship spotted off Cuba over Christmas amid potential military strike",
+    "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+    "source": "New York Post",
+    "published": "2026-12-26T14:33:40+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "WORLD",
+    "section": "US",
     "is_new": true,
-    "summary": "Russian President Vladimir Putin signed a decree on Christmas Day ordering 286,000 citizens conscripted for mandatory military service in 2027, according to The Moscow Times. The call-up is a 10% jump—25,000 more conscripts than in 2026—under Russia's year-round draft system as a U.S.-brokered Ukraine truce frays."
+    "summary": "The US Navy warship Hershel \"Woody\" Williams was filmed 12 km (7.5 miles) off Cuba's Playa Covarrubias on Dec. 24 by cruise ship passengers. Verified by Reuters, the sighting about a 10-hour drive from Havana comes amid growing fears on the communist-run island of a possible US military strike."
   },
   "featured": [
-    {
-      "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
-      "rewrite": "Beyond Trump: How conservatives are defining the GOP's roadmap back to power",
-      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
-      "source": "Fox News",
-      "published": "2026-12-26T06:00:57+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Three conservatives laid out sharply different post-midterm paths for Republicans ahead of 2028 in interviews with Fox News Digital. Virginia Beach attorney Tim Anderson argued the GOP must break from Donald Trump and oppose tariffs after voters treated down-ballot races as a referendum on the president."
-    },
     {
       "title": "Donald Trump warns Iran ‘won’t be around very long’ in chilling Christmas threat",
       "rewrite": "Donald Trump warns Iran 'won't be around very long' in chilling Christmas threat",
       "url": "https://www.gbnews.com/politics/us/donald-trump-iran-war-christmas-message",
       "source": "GB News",
       "published": "2026-12-25T18:28:02+11:00",
-      "slot": "featured:2",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": false,
       "summary": "President Donald Trump warned Iran 'won't be around very long' during Christmas remarks while taking calls for the NORAD Santa tracker, admitting it was a 'terrible thing to say at Christmastime.' Trump touted U.S. leverage in the conflict, saying America controls Iran's oil and the Strait of Hormuz."
+    },
+    {
+      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+      "rewrite": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+      "source": "Fox News",
+      "published": "2026-12-26T10:22:46+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": false,
+      "summary": "Russian President Vladimir Putin signed a decree on Christmas Day ordering 286,000 citizens conscripted for mandatory military service in 2027, according to The Moscow Times. The call-up is a 10% jump—25,000 more conscripts than in 2026—under Russia's year-round draft system as a U.S.-brokered Ukraine truce frays."
+    },
+    {
+      "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+      "rewrite": "Beyond Trump: How conservatives are defining the GOP's roadmap back to power",
+      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+      "source": "Fox News",
+      "published": "2026-12-26T06:00:57+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "UK",
+      "is_new": false,
+      "summary": "Three conservatives laid out sharply different post-midterm paths for Republicans ahead of 2028 in interviews with Fox News Digital. Virginia Beach attorney Tim Anderson argued the GOP must break from Donald Trump and oppose tariffs after voters treated down-ballot races as a referendum on the president."
     },
     {
       "title": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
@@ -51,23 +63,11 @@
       "url": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
       "source": "Daily Caller",
       "published": "2026-12-26T02:05:00+11:00",
-      "slot": "featured:3",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": false,
       "summary": "U.S. regular gasoline averaged $3.35 a gallon on Christmas Day, down about 24 cents from a month ago and 68 cents since early November, AAA data showed. The drop came even as Iran's Revolutionary Guard Navy claimed two more oil tankers struck mines."
-    },
-    {
-      "title": "Unbelievably tragic twist for wrongly accused NYC man killed with kin in crash on way home from jail",
-      "rewrite": "Unbelievably tragic twist for wrongly accused NYC man killed with kin in crash on way home from jail",
-      "url": "https://nypost.com/2026/12/25/us-news/tragic-twist-for-wrongly-accused-nyc-man-killed-with-kin-in-crash-on-way-home-from-jail/",
-      "source": "New York Post",
-      "published": "2026-12-26T07:34:54+11:00",
-      "slot": "featured:4",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "Jordy Lopez, 26, a Brooklyn man wrongly accused of rape, initially survived the fiery upstate New York Thruway crash on his way home from jail after his brother pulled him from the wreck, relatives told The Post. He lost consciousness and died after seeing his mother's body by the roadside; his parents and 31-year-old brother were also killed."
     }
   ],
   "columns": {
@@ -110,16 +110,52 @@
         "summary": "President Donald Trump's effort to reschedule marijuana suffered a legal setback after a DEA administrative judge found the government failed to make its case. The challenge is being led by Patrick Philbin, Trump's former impeachment lawyer."
       },
       {
-        "title": "Inside the Trumps’ Christmas at Mar-a-Lago: golf, glamour and grievances",
-        "rewrite": "Inside the Trumps' Christmas at Mar-a-Lago: golf, glamour and grievances",
-        "url": "https://nypost.com/2026/12/25/us-news/inside-the-trumps-christmas-at-mar-a-lago-golf-glamour-and-grievances/",
-        "source": "New York Post",
-        "published": "2026-12-26T07:36:37+11:00",
+        "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+        "rewrite": "The Hitchhiker's Guide to the stalled defense bill and why Congress can't be recalled to pass it",
+        "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
+        "source": "Fox News",
+        "published": "2026-12-25T10:39:27+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
-        "summary": "The first family is spending the holidays in Palm Beach through early January and will host a black-tie New Year's Eve bash at Mar-a-Lago."
+        "is_new": false,
+        "summary": "Congress failed to pass the annual defense authorization bill for the first time in 65 years after divisions over the conflict in Iran stalled negotiations. Troops are still set to receive a 3% pay raise, while procedural rules prevent lawmakers from being recalled to finish the legislation."
+      },
+      {
+        "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+        "rewrite": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+        "url": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns",
+        "source": "Fox News",
+        "published": "2026-12-25T11:00:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Florida Democratic Rep. Jared Moskowitz warned that President Trump is trying to bait House Democrats into launching an early impeachment push. Moskowitz urged his party not to take the bait and to keep its focus on affordability instead."
+      },
+      {
+        "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+        "rewrite": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+        "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+        "source": "Fox News",
+        "published": "2026-12-25T01:36:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Three teenagers are accused of beating Brooklyn chef Jacky Liang to death in a New York City subway station. Democratic lawmakers are now divided over whether the killing should be prosecuted as a hate crime."
+      },
+      {
+        "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+        "rewrite": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+        "url": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
+        "source": "Fox News",
+        "published": "2026-12-24T22:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "House Democrats have tapped litigator David O'Neil to lead their legal team, signaling plans for investigations, subpoenas and court challenges against the Trump White House."
       },
       {
         "title": "Here’s What’s On The Democrats’ Christmas Wish List For 2027",
@@ -146,6 +182,17 @@
         "summary": "Democratic strategist James Carville praised Marco Rubio as having more political skill than he previously thought, comparing him to 'jello' for his adaptability. Carville also pointed to a potential 2028 Republican primary rivalry between Rubio and Vice President JD Vance."
       },
       {
+        "title": "Trump leads Christmas message with hits on crime, midterms, and immigration",
+        "rewrite": "Trump leads Christmas message with hits on crime, midterms, and immigration",
+        "url": "https://justthenews.com/politics-policy/all-things-trump/trump-leads-christmas-message-hits-crime-midterms-and-immigration",
+        "source": "Just the News",
+        "published": "2026-12-25T11:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
+      },
+      {
         "title": "Hegseth Helps DHS Mullin Accelerate Deportations",
         "rewrite": "Hegseth Helps DHS Mullin Accelerate Deportations",
         "url": "https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/",
@@ -156,30 +203,6 @@
         "section": "US",
         "is_new": false,
         "summary": "Defense Secretary Pete Hegseth is lending military aircraft and personnel to Homeland Security Secretary Markwayne Mullin to speed up federal deportation operations, according to The Hill."
-      },
-      {
-        "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-        "rewrite": "The Hitchhiker's Guide to the stalled defense bill and why Congress can't be recalled to pass it",
-        "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
-        "source": "Fox News",
-        "published": "2026-12-25T10:39:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Congress failed to pass the annual defense authorization bill for the first time in 65 years after divisions over the conflict in Iran stalled negotiations. Troops are still set to receive a 3% pay raise, while procedural rules prevent lawmakers from being recalled to finish the legislation."
-      },
-      {
-        "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
-        "rewrite": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
-        "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
-        "source": "Fox News",
-        "published": "2026-12-25T01:36:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Three teenagers are accused of beating Brooklyn chef Jacky Liang to death in a New York City subway station. Democratic lawmakers are now divided over whether the killing should be prosecuted as a hate crime."
       },
       {
         "title": "Oregon Sheriff Counters Pro-Gun Control Ruling by Handing out 30-Round AR-15 Magazines",
@@ -194,52 +217,17 @@
         "summary": "Sherman County Sheriff James Burgett responded to the Oregon Supreme Court's gun-control ruling by announcing his office will distribute standard-capacity 30-round magazines to concealed handgun license holders this month."
       },
       {
-        "title": "Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35%",
-        "rewrite": "Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35%",
-        "url": "https://www.breitbart.com/politics/2026/12/24/poll-gop-primary-voters-pick-vance-over-rubio-51-to-35/",
-        "source": "Breitbart",
-        "published": "2026-12-25T12:14:16+11:00",
+        "title": "Retailers look to Boxing Day sales for a boost after a tough year",
+        "rewrite": "Retailers look to Boxing Day sales for a boost after a tough year",
+        "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+        "source": "ABC News Australia",
+        "published": "2026-12-26T06:44:17+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "US",
+        "section": "BUSINESS",
         "is_new": false,
-        "summary": "New J.L. Partners polling shows Vice President JD Vance leading Secretary of State Marco Rubio 51% to 35% in a hypothetical 2028 head-to-head matchup among likely Republican primary voters."
-      },
-      {
-        "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-        "rewrite": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-        "url": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns",
-        "source": "Fox News",
-        "published": "2026-12-25T11:00:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Florida Democratic Rep. Jared Moskowitz warned that President Trump is trying to bait House Democrats into launching an early impeachment push. Moskowitz urged his party not to take the bait and to keep its focus on affordability instead."
-      },
-      {
-        "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
-        "rewrite": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
-        "url": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
-        "source": "Fox News",
-        "published": "2026-12-24T22:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "House Democrats have tapped litigator David O'Neil to lead their legal team, signaling plans for investigations, subpoenas and court challenges against the Trump White House."
-      },
-      {
-        "title": "Law Professor: Democrat-Run States Should Negotiate a 'National Divorce' from America",
-        "rewrite": "Law Professor: Democrat-Run States Should Negotiate a 'National Divorce' from America",
-        "url": "https://www.breitbart.com/politics/2026/12/24/law-professor-democrat-run-states-should-negotiate-a-national-divorce-from-america/",
-        "source": "Breitbart",
-        "published": "2026-12-25T02:07:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A Boston College law professor is arguing that Democrat-run states should negotiate secession from the United States, even after Democrats swept November's midterm elections."
+        "image": "https://live-production.wcms.abc-cdn.net.au/463b8291d8f399a17c3fdab282920666?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=23&width=862&height=485&imformat=generic",
+        "summary": "The Australian Retail Council forecasts $1.64 billion will go through tills across the country during Boxing Day sales. Retailers are hoping for a post-Christmas lift after a year marked by major collapses, including David Jones, and rising data breaches."
       },
       {
         "title": "Giant airship company goes into administration",
@@ -251,7 +239,6 @@
         "urgent": false,
         "section": "BUSINESS",
         "is_new": false,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
         "summary": "Bedford-based Hybrid Air Vehicles, the company behind the world's largest hybrid aircraft Airlander, has entered administration nearly 20 years after its founding. The firm said it failed to secure the funding needed to move the airship into production."
       },
       {
@@ -275,23 +262,22 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Private clinics delivering NHS-funded ADHD assessments have pushed annual earnings past £500 million, with profits more than doubling each year amid warnings of a 'Wild West' sector."
       }
     ],
     "center": [
       {
-        "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends",
-        "rewrite": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends",
-        "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T11:49:11+11:00",
+        "title": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
+        "rewrite": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
+        "url": "https://www.breitbart.com/middle-east/2026/12/24/hezbollah-suspends-protests-against-lebanese-government-christmas/",
+        "source": "Breitbart",
+        "published": "2026-12-25T03:01:20+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/789d7265b82335a615d318fc80516117?impolicy=wcms_watermark_news&cropH=2531&cropW=4500&xPos=0&yPos=235&width=862&height=485&imformat=generic",
-        "summary": "Kyiv Mayor Vitali Klitschko urged residents into shelters on Saturday after missiles hit the Ukrainian capital roughly an hour after the 48-hour Christmas ceasefire expired at midnight local time. AFP reporters heard an incoming missile alert and at least two explosions after Moscow rebuffed Kyiv's call to extend the truce."
+        "is_new": false,
+        "summary": "The Iran-backed militant group Hezbollah announced it is temporarily suspending its street-blocking demonstrations against the Lebanese government for the Christmas holiday."
       },
       {
         "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
@@ -318,28 +304,16 @@
         "summary": "Pope Leo XIV prayed for 'the peace of Christmas' worldwide as Ukraine and Russia's 48-hour holiday ceasefire largely held despite accusations of violations from both sides. The pontiff has repeatedly appealed for an end to conflicts in Ukraine, Gaza and Iran."
       },
       {
-        "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-        "rewrite": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-        "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
-        "source": "Fox News",
-        "published": "2026-12-26T10:15:50+11:00",
+        "title": "Object shot down likely a Russian cruise missile, Finland says",
+        "rewrite": "Object shot down likely a Russian cruise missile, Finland says",
+        "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+        "source": "ABC News Australia",
+        "published": "2026-12-26T15:35:16+11:00",
         "slot": "column",
-        "urgent": false,
+        "urgent": true,
         "section": "WORLD",
         "is_new": true,
-        "summary": "Trinidad and Tobago is withdrawing its diplomats from Havana and immediately downgrading more than 50 years of diplomatic ties with Cuba. The move comes as President Donald Trump weighs potential U.S. military action in Cuba amid mounting regional tensions."
-      },
-      {
-        "title": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual abuse until they become 'Russian'",
-        "rewrite": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual...",
-        "url": "https://www.dailymail.com/news/article-16377467/Ukrainians-kidnapped-Putin-child-snatchers-sadistic-physical-sexual-abuse.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-26T11:07:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Moscow has forcibly transferred at least 38,601 Ukrainian children to Russia and occupied Crimea since the war began, according to the report detailing physical and sexual abuse aimed at Russifying them."
+        "summary": "Finland said Friday an object shot down by the Finnish Air Force in central Finland's airspace two days earlier was \"highly likely\" a Russian cruise missile. It is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine."
       },
       {
         "title": "Israel’s Security Agency Warns Iran Seeks to ‘Instigate Violent Acts’ Amid Anti-Government Protests",
@@ -366,90 +340,114 @@
         "summary": "Iran-backed Shiite militias in Iraq are defying Baghdad's orders to disarm, joining Tehran's other regional paramilitary proxies—Hamas in Gaza, Hezbollah in Lebanon, and Yemen's Houthis—in refusing local government demands to lay down arms."
       },
       {
-        "title": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
-        "rewrite": "Hezbollah Suspends Protests Against Lebanese Government for Christmas",
-        "url": "https://www.breitbart.com/middle-east/2026/12/24/hezbollah-suspends-protests-against-lebanese-government-christmas/",
-        "source": "Breitbart",
-        "published": "2026-12-25T03:01:20+11:00",
+        "title": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual abuse until they become 'Russian'",
+        "rewrite": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual...",
+        "url": "https://www.dailymail.com/news/article-16377467/Ukrainians-kidnapped-Putin-child-snatchers-sadistic-physical-sexual-abuse.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-26T12:30:15+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "summary": "The Iran-backed militant group Hezbollah announced it is temporarily suspending its street-blocking demonstrations against the Lebanese government for the Christmas holiday."
+        "summary": "Moscow has forcibly transferred at least 38,601 Ukrainian children to Russia and occupied Crimea since the war began, according to the report detailing physical and sexual abuse aimed at Russifying them."
       },
       {
-        "title": "Late morning surge to Boxing Day sales as retailers look for boost",
-        "rewrite": "Late morning surge to Boxing Day sales as retailers look for boost",
-        "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T06:44:17+11:00",
+        "title": "Japan's defence minister admits communication failures in soldier's death",
+        "rewrite": "Japan's defence minister admits communication failures in soldier's death",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+        "source": "BBC News",
+        "published": "2026-12-26T16:10:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
+        "section": "WORLD",
         "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/c7348e3f07e41ae4b545619c7fc3a0e0?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=271&width=862&height=485&imformat=generic",
-        "summary": "The Australian Retail Council forecasts $1.64 billion will go through tills across the country during Boxing Day sales. Retailers are hoping for a post-Christmas lift after a year marked by major collapses, including David Jones, and rising data breaches."
+        "summary": "Japan's defence minister acknowledged communication failures surrounding the case of a young soldier who was allegedly beaten to death during a training session, an incident that has shocked the country."
       },
       {
-        "title": "Live: Rain stops play after NZ's double strike puts Aussies under pressure",
-        "rewrite": "Live: Rain stops play after NZ's double strike puts Aussies under pressure",
-        "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T09:51:52+11:00",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "rewrite": "Rescuers search for survivors after deadly Ecuador landslides",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+        "source": "BBC News",
+        "published": "2026-12-26T14:50:18+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
+        "section": "WORLD",
         "is_new": true,
-        "summary": "Rain halted play on day one of the Boxing Day Test between Australia and New Zealand at the MCG after New Zealand struck twice early. Australian batters Jake Weatherald and Jack Clayton both fell cheaply to put the hosts under pressure."
+        "summary": "At least 17 people have been killed in Ecuador's Esmeraldas province after torrential rain triggered deadly landslides, according to the government, as rescue teams search for survivors."
       },
       {
-        "title": "Clean-up underway after wild Christmas Day weather, 1,700 SES calls",
-        "rewrite": "Clean-up underway after wild Christmas Day weather, 1,700 SES calls",
-        "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T08:24:17+11:00",
+        "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+        "rewrite": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+        "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+        "source": "Fox News",
+        "published": "2026-12-26T10:15:50+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": true,
-        "summary": "The NSW State Emergency Service fielded 1,700 calls for help and carried out 52 flood rescues, mostly in the Newcastle region, after destructive winds and heavy rain battered the state on Christmas Day. Crews remain on alert with more severe weather forecast for Boxing Day."
-      },
-      {
-        "title": "Australia's housing crisis pushes would-be home owners overseas",
-        "rewrite": "Australia's housing crisis pushes would-be home owners overseas",
-        "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T05:50:31+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
+        "section": "WORLD",
         "is_new": false,
-        "summary": "Priced out of Australia's housing market, some younger Australians are looking overseas for more affordable homes, including Adelaide sisters Elly and Imogen Domin who are documenting their search in Italy. A community housing provider warned the trend could spark a broader exodus of young people."
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg",
+        "summary": "Trinidad and Tobago is withdrawing its diplomats from Havana and immediately downgrading more than 50 years of diplomatic ties with Cuba. The move comes as President Donald Trump weighs potential U.S. military action in Cuba amid mounting regional tensions."
       },
       {
-        "title": "Trail runners under fire over impact on Perth bushland",
-        "rewrite": "Trail runners under fire over impact on Perth bushland",
-        "url": "https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564",
+        "title": "Electrolux says credit card-skimming code affected its websites since September",
+        "rewrite": "Electrolux says credit card-skimming code affected its websites since September",
+        "url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
         "source": "ABC News Australia",
-        "published": "2026-12-26T11:08:49+11:00",
+        "published": "2026-12-26T16:45:50+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/a42a2f0aa4e82f8299db290c8dd84286?impolicy=wcms_watermark_news&cropH=867&cropW=1542&xPos=607&yPos=112&width=862&height=485&imformat=generic",
+        "summary": "Electrolux Group said malicious code designed to steal customer credit card details affected five brand websites—Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux—from Sept. 1 to Dec. 25. The sites are operating normally again, while investigations continue into how many customers were affected."
+      },
+      {
+        "title": "Hitting the road or grabbing a flight this summer break? Here's what to expect",
+        "rewrite": "Hitting the road or grabbing a flight this summer break? Here's what to expect",
+        "url": "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146",
+        "source": "ABC News Australia",
+        "published": "2026-12-26T15:39:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true
+      },
+      {
+        "title": "Quick hits: The no-ball that never was and an MCG slip 'n' slide",
+        "rewrite": "Quick hits: The no-ball that never was and an MCG slip 'n' slide",
+        "url": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+        "source": "ABC News Australia",
+        "published": "2026-12-26T17:36:07+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": true,
-        "summary": "A Perth trail running group says it fears being decimated amid criticism that its runs through Manning Park are damaging threatened bushland in the city's southern suburbs."
+        "summary": "Day one of the Australia–New Zealand Boxing Day Test at the MCG saw divided opinions over a line-ball no-ball decision that went New Zealand's way, along with a pitch invader who interrupted play on a frustrating day."
       },
       {
-        "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
-        "rewrite": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
-        "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+        "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
+        "rewrite": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
+        "url": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
         "source": "ABC News Australia",
-        "published": "2026-12-26T09:52:10+11:00",
+        "published": "2026-12-26T17:31:02+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/b4866280b9f0417126a5ed4194606208?impolicy=wcms_watermark_news&cropH=608&cropW=1080&xPos=0&yPos=671&width=862&height=485&imformat=generic",
-        "summary": "Organisers cancelled the Melbourne to Hobart Westcoaster Yacht Race for the first time in its 54-year history due to dangerous weather off Tasmania's west coast. Officials are assessing whether an alternate course down Tasmania's east coast is viable."
+        "image": "https://live-production.wcms.abc-cdn.net.au/5fd29053358153d95002805aac51b2be?impolicy=wcms_watermark_news&cropH=540&cropW=960&xPos=0&yPos=237&width=862&height=485&imformat=generic",
+        "summary": "An online fundraiser has identified 20-year-old international student Shehbaz Singh as the man who drowned at Gunnamatta Beach on Victoria's Mornington Peninsula on Tuesday. Hundreds have donated to help his parents cover student loans and repatriate his body, while a 21-year-old man remains missing."
+      },
+      {
+        "title": "Melbourne to Hobart yacht race course re-routed",
+        "rewrite": "Melbourne to Hobart yacht race course re-routed",
+        "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050",
+        "source": "ABC News Australia",
+        "published": "2026-12-26T16:32:01+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Organisers reversed an earlier cancellation and re-routed the Melbourne to Hobart Westcoaster yacht race down Tasmania's east coast around Tasman Island."
       },
       {
         "title": "P-plater cops $1878 bill as car impounded after reaching 196km/h on Victorian highway",
@@ -460,7 +458,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "An 18-year-old P-plate driver had his car impounded and was hit with an $1,878 bill after police caught him travelling at 196km/h on a Victorian highway on Christmas afternoon."
       },
       {
@@ -472,81 +470,24 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Severe weather warnings for heavy rain, damaging winds and potential flash flooding remain in place across parts of Victoria and NSW following a cold, wet Christmas Day."
-      },
-      {
-        "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-        "rewrite": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-        "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-        "source": "Eurogamer",
-        "published": "2026-12-24T23:40:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true,
-        "image": "https://assetsio.gnwcdn.com/brotato1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-        "summary": "AI-powered malware attacks have compromised the Steam Workshop page for indie top-down shooter Brotato and the retro ROM archive Vimm's Lair as 2026 winds down."
-      },
-      {
-        "title": "Sugar Lies for Switch launches April 28, 2027",
-        "rewrite": "Sugar Lies for Switch launches April 28, 2027",
-        "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027",
-        "source": "Gematsu",
-        "published": "2026-12-25T20:00:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true
-      },
-      {
-        "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-        "rewrite": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-        "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-        "source": "PC Gamer",
-        "published": "2026-12-25T09:17:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": false
-      },
-      {
-        "title": "Zeverland launches in Early Access on February 17, 2027",
-        "rewrite": "Zeverland launches in Early Access on February 17, 2027",
-        "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
-        "source": "Gematsu",
-        "published": "2026-12-25T00:35:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true
-      },
-      {
-        "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-        "rewrite": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-        "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-        "source": "Eurogamer",
-        "published": "2026-12-24T21:00:50+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true,
-        "summary": "Pearl Abyss CEO Heo Jin-young confirmed open-world RPG Crimson Desert is heading to Nintendo Switch 2 and announced the studio's next project will be a new MMO set in the Desert franchise."
-      },
-      {
-        "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-        "rewrite": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-        "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-        "source": "Eurogamer",
-        "published": "2026-12-24T20:55:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true,
-        "summary": "Fortnite players have begun receiving V-Buck refunds under Epic Games' legal settlement with the U.S. Federal Trade Commission over alleged dark-pattern billing practices."
       }
     ],
     "right": [
+      {
+        "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+        "rewrite": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+        "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+        "source": "Fox News",
+        "published": "2026-12-26T12:43:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/scotland-christmas-carols-school-assemblies.jpg",
+        "summary": "Christian Concern warned that draft Scottish government school guidance on religious observance could push traditional hymns such as \"Silent Night\" and \"O Come All Ye Faithful\" out of school assemblies. The government opened a public consultation on the proposed rules running through January."
+      },
       {
         "title": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over Ukraine",
         "rewrite": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over...",
@@ -556,45 +497,20 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
-        "image": "https://www.gbnews.com/media-library/vladimir-putin-andy-burnham.png?id=69010736&width=1200&height=600&coordinates=0%2C0%2C0%2C120",
+        "is_new": false,
         "summary": "Russian President Vladimir Putin dismissed the notion of 'Ukrainian territory' in a fiery Christmas broadside aimed at Greater Manchester Mayor Andy Burnham after Burnham publicly challenged him over the war."
       },
       {
-        "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-        "rewrite": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-        "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
-        "source": "BBC News",
-        "published": "2026-12-26T11:07:34+11:00",
+        "title": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs bloodbath in 2027",
+        "rewrite": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs...",
+        "url": "https://www.gbnews.com/politics/labour-sputtering-economic-performance",
+        "source": "GB News",
+        "published": "2026-12-26T14:33:57+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "summary": "A UK ticket holder won the £44.8 million Christmas Day EuroMillions jackpot, becoming the fourth British EuroMillions jackpot winner in 2026."
-      },
-      {
-        "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-        "rewrite": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
-        "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
-        "source": "BBC News",
-        "published": "2026-12-26T10:50:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Boxing Day UK newspaper front pages led with King Charles's Christmas address warning about rapid advances in AI alongside missed NHS cancer waiting-time targets."
-      },
-      {
-        "title": "Strictly Come Dancing crowns its Christmas champions",
-        "rewrite": "Strictly Come Dancing crowns its Christmas champions",
-        "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-        "source": "BBC News",
-        "published": "2026-12-26T05:38:38+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Six returning celebrity contestants competed in the Strictly Come Dancing Christmas special, with judges and the studio audience crowning the holiday champions."
+        "summary": "Analysis by the Centre for Economics and Business Research (CEBR) forecasts UK GDP growth will fall to 1.2% in 2027 under Labour, warning of rising household bills and wider job losses next year."
       },
       {
         "title": "Labour is waging a war on the very things that make Christmas special",
@@ -609,6 +525,18 @@
         "summary": "Britain's Shadow Housing Secretary argues in a GB News column that Labour policies affecting brass bands, church repairs, seasonal jobs and office parties are undermining traditional Christmas life."
       },
       {
+        "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+        "rewrite": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+        "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
+        "source": "New York Post",
+        "published": "2026-12-26T09:36:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": false,
+        "summary": "Outgoing Rep. Jasmine Crockett (D-Texas) is leaving Congress with its best-performing stock portfolio of 2026, while last year's top Democratic trader, Rep. Tom Suozzi, sold off shares after a losing year."
+      },
+      {
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "rewrite": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
@@ -617,32 +545,8 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Onchain analysis estimates Launchnodes validators holding $289 million in Ether stopped performing duties two days before Lido disclosed the security breach, prompting the operator to exit Ethereum validators."
-      },
-      {
-        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-        "rewrite": "Coinbase confirms exploit on Christmas, says user funds safe",
-        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-        "source": "Cointelegraph",
-        "published": "2026-12-26T00:31:41+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Coinbase confirmed a deposit-processing bug on Christmas Day allowed attackers to steal corporate cash, though the exchange said its core systems and customer accounts were not accessed and user funds remain safe."
-      },
-      {
-        "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-        "rewrite": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-        "source": "Cointelegraph",
-        "published": "2026-12-25T20:42:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Bitcoin reached $50,000 on Christmas Day—its highest level since December 10—as a holiday rally held, though analysts noted a potential 'death cross' in January could signal renewed weakness."
       },
       {
         "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -653,32 +557,8 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
-        "summary": "U.S. spot Bitcoin ETFs attracted $282 million in inflows on Christmas Eve, reversing earlier weekly redemptions. The surge left the funds with $7.6 million in net inflows for the holiday-shortened week after nearly $294 million exited on Monday and Tuesday."
-      },
-      {
-        "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
-        "rewrite": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
-        "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
-        "source": "New York Post",
-        "published": "2026-12-26T09:36:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
-        "summary": "Outgoing Rep. Jasmine Crockett (D-Texas) is leaving Congress with its best-performing stock portfolio of 2026, while last year's top Democratic trader, Rep. Tom Suozzi, sold off shares after a losing year."
-      },
-      {
-        "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
-        "rewrite": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
-        "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
-        "source": "CNBC",
-        "published": "2026-12-25T02:05:11+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
         "is_new": false,
-        "summary": "CNBC's Kelly Evans highlights Williams-Sonoma as a standout long-term capital return story among retail stocks. Investors say they are sticking with the company despite a down year for the shares."
+        "summary": "U.S. spot Bitcoin ETFs attracted $282 million in inflows on Christmas Eve, reversing earlier weekly redemptions. The surge left the funds with $7.6 million in net inflows for the holiday-shortened week after nearly $294 million exited on Monday and Tuesday."
       },
       {
         "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
@@ -689,33 +569,9 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hossein-Mohebbi.jpg",
         "summary": "IRGC spokesperson Brigadier General Hossein Mohebbi said at a Tehran press conference Friday that Iran would turn U.S. artificial intelligence infrastructure across the Middle East 'into ashes' if hostilities resume."
-      },
-      {
-        "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
-        "rewrite": "Pope Leo asks world to 'wake up' about AI during Christmas address",
-        "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
-        "source": "Washington Examiner",
-        "published": "2026-12-26T05:50:06+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Pope Leo XIV urged the world to 'wake up' to the risks of artificial intelligence during his Christmas Day address, saying the holiday 'demands an awakening of our conscience' amid extraordinary technological advances."
-      },
-      {
-        "title": "Jensen Huang's Christmas Message to Nvidia Employees Doubles Down on Open Weight AI, Promises Stronger Controls",
-        "rewrite": "Jensen Huang's Christmas Message to Nvidia Employees Doubles Down on Open Weight AI, Promises Stronger...",
-        "url": "https://www.breitbart.com/tech/2026/12/24/jensen-huangs-christmas-message-to-nvidia-employees-doubles-down-on-open-weight-ai-promises-stronger-controls/",
-        "source": "Breitbart",
-        "published": "2026-12-25T02:16:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "In a Christmas email to staff, Nvidia CEO Jensen Huang apologized again for personal conduct linked to his brief ouster and reinstatement. He promised new board oversight and tighter export controls while reaffirming support for open-weight AI models as Nvidia shares remain well below their October peak."
       },
       {
         "title": "Microsoft CEO Satya Nadella Warns AI Tilts Cybersecurity Battle in Criminals' Favor",
@@ -730,28 +586,40 @@
         "summary": "Responding to JPMorgan CEO Jamie Dimon on X and LinkedIn, Microsoft CEO Satya Nadella warned that AI makes cyberattacks cheaper to launch and far costlier to defend against, asking whether rapid AI advances are 'breaking more things than we're building.'"
       },
       {
-        "title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
-        "rewrite": "China threatens to retaliate as Trump says he will sign chip restriction bill",
-        "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+        "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+        "rewrite": "Pope Leo asks world to 'wake up' about AI during Christmas address",
+        "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
         "source": "Washington Examiner",
-        "published": "2026-12-26T02:44:47+11:00",
+        "published": "2026-12-26T05:50:06+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": false,
-        "summary": "Beijing is threatening retaliation after President Donald Trump said Thursday evening he will sign legislation restricting China's access to advanced AI chips and chip-making equipment. The move follows scrutiny of Nvidia's dealings with China and raises the risk of renewed U.S.-China trade tensions."
+        "summary": "Pope Leo XIV urged the world to 'wake up' to the risks of artificial intelligence during his Christmas Day address, saying the holiday 'demands an awakening of our conscience' amid extraordinary technological advances."
       },
       {
-        "title": "'Doomsday' Ties With 'Brand New Day' As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; 'Jumanji' Leads Previews",
-        "rewrite": "'Doomsday' Ties With 'Brand New Day' As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; 'Jumanji' Leads Previews",
-        "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-        "source": "Deadline",
-        "published": "2026-12-26T03:38:00+11:00",
+        "title": "German voice actors fear being dubbed out of existence by AI",
+        "rewrite": "German voice actors fear being dubbed out of existence by AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+        "source": "BBC News",
+        "published": "2026-12-26T11:15:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Hundreds of German dubbing actors have objected for months to a contract they fear could ultimately allow studios to replace their voices with AI."
+      },
+      {
+        "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+        "rewrite": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: \"I'm Not the Same as When I Left\"",
+        "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
+        "source": "Hollywood Reporter",
+        "published": "2026-12-26T15:25:15+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Disney/Marvel's 'Avengers: Doomsday' earned an estimated $24.7 million on Christmas Eve—the second-best Christmas Eve gross on record—tying 'Spider-Man: Brand New Day' as the fastest film to reach $500 million domestically, while 'Jumanji' led holiday previews."
+        "summary": "Real Housewives of Beverly Hills star and former Netflix CMO Bozoma Saint John shared a Christmas Eve update after returning to Los Angeles following a three-story fall during her honeymoon."
       },
       {
         "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -767,57 +635,100 @@
         "summary": "The first two episodes of the new Harry Potter TV series, adapting 'The Philosopher's Stone,' premiered simultaneously to enthusiastic fans who called it a 'wonderful adaptation' and 'darker and funnier' than the book. TV critics were more divided, with one saying it lacked the magic of the films."
       },
       {
-        "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-        "rewrite": "J.K. Rowling Says Her Family Gave HBO's 'New Harry Potter' Series a 10/10: 'This Time, We Did It Right'",
-        "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+        "title": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
+        "rewrite": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
+        "url": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
+        "source": "Daily Wire",
+        "published": "2026-12-25T20:16:45+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Qatari investors back the company that acquired control of indie studio Neon, which is co-distributing the Gaza documentary \"NAZA,\" according to a report by Sharon Waxman for TheWrap."
+      },
+      {
+        "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+        "rewrite": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: 'A Hole in Our Hearts That Will Never Be...",
+        "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
         "source": "Variety",
-        "published": "2026-12-26T09:18:41+11:00",
+        "published": "2026-12-26T09:40:42+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Harry Potter creator J.K. Rowling praised HBO's new TV adaptation on Christmas Day, saying her family rated it 10/10 and appearing to shade the original film series by writing, 'This time, we did it right.'"
+        "summary": "Savannah Guthrie shared a Christmas Eve Instagram tribute to her mother Nancy, writing on Dec. 24: \"A hole in our hearts that will never be filled — this day and every day. Bring her home.\""
       },
       {
-        "title": "Ted Grossman Dies: Stuntman, Actor In 'Jaws,' Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-        "rewrite": "Ted Grossman Dies: Stuntman, Actor In 'Jaws,' Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-        "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
-        "source": "Deadline",
-        "published": "2026-12-26T08:33:15+11:00",
+        "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+        "rewrite": "Scott Eastwood Thanks Fans for 'Love and Support' Following Dad Clint's Death: 'Our Family Can Feel It'",
+        "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+        "source": "Variety",
+        "published": "2026-12-26T03:36:57+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Veteran Hollywood stuntman and actor Ted Grossman, a frequent Steven Spielberg collaborator whose credits included 'Jaws,' the 'Indiana Jones' films and 'Return of the Jedi,' has died at age 95, his nephew told TMZ."
+        "summary": "Scott Eastwood spoke publicly for the first time since his father, actor and director Clint Eastwood, died Tuesday at age 96, posting an Instagram tribute with a childhood photo thanking fans for their support."
       },
       {
-        "title": "Robert Downey Jr. Shares Doctor Doom's Christmas List, Which May Hint At Superheroes Set To Join 'Secret Wars'",
-        "rewrite": "Robert Downey Jr. Shares Doctor Doom's Christmas List, Which May Hint At Superheroes Set To Join 'Secret Wars'",
-        "url": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
-        "source": "Deadline",
-        "published": "2026-12-26T09:41:04+11:00",
+        "title": "Japanese game creators discuss 2027 ambitions",
+        "rewrite": "Japanese game creators discuss 2027 ambitions",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+        "source": "Gematsu",
+        "published": "2026-12-26T12:27:49+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "ENTERTAINMENT",
+        "section": "GAMING",
         "is_new": true,
-        "summary": "Robert Downey Jr. posted an Instagram image of 'Victor's Xmas List' in character as Doctor Doom, sparking speculation over which Marvel superheroes on the list will appear in 'Avengers: Secret Wars.'"
+        "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators outlining their plans and ambitions for the coming year."
+      },
+      {
+        "title": "Melty Blood: Type Lumina shipments and digital sales top 800,000",
+        "rewrite": "Melty Blood: Type Lumina shipments and digital sales top 800,000",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+        "source": "Gematsu",
+        "published": "2026-12-26T15:29:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true
+      },
+      {
+        "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+        "rewrite": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+        "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+        "source": "PC Gamer",
+        "published": "2026-12-26T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/MQA4eqc5GqrxhkqxKbWsca-1920-80.jpg"
+      },
+      {
+        "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+        "rewrite": "In 2026 AI reached its no ethical consumption under capitalism moment",
+        "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+        "source": "PC Gamer",
+        "published": "2026-12-26T03:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true
       }
     ]
   },
-  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
-  "image_source_url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+  "image_url": "https://www.gbnews.com/media-library/donald-trump.jpg?id=69008025&width=1200&height=600&coordinates=0%2C0%2C0%2C904",
+  "image_source_url": "https://www.gbnews.com/politics/us/donald-trump-iran-war-christmas-message",
   "counts": {
-    "total": 65,
+    "total": 58,
     "featured": 4,
     "columns": {
       "left": 16,
-      "center": 20,
-      "right": 27
+      "center": 17,
+      "right": 20
     },
     "feeds_ok": 49,
-    "feeds_failed": 7,
-    "left": 17,
-    "center": 22,
-    "right": 21
+    "feeds_failed": 7
   }
 }

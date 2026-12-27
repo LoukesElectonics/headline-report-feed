@@ -2,88 +2,111 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Sunday, 27 December 2026",
-    "display": "Sunday, December 27, 2026  5:57 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-27T05:57:05.174553+11:00",
-    "time": "5:57 AM AEDT",
+    "display": "Sunday, December 27, 2026  12:02 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-27T12:02:26.014051+11:00",
+    "time": "12:02 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Zelensky condemns Putin for 'despicable' Russia strike on Kyiv 'less than an hour' after Christmas ceasefire ended: Ukrainian leader says Moscow used 11 ballistic missiles and dozens of drones",
-    "rewrite": "Zelensky condemns Putin for 'despicable' Russia strike on Kyiv 'less than an hour' after Christmas...",
-    "url": "https://www.dailymail.com/news/article-16394569/Russia-strikes-Ukraine-hour-Christmas-ceasefire.html?ns_campaign=1490",
+    "title": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief ceasefire ends - and warns Vladimir Putin is stockpiling missiles for new 'massive attack'",
+    "rewrite": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief...",
+    "url": "https://www.dailymail.com/news/article-16395309/Volodymyr-Zelensky-Russia-ballistics-North-Korea-Vladimir-Putin-missiles-new-massive-attack.html?ns_campaign=1490",
     "source": "Daily Mail",
-    "published": "2026-12-27T03:56:12+11:00",
+    "published": "2026-12-27T08:15:20+11:00",
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
     "is_new": true,
-    "summary": "At least one person was killed and a dozen others injured after explosions hit Kyiv around midnight, disrupting the capital's water supply. President Volodymyr Zelensky said Vladimir Putin rejected efforts to extend the White House-brokered Christmas truce and launched 11 ballistic missiles and dozens of jet-powered drones targeting energy infrastructure and Dnipro River bridges."
+    "summary": "Zelensky says Russia used North Korean-made ballistic missiles as the Christmas ceasefire ended. A Boxing Day strike on Kyiv power plants with 11 ballistic missiles and dozens of drones left at least 3,000 apartments without heating, and he warned Putin is stockpiling missiles for a new massive attack."
   },
   "featured": [
-    {
-      "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
-      "rewrite": "Beyond Trump: How conservatives are defining the GOP's roadmap back to power",
-      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
-      "source": "Fox News",
-      "published": "2026-12-26T06:00:57+11:00",
-      "slot": "featured:1",
-      "urgent": false,
-      "section": "UK",
-      "is_new": false,
-      "summary": "Three conservatives laid out sharply different post-midterm paths for Republicans ahead of 2028 in interviews with Fox News Digital. Virginia Beach attorney Tim Anderson argued the GOP must break from Donald Trump and oppose tariffs after voters treated down-ballot races as a referendum on the president."
-    },
-    {
-      "title": "Donald Trump warns Iran ‘won’t be around very long’ in chilling Christmas threat",
-      "rewrite": "Donald Trump warns Iran 'won't be around very long' in chilling Christmas threat",
-      "url": "https://www.gbnews.com/politics/us/donald-trump-iran-war-christmas-message",
-      "source": "GB News",
-      "published": "2026-12-25T18:28:02+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": false,
-      "summary": "President Donald Trump warned Iran 'won't be around very long' during Christmas remarks while taking calls for the NORAD Santa tracker, admitting it was a 'terrible thing to say at Christmastime.' Trump touted U.S. leverage in the conflict, saying America controls Iran's oil and the Strait of Hormuz."
-    },
     {
       "title": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
       "rewrite": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
       "url": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
       "source": "Daily Caller",
       "published": "2026-12-26T02:05:00+11:00",
-      "slot": "featured:3",
+      "slot": "featured:1",
       "urgent": false,
       "section": "WORLD",
       "is_new": false,
       "summary": "U.S. regular gasoline averaged $3.35 a gallon on Christmas Day, down about 24 cents from a month ago and 68 cents since early November, AAA data showed. The drop came even as Iran's Revolutionary Guard Navy claimed two more oil tankers struck mines."
     },
     {
-      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-      "rewrite": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-      "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo",
-      "source": "BBC News",
-      "published": "2026-12-27T03:57:16+11:00",
+      "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+      "rewrite": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+      "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+      "source": "Fox News",
+      "published": "2026-12-27T10:27:44+11:00",
+      "slot": "featured:2",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "Rep. Robert Garcia, D-Calif., said Cuba poses no immediate threat to the US and a war would be illegal and unconstitutional. He urged Congress to pass a war powers resolution and end the embargo, after a US Navy warship was spotted off Cuba on Christmas Eve."
+    },
+    {
+      "title": "Spencer Pratt says Mamdani’s Christmas Day speech highlighted ‘cheap socialist points’",
+      "rewrite": "Spencer Pratt says Mamdani's Christmas Day speech highlighted 'cheap socialist points'",
+      "url": "https://nypost.com/2026/12/26/us-news/spencer-pratt-says-mamdanis-christmas-day-speech-highlighted-cheap-socialist-points/",
+      "source": "New York Post",
+      "published": "2026-12-27T09:24:08+11:00",
+      "slot": "featured:3",
+      "urgent": false,
+      "section": "US",
+      "is_new": true,
+      "summary": "Former reality star Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score 'cheap socialist points' with his Christmas Day message. In a post on X, Pratt said Christmas is about honouring God, not socialism or New York."
+    },
+    {
+      "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+      "rewrite": "Beyond Trump: How conservatives are defining the GOP's roadmap back to power",
+      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+      "source": "Fox News",
+      "published": "2026-12-26T06:00:57+11:00",
       "slot": "featured:4",
       "urgent": false,
-      "section": "UK",
-      "is_new": true,
-      "summary": "The Scottish Fire and Rescue Service sent two appliances to BAE Systems' Scotstoun shipyard on the River Clyde just after 9:30 a.m. following reports of flooding inside the Type 26 frigate. BAE Systems said it was working with fire crews to pump out the water and confirmed all personnel were safe and accounted for."
+      "section": "US",
+      "is_new": false,
+      "summary": "Three conservatives laid out sharply different post-midterm paths for Republicans ahead of 2028 in interviews with Fox News Digital. Virginia Beach attorney Tim Anderson argued the GOP must break from Donald Trump and oppose tariffs after voters treated down-ballot races as a referendum on the president."
     }
   ],
   "columns": {
     "left": [
       {
-        "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
-        "rewrite": "Spencer Pratt calls out Mamdani over Christmas Day message: 'cheap socialist points'",
-        "url": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
-        "source": "Fox News",
-        "published": "2026-12-27T02:50:20+11:00",
+        "title": "Muslim Mayor Mamdani attends Midnight Mass at iconic St. Patrick’s Cathedral in NYC",
+        "rewrite": "Muslim Mayor Mamdani attends Midnight Mass at iconic St. Patrick's Cathedral in NYC",
+        "url": "https://thepostmillennial.com/news/muslim-mayor-mamdani-attends-midnight-mass-at-iconic-st-patrick-s-cathedral-in-nyc",
+        "source": "The Post Millennial",
+        "published": "2026-12-27T05:56:19+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/spencer-pratt-amfest-1.jpg",
-        "summary": "Entrepreneur and former reality TV star Spencer Pratt accused New York City Mayor Zohran Mamdani of using Christmas Day to push socialist messaging. Mamdani's office did not immediately respond to the criticism."
+        "image": "https://cdn.sanity.io/images/v3d3jm0s/production/65806fbb29ff4c52e6190d0e8f453be0c47df8ff-1000x500.jpg",
+        "summary": "Zohran Mamdani, New York's first Muslim mayor, attended Christmas Eve Mass at St. Patrick's Cathedral, following a tradition of several predecessors. The Mass was led by Cardinal-designate Ronald Hicks, the new Archbishop of New York."
+      },
+      {
+        "title": "NY Dem state Sen. Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+        "rewrite": "NY Dem state Sen. Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+        "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+        "source": "Fox News",
+        "published": "2026-12-27T11:30:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A Manhattan Supreme Court suit alleges Sen. Cordell Cleare owes $56,500 in back rent on a $583 rent-stabilized Harlem apartment dating to 2018, and has denied the landlord access to the unit."
+      },
+      {
+        "title": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
+        "rewrite": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
+        "url": "https://thepostmillennial.com/news/nyc-medical-examiner-rules-brooklyn-subway-beating-a-homicide-making-11-total-in-2026",
+        "source": "The Post Millennial",
+        "published": "2026-12-27T08:28:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true
       },
       {
         "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
@@ -94,44 +117,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "U.S. Ambassador to the UN Mike Waltz described Cuba's government as more isolated than ever as bilateral tensions rise. His remarks came after a U.S. Navy warship was spotted operating off Cuba on Christmas Eve."
       },
       {
-        "title": "NYC pol moves to stop Mamdani’s sneaky contracts after Post exposé — as secret deals continue to pile up",
-        "rewrite": "NYC pol moves to stop Mamdani's sneaky contracts after Post exposé — as secret deals continue to pile up",
-        "url": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-audit-pushes-bill-after-post-exposes-27m-in-shady-mamdani-contracts/",
-        "source": "New York Post",
-        "published": "2026-12-27T05:50:51+11:00",
+        "title": "A Year in Mamdani's New York",
+        "rewrite": "A Year in Mamdani's New York",
+        "url": "https://www.realclearpolitics.com/local-elections/links/a-year-in-mamdanis-new-york-2026-12-26",
+        "source": "RealClearPolitics",
+        "published": "2026-12-27T00:35:08+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "A New York City councilman is drafting legislation and seeking a comptroller audit after a New York Post report found the Mamdani administration awarded at least $27 million in contracts to political allies while giving the public only hours to comment."
-      },
-      {
-        "title": "Masked shoplifter hits same Queens Starbucks three times in a week with no repercussions: ‘Life in a Democratic city’",
-        "rewrite": "Masked shoplifter hits same Queens Starbucks three times in a week with no repercussions: 'Life in a...",
-        "url": "https://nypost.com/2026/12/26/us-news/masked-shoplifter-in-plastic-poncho-feasts-at-queens-starbucks-with-no-repercussions-life-in-a-democratic-city/",
-        "source": "New York Post",
-        "published": "2026-12-27T05:13:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A masked suspect wearing a plastic poncho stole from the same Queens Starbucks on three consecutive days this week without arrest. Critics pointed to the repeat thefts as evidence of lax enforcement under Mayor Zohran Mamdani."
-      },
-      {
-        "title": "Mamdani gives boost to controversial mosque hosting hundreds of migrant delivery riders over concerns of locals",
-        "rewrite": "Mamdani gives boost to controversial mosque hosting hundreds of migrant delivery riders over concerns of...",
-        "url": "https://nypost.com/2026/12/26/us-news/zohran-mamdani-gives-boost-to-controversial-nyc-mosque-over-concerns-of-locals/",
-        "source": "New York Post",
-        "published": "2026-12-27T02:16:39+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Emails show New York City Mayor Zohran Mamdani dispatched a city liaison to assist an East Village mosque that hosts hundreds of migrant delivery-bike riders. Local residents had raised complaints about the site."
+        "summary": "A New Yorker look back by Eric Lach at Mayor Mamdani's first year: a rent freeze, a Knicks championship and a string of subway tragedies, and whether his vision for the city will hold."
       },
       {
         "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
@@ -142,20 +141,44 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Supreme Court Justice Ketanji Brown Jackson drew pushback from Solicitor General John Sauer over jurisdiction after using a Japanese wallet-theft analogy during arguments in the birthright citizenship case."
       },
       {
-        "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
-        "rewrite": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
-        "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
-        "source": "Washington Examiner",
-        "published": "2026-12-27T04:40:22+11:00",
+        "title": "NYC Methodist pastor cites Quran to tell story of Jesus’ birth during Christmas Eve service",
+        "rewrite": "NYC Methodist pastor cites Quran to tell story of Jesus' birth during Christmas Eve service",
+        "url": "https://thepostmillennial.com/culture/nyc-methodist-pastor-cites-quran-to-tell-story-of-jesus-birth-during-christmas-eve-service",
+        "source": "The Post Millennial",
+        "published": "2026-12-27T08:36:19+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Iraq's Interior Minister Yasser al-Maliki ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah warned residents near the U.S. Embassy to stay at least 250 meters away starting at 6 p.m. local time."
+        "summary": "In a Christmas Eve sermon, a New York City Methodist pastor drew on the Quran's account of Jesus' birth and described the 'scandal' of Mary's pregnancy."
+      },
+      {
+        "title": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
+        "rewrite": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
+        "url": "https://www.foxnews.com/media/jd-vance-merry-fraudmas-puts-fraudsters-notice-watchdog-calls-government-blind-eye",
+        "source": "Fox News",
+        "published": "2026-12-27T04:22:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Vice President JD Vance's 'Merry Fraudmas' social media posts highlighted recent federal fraud prosecutions. State Financial Officers Foundation CEO OJ Oleka praised the effort to curb taxpayer abuse."
+      },
+      {
+        "title": "Why Your Amazon Delivery Could Cost You An Extra $5",
+        "rewrite": "Why Your Amazon Delivery Could Cost You An Extra $5",
+        "url": "https://www.dailywire.com/news/why-your-amazon-delivery-could-cost-you-an-extra-5",
+        "source": "Daily Wire",
+        "published": "2026-12-25T18:00:56+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New York City Council voted 41-8 on Dec. 17 to pass Mayor Zohran Mamdani's 'Delivery Protection Act,' imposing new rules on third-party drivers who handle last-mile deliveries across the five boroughs. Critics warn the overhaul of Amazon's delivery model could add up to $5 per order for customers and small businesses."
       },
       {
         "title": "Poll: 76 percent of voters expect Trump impeachment",
@@ -166,7 +189,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "A new poll finds 76 percent of voters expect Donald Trump to face impeachment. Trump is already the only federal officeholder in U.S. history impeached twice, and a third impeachment would set a new record."
       },
       {
@@ -178,20 +201,8 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Former New Jersey Governor Chris Christie told the Daily Mail he will spend the winter and spring deciding whether to launch a 2028 presidential bid, while sharply criticizing Vice President JD Vance and Secretary of State Marco Rubio."
-      },
-      {
-        "title": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
-        "rewrite": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
-        "url": "https://www.foxnews.com/media/jd-vance-merry-fraudmas-puts-fraudsters-notice-watchdog-calls-government-blind-eye",
-        "source": "Fox News",
-        "published": "2026-12-27T04:22:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Vice President JD Vance's 'Merry Fraudmas' social media posts highlighted recent federal fraud prosecutions. State Financial Officers Foundation CEO OJ Oleka praised the effort to curb taxpayer abuse."
       },
       {
         "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
@@ -206,125 +217,79 @@
         "summary": "President Donald Trump's effort to reschedule marijuana suffered a legal setback after a DEA administrative judge found the government failed to make its case. The challenge is being led by Patrick Philbin, Trump's former impeachment lawyer."
       },
       {
-        "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-        "rewrite": "The Hitchhiker's Guide to the stalled defense bill and why Congress can't be recalled to pass it",
-        "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
-        "source": "Fox News",
-        "published": "2026-12-25T10:39:27+11:00",
+        "title": "Texas wins $75 million settlement from Roblox after child safety lawsuit",
+        "rewrite": "Texas wins $75 million settlement from Roblox after child safety lawsuit",
+        "url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
+        "source": "Washington Examiner",
+        "published": "2026-12-27T07:09:36+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": false,
-        "summary": "Congress failed to pass the annual defense authorization bill for the first time in 65 years after divisions over the conflict in Iran stalled negotiations. Troops are still set to receive a 3% pay raise, while procedural rules prevent lawmakers from being recalled to finish the legislation."
-      },
-      {
-        "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-        "rewrite": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-        "url": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns",
-        "source": "Fox News",
-        "published": "2026-12-25T11:00:56+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Florida Democratic Rep. Jared Moskowitz warned that President Trump is trying to bait House Democrats into launching an early impeachment push. Moskowitz urged his party not to take the bait and to keep its focus on affordability instead."
-      },
-      {
-        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
-        "rewrite": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further...",
-        "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-        "source": "PC Gamer",
-        "published": "2026-12-27T05:29:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
         "is_new": true,
-        "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
-        "summary": "Publisher Spike Chunsoft warned it will pursue legal action in the most serious cases of leaked Danganronpa 2x2 footage, stating it will not tolerate leaks that spoil the upcoming release for fans."
+        "summary": "Texas settled its child safety lawsuit with Roblox for $75 million, and the company must overhaul its protections. The state alleged the platform exposed young users to predators, sexual exploitation and inappropriate content."
       },
       {
-        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-        "rewrite": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the...",
-        "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-        "source": "PC Gamer",
-        "published": "2026-12-27T05:00:00+11:00",
+        "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+        "rewrite": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+        "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+        "source": "Fox News",
+        "published": "2026-12-27T06:36:39+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "GAMING",
-        "is_new": true
+        "section": "US",
+        "is_new": true,
+        "summary": "California's Fair Political Practices Commission widened its probe of Karen Bass over AT&T payments made 22 days before the city council doubled the company's contract."
       },
       {
-        "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-        "rewrite": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-        "source": "PC Gamer",
-        "published": "2026-12-27T03:00:00+11:00",
+        "title": "US military repositions key aircraft near Cuba",
+        "rewrite": "US military repositions key aircraft near Cuba",
+        "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T11:07:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "GAMING",
-        "is_new": true
-      },
-      {
-        "title": "Remember when copy protection was fun?",
-        "rewrite": "Remember when copy protection was fun?",
-        "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-        "source": "PC Gamer",
-        "published": "2026-12-27T02:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true
+        "section": "US",
+        "is_new": true,
+        "summary": "AFP flight data shows 19 US tanker planes, including KC-135R Stratotankers, were moved to Florida within 24 hours, about 145km from Cuba. It comes amid reports the White House and Pentagon are drawing up plans for possible action; Southern Command declined to say why."
       }
     ],
     "center": [
       {
-        "title": "Boko Haram kills 56 Chadian soldiers in deadly raid",
-        "rewrite": "Boko Haram kills 56 Chadian soldiers in deadly raid",
-        "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+        "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+        "rewrite": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+        "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
         "source": "Washington Examiner",
-        "published": "2026-12-27T02:26:54+11:00",
+        "published": "2026-12-27T04:40:22+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "At least 56 Chadian soldiers were killed and 145 wounded in a five-hour gun battle with Boko Haram militants near the Niger border, according to Gen. Chanane Issakha Acheikh. It ranks among the deadliest attacks on Chad's military in recent years."
+        "is_new": false,
+        "summary": "Iraq's Interior Minister Yasser al-Maliki ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah warned residents near the U.S. Embassy to stay at least 250 meters away starting at 6 p.m. local time."
       },
       {
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "rewrite": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-        "source": "BBC News",
-        "published": "2026-12-27T00:05:14+11:00",
+        "title": "Donald Trump warns Iran ‘won’t be around very long’ in chilling Christmas threat",
+        "rewrite": "Donald Trump warns Iran 'won't be around very long' in chilling Christmas threat",
+        "url": "https://www.gbnews.com/politics/us/donald-trump-iran-war-christmas-message",
+        "source": "GB News",
+        "published": "2026-12-25T18:28:02+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-        "summary": "President Volodymyr Zelensky said Ukrainian intelligence shows Russia is preparing new large-scale attacks ahead of the New Year's ceasefire, the second of three short truces. The warning followed resumed Russian strikes across Kyiv, Zaporizhzhia and Odesa after the two-day Christmas truce expired."
+        "is_new": false,
+        "image": "https://www.gbnews.com/media-library/donald-trump.jpg?id=69008025&width=1200&height=600&coordinates=0%2C0%2C0%2C904",
+        "summary": "President Donald Trump warned Iran 'won't be around very long' during Christmas remarks while taking calls for the NORAD Santa tracker, admitting it was a 'terrible thing to say at Christmastime.' Trump touted U.S. leverage in the conflict, saying America controls Iran's oil and the Strait of Hormuz."
       },
       {
-        "title": "Eagles frontman Don Henley went past legal limit with $43K donation to anti-Israel PAC: fed",
-        "rewrite": "Eagles frontman Don Henley went past legal limit with $43K donation to anti-Israel PAC: fed",
-        "url": "https://nypost.com/2026/12/26/us-news/eagles-frontman-don-henley-went-past-legal-limit-with-43k-donation-to-anti-israel-pac-fed/",
-        "source": "New York Post",
-        "published": "2026-12-27T04:47:43+11:00",
+        "title": "Ukraine accuses Russia of breaking Christmas ceasefire brokered by Donald Trump every 23 SECONDS",
+        "rewrite": "Ukraine accuses Russia of breaking Christmas ceasefire brokered by Donald Trump every 23 SECONDS",
+        "url": "https://www.gbnews.com/news/ukraine-russia-breaking-christmas-ceasefire",
+        "source": "GB News",
+        "published": "2026-12-27T06:21:15+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "summary": "Campaign finance filings show Eagles co-founder Don Henley made 43 donations totaling $43,000 to Citizens Against AIPAC Corruption, an anti-Israel political action committee active during the midterms, exceeding federal contribution limits."
-      },
-      {
-        "title": "Trump says John McEntee needs to change position on Iran",
-        "rewrite": "Trump says John McEntee needs to change position on Iran",
-        "url": "https://justthenews.com/politics-policy/all-things-trump/trump-says-john-mcentee-needs-change-position-iran",
-        "source": "Just the News",
-        "published": "2026-12-26T11:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "President Donald Trump urged former aide John McEntee to shift his stance on Iran. McEntee has built an online following among young conservative men promoting him as a potential 2028 presidential contender."
+        "summary": "Ukraine's General Staff reported at least 7,383 Russian violations of the Trump-brokered truce over Christmas Eve and Christmas Day, roughly one every 23 seconds, saying Putin's forces kept attacking despite the ceasefire."
       },
       {
         "title": "McFarland: Economic Strangulation Isn't Overnight, But Iran Will Have Change, Whether Next Week, Month, 'or Next Year'",
@@ -335,7 +300,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Former Trump Deputy National Security Adviser KT McFarland said on Fox Business's 'Varney & Co.' that economic pressure on Iran takes time but will ultimately force change in the country, whether in the coming weeks, months or next year."
       },
       {
@@ -351,64 +316,15 @@
         "summary": "Russian President Vladimir Putin signed a decree on Christmas Day ordering 286,000 citizens conscripted for mandatory military service in 2027, according to The Moscow Times. The call-up is a 10% jump—25,000 more conscripts than in 2026—under Russia's year-round draft system as a U.S.-brokered Ukraine truce frays."
       },
       {
-        "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-        "rewrite": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-        "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
-        "source": "Fox News",
-        "published": "2026-12-26T02:27:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "The U.S.-brokered holiday truce in Ukraine appeared to unravel Friday as both sides reported front-line attacks that killed and wounded civilians. President Volodymyr Zelenskyy blamed Russian drones, artillery and firearms, while Moscow claimed Ukraine violated the ceasefire 3,210 times in a day."
-      },
-      {
-        "title": "Object shot down likely a Russian cruise missile, Finland says",
-        "rewrite": "Object shot down likely a Russian cruise missile, Finland says",
-        "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T15:35:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Finland said Friday an object shot down by the Finnish Air Force in central Finland's airspace two days earlier was \"highly likely\" a Russian cruise missile. It is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine."
-      },
-      {
-        "title": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual abuse until they become 'Russian'",
-        "rewrite": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual...",
-        "url": "https://www.dailymail.com/news/article-16377467/Ukrainians-kidnapped-Putin-child-snatchers-sadistic-physical-sexual-abuse.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-26T12:30:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Moscow has forcibly transferred at least 38,601 Ukrainian children to Russia and occupied Crimea since the war began, according to the report detailing physical and sexual abuse aimed at Russifying them."
-      },
-      {
-        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "rewrite": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "rewrite": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
         "source": "BBC News",
-        "published": "2026-12-27T05:18:43+11:00",
+        "published": "2026-12-27T11:03:03+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Twenty-one people were killed in a crowd crush in Nigeria while waiting for food and Christmas gifts. The tragedy occurred one day after at least 19 people died in a separate stampede in southern Nigeria."
-      },
-      {
-        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "rewrite": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-        "source": "BBC News",
-        "published": "2026-12-27T05:27:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Hezbollah protesters again blocked roads around Beirut's airport after a brief Christmas pause, forcing travellers to haul luggage on foot in the sharpest standoff between the group and Lebanon's government in years."
+        "is_new": true
       },
       {
         "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
@@ -420,20 +336,20 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg",
         "summary": "Trinidad and Tobago is withdrawing its diplomats from Havana and immediately downgrading more than 50 years of diplomatic ties with Cuba. The move comes as President Donald Trump weighs potential U.S. military action in Cuba amid mounting regional tensions."
       },
       {
-        "title": "What Labor's summer of discontent means for Albanese",
-        "rewrite": "What Labor's summer of discontent means for Albanese",
-        "url": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
+        "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+        "rewrite": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+        "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
         "source": "ABC News Australia",
-        "published": "2026-12-27T05:44:54+11:00",
+        "published": "2026-12-27T11:38:00+11:00",
         "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
+        "urgent": true,
+        "section": "WORLD",
         "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/72dd1fb4a5c8ee1b46644573d81096dd?impolicy=wcms_watermark_news&cropH=3510&cropW=6240&xPos=0&yPos=1&width=862&height=485&imformat=generic",
-        "summary": "Dozens of federal Labor MPs face growing voter discontent heading into the new year, with just over a year left before the next federal election is due. Inflation, housing fears, higher unemployment and the rise of One Nation have complicated the government's electoral outlook."
+        "summary": "Israel says it targeted Hezbollah chief of staff Bilal Abu Issa in a strike in the Mount Lebanon area south of Beirut, the closest to the capital since June's US-brokered ceasefire. An Israeli official said it was not yet clear whether he was killed."
       },
       {
         "title": "While Aussies struggle to afford Christmas, Albo enjoys a $622K salary, taxpayer-funded perks and a $4.3million retreat. But it's what he's doing to their finances that should make them furious: PVO",
@@ -444,7 +360,8 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": false,
+        "summary": "An opinion piece by Peter van Onselen contrasting Anthony Albanese's $622K salary, perks and $4.3 million retreat with his policies, which the author argues make it harder for younger Australians to get ahead."
       },
       {
         "title": "The greatest failure of the Royal Commission",
@@ -455,19 +372,82 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
+        "image": "https://www.spectator.com.au/wp-content/uploads/2025/12/GettyImages-2252889308.jpg",
         "summary": "The commentary argues that Australia's Royal Commission on Antisemitism and Social Cohesion failed by ignoring most of the recommendations put before it."
       },
       {
-        "title": "Boxing Day penalty rates mean nothing if shops are closed",
-        "rewrite": "Boxing Day penalty rates mean nothing if shops are closed",
-        "url": "https://www.spectator.com.au/2026/12/boxing-day-penalty-rates-mean-nothing-if-shops-are-closed/",
-        "source": "The Spectator Australia",
-        "published": "2026-12-26T18:15:40+11:00",
+        "title": "Tropical low expected to reach category one off Far North Queensland",
+        "rewrite": "Tropical low expected to reach category one off Far North Queensland",
+        "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T09:04:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true
+        "is_new": true,
+        "summary": "The Bureau of Meteorology expects a tropical low east of Cape York to become a category one cyclone later today, the first of the season. A warning covers Cape Melville to Cape Tribulation, including Cooktown and Wujal Wujal, with landfall expected Monday morning."
+      },
+      {
+        "title": "Officer dies after suffering medical episode during chase",
+        "rewrite": "Officer dies after suffering medical episode during chase",
+        "url": "https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T10:04:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "A Queensland police officer died at the scene in Beaudesert, south of Brisbane, after a medical episode while chasing a 20-year-old man who ran from talks at the police station over an alleged hit-and-run. The man was arrested and released without charge."
+      },
+      {
+        "title": "Live: Australia rocked by double-strike as Smith falls to freakish catch",
+        "rewrite": "Live: Australia rocked by double-strike as Smith falls to freakish catch",
+        "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T09:42:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Steve Smith fell to a one-handed catch by Glenn Phillips and Cameron Green was caught behind the next over as New Zealand got on top early on day two of the Boxing Day Test at the MCG."
+      },
+      {
+        "title": "Locals, visitors told to leave early as Wimmera faces catastrophic fire day",
+        "rewrite": "Locals, visitors told to leave early as Wimmera faces catastrophic fire day",
+        "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T08:25:37+11:00",
+        "slot": "column",
+        "urgent": true,
+        "section": "VICTORIA",
+        "is_new": true,
+        "image": "https://live-production.wcms.abc-cdn.net.au/fc5fa94cbc474b05a93528bda24f126a?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "A catastrophic fire danger rating is declared for the Wimmera in western Victoria on Tuesday. Authorities say extreme heat and gusty winds would make any grass or bushfire impossible to control, and urge locals and visitors to leave early."
+      },
+      {
+        "title": "English import takes screamer to help Stars in Boxing Day BBL upset",
+        "rewrite": "English import takes screamer to help Stars in Boxing Day BBL upset",
+        "url": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T07:09:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Craig Overton took one of the catches of the summer as the Melbourne Stars upset the Perth Scorchers in Perth in their Boxing Day BBL match."
+      },
+      {
+        "title": "Frankston father reunites with Melbourne medical team after horror motorbike crash",
+        "rewrite": "Frankston father reunites with Melbourne medical team after horror motorbike crash",
+        "url": "https://7news.com.au/news/melbourne/frankston-father-reunites-with-melbourne-medical-team-after-horror-motorbike-crash-c-23343171",
+        "source": "7News Victoria",
+        "published": "2026-12-27T08:17:28+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "Motorcyclist Paul Nation survived after a tractor turned in front of his bike, and has returned to The Alfred hospital to thank the team who saved him, with a safety message for riders."
       },
       {
         "title": "The South Yarra school cafe serving up financial literacy to primary students",
@@ -478,45 +458,44 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "image": "https://static.ffx.io/images/$zoom_0.14041368337311058%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/ffdf21d0040ee06ecc0a1c0796352d7deb671062",
+        "is_new": false,
         "summary": "An independent primary school in South Yarra is running a student cafe to teach hands-on money and savings skills. The program comes as HILDA survey data shows declining cognitive scores among Australians aged 15 to 24, with only one-third answering five basic financial questions correctly."
       },
       {
-        "title": "‘There’s no heartbeat’: What to say – and what not to say – when a baby dies",
-        "rewrite": "'There's no heartbeat': What to say – and what not to say – when a baby dies",
-        "url": "https://www.theage.com.au/national/victoria/there-s-no-heartbeat-what-to-say-and-what-not-to-say-when-a-baby-dies-20261227-p5mf23.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-27T05:00:00+11:00",
+        "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+        "rewrite": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+        "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+        "source": "PC Gamer",
+        "published": "2026-12-27T06:44:26+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
+        "section": "GAMING",
         "is_new": true,
-        "summary": "Bereaved parents share which well-meaning cliches and overlooked milestones hurt most after the death of a baby, along with practical ways friends and family can offer support."
+        "image": "https://cdn.mos.cms.futurecdn.net/PEgvFJKn7TpFp7pZin7suR-2048-80.jpg",
+        "summary": "Jak X: Combat Racing, the PS2-era kart racer, now runs on PC through an unofficial fan port, joining the original Jak & Daxter trilogy."
       },
       {
-        "title": "Shrine of Remembrance admits to using AI to create new children’s exhibition",
-        "rewrite": "Shrine of Remembrance admits to using AI to create new children's exhibition",
-        "url": "https://www.theage.com.au/national/victoria/shrine-of-remembrance-admits-to-using-ai-to-create-new-children-s-exhibition-20261227-p61ota.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-27T05:00:00+11:00",
+        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+        "rewrite": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further...",
+        "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+        "source": "PC Gamer",
+        "published": "2026-12-27T05:29:55+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Melbourne's Shrine of Remembrance acknowledged using artificial intelligence to produce its new 'Animal Heroes' children's exhibition starring Echo the Dog. The display opened on December 12 with the help of a $150,000 Department of Veterans' Affairs taxpayer grant."
-      },
-      {
-        "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
-        "rewrite": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
-        "url": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
-        "source": "ABC News Australia",
-        "published": "2026-12-26T17:31:02+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
+        "section": "GAMING",
         "is_new": false,
-        "summary": "An online fundraiser has identified 20-year-old international student Shehbaz Singh as the man who drowned at Gunnamatta Beach on Victoria's Mornington Peninsula on Tuesday. Hundreds have donated to help his parents cover student loans and repatriate his body, while a 21-year-old man remains missing."
+        "summary": "Publisher Spike Chunsoft warned it will pursue legal action in the most serious cases of leaked Danganronpa 2x2 footage, stating it will not tolerate leaks that spoil the upcoming release for fans."
+      },
+      {
+        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+        "rewrite": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the...",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+        "source": "PC Gamer",
+        "published": "2026-12-27T05:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": false
       }
     ],
     "right": [
@@ -529,21 +508,21 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "image": "https://www.gbnews.com/media-library/iran-embassy-siege.jpg?id=69017841&width=1200&height=600&coordinates=0%2C1666%2C0%2C1667",
         "summary": "Lt Col Hector Gullan, who led Operation Nimrod—the 1980 SAS assault that ended the six-day Iranian Embassy siege in South Kensington—and later served in the Falklands War, has died at age 79."
       },
       {
-        "title": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over Ukraine",
-        "rewrite": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over...",
-        "url": "https://www.gbnews.com/news/world/vladimir-putin-christmas-attack-andy-burnham-ukraine",
-        "source": "GB News",
-        "published": "2026-12-26T06:35:34+11:00",
+        "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+        "rewrite": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+        "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo",
+        "source": "BBC News",
+        "published": "2026-12-27T03:57:16+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "Russian President Vladimir Putin dismissed the notion of 'Ukrainian territory' in a fiery Christmas broadside aimed at Greater Manchester Mayor Andy Burnham after Burnham publicly challenged him over the war."
+        "summary": "The Scottish Fire and Rescue Service sent two appliances to BAE Systems' Scotstoun shipyard on the River Clyde just after 9:30 a.m. following reports of flooding inside the Type 26 frigate. BAE Systems said it was working with fire crews to pump out the water and confirmed all personnel were safe and accounted for."
       },
       {
         "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
@@ -558,6 +537,18 @@
         "summary": "Christian Concern warned that draft Scottish government school guidance on religious observance could push traditional hymns such as \"Silent Night\" and \"O Come All Ye Faithful\" out of school assemblies. The government opened a public consultation on the proposed rules running through January."
       },
       {
+        "title": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over Ukraine",
+        "rewrite": "Vladimir Putin launches astonishing Christmas attack on Andy Burnham after being publicly challenged over...",
+        "url": "https://www.gbnews.com/news/world/vladimir-putin-christmas-attack-andy-burnham-ukraine",
+        "source": "GB News",
+        "published": "2026-12-26T06:35:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "Russian President Vladimir Putin dismissed the notion of 'Ukrainian territory' in a fiery Christmas broadside aimed at Greater Manchester Mayor Andy Burnham after Burnham publicly challenged him over the war."
+      },
+      {
         "title": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs bloodbath in 2027",
         "rewrite": "Labour's 'dire' economic performance laid bare with Britons facing surging household costs and jobs...",
         "url": "https://www.gbnews.com/politics/labour-sputtering-economic-performance",
@@ -570,16 +561,15 @@
         "summary": "Analysis by the Centre for Economics and Business Research (CEBR) forecasts UK GDP growth will fall to 1.2% in 2027 under Labour, warning of rising household bills and wider job losses next year."
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "rewrite": "Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+        "title": "Korean food is having a global moment - but is struggling at home",
+        "rewrite": "Korean food is having a global moment - but is struggling at home",
+        "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
         "source": "BBC News",
-        "published": "2026-12-27T03:45:35+11:00",
+        "published": "2026-12-27T10:05:52+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "BBC business reporter Ben King examines the factors shaping this year's UK Boxing Day shopping turnout amid forecasts of weaker high street sales."
+        "section": "BUSINESS",
+        "is_new": true
       },
       {
         "title": "Council demands elderly couple demolish £3million houses because they were built 42cm too high - leaving them on brink of bankruptcy and homelessness",
@@ -589,21 +579,9 @@
         "published": "2026-12-27T00:56:17+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Jonathan Beecher, 82, and his wife Sarah, 71, say they face financial ruin after Oxford City Council ordered the demolition of six houses they built because the structures exceeded approved height limits by 42 centimetres."
-      },
-      {
-        "title": "Why Your Amazon Delivery Could Cost You An Extra $5",
-        "rewrite": "Why Your Amazon Delivery Could Cost You An Extra $5",
-        "url": "https://www.dailywire.com/news/why-your-amazon-delivery-could-cost-you-an-extra-5",
-        "source": "Daily Wire",
-        "published": "2026-12-25T18:00:56+11:00",
-        "slot": "column",
-        "urgent": false,
         "section": "BUSINESS",
         "is_new": false,
-        "summary": "New York City Council voted 41-8 on Dec. 17 to pass Mayor Zohran Mamdani's 'Delivery Protection Act,' imposing new rules on third-party drivers who handle last-mile deliveries across the five boroughs. Critics warn the overhaul of Amazon's delivery model could add up to $5 per order for customers and small businesses."
+        "summary": "Jonathan Beecher, 82, and his wife Sarah, 71, say they face financial ruin after Oxford City Council ordered the demolition of six houses they built because the structures exceeded approved height limits by 42 centimetres."
       },
       {
         "title": "Congress Set for Credit Card Interest Rate Debate",
@@ -614,20 +592,8 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
-        "summary": "Congress is preparing to debate limits on credit card interest rates, an issue where Donald Trump and Sen. Elizabeth Warren find rare common ground while Wall Street opposes the move."
-      },
-      {
-        "title": "Private ADHD clinics carrying out NHS-funded assessments see earnings soar past half a billion",
-        "rewrite": "Private ADHD clinics carrying out NHS-funded assessments see earnings soar past half a billion",
-        "url": "https://www.dailymail.com/news/article-16368997/Private-ADHD-clinics-carrying-NHS-funded-assessments-earnings-soar-past-half-billion.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-26T09:24:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
         "is_new": false,
-        "summary": "Private clinics delivering NHS-funded ADHD assessments have pushed annual earnings past £500 million, with profits more than doubling each year amid warnings of a 'Wild West' sector."
+        "summary": "Congress is preparing to debate limits on credit card interest rates, an issue where Donald Trump and Sen. Elizabeth Warren find rare common ground while Wall Street opposes the move."
       },
       {
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -642,16 +608,28 @@
         "summary": "Onchain analysis estimates Launchnodes validators holding $289 million in Ether stopped performing duties two days before Lido disclosed the security breach, prompting the operator to exit Ethereum validators."
       },
       {
-        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "rewrite": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "rewrite": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
         "source": "Cointelegraph",
-        "published": "2026-12-25T19:44:07+11:00",
+        "published": "2026-12-26T03:04:58+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": false,
-        "summary": "U.S. spot Bitcoin ETFs attracted $282 million in inflows on Christmas Eve, reversing earlier weekly redemptions. The surge left the funds with $7.6 million in net inflows for the holiday-shortened week after nearly $294 million exited on Monday and Tuesday."
+        "is_new": true,
+        "summary": "Bitcoin touched $50,000, but on-chain firm Glassnode warns the bottom may not be in. Past patterns suggest it stays vulnerable to fresh lows in the three months after a major sell-off."
+      },
+      {
+        "title": "Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling Christmas warning",
+        "rewrite": "Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling...",
+        "url": "https://www.dailymail.com/news/us-politics/article-16394527/Iran-threatens-destroy-US-artificial-intelligence-centers.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-26T17:54:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Iran threatened to destroy US AI centres if war resumes, after Trump told reporters at Mar-a-Lago on Christmas Eve that Iran would 'not be around for too long' unless it changed its behaviour."
       },
       {
         "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -661,100 +639,85 @@
         "published": "2026-12-27T05:00:00+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "MARKETS",
-        "is_new": true,
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
         "summary": "U.S. regulators moved forward with rules covering stablecoins, crypto custody and trading during 2026, though a shift in congressional control leaves the fate of broader crypto legislation uncertain heading into 2027."
       },
       {
-        "title": "Ukrainian robots rescue 88-year-old woman and 3 other civilians in daring Christmas Eve mission",
-        "rewrite": "Ukrainian robots rescue 88-yaer-old woman and 3 other civilians in daring Christmas Eve mission",
-        "url": "https://nypost.com/2026/12/26/world-news/ukrainians-evacuated-from-front-line-village-with-ground-robot/",
-        "source": "New York Post",
-        "published": "2026-12-27T05:10:36+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": true,
-        "summary": "Ukrainian troops deployed a remote-controlled ground robot on Christmas Eve to evacuate four civilians, including an 88-year-old woman, from a frontline village as Russian bombardment of Kyiv resumed."
-      },
-      {
-        "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-        "rewrite": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-        "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+        "title": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
+        "rewrite": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
+        "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
         "source": "Fox News",
-        "published": "2026-12-26T06:15:48+11:00",
+        "published": "2026-12-27T06:00:07+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": false,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hossein-Mohebbi.jpg",
-        "summary": "IRGC spokesperson Brigadier General Hossein Mohebbi said at a Tehran press conference Friday that Iran would turn U.S. artificial intelligence infrastructure across the Middle East 'into ashes' if hostilities resume."
+        "is_new": true,
+        "summary": "Principal Financial customers can log in again after a cyber-related outage locked them out of retirement accounts. An expert recommends passkeys, two-factor authentication and strong passwords to protect 401(k)s."
       },
       {
-        "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
-        "rewrite": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
-        "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
-        "source": "BBC News",
-        "published": "2026-12-27T03:34:51+11:00",
+        "title": "Bunnings facial recognition rollout on track despite data breaches",
+        "rewrite": "Bunnings facial recognition rollout on track despite data breaches",
+        "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T08:02:18+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Bunnings will introduce facial recognition in its stores from February despite recently losing the personal data of 70,000 customers, prompting fresh privacy concerns."
+      },
+      {
+        "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+        "rewrite": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+        "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+        "source": "ABC News Australia",
+        "published": "2026-12-27T08:10:42+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg",
-        "summary": "More than 2.7 million UK viewers streamed the debut episode of the new Harry Potter TV series on its first day, highlighting the shift away from traditional broadcast TV on Christmas Day. King Charles's 3 p.m. Christmas message drew at least 5 million viewers across multiple channels."
+        "image": "https://live-production.wcms.abc-cdn.net.au/06078e04affeea76963ce3de5b2ce42e?impolicy=wcms_watermark_news&cropH=563&cropW=1000&xPos=0&yPos=52&width=862&height=485&imformat=generic",
+        "summary": "The Mongoose, starring Liam Neeson, used regional Victoria to stand in for Arkansas and Texas. Experts say the benefit to Australia's film industry is hard to measure; federal offsets apply to foreign productions with budgets of at least $20 million."
       },
       {
-        "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-        "rewrite": "Aaron Taylor-Johnson Spent 4 Hours Putting on His 'Werwulf' Prosthetic Head and Torso; Makeup Team Used 30...",
-        "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
+        "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+        "rewrite": "'Harry Potter' Divides Critics: HBO's Series Is Both a Reboot 'Worth Embracing' and an 'Emotionally,...",
+        "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
         "source": "Variety",
-        "published": "2026-12-27T04:55:18+11:00",
+        "published": "2026-12-27T11:48:40+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Director Robert Eggers and his makeup team used 30 liters of fake blood and four-hour daily prosthetic sessions for star Aaron Taylor-Johnson on 'Werwulf,' aiming to leave audiences feeling unsettled and grimy."
+        "summary": "HBO's 'Harry Potter' series debuted its first two episodes on Christmas Day to mixed reviews, with some critics praising the book-faithful reboot and others calling it empty. Each season is planned to adapt one book."
       },
       {
-        "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
-        "rewrite": "Shah Rukh Khan Speaks Out as 'King' Loses Sequence Amid Protests, Legal Notices and Indian Politicians'...",
-        "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+        "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+        "rewrite": "Doja Cat Drops Surprise 'Girljunk Mixtape' Featuring Leaks and Unreleased Tracks",
+        "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
         "source": "Variety",
-        "published": "2026-12-26T22:05:10+11:00",
+        "published": "2026-12-27T06:55:51+11:00",
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Bollywood star Shah Rukh Khan addressed protests, legal notices and criticism from Indian politicians over his action thriller 'King,' confirming a sequence was cut from the movie two days after its theatrical debut."
-      },
-      {
-        "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
-        "rewrite": "'Doomsday' At $120M+ Leading Near-Record Holiday Frame; 'Jumanji' Posts Record $25M+ Christmas Day Bow –...",
-        "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-        "source": "Deadline",
-        "published": "2026-12-27T03:16:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "'Avengers: Doomsday' is pacing past $120 million as overall holiday box office approaches an estimated $280 million—the second-biggest Christmas frame on record behind 2015's $296.7 million—while 'Jumanji' opened to a record $25 million-plus on Christmas Day."
+        "summary": "Doja Cat released 'Girljunk Mixtape' on streaming platforms on Saturday without warning, collecting leaked and unreleased tracks. She announced it on Instagram."
       }
     ]
   },
-  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/trump-campaign-rally-midterms.png",
-  "image_source_url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+  "image_url": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/gas-prices-valero-austin-texas-december-7x3.jpg",
+  "image_source_url": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
   "counts": {
-    "total": 60,
+    "total": 57,
     "featured": 4,
     "columns": {
-      "left": 21,
-      "center": 16,
-      "right": 24
+      "left": 15,
+      "center": 20,
+      "right": 17
     },
     "feeds_ok": 49,
-    "feeds_failed": 7,
-    "left": 17,
-    "center": 20,
-    "right": 18
+    "feeds_failed": 7
   }
 }

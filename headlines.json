@@ -2,136 +2,138 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Monday, 28 December 2026",
-    "display": "Monday, December 28, 2026  6:01 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-28T06:01:31.781706+11:00",
-    "time": "6:01 AM AEDT",
+    "display": "Monday, December 28, 2026  12:00 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-28T12:00:46.724965+11:00",
+    "time": "12:00 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "US seizes thousands of gallons of diesel heading for Cuba amid imminent invasion fears",
-    "rewrite": "US seizes thousands of gallons of diesel heading for Cuba amid imminent invasion fears",
-    "url": "https://www.gbnews.com/news/us-donald-trump-seizes-thousands-gallons-diesel-cuba",
-    "source": "GB News",
-    "published": "2026-12-28T01:01:08+11:00",
-    "slot": "top",
+    "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+    "rewrite": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+    "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+    "source": "Fox News",
+    "published": "2026-12-28T08:37:04+11:00",
+    "slot": "featured:3",
     "urgent": false,
-    "section": "US",
+    "section": "WORLD",
     "is_new": true,
-    "summary": "US authorities seized thousands of gallons of diesel from a Cuba-bound vessel as fears grow of a US military move on the island. Trump said on Christmas Eve he would decide within a couple of weeks whether to order an invasion, and the warship USS Hershel 'Woody' Williams was filmed 12km off Cuba's coast."
+    "summary": "Trump told Fox News on Sunday the US has \"a chance to free Cuba,\" warning the island is building missiles and drones, but would not say what any military operation might look like or when. At least 22 US Air Force refuelling tankers reportedly arrived in Florida this week, and a Navy warship was seen off Cuba's coast at Christmas."
   },
   "featured": [
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "rewrite": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "source": "BBC News",
+      "published": "2026-12-28T10:05:52+11:00",
+      "slot": "featured:2",
+      "urgent": false,
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    },
+    {
+      "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
+      "rewrite": "Trump frames chips export restrictions bill as 'misguided legislation' but says he will allow it to become law",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+      "source": "Washington Examiner",
+      "published": "2026-12-28T11:51:33+11:00",
+      "slot": "column",
+      "urgent": false,
+      "section": "TECHNOLOGY",
+      "is_new": true,
+      "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26355706299910.jpg?resize=1200,683",
+      "summary": "President Donald Trump released a lengthy statement on Sunday about legislation aimed at restricting exports of advanced artificial intelligence chips."
+    },
+    {
+      "title": "Taxpayers slugged with $8,810 energy bill for Albanese's Kirribilli House despite repeated notices about cheaper deals",
+      "rewrite": "Taxpayers slugged with $8,810 energy bill for Albanese's Kirribilli House despite repeated notices about...",
+      "url": "https://www.dailymail.com/news/article-16395769/albanese-bowen-energy-bills-taxpayers-costs-albanese-bowen-energy-bills-taxpayers-costs.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-28T00:12:38+11:00",
+      "slot": "column",
+      "urgent": false,
+      "section": "AUSTRALIA",
+      "is_new": false,
+      "summary": "The total bill for Kirribilli House in the year to October was $8,810, but the energy provider's notices suggested possible savings of up to $2,253."
+    },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "rewrite": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
       "source": "BBC News",
       "published": "2026-12-27T23:01:12+11:00",
-      "slot": "featured:1",
+      "slot": "column",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
-      "summary": "Saudi authorities say an Egyptian and a Syrian woman were killed and 24 people injured by shrapnel from an intercepted Houthi missile in Riyadh. They are the first deaths in the Saudi capital from the fighting since October; the Houthis claimed hits on two power stations."
-    },
-    {
-      "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-      "rewrite": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-      "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-      "source": "Fox News",
-      "published": "2026-12-27T23:43:23+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Zelenskyy says overnight Russian strikes after the Christmas truce ended killed four people and wounded at least 12, damaging energy sites across several regions and a Red Cross warehouse in Odesa. He said Russia launched over 1,750 drones and 87 missiles in the past week."
-    },
-    {
-      "title": "Ukraine strikes Russia using its own ballistic missiles for first time, Zelensky reveals - after he warns Moscow planning 'massive' attack",
-      "rewrite": "Ukraine strikes Russia using its own ballistic missiles for first time, Zelensky reveals - after he warns...",
-      "url": "https://www.dailymail.com/news/article-16395879/Zelensky-renews-plea-air-defence-help-cynical-Russian-blitzes-kill-four-warns-Moscow-preparing-new-massive-strikes.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-28T03:31:41+11:00",
-      "slot": "featured:3",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Zelensky says Ukraine hit the Elektrodetal plant in Russia's Bryansk region, which he said makes parts for Iskander and Kinzhal missiles, using its own ballistic missiles for the first time. The strike combined FP-5, Neptune, Sapsan and FP-7 missiles, meeting a key 2026 goal."
-    },
-    {
-      "title": "Israel kills Hezbollah commander: Funeral held for terror chief targeted in Lebanon airstrike",
-      "rewrite": "Israel kills Hezbollah commander: Funeral held for terror chief targeted in Lebanon airstrike",
-      "url": "https://www.dailymail.com/news/article-16395829/Israel-kills-Hezbollah-commander-Beirut.html?ns_campaign=1490",
-      "source": "Daily Mail",
-      "published": "2026-12-28T02:51:02+11:00",
-      "slot": "featured:4",
-      "urgent": false,
-      "section": "WORLD",
-      "is_new": true,
-      "summary": "Hezbollah chief of staff Bilal Abu Issa was killed on Saturday in an Israeli strike on a hideout about 10 miles south of Beirut; Lebanon says two others died, including a mother. Hundreds attended his funeral in Beirut's southern suburbs on Sunday."
+      "is_new": false,
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
     }
   ],
   "columns": {
     "left": [
       {
-        "title": "‘Kamikaze drones’ in Cuba could reach as far as NYC, but threat level is low: experts",
-        "rewrite": "'Kamikaze drones' in Cuba could reach as far as NYC, but threat level is low: experts",
-        "url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts/",
-        "source": "New York Post",
-        "published": "2026-12-28T05:47:21+11:00",
+        "title": "Mamdani delivers mayhem — Amazon delivers jobs",
+        "rewrite": "Mamdani delivers mayhem — Amazon delivers jobs",
+        "url": "https://www.washingtonexaminer.com/op-eds/4843957/nyc-delivery-protection-act-amazon/",
+        "source": "Washington Examiner",
+        "published": "2026-12-28T12:00:00+11:00",
+        "slot": "top",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Mamdani’s NYC Amazon delivery law is a gift to unions that hurts employers and customers while doing nothing for delivery drivers."
+      },
+      {
+        "title": "A Year in Mamdani's New York",
+        "rewrite": "A Year in Mamdani's New York",
+        "url": "https://www.realclearpolitics.com/local-elections/links/a-year-in-mamdanis-new-york-2026-12-27",
+        "source": "RealClearPolitics",
+        "published": "2026-12-28T06:35:05+11:00",
+        "slot": "featured:1",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Eric Lach, The New Yorker The Mayor has presided over a rent freeze, a Knicks championship, and a string of tragedies in the subways. Will his vision for the city hold?"
+      },
+      {
+        "title": "Democrats and Republicans urge Donald Trump not to invade Cuba - 'Can we not start a new war please?'",
+        "rewrite": "Democrats and Republicans urge Donald Trump not to invade Cuba - 'Can we not start a new war please?'",
+        "url": "https://www.gbnews.com/politics/us/democrats-and-republicans-urge-donald-trump-not-to-invade-cuba-can-we-not-start-a-new-war-please",
+        "source": "GB News",
+        "published": "2026-12-28T12:00:36+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Experts say Cuba may have Iranian-made 'kamikaze drones' able to reach as far north as New York City, but doubt Havana's ageing military could carry out a successful strike with them."
+        "image": "https://www.gbnews.com/media-library/donald-trump.jpg?id=69025477&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+        "summary": "Cuban President Miguel Díaz-Cane said the country was 'not a threat to the United States and never will be'"
       },
       {
-        "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-        "rewrite": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-        "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
-        "source": "Fox News",
-        "published": "2026-12-27T10:27:44+11:00",
+        "title": "Schmitt: Dems Trying to 'Undermine the Legitimacy of the Supreme Court'",
+        "rewrite": "Schmitt: Dems Trying to 'Undermine the Legitimacy of the Supreme Court'",
+        "url": "https://www.breitbart.com/clips/2026/12/27/schmitt-dems-trying-to-undermine-the-legitimacy-of-the-supreme-court/",
+        "source": "Breitbart",
+        "published": "2026-12-28T06:51:52+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "On this week’s broadcast of “Fox News Sunday,” Sen. Eric Schmitt (R-MO) said Democrats are trying to “undermine the legitimacy of the Supreme Court because they don’t like certain decisions.”"
+      },
+      {
+        "title": "US seizes thousands of gallons of diesel heading for Cuba amid imminent invasion fears",
+        "rewrite": "US seizes thousands of gallons of diesel heading for Cuba amid imminent invasion fears",
+        "url": "https://www.gbnews.com/news/us-donald-trump-seizes-thousands-gallons-diesel-cuba",
+        "source": "GB News",
+        "published": "2026-12-28T01:01:08+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/split-of-robert-garcia-and-a-cuban-flag.jpg",
-        "summary": "Rep. Robert Garcia, D-Calif., said Cuba poses no immediate threat to the US and a war would be illegal and unconstitutional. He urged Congress to pass a war powers resolution and end the embargo, after a US Navy warship was spotted off Cuba on Christmas Eve."
-      },
-      {
-        "title": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
-        "rewrite": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
-        "url": "https://www.realclearpolitics.com/democratic-party/links/dems-move-to-wreck-democracy-even-before-taking-over-congress-2026-12-27",
-        "source": "RealClearPolitics",
-        "published": "2026-12-27T23:37:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Opinion: the piece targets Democratic plans such as Sen. Elissa Slotkin's Reform the Court Act, which would impose term and age limits on Supreme Court justices."
-      },
-      {
-        "title": "GOP’s Somali fraud messaging supercharged some Democratic voters in Minnesota but blunted blue wave",
-        "rewrite": "GOP's Somali fraud messaging supercharged some Democratic voters in Minnesota but blunted blue wave",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/state/4840153/gop-somali-fraud-messaging-blunted-minnesota-blue-wave/",
-        "source": "Washington Examiner",
-        "published": "2026-12-28T00:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Analysis suggests GOP fraud-focused campaigning boosted Democratic turnout in Somali-heavy parts of Minnesota, but compared with the national blue wave it helped limit Republican losses in the state."
-      },
-      {
-        "title": "Inside Texas A&M’s elite but scandal-plagued Corps of Cadets — where hazing is tradition and Title IX is a punchline",
-        "rewrite": "Inside Texas A&M's elite but scandal-plagued Corps of Cadets — where hazing is tradition and Title IX is a...",
-        "url": "https://nypost.com/2026/12/27/us-news/inside-texas-ams-corps-of-cadets-hazing-sexual-assault-and-a-culture-of-silence/",
-        "source": "New York Post",
-        "published": "2026-12-28T02:29:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A New York Post investigation describes drunken sex, hazing and sexual-misconduct probes within Texas A&M's Corps of Cadets, with the incidents turned into student memes."
+        "summary": "Thousands of gallons of diesel have been seized by the US from a Cuba-bound vessel amid fears of an imminent invasion. The island nation has seen US military conduct a series of maritime and amphibious drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay."
       },
       {
         "title": "‘We Probably Got What We Deserved’: Sen Joni Ernst Credits Republicans’ Failure To Fulfill Economic Promises For Flipping Iowa Blue",
@@ -142,31 +144,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
-      },
-      {
-        "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
-        "rewrite": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
-        "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
-        "source": "Fox News",
-        "published": "2026-12-27T11:30:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A Manhattan Supreme Court suit alleges Sen. Cordell Cleare owes $56,500 in back rent on a $583 rent-stabilized Harlem apartment dating to 2018, and has denied the landlord access to the unit."
-      },
-      {
-        "title": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
-        "rewrite": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
-        "url": "https://thepostmillennial.com/news/nyc-medical-examiner-rules-brooklyn-subway-beating-a-homicide-making-11-total-in-2026",
-        "source": "The Post Millennial",
-        "published": "2026-12-27T08:28:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "The city's medical examiner ruled a Brooklyn subway beating a homicide, the 11th killing inside the subway system this year. The tally counts only murders on the transit network, adding to pressure on Mayor Mamdani over subway safety."
+        "is_new": false
       },
       {
         "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘Cheap socialist points’",
@@ -178,7 +156,7 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Spencer Pratt accused Mayor Zohran Mamdani of using his Christmas Day message to score 'cheap socialist points.' The former reality star has become a vocal critic of the mayor; Mamdani's office did not respond to the clash."
+        "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, and the mayor's office stayed silent on the clash."
       },
       {
         "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
@@ -190,7 +168,7 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "U.S. Ambassador to the UN Mike Waltz described Cuba's government as more isolated than ever as bilateral tensions rise. His remarks came after a U.S. Navy warship was spotted operating off Cuba on Christmas Eve."
+        "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever after a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions."
       },
       {
         "title": "Muslim Mayor Mamdani attends Midnight Mass at iconic St. Patrick’s Cathedral in NYC",
@@ -202,7 +180,55 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Zohran Mamdani, New York's first Muslim mayor, attended Christmas Eve Mass at St. Patrick's Cathedral, following a tradition of several predecessors. The Mass was led by Cardinal-designate Ronald Hicks, the new Archbishop of New York."
+        "summary": "The Mass was led by Cardinal-designate Ronald Hicks, the newly appointed Archbishop of New York."
+      },
+      {
+        "title": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
+        "rewrite": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
+        "url": "https://www.realclearpolitics.com/democratic-party/links/dems-move-to-wreck-democracy-even-before-taking-over-congress-2026-12-27",
+        "source": "RealClearPolitics",
+        "published": "2026-12-27T23:37:08+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "NY Post Michigan Senator Elissa Slotkin introduced the Reform the Court Act to impose term and age limits on Supreme Court justices."
+      },
+      {
+        "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+        "rewrite": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+        "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+        "source": "Fox News",
+        "published": "2026-12-27T11:30:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "New York State Sen. Cordell Cleare faces a Manhattan Supreme Court suit alleging $56,500 in back rent and denied access to her rent-stabilized apartment."
+      },
+      {
+        "title": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
+        "rewrite": "NYC Medical Examiner rules Brooklyn subway beating a homicide, making 11 total in 2026",
+        "url": "https://thepostmillennial.com/news/nyc-medical-examiner-rules-brooklyn-subway-beating-a-homicide-making-11-total-in-2026",
+        "source": "The Post Millennial",
+        "published": "2026-12-27T08:28:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "These are just the murders that took place within the subway system."
+      },
+      {
+        "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+        "rewrite": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+        "url": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+        "source": "Fox News",
+        "published": "2026-12-27T00:00:05+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Supreme Court Justice Ketanji Brown Jackson's Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction."
       },
       {
         "title": "JD Vance In a Political Bind of His Own Making",
@@ -213,8 +239,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
-        "summary": "New Yorker analysis argues Vice President Vance is tied to an unpopular Trump administration while falling out with a young, online far-right wing of his base."
+        "is_new": false,
+        "summary": "Benjamin Wallace-Wells, New Yorker The Vice-President is lashed to Donald Trump’s unpopular Administration and finds himself on the outs with a young, extremely online far-right wing of his…"
+      },
+      {
+        "title": "Dying dad, 53, heard screaming for help after daughter aged 16 allegedly stabbed him and caused fatal wound",
+        "rewrite": "Dying dad, 53, heard screaming for help after daughter aged 16 allegedly stabbed him and caused fatal wound",
+        "url": "https://www.dailymail.com/news/article-16396079/Dying-dad-53-heard-screaming-help-daughter-aged-16-allegedly-stabbed-caused-fatal-wound.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-28T05:44:55+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Oscar Antonio Osorio, 53, was stabbed to death in his home and police arrested his 16-year-old daughter as a suspect on Christmas night in Miami."
       },
       {
         "title": "Jacky Liang's family traveling to China to tell his mother he was killed, victim's cousin says",
@@ -226,34 +264,45 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "summary": "Relatives of Jacky Liang, fatally beaten in a Brooklyn subway attack, are travelling to China to break the news to his 75-year-old mother, his cousin says. The family had held off telling her about his death."
-      },
-      {
-        "title": "Dying dad, 53, heard screaming for help after daughter aged 16 allegedly stabbed him and caused fatal wound",
-        "rewrite": "Dying dad, 53, heard screaming for help after daughter aged 16 allegedly stabbed him and caused fatal wound",
-        "url": "https://www.dailymail.com/news/article-16396079/Dying-dad-53-heard-screaming-help-daughter-aged-16-allegedly-stabbed-caused-fatal-wound.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-28T05:44:55+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Oscar Antonio Osorio, 53, was stabbed to death at his Miami home on Christmas night, and police arrested his 16-year-old daughter as a suspect."
+        "summary": "Jacky Liang's family is traveling to China to tell his 75-year-old mother that her son was fatally beaten in a Brooklyn subway attack. Relatives have so far delayed telling her the devastating news."
       }
     ],
     "center": [
       {
-        "title": "Zelensky Dings 'Bystanders' Not Sending Him Missiles, America For Slacking on Sanctions",
-        "rewrite": "Zelensky Dings 'Bystanders' Not Sending Him Missiles, America For Slacking on Sanctions",
-        "url": "https://www.breitbart.com/europe/2026/12/27/zelensky-dings-bystanders-for-not-giving-missiles-slacking-on-sanctions/",
-        "source": "Breitbart",
-        "published": "2026-12-27T22:21:25+11:00",
+        "title": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
+        "rewrite": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so...",
+        "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-28T10:47:33+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "image": "https://media.breitbart.com/media/2026/12/GettyImages-2310531911-e1798370431911-640x335.jpg",
-        "summary": "Zelensky warned Russia is preparing another 'massive attack' before the next ceasefire and criticised allies, including the US, for not supplying enough missiles or moving fast enough on sanctions."
+        "summary": "Donald Trump Jr made a shocking slight on his father, as he revealed he is finding it 'harder' to campaign for the Republican party and blamed the Iran war."
+      },
+      {
+        "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+        "rewrite": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+        "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+        "source": "Fox News",
+        "published": "2026-12-27T23:43:23+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Volodymyr Zelenskyy says Russia's strikes on Ukraine's energy infrastructure killed four and wounded 12, hitting regions from Zaporizhzhia to Odesa."
+      },
+      {
+        "title": "Israel kills Hezbollah commander: Funeral held for terror chief targeted in Lebanon airstrike",
+        "rewrite": "Israel kills Hezbollah commander: Funeral held for terror chief targeted in Lebanon airstrike",
+        "url": "https://www.dailymail.com/news/article-16395829/Israel-kills-Hezbollah-commander-Beirut.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-28T02:51:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Bilal Abu Issa, the Iran-backed Islamist group's chief of staff, died on Saturday following the strike 'on a hideout' in the Mount Lebanon region, around 10 miles south of the country's capital city."
       },
       {
         "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
@@ -264,56 +313,45 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Dmitry Zaguzin, who spied for Ukraine before defecting, says fear and money rather than patriotism keep Russian soldiers fighting."
-      },
-      {
-        "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
-        "rewrite": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
-        "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
-        "source": "ABC News Australia",
-        "published": "2026-12-27T11:38:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
         "is_new": false,
-        "summary": "Israel says it targeted Hezbollah chief of staff Bilal Abu Issa in a strike in the Mount Lebanon area south of Beirut, the closest to the capital since June's US-brokered ceasefire. An Israeli official said it was not yet clear whether he was killed."
+        "summary": "Dmitry Zaguzin, who spied for Ukraine before defecting, says fear and money, not patriotism, keep Russian soldiers fighting Vladimir Putin's war."
       },
       {
-        "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
-        "rewrite": "Why Taiwan matters to America's national security as experts weigh threats from China",
-        "url": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
-        "source": "Fox News",
-        "published": "2026-12-28T01:08:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Experts outline Taiwan's importance to US security, citing its dominance in advanced chip manufacturing and its strategic position amid China's military buildup."
-      },
-      {
-        "title": "Ukraine accuses Russia of breaking Christmas ceasefire brokered by Donald Trump every 23 SECONDS",
-        "rewrite": "Ukraine accuses Russia of breaking Christmas ceasefire brokered by Donald Trump every 23 SECONDS",
-        "url": "https://www.gbnews.com/news/ukraine-russia-breaking-christmas-ceasefire",
-        "source": "GB News",
-        "published": "2026-12-27T06:21:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": false,
-        "summary": "Ukraine's General Staff reported at least 7,383 Russian violations of the Trump-brokered truce over Christmas Eve and Christmas Day, roughly one every 23 seconds, saying Putin's forces kept attacking despite the ceasefire."
-      },
-      {
-        "title": "Taxpayers slugged with $8,810 energy bill for Albanese's Kirribilli House despite repeated notices about cheaper deals",
-        "rewrite": "Taxpayers slugged with $8,810 energy bill for Albanese's Kirribilli House despite repeated notices about...",
-        "url": "https://www.dailymail.com/news/article-16395769/albanese-bowen-energy-bills-taxpayers-costs-albanese-bowen-energy-bills-taxpayers-costs.html?ns_campaign=1490",
+        "title": "Canadian euthanasia fans complained about having to get consent from dementia sufferers before killing them, top conservative says",
+        "rewrite": "Canadian euthanasia fans complained about having to get consent from dementia sufferers before killing...",
+        "url": "https://www.dailymail.com/news/article-16396043/Pro-euthanasia-Canadian-euthanize-dying-assisted-suicide.html?ns_campaign=1490",
         "source": "Daily Mail",
-        "published": "2026-12-28T00:12:38+11:00",
+        "published": "2026-12-28T08:06:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "A Canadian lamented that people suffering from dementia cannot be euthanized without advance consent, as the country's assisted suicide crisis reaches another disturbing milestone."
+      },
+      {
+        "title": "Albo’s mythical Medicare card? Declined!",
+        "rewrite": "Albo's mythical Medicare card? Declined!",
+        "url": "https://www.spectator.com.au/2026/12/albos-mythical-medicare-card-declined/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-28T01:00:32+11:00",
+        "slot": "featured:4",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "We’ve just spent the last two weeks navigating NSW’s hospital system."
+      },
+      {
+        "title": "Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval",
+        "rewrite": "Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval",
+        "url": "https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724",
+        "source": "ABC News Australia",
+        "published": "2026-12-28T06:15:14+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": true,
-        "summary": "Kirribilli House's energy bill came to $8,810 in the year to October, even though the provider's notices pointed to possible savings of up to $2,253."
+        "image": "https://live-production.wcms.abc-cdn.net.au/e7cd26785f409efc09a87ef2906c2dcf?impolicy=wcms_watermark_news&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead."
       },
       {
         "title": "Federal Labor ends year humiliated and diminished",
@@ -324,21 +362,21 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
-        "image": "https://www.spectator.com.au/wp-content/uploads/2026/11/GettyImages-2305041261.jpg",
-        "summary": "Opinion: the Spectator argues voters are deserting Labor fast, pointing to its heavy losses in Victoria, and says the Albanese government won't change course."
+        "is_new": false,
+        "summary": "In focusing on Labor’s dire ‘end of year’ dilemma two related features stand out."
       },
       {
-        "title": "Seals die from sedation injury and netting at salmon farms",
-        "rewrite": "Seals die from sedation injury and netting at salmon farms",
-        "url": "https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390",
+        "title": "Melbourne man dies after Christmas Day e-scooter crash",
+        "rewrite": "Melbourne man dies after Christmas Day e-scooter crash",
+        "url": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966",
         "source": "ABC News Australia",
-        "published": "2026-12-28T05:18:47+11:00",
+        "published": "2026-12-28T09:12:44+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "AUSTRALIA",
+        "section": "VICTORIA",
         "is_new": true,
-        "summary": "Documents obtained by the ABC show fur seals are still dying at Tasmanian salmon farms from known risks, including sedation darts, net entanglement and vessel strikes."
+        "image": "https://live-production.wcms.abc-cdn.net.au/b74f950b4ec9c773dda9dc86d2de4de4?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=175&width=862&height=485&imformat=generic",
+        "summary": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north."
       },
       {
         "title": "Plastic rubbish floats from Indonesia to Victorian coastline",
@@ -349,57 +387,45 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
-        "image": "https://live-production.wcms.abc-cdn.net.au/b6f63f48bdecffef6dc00d0ad444fbc8?impolicy=wcms_watermark_news&cropH=3942&cropW=7008&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-        "summary": "New modelling estimates overseas plastic washing up on Australian shores will double by 2050. Volunteers on Victoria's Shipwreck Coast are collecting debris that drifted from Indonesia."
+        "is_new": false,
+        "summary": "New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050."
       },
       {
-        "title": "Body of missing kayaker found in lake in Victoria's north",
-        "rewrite": "Body of missing kayaker found in lake in Victoria's north",
-        "url": "https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808",
-        "source": "ABC News Australia",
-        "published": "2026-12-28T05:37:33+11:00",
+        "title": "Beyond The Valley music festival cancels first two days of event amid extreme weather warnings",
+        "rewrite": "Beyond The Valley music festival cancels first two days of event amid extreme weather warnings",
+        "url": "https://7news.com.au/news/vic/beyond-the-valley-music-festival-cancels-first-two-days-of-event-amid-extreme-weather-warnings--c-23345524",
+        "source": "7News Victoria",
+        "published": "2026-12-28T11:55:12+11:00",
         "slot": "column",
-        "urgent": false,
+        "urgent": true,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill, after a kayaker went missing."
+        "summary": "Organisers cancelled Monday 28 and Tuesday 29 December at Barunah Plains, west of Geelong, as Victoria faces 40C heat, damaging winds and extreme to catastrophic fire danger. The festival will go ahead on 30 and 31 December, with gates opening at 6am Wednesday."
       },
       {
-        "title": "Inside the fall of a Melbourne hospitality empire and the mass exodus at Heartbreaker",
-        "rewrite": "Inside the fall of a Melbourne hospitality empire and the mass exodus at Heartbreaker",
-        "url": "https://www.theage.com.au/national/victoria/inside-the-fall-of-a-melbourne-hospitality-empire-and-the-mass-exodus-at-heartbreaker-20261228-p61o9k.html?ref=rss",
+        "title": "Five break-ins and a $10,000 gate: The Melbourne suburbs with the most aggravated burglaries",
+        "rewrite": "Five break-ins and a $10,000 gate: The Melbourne suburbs with the most aggravated burglaries",
+        "url": "https://www.theage.com.au/national/victoria/five-break-ins-and-a-10-000-gate-the-melbourne-suburbs-with-the-most-aggravated-burglaries-20261228-p61e3n.html?ref=rss",
         "source": "The Age",
-        "published": "2026-12-28T05:00:00+11:00",
+        "published": "2026-12-28T09:30:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "Former staff at Melbourne party bar Heartbreaker describe a difficult workplace as the hospitality group behind it falls apart."
+        "summary": "After five break-in attempts and tens of thousands spent fortifying her Balwyn North home, Lisa finally sleeps easier – even as her area leads the metropolitan region for aggravated burglary rates."
       },
       {
-        "title": "Father loses life in kayak tragedy just six weeks after birth of daughter",
-        "rewrite": "Father loses life in kayak tragedy just six weeks after birth of daughter",
-        "url": "https://www.theage.com.au/national/victoria/father-loses-life-in-kayak-tragedy-just-six-weeks-after-birth-of-daughter-20261227-p61oxa.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-27T22:17:27+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "The 24-year-old Bayswater North man went missing while kayaking over Christmas, six weeks after his daughter was born."
-      },
-      {
-        "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-        "rewrite": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-        "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-        "source": "PC Gamer",
-        "published": "2026-12-28T05:03:36+11:00",
+        "title": "What to Expect From Xbox in 2027",
+        "rewrite": "What to Expect From Xbox in 2027",
+        "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
+        "source": "IGN",
+        "published": "2026-12-28T04:00:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
         "is_new": true,
-        "image": "https://cdn.mos.cms.futurecdn.net/htMfhRxpTQ2dZPcMDCVZhU-2560-80.jpg"
+        "image": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-xbox-2027-blogroll-1797581652763.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "summary": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel. Here's what to expect from Xbox in 2027."
       },
       {
         "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
@@ -410,19 +436,32 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
-        "summary": "VRChat set a new all-time concurrent player record on Steam over the holidays, continuing its pattern of year-end peaks."
+        "is_new": false,
+        "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year."
       },
       {
-        "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-        "rewrite": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-        "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-        "source": "PC Gamer",
-        "published": "2026-12-28T05:00:00+11:00",
+        "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+        "rewrite": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+        "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+        "source": "IGN",
+        "published": "2026-12-28T10:28:33+11:00",
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true
+        "is_new": true,
+        "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\""
+      },
+      {
+        "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+        "rewrite": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+        "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+        "source": "IGN",
+        "published": "2026-12-28T08:42:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true,
+        "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link."
       }
     ],
     "right": [
@@ -436,7 +475,7 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "Labour chair Bridget Phillipson says the Democrats' midterm win in the US is a 'clear blueprint' for the 2027 local elections, the first big test of public opinion for Andy Burnham since he became Prime Minister."
+        "summary": "Labour will look to the Democratic Party in the US as a \"clear blueprint\" for the 2027 local elections. The Democrats' historic win in this year's US midterm election will inspire the ruling party as it faces a round of challenging local polls, Labour chairwoman Bridget Phillipson said. The polls will serve as Andy Burnham's first litmus test of public opinion since he became Prime Minister."
       },
       {
         "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
@@ -447,9 +486,9 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0202/live/1db9fb50-0200-11f2-a9ee-63164e9a10c6.jpg",
-        "summary": "BAE Systems has opened an investigation after HMS Glasgow took on water at its Scotstoun yard on Saturday. Two fire crews attended, and the company says all the water has been pumped out."
+        "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out."
       },
       {
         "title": "Man charged with murder of teenager found stabbed to death in crashed car on London street",
@@ -460,20 +499,8 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
-        "summary": "Adam Salah, 19, has been charged with murdering Archie Cruxton, 17, who was found stabbed inside a crashed car in Greenwich on 22 December and died at the scene."
-      },
-      {
-        "title": "Hector the Corrector, hero who led dramatic assault to end the Iranian Embassy siege, dies at 79",
-        "rewrite": "Hector the Corrector, hero who led dramatic assault to end the Iranian Embassy siege, dies at 79",
-        "url": "https://www.dailymail.com/news/article-16395421/Hector-Corrector-Iranian-Embassy-siege-dies.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-27T11:25:42+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Lt Col Hector Gullan, who led the SAS assault that ended the 1980 Iranian Embassy siege, died on Christmas Day. The cause of death has not been disclosed."
+        "is_new": false,
+        "summary": "A man has been charged over the death of teenage boy who was found stabbed to death in a crashed car. Adam Salah, 19, was charged with the murder of Archie Cruxton, 17, who was found with stab wounds inside a vehicle in Greenwich on December 22, police confirmed. Mr Cruxton died at the scene despite the best efforts of attending paramedics."
       },
       {
         "title": "Vladimir Putin wouldn't need to invade Britain to starve us. Labour is doing the job",
@@ -485,7 +512,7 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "summary": "Opinion: GB News argues the Burnham government's handling of food, farming and the countryside is such a mess that Britain's food security is at risk without any foreign threat."
+        "summary": "If Vladimir Putin wanted to starve Britain, he would not need a single submarine. He would just leave Andy Burnham in charge of farming. The Government's approach to food, farming and the countryside is a total mess; it would be funny if it was not so serious."
       },
       {
         "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -496,9 +523,9 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/573f/live/bc68d140-ffb7-11f1-8339-b1ccc0a8b0b9.jpg",
-        "summary": "Joy Edwards, 49, from Huddersfield, went bankrupt but rebuilt her credit score to 1,019 in two years and now helps others with money problems."
+        "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles."
       },
       {
         "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
@@ -509,9 +536,9 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "image": "https://live-production.wcms.abc-cdn.net.au/3f68841ba29e055158997bde2fda3c02?impolicy=wcms_watermark_news&cropH=665&cropW=1182&xPos=0&yPos=1&width=862&height=485&imformat=generic",
-        "summary": "Australia's 2026 economy saw five interest rate rises, rogue AI hacks and a fuel crisis after the Strait of Hormuz shut. Economists look ahead to 2027 with interest rates still high."
+        "summary": "From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026."
       },
       {
         "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
@@ -522,20 +549,8 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
-        "summary": "Bitcoin held by governments went from a sign of mainstream adoption to a source of market anxiety in 2026, as threatened state sales weighed on traders."
-      },
-      {
-        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "rewrite": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
-        "source": "Cointelegraph",
-        "published": "2026-12-26T08:50:46+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
         "is_new": false,
-        "summary": "Onchain analysis estimates Launchnodes validators holding $289 million in Ether stopped performing duties two days before Lido disclosed the security breach, prompting the operator to exit Ethereum validators."
+        "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
       },
       {
         "title": "The $10B question: Where is crypto safe after 2026?",
@@ -546,8 +561,20 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
+        "is_new": false,
+        "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+      },
+      {
+        "title": "Fired Microsoft executive accused of stalking bosses and their families in sick revenge plot: See the horrifying texts... as his dark past comes to light",
+        "rewrite": "Fired Microsoft executive accused of stalking bosses and their families in sick revenge plot: See the...",
+        "url": "https://www.dailymail.com/news/article-16354687/microsoft-executive-fired-brad-rose-texts.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-28T10:47:22+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "A record year of crypto thefts exposed weaknesses in exchanges and hardware wallets, while AI is changing how attacks and defences work."
+        "summary": "A former Microsoft employee accused of waging a 'campaign of terror' against his ex later stalked his former bosses and threatened them and their families."
       },
       {
         "title": "Sanders: We've Got to 'Pause Advanced AI and Ban Superintelligence'",
@@ -558,33 +585,57 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
-        "image": "https://media.breitbart.com/media/2026/10/Sanders-108-Thumbnail-640x335.jpg",
-        "summary": "On ABC's This Week, Sen. Bernie Sanders said the incoming Democratic-controlled Congress must 'pause advanced AI and ban superintelligence', calling it a national emergency."
+        "is_new": false,
+        "summary": "Sunday on ABC’s “This Week,” Sen. Bernie Sanders (I-VT) said the upcoming Democratic-controlled Congress has to “pause advanced AI and ban superintelligence.”"
       },
       {
-        "title": "Frantic feds warn of ‘big problem’ to prison security — and claim not enough tech to thwart it",
-        "rewrite": "Frantic feds warn of 'big problem' to prison security — and claim not enough tech to thwart it",
-        "url": "https://nypost.com/2026/12/27/us-news/feds-warn-drones-are-big-problem-to-prison-security/",
-        "source": "New York Post",
-        "published": "2026-12-28T03:53:26+11:00",
+        "title": "Mischievous ship's extraordinary odyssey from drug runner to TV star",
+        "rewrite": "Mischievous ship's extraordinary odyssey from drug runner to TV star",
+        "url": "https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494",
+        "source": "ABC News Australia",
+        "published": "2026-12-28T06:06:06+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
+        "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "Federal officials warn that contraband drones are a growing threat to prison security, saying there isn't enough technology to stop them. The latest New York incidents were at Wallkill and Sing Sing."
+        "image": "https://live-production.wcms.abc-cdn.net.au/dba00bebb531cde06da96591a50e27a3?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "summary": "As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world."
       },
       {
-        "title": "Now King's £21k-a-term alma mater offers pupils BUTCHERY lessons to AI-proof their careers",
-        "rewrite": "Now King's £21k-a-term alma mater offers pupils BUTCHERY lessons to AI-proof their careers",
-        "url": "https://www.dailymail.com/news/article-16396353/Kings-21k-alma-mater-offers-pupils-butchery-lessons-AI-proof-careers.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-28T05:35:04+11:00",
+        "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+        "rewrite": "Kit Harington Says Controversy Around J.K. Rowling and 'Harry Potter' Is 'Not Something I Really Want to...",
+        "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
+        "source": "Variety",
+        "published": "2026-12-28T11:19:48+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
+        "section": "ENTERTAINMENT",
         "is_new": true,
-        "summary": "The King's former school, which charges £21,000 a term, now offers butchery lessons to help pupils build skills that AI can't replace."
+        "summary": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at least not in time-constrained interviews."
+      },
+      {
+        "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
+        "rewrite": "David Krumholtz Says He Didn't Plan to 'Just Run Away' and 'Stop Acting' After Announcing He'd Put His...",
+        "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/",
+        "source": "Variety",
+        "published": "2026-12-28T09:46:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Months after “Supergirl” and “10 Things I Hate About You” star David Krumholtz announced he was putting his acting career on pause, he is now clarifying that he didn’t mean he would “stop acting” and “just run away,” but rather wanted to take some time to be “in service” to others."
+      },
+      {
+        "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+        "rewrite": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her 'Terrifying' 'Obsession'...",
+        "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+        "source": "Variety",
+        "published": "2026-12-28T07:53:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podcast, the “School of Rock” actor named Inde Navarrette as his leading choice for best actress at the 2027 awards."
       },
       {
         "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
@@ -595,69 +646,22 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Emma Watson says she earned a Master's in Creative Writing from Oxford on the same day HBO's 'Harry Potter' series premiered."
-      },
-      {
-        "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
-        "rewrite": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center...",
-        "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
-        "source": "Variety",
-        "published": "2026-12-28T04:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true
-      },
-      {
-        "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
-        "rewrite": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: 'There Is...",
-        "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
-        "source": "Variety",
-        "published": "2026-12-28T04:15:59+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Billie Lourd posted a tribute to her mother, Carrie Fisher, on Sunday, 10 years after Fisher's death."
-      },
-      {
-        "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-        "rewrite": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-        "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
-        "source": "Variety",
-        "published": "2026-12-28T03:18:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "Frank Ocean released his first new music in years early Sunday. It was a single song, not the full album and film rumoured for Christmas Day."
-      },
-      {
-        "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
-        "rewrite": "Shah Rukh Khan's 'King' Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
-        "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
-        "source": "Variety",
-        "published": "2026-12-27T23:27:10+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "A Durga Puja fight scene has been cut from Shah Rukh Khan's 'King' and the runtime shortened after religious backlash, though protests continue."
+        "is_new": false,
+        "summary": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered."
       }
     ]
   },
-  "image_url": "https://www.gbnews.com/media-library/uss-hershel-woody-williams.jpg?id=69022400&width=1200&height=600&coordinates=0%2C67%2C0%2C0",
-  "image_source_url": "https://www.gbnews.com/news/us-donald-trump-seizes-thousands-gallons-diesel-cuba",
+  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/trump_camp_david_july_2026.jpg",
+  "image_source_url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
   "counts": {
     "total": 52,
     "featured": 4,
     "columns": {
-      "left": 14,
-      "center": 15,
-      "right": 18
+      "left": 16,
+      "center": 16,
+      "right": 15
     },
-    "feeds_ok": 49,
-    "feeds_failed": 7
+    "feeds_ok": 48,
+    "feeds_failed": 8
   }
 }

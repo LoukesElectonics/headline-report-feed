@@ -2,76 +2,96 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Tuesday, 29 December 2026",
-    "display": "Tuesday, December 29, 2026  12:05 PM AEDT (Australia/Sydney)",
-    "iso": "2026-12-29T12:05:06.670954+11:00",
-    "time": "12:05 PM AEDT",
+    "display": "Tuesday, December 29, 2026  5:59 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-29T17:59:15.519133+11:00",
+    "time": "5:59 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "rewrite": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-    "source": "BBC News",
-    "published": "2026-12-28T14:37:58+11:00",
+    "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+    "rewrite": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+    "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+    "source": "Fox News",
+    "published": "2026-12-29T12:15:45+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "TECHNOLOGY",
-    "is_new": false,
-    "summary": "Megaspeed was handed two charges on Monday under Singapore's anti-corruption law over the movement of Nvidia chips. The firm came under scrutiny in October when it emerged Nvidia CEO Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese spy. The US is also probing it over alleged export-control breaches."
+    "section": "US",
+    "summary": "CENTCOM says a US aircraft used precision munitions on 28 December to destroy an IRGC unmanned vessel launched from Iran's central coast and suspected of trying to lay mines in the Strait of Hormuz. The military released an eight-second video of the strike on the vital oil shipping route."
   },
   "featured": [
     {
-      "title": "Seems Like Ships Can’t Stop Getting Hit In Strait Of Hormuz",
-      "rewrite": "Seems Like Ships Can't Stop Getting Hit In Strait Of Hormuz",
-      "url": "https://dailycaller.com/2026/12/28/ships-struck-strait-hormuz-iran-ukmto-centcom",
-      "source": "Daily Caller",
-      "published": "2026-12-29T08:58:36+11:00",
-      "slot": "featured:1",
+      "title": "Sanders: Trump's Military Actions in Cuba and Iran Are Impeachable Offenses",
+      "rewrite": "Sanders: Trump's Military Actions in Cuba and Iran Are Impeachable Offenses",
+      "url": "https://www.breitbart.com/clips/2026/12/28/sanders-trumps-military-actions-in-cuba-and-iran-are-impeachable-offenses/",
+      "source": "Breitbart",
+      "published": "2026-12-29T13:47:30+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
-      "is_new": true,
-      "summary": "Unknown projectiles hit ships in the Strait of Hormuz on Sunday and Monday, UKMTO said, extending a run of daily attacks since Dec. 24. One crew member was injured aboard Monday's vessel as it left the strait. CENTCOM says about 4,500 commercial ships have transited under US military protection in recent months."
+      "summary": "Speaking on CNN's The Source, Sanders said 'of course' Trump's strikes on Cuba and Iran are impeachable, agreeing with Rep. Ro Khanna and arguing only Congress can declare war. He questioned whether impeachment is worth the effort but said Congress must reassert its authority."
     },
     {
-      "title": "Cuba is Trump’s latest foreign conflict to split GOP: ‘Can we not start a new war’",
-      "rewrite": "Cuba is Trump's latest foreign conflict to split GOP: 'Can we not start a new war'",
-      "url": "https://www.washingtonexaminer.com/news/senate/4845725/cuba-trump-latest-foreign-conflict-split-gop/",
-      "source": "Washington Examiner",
-      "published": "2026-12-29T06:33:21+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "US",
-      "is_new": true,
-      "summary": "President Donald Trump’s military strikes against Cuba on Monday were the newest foreign intervention to fracture Republicans amid a prolonged war in Iran that just weeks earlier deepened their midterm election wipeout."
-    },
-    {
-      "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
-      "rewrite": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
-      "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
-      "source": "Fox News",
-      "published": "2026-12-29T02:37:54+11:00",
-      "slot": "featured:3",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3."
-    },
-    {
-      "title": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
-      "rewrite": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
-      "url": "https://dailycaller.com/2026/12/28/iran-demands-vance-bessent-direct-talks-message-whatsapp-number",
-      "source": "Daily Caller",
-      "published": "2026-12-29T04:29:31+11:00",
-      "slot": "featured:4",
+      "title": "White House Says Iran Used Cuba for ‘Hostile Activity’ Against U.S. — Cites Reports of Iranian Attack Drones",
+      "rewrite": "White House Says Iran Used Cuba for 'Hostile Activity' Against U.S. — Cites Reports of Iranian Attack Drones",
+      "url": "https://www.breitbart.com/politics/2026/12/28/white-house-iran-used-cuba-hostile-activity-u-s/",
+      "source": "Breitbart",
+      "published": "2026-12-29T14:48:32+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
-      "is_new": false,
-      "summary": "Iran will not negotiate until sanctions and the US blockade of its ports are lifted and the war ends on 'all fronts', Foreign Ministry spokesman Esmaeil Baghaei said Monday, per Reuters. He dismissed the US message as 'not diplomacy'. Vance and Bessent had reportedly asked Tehran to talk directly."
+      "summary": "A White House fact sheet on the Cuba strikes said Tehran has used the island as a platform for hostile activity, citing reports of Iranian attack drones and military advisers helping Havana build drone capabilities 90 miles from US shores. It said Monday's strikes destroyed all targeted weapons at a Havana military facility and naval shipyard."
+    },
+    {
+      "title": "Outgoing Democrat Haley Stevens splits with party to support Trump's strikes on Cuba's drone facility",
+      "rewrite": "Outgoing Democrat Haley Stevens splits with party to support Trump's strikes on Cuba's drone facility",
+      "url": "https://www.dailymail.com/news/article-16398927/Haley-Stevens-support-Trumps-strikes-Cuba.html?ns_campaign=1490",
+      "source": "Daily Mail",
+      "published": "2026-12-29T17:39:45+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "summary": "Michigan Rep. Haley Stevens, who lost her party's Senate primary to Abdul El-Sayed, backed the strikes on X and urged Cuba to 'disarm and stand down immediately'. Most Democrats outside Florida have condemned the strikes; El-Sayed called them 'illegal and immoral'."
+    },
+    {
+      "title": "Thousands of South Korean Students Protest Attempted Leftist Ouster of Supreme Court Justice",
+      "rewrite": "Thousands of South Korean Students Protest Attempted Leftist Ouster of Supreme Court Justice",
+      "url": "https://www.breitbart.com/asia/2026/12/28/thousands-south-korean-students-protest-attempted-leftist-ouster-supreme-court-justice/",
+      "source": "Breitbart",
+      "published": "2026-12-29T13:19:54+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "US",
+      "summary": "More than 2,000 students rallied at the National Assembly in Seoul on Sunday against the 10 December impeachment of Chief Justice Jo Hee-de, after about 8,000 joined campus rallies last Wednesday. Student groups call the ruling Democratic Party's vote political revenge."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+        "rewrite": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+        "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+        "source": "Fox News",
+        "published": "2026-12-29T02:37:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ro-khanna-december.jpg",
+        "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3."
+      },
+      {
+        "title": "Cuba is Trump’s latest foreign conflict to split GOP: ‘Can we not start a new war’",
+        "rewrite": "Cuba is Trump's latest foreign conflict to split GOP: 'Can we not start a new war'",
+        "url": "https://www.washingtonexaminer.com/news/senate/4845725/cuba-trump-latest-foreign-conflict-split-gop/",
+        "source": "Washington Examiner",
+        "published": "2026-12-29T06:33:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "President Donald Trump’s military strikes against Cuba on Monday were the newest foreign intervention to fracture Republicans amid a prolonged war in Iran that just weeks earlier deepened their midterm election wipeout."
+      },
       {
         "title": "Key 2026 White House moments: Staff shake-ups, foreign policy reset and crushing midterms mark whirlwind year",
         "rewrite": "Key 2026 White House moments: Staff shake-ups, foreign policy reset and crushing midterms mark whirlwind year",
@@ -82,7 +102,6 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/07/trump-thumbs-up.jpg",
         "summary": "President Donald Trump's sixth year brought the Iran War, Kristi Noem's DHS firing and crushing GOP midterm losses."
       },
       {
@@ -94,8 +113,20 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Congressional Democrats are preparing to rebuke President Donald Trump’s military strike against a shipyard in Cuba, pledging to rein in the administration’s military efforts abroad."
+      },
+      {
+        "title": "Donald Trump faces impeachment calls as experts question claim of 'deadly threat' from Cuba",
+        "rewrite": "Donald Trump faces impeachment calls as experts question claim of 'deadly threat' from Cuba",
+        "url": "https://www.gbnews.com/politics/us/donald-trump-impeachment-cuba-strike",
+        "source": "GB News",
+        "published": "2026-12-29T13:45:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A top US lawmaker has called for Donald Trump to be impeached as experts questioned the President's claim that Cuba posed a serious threat to the United States. Representative Ro Khanna, a Democrat from California, said his party should attempt to force President Trump from office after it takes control of Congress next month."
       },
       {
         "title": "Mamdani meets with UN head condemn Trump's strike on Cuba",
@@ -106,80 +137,32 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "\"The Cuban people have suffered enough. The American people do not want another war.\""
       },
       {
-        "title": "Mamdani’s ‘subway safety’ dodge is a joke — on us and NYC",
-        "rewrite": "Mamdani's 'subway safety' dodge is a joke — on us and NYC",
-        "url": "https://nypost.com/2026/12/28/opinion/mamdanis-subway-safety-dodge-is-a-joke-on-us-and-nyc/",
+        "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+        "rewrite": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+        "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest",
+        "source": "Fox News",
+        "published": "2026-12-29T13:14:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A New York City traffic agent accused of rape was detained by immigration officials on Christmas Eve, according to the Department of Homeland Security."
+      },
+      {
+        "title": "Washington dad wins $75K settlement after suing school district over son’s LGBTQ lessons",
+        "rewrite": "Washington dad wins $75K settlement after suing school district over son's LGBTQ lessons",
+        "url": "https://nypost.com/2026/12/28/us-news/washington-dad-wins-75k-settlement-after-suing-school-district-over-sons-lgbtq-lessons/",
         "source": "New York Post",
-        "published": "2026-12-29T11:48:28+11:00",
+        "published": "2026-12-29T13:32:09+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Mayor Zohran Mamdani is abdicating responsibility over the problem of subway violence: He wants a federal takeover — just not the takeover proposed by President Trump."
-      },
-      {
-        "title": "DC Circuit denies Trump request to halt reinstatement of transgender troops",
-        "rewrite": "DC Circuit denies Trump request to halt reinstatement of transgender troops",
-        "url": "https://www.washingtonexaminer.com/news/justice/4845500/dc-circuit-denies-trump-request-halt-reinstatement-transgender-troops/",
-        "source": "Washington Examiner",
-        "published": "2026-12-29T05:58:14+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "A federal appeals court declined to pause an order reinstating a group of transgender troops who sued the Trump administration over its policy banning trans people from the military, a legal dispute that the Supreme Court could take up in the near future. A three-judge panel on the U.S. Court of Appeals for the D.C."
-      },
-      {
-        "title": "New Yorkers could soon get $50 for ratting out bodegas selling illegal THC drinks",
-        "rewrite": "New Yorkers could soon get $50 for ratting out bodegas selling illegal THC drinks",
-        "url": "https://nypost.com/2026/12/28/us-news/new-yorkers-could-soon-get-50-for-ratting-out-bodegas-selling-illegal-thc-drinks/",
-        "source": "New York Post",
-        "published": "2026-12-29T09:42:33+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "A Post exposé revealed earlier this month how the illicit drinks were still widely available at shops in city neighborhoods such as Manhattan's East Village and Bushwick, Brooklyn, even after Congress closed a loophole Dec. 11 to ban them."
-      },
-      {
-        "title": "Ro Khanna Says Democrats Must Impeach Trump as First Order of Business",
-        "rewrite": "Ro Khanna Says Democrats Must Impeach Trump as First Order of Business",
-        "url": "https://www.breitbart.com/politics/2026/12/28/ro-khanna-says-democrats-must-impeach-trump-as-first-order-of-business/",
-        "source": "Breitbart",
-        "published": "2026-12-29T04:35:57+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Democrats must impeach President Donald Trump as their first order of business, Rep. Ro Khanna (D-CA) said on Monday, despite Democrats previously claiming that they would be laser focused on affordability — the top issue for the American people."
-      },
-      {
-        "title": "Trump faces impeachment over 'immoral' Cuba blitz as top 2028 Democratic hopefuls including Kamala Harris pile on",
-        "rewrite": "Trump faces impeachment over 'immoral' Cuba blitz as top 2028 Democratic hopefuls including Kamala Harris...",
-        "url": "https://www.dailymail.com/news/article-16398153/Ro-Khanna-demands-Trumps-impeachment-Cuba.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-29T08:29:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Representative Ro Khanna, a possible 2028 Democratic contender, said Monday that he believes President Donald Trump should immediately be impeached over his decision to strike Cuba."
-      },
-      {
-        "title": "Should the Supreme Court Be Even More Political?",
-        "rewrite": "Should the Supreme Court Be Even More Political?",
-        "url": "https://www.realclearpolitics.com/supreme-court/links/should-the-supreme-court-be-even-more-political-2026-12-28",
-        "source": "RealClearPolitics",
-        "published": "2026-12-29T05:58:09+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Eric Herschthal, New Republic In the past justices wore their views openly, and even used the court as a stepping stone to elected office."
+        "summary": "Lake Washington School District must provide Konstantin Averkiev with advance notice of planned LGBTQ-related instruction and allow his son to opt out without facing academic penalties."
       },
       {
         "title": "SCOTUS Is Safe From Dems for 2 Years",
@@ -190,19 +173,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true
-      },
-      {
-        "title": "Schumer says hourlong Cuba call showed no ‘shred’ of imminent threat",
-        "rewrite": "Schumer says hourlong Cuba call showed no 'shred' of imminent threat",
-        "url": "https://www.washingtonexaminer.com/news/senate/4846048/schumer-hourlong-cuba-call-no-imminent-threat/",
-        "source": "Washington Examiner",
-        "published": "2026-12-29T08:52:32+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Senate Minority Leader Chuck Schumer (D-NY) blasted the Trump administration for being unable to share definitive proof that Cuba posed an imminent threat to the United States. After the U.S. military struck Cuba early Monday morning, the incoming Senate majority leader participated in a one-hour phone call with the administration."
+        "is_new": false
       },
       {
         "title": "New photos emerge of ‘armed and dangerous’ suspect in West Hollywood metal pipe attack on tourist",
@@ -213,23 +184,94 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Los Angeles County Sheriff’s Department released new images of a man suspected of assaulting a tourist, Jake Grusd, with a metal pipe near Sunset Boulevard on Dec. 18."
+      },
+      {
+        "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+        "rewrite": "'XO, Kitty' Star Anna Cathcart Reacts to Netflix Series Cancellation: 'A Corner of My Heart Will Always...",
+        "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
+        "source": "Variety",
+        "published": "2026-12-29T16:48:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey."
+      },
+      {
+        "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+        "rewrite": "New 'Star Wars' Boss Dave Filoni Rejects Claim He's Recycling Characters, Says He 'Never Thought' of...",
+        "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
+        "source": "Variety",
+        "published": "2026-12-29T15:16:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Dave Filoni is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects."
+      },
+      {
+        "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+        "rewrite": "David Ellison Praises Record-Breaking 'Harry Potter' HBO Premiere: It's a 'Testament' to 'the Enduring...",
+        "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+        "source": "Variety",
+        "published": "2026-12-29T12:33:36+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas."
+      },
+      {
+        "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+        "rewrite": "Neon's Jeff Deutchman to Exit Studio After Nearly a Decade",
+        "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+        "source": "Variety",
+        "published": "2026-12-29T12:18:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role."
       }
     ],
     "center": [
       {
-        "title": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks ‘Within Days’ to Avoid Escalation",
-        "rewrite": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks 'Within Days' to Avoid Escalation",
-        "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+        "title": "Seems Like Ships Can’t Stop Getting Hit In Strait Of Hormuz",
+        "rewrite": "Seems Like Ships Can't Stop Getting Hit In Strait Of Hormuz",
+        "url": "https://dailycaller.com/2026/12/28/ships-struck-strait-hormuz-iran-ukmto-centcom",
+        "source": "Daily Caller",
+        "published": "2026-12-29T08:58:36+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Unknown projectiles hit ships in the Strait of Hormuz on Sunday and Monday, UKMTO said, extending a run of daily attacks since Dec. 24. One crew member was injured aboard Monday's vessel as it left the strait. CENTCOM says about 4,500 commercial ships have transited under US military protection in recent months."
+      },
+      {
+        "title": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
+        "rewrite": "Iran Rejects Direct Talks With Vance, Bessent After They Sent Country A WhatsApp Number",
+        "url": "https://dailycaller.com/2026/12/28/iran-demands-vance-bessent-direct-talks-message-whatsapp-number",
+        "source": "Daily Caller",
+        "published": "2026-12-29T04:29:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Iran will not negotiate until sanctions and the US blockade of its ports are lifted and the war ends on 'all fronts', Foreign Ministry spokesman Esmaeil Baghaei said Monday, per Reuters. He dismissed the US message as 'not diplomacy'. Vance and Bessent had reportedly asked Tehran to talk directly."
+      },
+      {
+        "title": "Trump Says Iran Is in Its ‘Final Period’ — Renews Threat to Strike Pickaxe Mountain",
+        "rewrite": "Trump Says Iran Is in Its 'Final Period' — Renews Threat to Strike Pickaxe Mountain",
+        "url": "https://www.breitbart.com/politics/2026/12/28/trump-says-iran-is-in-its-final-period-renews-threat-to-strike-pickaxe-mountain/",
         "source": "Breitbart",
-        "published": "2026-12-28T15:41:42+11:00",
+        "published": "2026-12-29T11:21:40+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
         "is_new": true,
-        "image": "https://media.breitbart.com/media/2026/12/Secretary-Treasury-Scott-Bessent-Vice-President-JD-Vance-july31-2026-getty-640x335.jpg",
-        "summary": "Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a confidential letter this month urging direct negotiations “within days” to avert further military escalation, although Tehran has yet to respond to the American overture."
+        "summary": "President Donald Trump declared Monday that Iran is in its “final period,” warning that the United States could swiftly bring the conflict to an end."
       },
       {
         "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
@@ -240,32 +282,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "President Donald Trump's Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests."
-      },
-      {
-        "title": "Iran War Has Left America Vulnerable To China, Secret Report Warns",
-        "rewrite": "Iran War Has Left America Vulnerable To China, Secret Report Warns",
-        "url": "https://dailycaller.com/2026/12/28/secret-report-iran-war-us-vulnerable-china-rand-corporation",
-        "source": "Daily Caller",
-        "published": "2026-12-29T09:27:16+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "‘Not be able to execute a China fight at the speed, scope and scale necessary ‘"
-      },
-      {
-        "title": "Putin offers Europe peace offering after missile breaches NATO airspace",
-        "rewrite": "Putin offers Europe peace offering after missile breaches NATO airspace",
-        "url": "https://www.washingtonexaminer.com/news/world/4845946/putin-europe-peace-offering-missile-breaches-nato-airspace/",
-        "source": "Washington Examiner",
-        "published": "2026-12-29T07:06:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "Russian President Vladimir Putin on Monday apologized for a Russian missile that breached Finland’s airspace last week, calling it an “unintentional” incident. In a statement marking a rare conciliatory gesture to Europe, the Russian leader said “we understand our responsibility and the seriousness of this incident,” after Finland intercepted the explosive-laden cruise missile."
       },
       {
         "title": "Putin admits Russian cruise missile entered Finnish airspace",
@@ -276,8 +294,45 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+      },
+      {
+        "title": "French President Macron Condemns America's Limited Strikes on Cuba as Contravening 'International Law'",
+        "rewrite": "French President Macron Condemns America's Limited Strikes on Cuba as Contravening 'International Law'",
+        "url": "https://www.breitbart.com/europe/2026/12/28/frances-macron-and-le-pen-condemn-americas-limited-strikes-on-cuba-as-contravening-international-law/",
+        "source": "Breitbart",
+        "published": "2026-12-29T03:14:49+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "French President Emmanuel Macron said that the U.S. military strike on Iran “was carried out in violation of international law”. Opposition leader Marine Le Pen also condemned the strikes on Cuba, suggesting they may have violated International law. Spanish populist"
+      },
+      {
+        "title": "No new wars, says Albanese",
+        "rewrite": "No new wars, says Albanese",
+        "url": "https://www.spectator.com.au/2026/12/no-new-wars-says-albanese/",
+        "source": "The Spectator Australia",
+        "published": "2026-12-29T17:34:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "image": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-2311013097.jpg",
+        "summary": "Earlier reports stated that Cuba had acquired hundreds of drones, including Iranian systems and local production of one-way attack weapons."
+      },
+      {
+        "title": "Anthony Albanese challenges Trump's justification for Cuba strikes but faces grilling over his refusal to condemn the attack outright",
+        "rewrite": "Anthony Albanese challenges Trump's justification for Cuba strikes but faces grilling over his refusal to...",
+        "url": "https://www.dailymail.com/news/article-16398581/anthony-albanese-challenges-trump-cuba-strikes-threat.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-29T12:29:14+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Albanese also called on Washington to explain the legal basis for the strikes, reiterating Australia's opposition to the military action."
       },
       {
         "title": "Albo’s mythical Medicare card? Declined!",
@@ -289,32 +344,7 @@
         "urgent": false,
         "section": "AUSTRALIA",
         "is_new": false,
-        "image": "https://www.spectator.com.au/wp-content/uploads/2025/04/GettyImages-2212163396.jpg",
         "summary": "People are emotionally and physically collapsing from the effort of dealing with this level of incompetence from the Labor government."
-      },
-      {
-        "title": "Bombshell data shows Aussies across every state and demographic are abandoning support for Labor",
-        "rewrite": "Bombshell data shows Aussies across every state and demographic are abandoning support for Labor",
-        "url": "https://www.dailymail.com/news/article-16396975/Albanese-Hanson-Taylor-Labor-vote-poll.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-28T18:38:25+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Anthony Albanese's government has suffered a drop in support across all demographics in the last 12 months."
-      },
-      {
-        "title": "Chinese company’s legal fight over Darwin port heads to Washington DC",
-        "rewrite": "Chinese company's legal fight over Darwin port heads to Washington DC",
-        "url": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
-        "source": "ABC News Australia",
-        "published": "2026-12-28T15:09:01+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal."
       },
       {
         "title": "‘Envy of the golf fraternity’: How a club’s fight for survival landed it in the Supreme Court",
@@ -330,40 +360,28 @@
         "summary": "A years-long stoush over the sale of valuable land at a Melbourne golf course has entangled some of the city’s best-known billionaires and key business identities."
       },
       {
-        "title": "Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey",
-        "rewrite": "Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey",
-        "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
-        "source": "ABC News Australia",
-        "published": "2026-12-29T10:00:20+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Hawthorn released a statement this morning confirming their player was involved in \"a serious boating accident\" and said the club was supporting his family."
-      },
-      {
-        "title": "Live: Victoria and South Australia brace for catastrophic fire danger",
-        "rewrite": "Victoria and South Australia brace for catastrophic fire danger",
+        "title": "Live: Near misses in Victoria and SA as fire warnings downgraded",
+        "rewrite": "Near misses in Victoria and SA as fire warnings downgraded",
         "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
         "source": "ABC News Australia",
         "published": "2026-12-29T10:48:14+11:00",
         "slot": "column",
-        "urgent": true,
+        "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions."
       },
       {
-        "title": "Why conditions are so dangerous across half of Victoria today",
-        "rewrite": "Why conditions are so dangerous across half of Victoria today",
-        "url": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
-        "source": "ABC News Australia",
-        "published": "2026-12-29T08:19:04+11:00",
+        "title": "Victorian premier Jess Wilson flags tougher jet ski restrictions after two killed at Altona Beach",
+        "rewrite": "Victorian premier Jess Wilson flags tougher jet ski restrictions after two killed at Altona Beach",
+        "url": "https://7news.com.au/news/vic/victorian-premier-jess-wilson-flags-tougher-jet-ski-restrictions-after-two-killed-at-altona-beach-c-23348796",
+        "source": "7News Victoria",
+        "published": "2026-12-29T13:50:18+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires."
+        "summary": "Riders could face tougher restrictions and new impoundment powers as the Victorian Government considers urgent action following two deaths."
       },
       {
         "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
@@ -374,33 +392,71 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
+        "is_new": false,
         "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
         "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI."
       },
       {
-        "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
-        "rewrite": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
-        "url": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+        "title": "What to Expect from PlayStation in 2027",
+        "rewrite": "What to Expect from PlayStation in 2027",
+        "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
         "source": "IGN",
-        "published": "2026-12-29T09:53:17+11:00",
+        "published": "2026-12-29T04:00:00+11:00",
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
         "is_new": true,
-        "summary": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested."
+        "summary": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5. Here's what to Expect from PlayStation in 2027."
       },
       {
-        "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-        "rewrite": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-        "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+        "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+        "rewrite": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+        "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
         "source": "IGN",
-        "published": "2026-12-29T05:14:43+11:00",
+        "published": "2026-12-29T11:02:58+11:00",
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
         "is_new": true,
-        "summary": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\""
+        "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie."
+      },
+      {
+        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+        "rewrite": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers,...",
+        "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+        "source": "PC Gamer",
+        "published": "2026-12-29T03:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true
+      }
+    ],
+    "right": [
+      {
+        "title": "So much for that pledge to build 1.5m new homes: Rayner's vow in tatters as she's set to miss the target by 500,000",
+        "rewrite": "So much for that pledge to build 1.5m new homes: Rayner's vow in tatters as she's set to miss the target...",
+        "url": "https://www.dailymail.com/news/article-16398511/pledge-build-1-5m-homes-Rayner-miss-target-500-000.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-29T12:17:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "summary": "According to forecasts, the Housing Secretary will deliver 1,008,847 homes over this parliament."
+      },
+      {
+        "title": "War in Iran added over £13BILLION to Britain's petrol and diesel bills",
+        "rewrite": "War in Iran added over £13BILLION to Britain's petrol and diesel bills",
+        "url": "https://www.gbnews.com/lifestyle/cars/iran-war-added-billions-petrol-diesel-bills",
+        "source": "GB News",
+        "published": "2026-12-29T16:59:54+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": true,
+        "image": "https://www.gbnews.com/media-library/filling-petrol.jpg?id=69034161&width=1200&height=600&coordinates=0%2C96%2C0%2C160",
+        "summary": "The US and Israel's war against Iran has seen prices at the pump skyrocket"
       },
       {
         "title": "British couple in Iran sign letter appealing for help",
@@ -412,32 +468,7 @@
         "urgent": false,
         "section": "UK",
         "is_new": false,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df05/live/89b9de10-6a7a-11f1-8e56-530bbb41ec43.jpg",
         "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail."
-      },
-      {
-        "title": "So much for that pledge to build 1.5m new homes: Rayner's vow in tatters as she's set to miss the target by 500,000",
-        "rewrite": "So much for that pledge to build 1.5m new homes: Rayner's vow in tatters as she's set to miss the target...",
-        "url": "https://www.dailymail.com/news/article-16398511/pledge-build-1-5m-homes-Rayner-miss-target-500-000.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-29T09:44:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "According to forecasts, the Housing Secretary will deliver 1,008,847 homes over this parliament."
-      },
-      {
-        "title": "The Left would rather cry Islamophobia than face the truth about rape gangs",
-        "rewrite": "The Left would rather cry Islamophobia than face the truth about rape gangs",
-        "url": "https://www.gbnews.com/opinion/left-labour-andy-burnham-islamophobia-rape-gangs-pakistani-muslim-men-nick-timothy",
-        "source": "GB News",
-        "published": "2026-12-28T22:09:54+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": false,
-        "summary": "It is a fact that the vile rape gangs are predominantly made up of Pakistani Muslim men who have targeted white girls over many years. Yet many on the left struggle to admit that."
       },
       {
         "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
@@ -450,9 +481,7 @@
         "section": "UK",
         "is_new": false,
         "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out."
-      }
-    ],
-    "right": [
+      },
       {
         "title": "GDP Is a Great Measurement of Society’s Success",
         "rewrite": "GDP Is a Great Measurement of Society's Success",
@@ -467,16 +496,17 @@
         "summary": "Decades of economic research challenge JD Vance’s skepticism of GDP growth, linking rising prosperity to higher incomes, greater happiness, and longer lives."
       },
       {
-        "title": "The woman who went from bankruptcy to helping others with money woes",
-        "rewrite": "The woman who went from bankruptcy to helping others with money woes",
-        "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
-        "source": "BBC News",
-        "published": "2026-12-27T18:22:19+11:00",
+        "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+        "rewrite": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+        "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+        "source": "Cointelegraph",
+        "published": "2026-12-28T21:36:35+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "BUSINESS",
+        "section": "MARKETS",
         "is_new": false,
-        "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles."
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp",
+        "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
       },
       {
         "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
@@ -488,20 +518,7 @@
         "urgent": false,
         "section": "MARKETS",
         "is_new": false,
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
         "summary": "Hackers struck Coinbase and other crypto platforms over Christmas. Bitcoin rallied above $50,000, but an analyst warned the gains may not last."
-      },
-      {
-        "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-        "rewrite": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-        "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
-        "source": "Cointelegraph",
-        "published": "2026-12-28T21:36:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
       },
       {
         "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
@@ -512,7 +529,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
       },
       {
@@ -524,7 +541,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
       },
       {
@@ -536,7 +553,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows."
       },
       {
@@ -547,105 +564,82 @@
         "published": "2026-12-28T21:02:14+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "TECHNOLOGY",
+        "section": "MARKETS",
         "is_new": false,
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg",
         "summary": "GOPAX partially resumed crypto deposits and withdrawals 52 days after a hacking threat prompted the South Korean exchange to overhaul its wallet security."
       },
       {
-        "title": "Trump refuses to sign bill that would put restrictions on selling advanced computer chips to China, warning that US could end up in 'World War III'",
-        "rewrite": "Trump refuses to sign bill that would put restrictions on selling advanced computer chips to China,...",
-        "url": "https://www.dailymail.com/news/article-16396639/Trump-restrictions-computer-chips-China.html?ns_campaign=1490",
-        "source": "Daily Mail",
-        "published": "2026-12-28T13:56:29+11:00",
+        "title": "Report: China’s Efforts in Advanced Quantum Computing Threaten U.S. Cryptography",
+        "rewrite": "Report: China's Efforts in Advanced Quantum Computing Threaten U.S. Cryptography",
+        "url": "https://www.breitbart.com/tech/2026/12/28/report-china-s-efforts-advanced-quantum-computing-threaten-u-s-cryptography/",
+        "source": "Breitbart",
+        "published": "2026-12-29T09:24:41+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "While he won't use a veto on the unanimously passed Export Controls Modernization Act of 2026, he announced on Truth Social Sunday that he won't put his signature to it."
+        "image": "https://media.breitbart.com/media/2026/12/China-Quantum-Computing-640x335.jpg",
+        "summary": "A research brief indicates China is pursuing a strategy of harvesting encrypted data it hopes to read later, which could shorten the time the U.S. has to protect sensitive information."
       },
       {
-        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "rewrite": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+        "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+        "rewrite": "Coinbase hacker began prepping 19 months before attack: BitOK",
+        "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
         "source": "Cointelegraph",
-        "published": "2026-12-29T08:14:45+11:00",
+        "published": "2026-12-29T15:57:30+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
+        "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins."
       },
       {
-        "title": "Doctors’ AI Notetakers Are Getting Patients Billed For Tests They Never Took",
-        "rewrite": "Doctors' AI Notetakers Are Getting Patients Billed For Tests They Never Took",
-        "url": "https://dailycaller.com/2026/12/28/artificial-intelligence-scribes-medical-bills-doctors",
-        "source": "Daily Caller",
-        "published": "2026-12-29T07:29:44+11:00",
+        "title": "Woolworths suspends controversial facial recognition trial as cyber-attack chaos enters fourth week",
+        "rewrite": "Woolworths suspends controversial facial recognition trial as cyber-attack chaos enters fourth week",
+        "url": "https://www.dailymail.com/news/article-16398709/woolworths-facial-recognition-trial-paused-cyberattack.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-29T15:01:14+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true
+        "is_new": true,
+        "summary": "Woolworths stands by the controversial technology trial, despite a temporary pause."
       },
       {
-        "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
-        "rewrite": "Portuguese Glam-Rock Comedy 'Hell's Ravine' Boarded by Cappu Films for International Sales (EXCLUSIVE)",
-        "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/",
-        "source": "Variety",
-        "published": "2026-12-29T12:00:00+11:00",
+        "title": "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips",
+        "rewrite": "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips",
+        "url": "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/",
+        "source": "Breitbart",
+        "published": "2026-12-29T10:06:02+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "ENTERTAINMENT",
+        "section": "TECHNOLOGY",
         "is_new": true,
-        "summary": "Cappu Films boards sales on 'Hell's Ravine,' Fabio Duque Francisco's comedy about a Portuguese glam-rock band's disastrous desert trip."
+        "summary": "President Donald Trump referred to Taiwan as part of China, prompting the Taiwanese foreign ministry to argue that it is a separate country."
       },
       {
-        "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
-        "rewrite": "'The Further Mis-Adventures of Cliff Booth' Villain Matt Groove on His 'Epic' Brawl With Brad Pitt That...",
-        "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
-        "source": "Variety",
-        "published": "2026-12-29T11:09:01+11:00",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "rewrite": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "source": "BBC News",
+        "published": "2026-12-28T14:37:58+11:00",
         "slot": "column",
         "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel Hans Landa (Christoph Waltz in “Inglourious Basterds”), Bill (David Carradine in “Kill Bill”) and Calvin Candie (Leonardo DiCaprio in “Django Unchained”)."
-      },
-      {
-        "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
-        "rewrite": "'The Wire' Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: 'The Irony...",
-        "url": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
-        "source": "Variety",
-        "published": "2026-12-29T08:56:15+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "\"The Wire\" actors Tristan Wilds, Julito McCullum, Maestro Harrell and Jermaine Crawford respond after the police were called to their photoshoot."
-      },
-      {
-        "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
-        "rewrite": "'Harry Potter' HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
-        "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
-        "source": "Variety",
-        "published": "2026-12-29T07:03:47+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "\"Harry Potter and the Philospher's Stone\" drew a record 46.8 million cross-platform viewers worldwide."
+        "section": "TECHNOLOGY",
+        "is_new": false,
+        "summary": "Megaspeed was handed two charges on Monday under Singapore's anti-corruption law over the movement of Nvidia chips. The firm came under scrutiny in October when it emerged Nvidia CEO Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese spy. The US is also probing it over alleged export-control breaches."
       }
     ]
   },
-  "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-  "image_source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/centcom-us-military-strike-iranian-sea-drone-strait-of-hormuz.png",
+  "image_source_url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
   "counts": {
     "total": 51,
     "featured": 4,
     "columns": {
-      "left": 12,
-      "center": 19,
-      "right": 15
+      "left": 14,
+      "center": 16,
+      "right": 16
     },
     "feeds_ok": 49,
     "feeds_failed": 7

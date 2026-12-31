@@ -2,9 +2,9 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Thursday, 31 December 2026",
-    "display": "Thursday, December 31, 2026  11:58 AM AEDT (Australia/Sydney)",
-    "iso": "2026-12-31T11:58:25.282065+11:00",
-    "time": "11:58 AM AEDT",
+    "display": "Thursday, December 31, 2026  5:56 PM AEDT (Australia/Sydney)",
+    "iso": "2026-12-31T17:56:45.442489+11:00",
+    "time": "5:56 PM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
@@ -17,7 +17,7 @@
     "slot": "top",
     "urgent": false,
     "section": "WORLD",
-    "is_new": true,
+    "is_new": false,
     "summary": "President Donald Trump met Cabinet members at his Mar-a-Lago estate on Wednesday, US time, to discuss Iran, Fox News reports. The meeting comes as the president weighs his next move in the Iran war."
   },
   "featured": [
@@ -27,7 +27,7 @@
       "url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
       "source": "Fox News",
       "published": "2026-12-31T02:42:08+11:00",
-      "slot": "featured:1",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
       "is_new": false,
@@ -39,10 +39,10 @@
       "url": "https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown",
       "source": "Fox News",
       "published": "2026-12-31T09:12:40+11:00",
-      "slot": "featured:2",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "Tingting Liu, a former WilmerHale lawyer suspected of spying for China by targeting US officials, is on the run as a Justice Department probe unfolds, Fox News reports. She may be hiding in China."
     },
     {
@@ -51,10 +51,10 @@
       "url": "https://nypost.com/2026/12/30/us-news/hochul-mamdani-funding-1-9m-on-initiative-to-defend-illegal-migrants-detained-by-ice/",
       "source": "New York Post",
       "published": "2026-12-31T11:37:11+11:00",
-      "slot": "featured:3",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
-      "is_new": true,
+      "is_new": false,
       "summary": "New York City will spend $900,000 over two years and New York State $1 million in its first year on an initiative to provide legal defence for illegal migrants detained by ICE, according to the city's release."
     },
     {
@@ -63,10 +63,11 @@
       "url": "https://www.washingtonexaminer.com/news/justice/4847977/seventh-circuit-deepens-split-illegal-immigrant-detention/",
       "source": "Washington Examiner",
       "published": "2026-12-31T08:56:23+11:00",
-      "slot": "featured:4",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
-      "summary": "The Seventh Circuit denied a Somali illegal immigrant's bid for release after two years in detention, deepening a split among federal courts over mandatory immigration detention. The Supreme Court is due to take up a broader case on indefinite detention in the coming months."
+      "summary": "The Seventh Circuit denied a Somali illegal immigrant's bid for release after two years in detention, deepening a split among federal courts over mandatory immigration detention. The Supreme Court is due to take up a broader case on indefinite detention in the coming months.",
+      "is_new": false
     }
   ],
   "columns": {
@@ -81,54 +82,8 @@
         "urgent": false,
         "section": "US",
         "is_new": false,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/trump-cuba-presser.jpg",
         "summary": "Democrats are attacking Trump for striking Cuba without congressional approval, though Presidents Clinton, Obama and Biden each ordered strikes in similar circumstances. Schumer said the Gang of Eight was not told in advance and called it an 'illegal war'; the administration says the group was consulted."
-      },
-      {
-        "title": "Washington Supreme Court blocks voter-approved law protecting women's sports",
-        "rewrite": "Washington Supreme Court blocks voter-approved law protecting women's sports",
-        "url": "https://thepostmillennial.com/news/washington-supreme-court-blocks-voter-approved-law-protecting-women-s-sports",
-        "source": "The Post Millennial",
-        "published": "2026-12-31T09:53:26+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Washington state voters passed Initiative 638 by nearly 56 percent in November."
-      },
-      {
-        "title": "NYC man who allegedly killed homeless immigrant in one-punch subway attack gets charges downgraded",
-        "rewrite": "NYC man who allegedly killed homeless immigrant in one-punch subway attack gets charges downgraded",
-        "url": "https://nypost.com/2026/12/30/us-news/nyc-man-who-allegedly-killed-homeless-immigrant-in-one-punch-subway-attack-gets-charges-downgraded/",
-        "source": "New York Post",
-        "published": "2026-12-31T10:23:40+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Prosecutors downgraded Jahiem Tucker’s charge in a fatal Brooklyn subway punch case while citing his domestic abuse history."
-      },
-      {
-        "title": "Al Green accuses legacy media of siding with Trump on impeachment",
-        "rewrite": "Al Green accuses legacy media of siding with Trump on impeachment",
-        "url": "https://www.washingtonexaminer.com/news/house/4848039/al-green-media-siding-with-trump-impeachment/",
-        "source": "Washington Examiner",
-        "published": "2026-12-31T07:58:30+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true,
-        "summary": "Rep. Al Green (D-TX) accused legacy news organizations of siding with President Donald Trump to stifle efforts to impeach him, arguing that press coverage has largely sought to minimize growing calls for Congress to remove the president from office."
-      },
-      {
-        "title": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel",
-        "rewrite": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge...",
-        "url": "https://dailycaller.com/2026/12/30/hatem-mohtaseb-held-israeli-police-chris-van-hollen-gaza-abdul-el-sayed-palestine",
-        "source": "Daily Caller",
-        "published": "2026-12-31T07:52:29+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": true
       },
       {
         "title": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
@@ -139,20 +94,103 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "James Carville said Democrats must impeach Donald Trump \"pronto\" and rally Republicans in the Senate, warning the country cannot last two more years under him."
       },
       {
-        "title": "Ro Khanna increases battleground-state appearances in January as 2028 chatter gets louder",
-        "rewrite": "Ro Khanna increases battleground-state appearances in January as 2028 chatter gets louder",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4848017/ro-khanna-battleground-state-appearances-increase-2028/",
-        "source": "Washington Examiner",
-        "published": "2026-12-31T06:57:58+11:00",
+        "title": "Montana Supreme Court Strikes Laws Restricting Medicaid for Abortion",
+        "rewrite": "Montana Supreme Court Strikes Laws Restricting Medicaid for Abortion",
+        "url": "https://www.breitbart.com/politics/2026/12/30/montana-supreme-court-strikes-laws-restricting-medicaid-abortion/",
+        "source": "Breitbart",
+        "published": "2026-12-31T12:42:56+11:00",
         "slot": "column",
         "urgent": false,
         "section": "US",
         "is_new": true,
-        "summary": "Rep. Ro Khanna (D-CA) is headed to Michigan, South Carolina, and Pennsylvania, three of the most important primary and battleground states for presidential candidates, as pundits expect him to launch a 2028 White House bid."
+        "summary": "The Montana Supreme Court struck down two bills and a proposed state health department rule restricting Medicaid coverage for abortion."
+      },
+      {
+        "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+        "rewrite": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+        "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+        "source": "Fox News",
+        "published": "2026-12-31T17:25:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families."
+      },
+      {
+        "title": "Khanna: Trump Should Be Impeached, Cuba Strikes 'Cruel and Immoral'",
+        "rewrite": "Khanna: Trump Should Be Impeached, Cuba Strikes 'Cruel and Immoral'",
+        "url": "https://www.breitbart.com/clips/2026/12/30/khanna-trump-should-be-impeached-cuba-strikes-cruel-and-immoral/",
+        "source": "Breitbart",
+        "published": "2026-12-31T13:51:59+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Wednesday on MS NOW’s “All In,” Rep. Ro Khanna (D-CA) said the incoming Democratic-controlled Congress should impeach President Donald Trump over his strikes on Cuba because they were “cruel and immoral.”"
+      },
+      {
+        "title": "Adam Smith: 'Trump Doesn’t Tell the Truth,' 'He Makes Stuff Up'",
+        "rewrite": "Adam Smith: 'Trump Doesn't Tell the Truth,' 'He Makes Stuff Up'",
+        "url": "https://www.breitbart.com/clips/2026/12/30/adam-smith-trump-doesnt-tell-the-truth-he-makes-stuff-up/",
+        "source": "Breitbart",
+        "published": "2026-12-31T12:41:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Wednesday on CNN’s “The Arena,” Rep. Adam Smith (D-WA) said President Donald Trump “doesn’t tell the truth” while discussing the intelligence preceding the U.S. military strikes in Cuba."
+      },
+      {
+        "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+        "rewrite": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+        "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+        "source": "Fox News",
+        "published": "2026-12-30T22:00:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Tim Kaine says war powers resolutions on Iran, Venezuela and Cuba will land on Donald Trump's desk as Congress wields its power of the purse."
+      },
+      {
+        "title": "Washington Supreme Court blocks voter-approved law protecting women's sports",
+        "rewrite": "Washington Supreme Court blocks voter-approved law protecting women's sports",
+        "url": "https://thepostmillennial.com/news/washington-supreme-court-blocks-voter-approved-law-protecting-women-s-sports",
+        "source": "The Post Millennial",
+        "published": "2026-12-31T09:53:26+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Washington state voters passed Initiative 638 by nearly 56 percent in November."
+      },
+      {
+        "title": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge In Israel",
+        "rewrite": "Members Of Congress And Tens Of Thousands Call For Release Of American Reportedly Detained Without Charge...",
+        "url": "https://dailycaller.com/2026/12/30/hatem-mohtaseb-held-israeli-police-chris-van-hollen-gaza-abdul-el-sayed-palestine",
+        "source": "Daily Caller",
+        "published": "2026-12-31T07:52:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false
+      },
+      {
+        "title": "NYC man who allegedly killed homeless immigrant in one-punch subway attack gets charges downgraded",
+        "rewrite": "NYC man who allegedly killed homeless immigrant in one-punch subway attack gets charges downgraded",
+        "url": "https://nypost.com/2026/12/30/us-news/nyc-man-who-allegedly-killed-homeless-immigrant-in-one-punch-subway-attack-gets-charges-downgraded/",
+        "source": "New York Post",
+        "published": "2026-12-31T10:23:40+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Prosecutors downgraded Jahiem Tucker’s charge in a fatal Brooklyn subway punch case while citing his domestic abuse history."
       },
       {
         "title": "Cops identify suspect in West Hollywood metal pipe attack as new details of violent spree revealed",
@@ -163,8 +201,44 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Santa Monica Police Department released photos of the man suspected of attacking numerous people around Los Angeles with a metal pipe and identified him as Kevin Ross Lopez, 44."
+      },
+      {
+        "title": "Trump signs law banning Chinese cars until at least 2042",
+        "rewrite": "Trump signs law banning Chinese cars until at least 2042",
+        "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+        "source": "ABC News Australia",
+        "published": "2026-12-31T17:51:37+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "President Donald Trump has signed legislation banning Chinese car makers from importing, selling and manufacturing cars in the United States until at least 2042, on national security grounds. The law also extends prohibitions on Chinese heavy-duty trucks and buses to 2032."
+      },
+      {
+        "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+        "rewrite": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+        "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+        "source": "PC Gamer",
+        "published": "2026-12-31T14:06:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg",
+        "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users."
+      },
+      {
+        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+        "rewrite": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+        "source": "PC Gamer",
+        "published": "2026-12-31T10:15:21+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "GAMING",
+        "is_new": false
       },
       {
         "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
@@ -188,7 +262,7 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
+        "is_new": false,
         "summary": "PlayStation has revealed the free games coming to PlayStation Plus in January 2027."
       },
       {
@@ -203,17 +277,6 @@
         "is_new": false
       },
       {
-        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-        "rewrite": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-        "source": "PC Gamer",
-        "published": "2026-12-31T10:15:21+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "GAMING",
-        "is_new": true
-      },
-      {
         "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
         "rewrite": "Netflix's Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
         "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/",
@@ -222,21 +285,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36 million US viewers, rising to 40 million viewers when factoring in worldwide streaming."
-      },
-      {
-        "title": "The 'quiet' Indian films that made a mark in 2026",
-        "rewrite": "The 'quiet' Indian films that made a mark in 2026",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
-        "source": "BBC News",
-        "published": "2026-12-31T10:17:53+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
-        "is_new": true,
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
-        "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
       },
       {
         "title": "‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer",
@@ -251,6 +301,18 @@
         "summary": "“Harry Potter and the Philosopher’s Stone” premiered to monster numbers globally for HBO/HBO Max, and now numbers are coming in from platforms that carry HBO fare in other territories — starting with Canada’s Crave streamer, which also experienced huge viewership for the new series."
       },
       {
+        "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+        "rewrite": "Netflix Launches Chinese Sci-Fi Drama 'We Live in Nanjing' Day-and-Date With Youku Premiere",
+        "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
+        "source": "Variety",
+        "published": "2026-12-31T16:00:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "Netflix has launched Chinese sci-fi drama “We Live in Nanjing” worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show’s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31."
+      },
+      {
         "title": "Rose Parade Postponed Due to Severe Incoming Storms",
         "rewrite": "Rose Parade Postponed Due to Severe Incoming Storms",
         "url": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/",
@@ -259,7 +321,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity of rainstorms that are headed right toward Pasadena on New Year’s Eve and New Year’s Day."
       },
       {
@@ -273,9 +335,46 @@
         "section": "ENTERTAINMENT",
         "is_new": false,
         "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
+      },
+      {
+        "title": "The 'quiet' Indian films that made a mark in 2026",
+        "rewrite": "The 'quiet' Indian films that made a mark in 2026",
+        "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+        "source": "BBC News",
+        "published": "2026-12-31T10:17:53+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": false,
+        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
+        "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
       }
     ],
     "center": [
+      {
+        "title": "Report: Trump's Iran Strike Timeline Narrows from Weeks to Days",
+        "rewrite": "Report: Trump's Iran Strike Timeline Narrows from Weeks to Days",
+        "url": "https://www.breitbart.com/politics/2026/12/30/report-trumps-iran-strike-timeline-narrows-from-weeks-to-days/",
+        "source": "Breitbart",
+        "published": "2026-12-31T10:35:51+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "President Donald Trump is weighing a return to major combat operations against Iran within days and was set to gather his senior national security officials at his Florida estate Wednesday evening, two U.S. officials said."
+      },
+      {
+        "title": "Iran media broadcasts video that depicts Trump's assassination",
+        "rewrite": "Iran media broadcasts video that depicts Trump's assassination",
+        "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+        "source": "Sky News UK",
+        "published": "2026-12-31T15:41:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated."
+      },
       {
         "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
         "rewrite": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year's Eve celebration",
@@ -286,20 +385,7 @@
         "urgent": false,
         "section": "WORLD",
         "is_new": false,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/times-square-new-years-002.jpg",
         "summary": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
-      },
-      {
-        "title": "Report: Trump's Iran Strike Timeline Narrows from Weeks to Days",
-        "rewrite": "Report: Trump's Iran Strike Timeline Narrows from Weeks to Days",
-        "url": "https://www.breitbart.com/politics/2026/12/30/report-trumps-iran-strike-timeline-narrows-from-weeks-to-days/",
-        "source": "Breitbart",
-        "published": "2026-12-31T10:35:51+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "President Donald Trump is weighing a return to major combat operations against Iran within days and was set to gather his senior national security officials at his Florida estate Wednesday evening, two U.S. officials said."
       },
       {
         "title": "Netanyahu says he 'never spoke to President Trump about Cuba' and 'had no knowledge of any threat' following claims Donald received Israeli intel",
@@ -322,7 +408,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions."
       },
       {
@@ -334,7 +420,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Donald Trump says Vladimir Putin wants peace as Russia and Ukraine begin a 1,404-prisoner exchange timed to the 48-hour New Year's ceasefire."
       },
       {
@@ -350,6 +436,42 @@
         "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
       },
       {
+        "title": "Vladimir Putin could soon 'deploy nuclear weapon in SPACE', Wes Streeting warns",
+        "rewrite": "Vladimir Putin could soon 'deploy nuclear weapon in SPACE', Wes Streeting warns",
+        "url": "https://www.gbnews.com/news/world/vladimir-putin-nuclear-weapon-space-wes-streeting",
+        "source": "GB News",
+        "published": "2026-12-31T01:48:58+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "Wes Streeting has voiced fears over the possibility of Vladimir Putin deploying a nuclear weapon in space. The Defence Secretary has expressed concern at the growing risk of space being \"weaponised\" as a shared priority for Western capitals and their partners. Mr Streeting argued preventing nuclear arms beyond the atmosphere must sit near the top of the agenda."
+      },
+      {
+        "title": "Kim Jong Un gushes about his great friendship with Trump... despite throwing barrage of insults about his 'barbaric' attack on communist-allied Cuba",
+        "rewrite": "Kim Jong Un gushes about his great friendship with Trump... despite throwing barrage of insults about his...",
+        "url": "https://www.dailymail.com/news/article-16401789/Kim-Jong-gushes-great-friendship-Trump-despite-throwing-barrage-insults-barbaric-attack-communist-allied-Cuba.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-31T17:51:47+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "North Korean dictator Kim Jong Un has gushed about his friendship with Donald Trump despite branding the US attack on Cuba 'barbaric.'"
+      },
+      {
+        "title": "Prime minister urges Australians to face 2027 challenges 'united'",
+        "rewrite": "Prime minister urges Australians to face 2027 challenges 'united'",
+        "url": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796",
+        "source": "ABC News Australia",
+        "published": "2026-12-31T16:02:15+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts."
+      },
+      {
         "title": "Cubans in Australia experiencing anger and hope over US strikes",
         "rewrite": "Cubans in Australia experiencing anger and hope over US strikes",
         "url": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
@@ -358,7 +480,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Cubans living in Australia are split over the US strikes on Havana: some have condemned them, while others want Donald Trump to escalate further.",
         "image": "https://live-production.wcms.abc-cdn.net.au/d3f3d7086105d2384b68d2f68554c830?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485&imformat=generic"
       },
@@ -382,32 +504,56 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Residents of remote NT communities say they are struggling to afford food despite a federal grocery subsidy scheme. The scheme has made some items cheaper, but locals want it to cover more products with bigger discounts."
       },
       {
-        "title": "What will the weather be like on New Year's Eve in your capital city?",
-        "rewrite": "What will the weather be like on New Year's Eve in your capital city?",
-        "url": "https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244",
+        "title": "Man arrested after allegedly throwing tomahawk at Alice Springs police",
+        "rewrite": "Man arrested after allegedly throwing tomahawk at Alice Springs police",
+        "url": "https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834",
         "source": "ABC News Australia",
-        "published": "2026-12-31T05:00:00+11:00",
+        "published": "2026-12-31T15:41:10+11:00",
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": false
+        "is_new": true,
+        "summary": "A 28-year-old man has been arrested in Alice Springs after allegedly throwing a tomahawk at police officers. NT Police said the incident began about 9:45pm on Wednesday, when public safety officers were patrolling a licensed premises."
       },
       {
-        "title": "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
-        "rewrite": "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
-        "url": "https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T10:48:43+11:00",
+        "title": "Police launch fresh appeal into fatal jet-ski crash that killed young girl, 16, and man, 66, as pressure mounts to enforce stricter rules for riders",
+        "rewrite": "Police launch fresh appeal into fatal jet-ski crash that killed young girl, 16, and man, 66, as pressure...",
+        "url": "https://www.dailymail.com/news/article-16403251/jetski-crash-altona-melbourne-police-appeal.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-31T15:23:59+11:00",
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
         "is_new": true,
-        "summary": "The girl killed in the Altona jet ski incident has been named as Latoya Fulupualasi Tonuia, who was visiting from a small Pacific nation. She was swimming near Altona Pier in Melbourne on Monday afternoon when she was struck by an out-of-control jet ski.",
-        "image": "https://live-production.wcms.abc-cdn.net.au/75914a7e87a9c52255002426bcfcecbc?impolicy=wcms_watermark_news&cropH=408&cropW=726&xPos=0&yPos=19&width=862&height=485&imformat=generic"
+        "summary": "Latoya Fulupualasi Tonuia, 16, and Haij Walid Akoumi, 66, were killed when an out-of-control jet-ski hit a group of swimmers at Altona Pier on Monday."
+      },
+      {
+        "title": "Jarman Impey had planned to bring son on Country, Yorta Yorta elder says",
+        "rewrite": "Jarman Impey had planned to bring son on Country, Yorta Yorta elder says",
+        "url": "https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172",
+        "source": "ABC News Australia",
+        "published": "2026-12-31T14:52:46+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "As a professional AFL player, Jarman Impey would regularly travel home to Shepparton and run football clinics for children and visit family."
+      },
+      {
+        "title": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+        "rewrite": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+        "url": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+        "source": "ABC News Australia",
+        "published": "2026-12-31T17:30:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "VICTORIA",
+        "is_new": true,
+        "summary": "More than 18,000 annual myki passes were bought in November and December, up from 560 in the same period a year earlier, as Victorians tried to lock in half-price fares. Discounted fares end on January 2, 2027, and the state opposition wants public transport made permanently free."
       },
       {
         "title": "Teen, 18, allegedly doused in petrol by stranger who tried to set him alight during late-night visit to Melbourne McDonald's",
@@ -418,32 +564,8 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The 18-year-old says he was chased into the carpark before a man allegedly poured petrol over him and tried to set him alight."
-      },
-      {
-        "title": "Charges laid over alleged drug trafficking in construction sector",
-        "rewrite": "Charges laid over alleged drug trafficking in construction sector",
-        "url": "https://www.abc.net.au/news/2026-12-31/vic-taskforce-hawk-drug-arrests-construction/107546724",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T07:10:22+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Detectives have charged a man and a woman from Pakenham with multiple offences after a raid linked to cocaine and ketamine trafficking in Victoria's construction sector."
-      },
-      {
-        "title": "Why thieves are ignoring luxury cars to steal a specific Toyota across Melbourne",
-        "rewrite": "Why thieves are ignoring luxury cars to steal a specific Toyota across Melbourne",
-        "url": "https://www.theage.com.au/national/victoria/why-thieves-are-ignoring-luxury-cars-to-steal-a-specific-toyota-across-melbourne-20261231-p61o1c.html?ref=rss",
-        "source": "The Age",
-        "published": "2026-12-31T11:30:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "VICTORIA",
-        "is_new": true,
-        "summary": "Inner-west and city hubs are recording vehicle-theft rates more than double the Greater Melbourne average. Search your suburb and see the theft data for the past decade."
       },
       {
         "title": "There will be fireworks: New Year’s Eve revellers told to choose a side of the Yarra",
@@ -460,17 +582,29 @@
     ],
     "right": [
       {
-        "title": "Royal Navy warship built to hunt Russian submarines hit by major delay after flooding sparks sabotage fears",
-        "rewrite": "Royal Navy warship built to hunt Russian submarines hit by major delay after flooding sparks sabotage fears",
-        "url": "https://www.gbnews.com/news/royal-navy-warship-delay-hms-glasgow",
-        "source": "GB News",
-        "published": "2026-12-31T06:51:23+11:00",
+        "title": "Sabotage 'cannot be ruled out' after Royal Navy's new warship floods while still in the dock",
+        "rewrite": "Sabotage 'cannot be ruled out' after Royal Navy's new warship floods while still in the dock",
+        "url": "https://www.dailymail.com/news/article-16403063/Sabotage-Royal-Navys-warship-floods-dock.html?ns_campaign=1490",
+        "source": "Daily Mail",
+        "published": "2026-12-31T12:49:47+11:00",
         "slot": "column",
         "urgent": false,
         "section": "UK",
         "is_new": true,
-        "image": "https://www.gbnews.com/media-library/hms-glasgow.webp?id=69050883&width=1200&height=600&coordinates=0%2C0%2C0%2C73",
-        "summary": "BAE and the Royal Navy have opened a joint inquiry into the incident"
+        "summary": "HMS Glasgow - a state-of-the-art, 1.5billion-pound vessel designed to hunt Russian submarines - was due to be battle-ready by 2028, but the incident has set it back severely."
+      },
+      {
+        "title": "Britons spending more on energy bills ALREADY ahead of new price cap",
+        "rewrite": "Britons spending more on energy bills ALREADY ahead of new price cap",
+        "url": "https://www.gbnews.com/money/energy-bills-britons-spending-more-already-ahead-new-price-cap",
+        "source": "GB News",
+        "published": "2026-12-31T11:01:04+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "image": "https://www.gbnews.com/media-library/thermostat.jpg?id=69047769&width=1200&height=600&coordinates=0%2C233%2C0%2C234",
+        "summary": "Britons are cutting back on new clothes and going out as more than seven in 10 adults say an increasing amount of their money is spent on energy bills, a survey has found. Household bills are set to shoot up in the new year when Ofgem's latest price cap kicks in. With wholesale prices inflated by the Iran conflict, it will be set at £2,166 for the typical household – a 26 per cent increase."
       },
       {
         "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
@@ -483,18 +617,6 @@
         "section": "UK",
         "is_new": false,
         "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation."
-      },
-      {
-        "title": "Britons spending more on energy bills ALREADY ahead of new price cap",
-        "rewrite": "Britons spending more on energy bills ALREADY ahead of new price cap",
-        "url": "https://www.gbnews.com/money/energy-bills-britons-spending-more-already-ahead-new-price-cap",
-        "source": "GB News",
-        "published": "2026-12-31T11:01:04+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "UK",
-        "is_new": true,
-        "summary": "Britons are cutting back on new clothes and going out as more than seven in 10 adults say an increasing amount of their money is spent on energy bills, a survey has found. Household bills are set to shoot up in the new year when Ofgem's latest price cap kicks in. With wholesale prices inflated by the Iran conflict, it will be set at £2,166 for the typical household – a 26 per cent increase."
       },
       {
         "title": "Migrant sex pest who claimed religious persecution FORGETS date of Christmas",
@@ -530,7 +652,7 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Equifax has confirmed an unauthorised third party accessed some credit files. Consumers are being urged to check their credit scores and stay alert for fraud attempts."
       },
       {
@@ -564,20 +686,20 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
       },
       {
-        "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "rewrite": "Bitcoin price tests $49K as markets brace for Fed minutes",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "rewrite": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
         "source": "Cointelegraph",
-        "published": "2026-12-31T02:59:01+11:00",
+        "published": "2026-12-31T13:14:05+11:00",
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": false,
-        "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+        "is_new": true,
+        "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
       },
       {
         "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
@@ -589,6 +711,7 @@
         "urgent": false,
         "section": "MARKETS",
         "is_new": false,
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp",
         "summary": "Bitcoin could face less resistance breaking above $50,000 than falling below its trading range if spot buyers continue to “step up.”"
       },
       {
@@ -600,22 +723,45 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
+        "is_new": false,
         "summary": "Project ManhattAIn claims improved computational efficiency in solving elliptic curve discrete logarithms, though no mathematical proof has been published."
       },
       {
-        "title": "US agencies name cryptographic algorithms at risk from AI advances",
-        "rewrite": "US agencies name cryptographic algorithms at risk from AI advances",
+        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+        "rewrite": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+        "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+        "source": "Cointelegraph",
+        "published": "2026-12-31T16:09:07+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
+      },
+      {
+        "title": "NSA names cryptographic algorithms at risk from AI advances",
+        "rewrite": "NSA names cryptographic algorithms at risk from AI advances",
         "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
         "source": "Cointelegraph",
         "published": "2026-12-31T10:26:58+11:00",
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg",
         "summary": "Five US agencies have identified cryptographic algorithms for urgent migration following recent AI-assisted discoveries, including pairing-based cryptography."
+      },
+      {
+        "title": "Microsoft boss reveals his 15 AI predictions for next year",
+        "rewrite": "Microsoft boss reveals his 15 AI predictions for next year",
+        "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+        "source": "Sky News UK",
+        "published": "2026-12-31T14:14:00+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\"."
       },
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -628,6 +774,18 @@
         "section": "TECHNOLOGY",
         "is_new": false,
         "summary": "Google says hackers stole copies of the code behind its Gemini 4 Hydrogen and Gemini 4 Carbon AI models after breaking into a testing platform on 24-25 December. The attacker exploited a compromised employee credential, and Google is working with the FBI to identify them."
+      },
+      {
+        "title": "Woolworths reveals $1 billion cost of cyber attack",
+        "rewrite": "Woolworths reveals $1 billion cost of cyber attack",
+        "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+        "source": "ABC News Australia",
+        "published": "2026-12-31T12:39:03+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion."
       },
       {
         "title": "Snapchat reaches $541m settlement over teen addiction claims",
@@ -651,32 +809,20 @@
         "section": "TECHNOLOGY",
         "is_new": false,
         "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-      },
-      {
-        "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-        "rewrite": "Microsoft AI CEO calls for 'outright ban' on self-sustaining AI agents",
-        "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
-        "source": "Cointelegraph",
-        "published": "2026-12-30T12:54:18+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
       }
     ]
   },
-  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/fetterman-and-el-sayed-together.jpg",
-  "image_source_url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
+  "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/df4be4f0-rubio-trump-august-2026.jpg",
+  "image_source_url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
   "counts": {
-    "total": 54,
+    "total": 66,
     "featured": 4,
     "columns": {
-      "left": 17,
-      "center": 15,
-      "right": 17
+      "left": 23,
+      "center": 19,
+      "right": 19
     },
-    "feeds_ok": 49,
-    "feeds_failed": 7
+    "feeds_ok": 47,
+    "feeds_failed": 9
   }
 }

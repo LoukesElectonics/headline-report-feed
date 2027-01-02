@@ -2,77 +2,136 @@
   "title": "THE NEWS REPORT",
   "generated": {
     "date": "Saturday, 02 January 2027",
-    "display": "Saturday, January 2, 2027  6:01 AM AEDT (Australia/Sydney)",
-    "iso": "2027-01-02T06:01:22.978637+11:00",
-    "time": "6:01 AM AEDT",
+    "display": "Saturday, January 2, 2027  11:58 AM AEDT (Australia/Sydney)",
+    "iso": "2027-01-02T11:58:28.555807+11:00",
+    "time": "11:58 AM AEDT",
     "timezone": "Australia/Sydney"
   },
   "lean": "centre-right",
   "top": {
-    "title": "Britain urgently evacuates staff from Iran as Donald Trump mulls renewed strikes on Islamic Republic",
-    "rewrite": "Britain urgently evacuates staff from Iran as Donald Trump mulls renewed strikes on Islamic Republic",
-    "url": "https://www.gbnews.com/news/world/iran-british-embassy-evacuated-us-strikes-donald-trump",
-    "source": "GB News",
-    "published": "2027-01-02T04:49:11+11:00",
+    "title": "U.S., Israel Launch Major Strikes Against Iran — Supreme Leader Reportedly Targeted",
+    "rewrite": "U.S., Israel Launch Major Strikes Against Iran — Supreme Leader Reportedly Targeted",
+    "url": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/",
+    "source": "Breitbart",
+    "published": "2027-01-02T10:29:19+11:00",
     "slot": "top",
     "urgent": false,
-    "section": "UK",
+    "section": "WORLD",
     "is_new": true,
-    "image": "https://www.gbnews.com/media-library/tehran-donald-trump.png?id=69060712&width=1200&height=600&coordinates=0%2C49%2C0%2C71",
-    "summary": "Britain has temporarily withdrawn its embassy staff from Iran because of a deteriorating security situation in Tehran, the Foreign Office said. The embassy is operating remotely, and the UK still advises against all travel to Iran. The withdrawal comes as President Trump considers fresh strikes; a day earlier he said nothing was imminent but that Iran was 'misbehaving'."
+    "summary": "The US and Israel launched renewed strikes on multiple targets across Iran on Friday, with explosions reported in Tehran and other cities. Axios, citing three sources, reported Israel tried to kill Supreme Leader Mojtaba Khamenei; his fate was not immediately clear. The strikes came less than 48 hours before Democrats take control of Congress."
   },
   "featured": [
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "rewrite": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
-      "source": "BBC News",
-      "published": "2027-01-02T05:18:02+11:00",
-      "slot": "featured:1",
+      "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+      "rewrite": "Democrats furious, promise swift response after Trump renews Iran strikes",
+      "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+      "source": "Fox News",
+      "published": "2027-01-02T11:23:08+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "WORLD",
       "is_new": true,
-      "summary": "Cuba says the drones at the Havana military site hit by US strikes were for defensive use only. Captain Lazaro Hernandez Gomez said the Granma complex had housed up to 30 aerial drones and 50 naval drones that could not 'in any way be offensive'. Trump has said the site was developing offensive weapons, which Cuban President Miguel Diaz-Canel called false."
+      "summary": "Incoming House Speaker Hakeem Jeffries says Democrats will advance binding legislation to end the Iran strikes 'early next week'. Democrats are angry Trump resumed joint US-Israeli strikes days before their new majority takes over Congress; Axios reported he decided on Thursday despite objections from several aides."
     },
     {
-      "title": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
-      "rewrite": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
-      "url": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
-      "source": "Washington Examiner",
-      "published": "2027-01-01T15:27:03+11:00",
-      "slot": "featured:2",
-      "urgent": false,
-      "section": "US",
-      "is_new": false,
-      "summary": "The court voted 3-2 on Newsom's request to commute the death sentences of 382 inmates with two or more felony convictions, short of the four justices state law requires. Newsom has said he will still move to commute sentences for the remaining 166 death-row inmates with only one felony."
-    },
-    {
-      "title": "Truck explosion in New York City injures at least three",
-      "rewrite": "Truck explosion in New York City injures at least three",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "rewrite": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
       "source": "BBC News",
-      "published": "2027-01-02T04:52:19+11:00",
-      "slot": "featured:3",
+      "published": "2027-01-02T10:42:46+11:00",
+      "slot": "featured",
+      "urgent": false,
+      "section": "UK",
+      "is_new": true,
+      "summary": "Prime Minister Andy Burnham pressed Trump to consider 'all alternatives to military action' in a Friday evening call, Downing Street said, less than an hour after the strikes began. The BBC was told British bases were not used. Burnham urged restraint on all sides; the Foreign Office had earlier withdrawn embassy staff from Tehran."
+    },
+    {
+      "title": "US troops on standby for SECOND round of attacks against Cuba as White House targets Middle East",
+      "rewrite": "US troops on standby for SECOND round of attacks against Cuba as White House targets Middle East",
+      "url": "https://www.gbnews.com/news/us/cuba-news-us-troops-on-standby-for-second-round-of-attacks-as-white-house-targets-middle-east",
+      "source": "GB News",
+      "published": "2027-01-02T09:40:07+11:00",
+      "slot": "featured",
       "urgent": false,
       "section": "US",
       "is_new": true,
-      "summary": "At least three people were injured when a truck exploded on East 10th Street in Manhattan's East Village shortly before noon local time on New Year's Day. Witnesses said the blast shook the neighbourhood, and police and fire crews sent extra officers to the scene. The cause had not been given in the early reports."
+      "summary": "Washington is moving offensive military equipment into position for possible second strikes on Cuba this week, the Wall Street Journal reported, though the White House has not announced a new offensive. The US hit military facilities and a Havana shipyard on Monday amid concern over Cuba's drone programme."
     },
     {
-      "title": "US raises tariffs on Canadian vehicles in trade war escalation",
-      "rewrite": "US raises tariffs on Canadian vehicles in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-      "source": "BBC News",
-      "published": "2027-01-01T15:10:27+11:00",
-      "slot": "featured:4",
+      "title": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+      "rewrite": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
+      "url": "https://www.washingtonexaminer.com/news/business/4849852/beijing-teases-retaliatory-measures-after-trump-bans-chinese-cars-in-us/",
+      "source": "Washington Examiner",
+      "published": "2027-01-02T09:08:54+11:00",
+      "slot": "featured",
       "urgent": false,
-      "section": "BUSINESS",
-      "is_new": false,
-      "summary": "Trump signed a proclamation raising tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, effective in a week. Canada's PM Mark Carney called it 'entirely unjustified'; Trump said Canada had 'taken advantage' of the US but the two would 'probably make a deal'."
+      "section": "WORLD",
+      "is_new": true,
+      "summary": "China condemned a new US law barring cars linked to China, Russia, Iran or North Korea and threatened retaliation 'in due course'. The law, signed by Trump this week with bipartisan support, also bans related automotive software and hardware and runs from 2027 through at least 2042, with power to extend it."
     }
   ],
   "columns": {
     "left": [
+      {
+        "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "rewrite": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+        "source": "BBC News",
+        "published": "2027-01-01T19:52:32+00:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "A string of shootings during New Year celebrations across Texas left one person dead and eight hurt. Several children were among those struck by celebratory gunfire falling from the sky."
+      },
+      {
+        "title": "Mamdani, Hochul commit $1.9 million in tax dollars to challenge ICE detentions",
+        "rewrite": "Mamdani, Hochul commit $1.9 million in tax dollars to challenge ICE detentions",
+        "url": "https://thepostmillennial.com/news/mamdani-hochul-commit-usd1-9-million-in-tax-dollars-to-challenge-ice-detentions",
+        "source": "The Post Millennial",
+        "published": "2027-01-02T09:04:41+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "\"When the federal government separates families, New Yorkers will step up to reunite them.\""
+      },
+      {
+        "title": "Ro Khanna announces Dems will bring articles of impeachment against Trump Jan 3",
+        "rewrite": "Ro Khanna announces Dems will bring articles of impeachment against Trump Jan 3",
+        "url": "https://thepostmillennial.com/news/ro-khanna-announces-dems-will-bring-articles-of-impeachment-against-trump-jan-3",
+        "source": "The Post Millennial",
+        "published": "2027-01-02T11:40:48+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Khanna was already planning to bring impeachment to the House after Trump launched precision strikes in Cuba just ahead of the new year."
+      },
+      {
+        "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+        "rewrite": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+        "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+        "source": "Fox News",
+        "published": "2026-12-31T17:25:10+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families."
+      },
+      {
+        "title": "Trump touts last year’s accomplishments in New Year’s Day message",
+        "rewrite": "Trump touts last year's accomplishments in New Year's Day message",
+        "url": "https://www.washingtonexaminer.com/news/4849867/trump-touts-last-years-accomplishments-in-new-years-day-message/",
+        "source": "Washington Examiner",
+        "published": "2027-01-02T10:35:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": true,
+        "summary": "President Donald Trump, in a New Year’s Day message, touted his administration’s accomplishments from last year, including actions on foreign, energy, and immigration policy. “Incomes are at an all-time high. Poverty is at an all-time low, and more people are working today than ever before,” the president said in a Truth Social post on Friday."
+      },
       {
         "title": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
         "rewrite": "Gavin Newsom torches California Supreme Court chief justice after death row reprieve bid goes down in flames",
@@ -82,7 +141,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Gavin Newsom’s push to spare 382 condemned inmates from execution was rejected by the California Supreme Court."
       },
       {
@@ -99,18 +158,6 @@
         "summary": "Sen. Ted Cruz and Rep. Tim Walberg filed an amicus brief asking the Supreme Court to hear challenges to a Maine rule that bars religious schools from public funding if they apply religious preferences in admissions. The First Circuit upheld Maine's law; Colorado and Maryland have similar rules."
       },
       {
-        "title": "Chief Justice Roberts warns of 'inappropriate political influence' over SCOTUS in year-end report",
-        "rewrite": "Chief Justice Roberts warns of 'inappropriate political influence' over SCOTUS in year-end report",
-        "url": "https://justthenews.com/government/courts-law/chief-justice-roberts-warns-inappropriate-political-influence-over-supreme",
-        "source": "Just the News",
-        "published": "2026-12-31T11:00:00+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "Roberts' annual report did not comment on the new Democratic majority in Congress but did warn that the Supreme Court’s independence could be threatened by the other branches."
-      },
-      {
         "title": "Schumer refuses to assign first Muslim Senator Abdul El-Sayed to Foreign Relations committee after he ran campaign with focus on Gaza",
         "rewrite": "Schumer refuses to assign first Muslim Senator Abdul El-Sayed to Foreign Relations committee after he ran...",
         "url": "https://thepostmillennial.com/news/schumer-refuses-to-assign-first-muslim-senator-el-sayed-foreign-relations-committee",
@@ -119,7 +166,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "Incoming Senate Majority Leader Chuck Schumer passed over Michigan Democratic senator-elect Abdul El-Sayed for a seat on the Senate Foreign Relations Committee and gave the spot to Senator John Fetterman. Schumer announced the Democratic assignments for the 120th Congress, which convenes on January 3."
       },
       {
@@ -155,7 +202,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "The president has spent much of the past year praising his secretary of state as well as the vice president, and sources say he has asked friends whether they like Vance or Rubio better as his successor."
       },
       {
@@ -195,18 +242,6 @@
         "summary": "President Donald Trump's administration has arrested and deported thousands of known or suspected terrorists over the last two years, keeping America safer as promised, Breitbart News exclusively learned."
       },
       {
-        "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
-        "rewrite": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
-        "url": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
-        "source": "Fox News",
-        "published": "2026-12-31T15:24:23+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "US",
-        "is_new": false,
-        "summary": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions."
-      },
-      {
         "title": "US citizen smuggled Revolutionary Guard associates across border: Prosecutors",
         "rewrite": "US citizen smuggled Revolutionary Guard associates across border: Prosecutors",
         "url": "https://www.washingtonexaminer.com/news/crime/4849126/sharon-gohari-convicted-human-smuggler-aided-irgc-associates-prosecutors-say/",
@@ -239,7 +274,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "EPA Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations while keeping his EPA role. The move comes as Mike Waltz moves to White House press secretary."
       },
       {
@@ -251,7 +286,7 @@
         "slot": "column",
         "urgent": false,
         "section": "US",
-        "is_new": true,
+        "is_new": false,
         "summary": "President Trump signed the ROTOR Act, which mandates new collision-prevention technology. It comes nearly two years after a midair collision near Washington killed 67 people."
       },
       {
@@ -267,6 +302,18 @@
         "summary": "Democrat strategist James Carville is urging Democrats to make impeaching President Donald Trump their first order of business when they take over the House and Senate in days."
       },
       {
+        "title": "Truck explosion in New York City injures eight people",
+        "rewrite": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+        "source": "BBC News",
+        "published": "2027-01-02T04:52:19+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "US",
+        "is_new": false,
+        "summary": "Eight people were hurt when a truck exploded on East 10th Street in Manhattan's East Village shortly before noon local time on New Year's Day, up from at least three in early reports. Police and fire crews sent extra officers to the scene. No cause had been given in early reports."
+      },
+      {
         "title": "It's happening! Skyblivion finally has a release date",
         "rewrite": "It's happening! Skyblivion finally has a release date",
         "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
@@ -275,7 +322,7 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
+        "is_new": false,
         "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-2560-80.jpg"
       },
       {
@@ -287,7 +334,7 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Like A Dragon series creator apologizes for not being able to deliver Gang of Dragon"
       },
       {
@@ -323,7 +370,7 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Kingdom Come: Deliverance 2 director Daniel Vavra is building an open-world RPG on his own with AI",
@@ -334,22 +381,46 @@
         "slot": "column",
         "urgent": false,
         "section": "GAMING",
-        "is_new": true,
+        "is_new": false,
         "summary": "Kingdom Come: Deliverance 2 director Daniel Vavra is building an open-world RPG prototype on his own, using AI and Unreal Engine."
       }
     ],
     "center": [
       {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "rewrite": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "title": "Two Men Arrested After Sparking Panic in Strasbourg Churches by Yelling 'Allahu Akbar'",
+        "rewrite": "Two Men Arrested After Sparking Panic in Strasbourg Churches by Yelling 'Allahu Akbar'",
+        "url": "https://www.breitbart.com/europe/2027/01/01/france-two-men-arrested-for-yelling-allahu-akbar-in-strasbourg-churches/",
+        "source": "Breitbart",
+        "published": "2027-01-01T21:29:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "French police arrested two men on New Year's Eve after they both shouted \"allahu akbar\" inside two Catholic churches in Strasbourg, causing mass panic among worshippers in a city still bearing the scars of the 2018 terrorist attack."
+      },
+      {
+        "title": "Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort",
+        "rewrite": "Europe enacts ban on Russia's liquefied natural gas in major blow to Putin's war effort",
+        "url": "https://www.washingtonexaminer.com/news/world/4849642/europe-enacts-total-ban-russia-liquefied-natural-gas-major-blow-putin-war/",
+        "source": "Washington Examiner",
+        "published": "2027-01-02T02:13:34+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": true,
+        "summary": "The European Union’s ban on Russian liquefied natural gas went into effect on New Year’s Day, cutting off one of Russia’s largest energy markets as the war in Ukraine barrels toward its fifth year."
+      },
+      {
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "rewrite": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
         "source": "BBC News",
         "published": "2027-01-02T03:22:45+11:00",
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
-        "summary": "Medics and witnesses said Israeli attacks killed 18 Palestinians in Gaza. Seven members of one family, including two children and a woman, were killed by shelling on a home in Gaza City minutes after 2027 began. The Israeli military said it struck terrorists in Gaza City, Jabalia and Zawayda."
+        "is_new": false,
+        "summary": "Medics and witnesses said Israeli attacks killed 20 Palestinians in Gaza. Seven members of one family, including two children and a woman, were killed by shelling on a home in Gaza City minutes after 2027 began. The Israeli military said it struck terrorists in Gaza City, Jabalia and Zawayda."
       },
       {
         "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
@@ -360,20 +431,8 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ukraine's military said six civilians were killed and 15 wounded by Russian attacks since a 48-hour New Year ceasefire began. Each side has accused the other of thousands of violations, though no major air strikes were reported."
-      },
-      {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "rewrite": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-        "source": "BBC News",
-        "published": "2027-01-01T17:13:43+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "WORLD",
-        "is_new": true,
-        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
       },
       {
         "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -396,7 +455,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Mojtaba Khameini is the son of his predecessor, the late Supreme Leader Ali Khameini, who was killed in a U.S. airstrike."
       },
       {
@@ -408,7 +467,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "The staggering human cost of the Kremlin dictator's war machine was laid bare today as he was accused of breaching a New Year ceasefire more than 5,700 times."
       },
       {
@@ -420,7 +479,7 @@
         "slot": "column",
         "urgent": false,
         "section": "WORLD",
-        "is_new": true,
+        "is_new": false,
         "summary": "Vladimir Putin vowed victory in his New Year's Eve address as a U.S.-brokered 48-hour ceasefire took effect and 700 prisoners were exchanged."
       },
       {
@@ -460,6 +519,30 @@
         "summary": "Asked at Mar-a-Lago whether the US could finish the job in Cuba without boots on the ground, Trump said 'All options are open'. He was cagey on whether Havana had responded to the strikes and hinted more action on Iran was coming: 'You'll be hearing about it'."
       },
       {
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "rewrite": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+        "source": "BBC News",
+        "published": "2027-01-02T05:18:02+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "WORLD",
+        "is_new": false,
+        "summary": "Cuba says the drones at the Havana military site hit by US strikes were for defensive use only. Captain Lazaro Hernandez Gomez said the Granma complex had housed up to 30 aerial drones and 50 naval drones that could not 'in any way be offensive'. Trump has said the site was developing offensive weapons, which Cuban President Miguel Diaz-Canel called false."
+      },
+      {
+        "title": "Sewage discharge in flooded waterways stops oyster harvesting",
+        "rewrite": "Sewage discharge in flooded waterways stops oyster harvesting",
+        "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+        "source": "ABC News Australia",
+        "published": "2027-01-02T07:03:31+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "AUSTRALIA",
+        "is_new": true,
+        "summary": "Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears."
+      },
+      {
         "title": "Exclusive: One Nation philosopher to contest NSW Upper House",
         "rewrite": "One Nation philosopher to contest NSW Upper House",
         "url": "https://www.spectator.com.au/2027/01/exclusive-one-nation-philosopher-to-contest-nsw-upper-house/",
@@ -485,19 +568,6 @@
         "summary": "Anthony Albanese has shared a New Year's Eve message, urging Australians to face 2027 together amid growing anxieties about cyber attacks, AI going rogue and ongoing global conflicts."
       },
       {
-        "title": "Cubans in Australia experiencing anger and hope over US strikes",
-        "rewrite": "Cubans in Australia experiencing anger and hope over US strikes",
-        "url": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T07:29:48+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Cubans living in Australia are split over the US strikes on Havana: some have condemned them, while others want Donald Trump to escalate further.",
-        "image": "https://live-production.wcms.abc-cdn.net.au/d3f3d7086105d2384b68d2f68554c830?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485&imformat=generic"
-      },
-      {
         "title": "Man arrested after allegedly throwing tomahawk at Alice Springs police",
         "rewrite": "Man arrested after allegedly throwing tomahawk at Alice Springs police",
         "url": "https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834",
@@ -510,18 +580,6 @@
         "summary": "A 28-year-old man has been arrested in Alice Springs after allegedly throwing a tomahawk at police officers. NT Police said the incident began about 9:45pm on Wednesday, when public safety officers were patrolling a licensed premises."
       },
       {
-        "title": "'$450 for a box of groceries': Remote communities face cost-of-living stress",
-        "rewrite": "'$450 for a box of groceries': Remote communities face cost-of-living stress",
-        "url": "https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T08:07:08+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "AUSTRALIA",
-        "is_new": false,
-        "summary": "Residents of remote NT communities say they are struggling to afford food despite a federal grocery subsidy scheme. The scheme has made some items cheaper, but locals want it to cover more products with bigger discounts."
-      },
-      {
         "title": "Mental health presentations hit record highs, but complex needs unmet",
         "rewrite": "Mental health presentations hit record highs, but complex needs unmet",
         "url": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846",
@@ -530,7 +588,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Australians with anxiety and depression are receiving record levels of support, but a large gap remains for people with complex mental illness."
       },
       {
@@ -542,7 +600,7 @@
         "slot": "column",
         "urgent": false,
         "section": "AUSTRALIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "Tristan Archer, 37, was taken into custody in the Darkan area after a manhunt in Western Australia. Police said a random attack on a remote road left one woman dead and another seriously injured."
       },
       {
@@ -554,7 +612,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "summary": "The 38-year-old suffered catastrophic injuries when an illegal firework tore through her thigh."
       },
       {
@@ -566,7 +624,7 @@
         "slot": "column",
         "urgent": false,
         "section": "VICTORIA",
-        "is_new": true,
+        "is_new": false,
         "image": "https://static.ffx.io/images/$zoom_0.18414188836724046%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_84/t_crop_custom/q_86%2Cf_auto/c22026524c0fbb4ee5a9525abafcc3233135e9fd",
         "summary": "Melbourne has some of the best CBD restaurants in the world. Why are so many empty?"
       },
@@ -608,6 +666,31 @@
         "summary": "More than 18,000 annual myki passes were bought in November and December, up from 560 in the same period a year earlier, as Victorians tried to lock in half-price fares. Discounted fares end on January 2, 2027, and the state opposition wants public transport made permanently free."
       },
       {
+        "title": "Disney Kicks Off 2027 With ‘Star Wars: Ahsoka’ Trailer, Release Date Revealed",
+        "rewrite": "Disney Kicks Off 2027 With 'Star Wars: Ahsoka' Trailer, Release Date Revealed",
+        "url": "https://dailycaller.com/2027/01/01/disney-trailer-star-wars-ahsoka-disney-lucasfilm",
+        "source": "Daily Caller",
+        "published": "2027-01-02T07:40:42+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2027/01/GettyImages-2290539112.jpg",
+        "summary": "Disney and Lucas Films kicked off 2027 by unleashing the full trailer for the second season of “Star Wars: Ahsoka,” giving fans a sneak peek."
+      },
+      {
+        "title": "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
+        "rewrite": "2026 U.S. Box Office Ends With $10.6B, +17% From '25 & Best Since 2019; Disney Led With $2.4B",
+        "url": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+        "source": "Deadline",
+        "published": "2027-01-02T06:50:06+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "ENTERTAINMENT",
+        "is_new": true,
+        "summary": "The U.S./Canada box office is wrapping up the year with $10.6 billion, +17%, per Rentrak this morning. As we told you all along, that’s the best year since 2019’s $11.4M, and possibly the eighth best annual gross the North American box office has ever seen."
+      },
+      {
         "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
         "rewrite": "'Small Town Trouble: Texas' Mysteriously Pulled From Bravo and Removed From Peacock",
         "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
@@ -616,7 +699,7 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
+        "is_new": false,
         "summary": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search."
       },
       {
@@ -665,20 +748,8 @@
         "slot": "column",
         "urgent": false,
         "section": "ENTERTAINMENT",
-        "is_new": true,
-        "summary": "The Marvel Cinematic Universe took close to $4.4 billion at the global box office in 2026, about 12% of a worldwide total estimated at more than $35 billion."
-      },
-      {
-        "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
-        "rewrite": "Critic Removes Negative 'Harry Potter' Review From Rotten Tomatoes After Being Slammed for Not Watching...",
-        "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
-        "source": "Variety",
-        "published": "2027-01-01T10:49:45+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "ENTERTAINMENT",
         "is_new": false,
-        "summary": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show."
+        "summary": "The Marvel Cinematic Universe took close to $4.4 billion at the global box office in 2026, about 12% of a worldwide total estimated at more than $35 billion."
       }
     ],
     "right": [
@@ -691,7 +762,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Ofgem's new price cap has taken effect, raising domestic energy costs by 26% for households on variable tariffs in England, Scotland and Wales. Higher wholesale gas prices, driven mainly by the Iran war, are behind the rise. One-off 100 pound payments to more than 20 million households are due to start on Monday."
       },
       {
@@ -703,7 +774,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "Home Office data show the number of migrants who arrived in the UK after crossing the English Channel in 2026 was the lowest annual total in six years."
       },
       {
@@ -727,7 +798,7 @@
         "slot": "column",
         "urgent": false,
         "section": "UK",
-        "is_new": true,
+        "is_new": false,
         "summary": "A teenager has been killed after a car carrying seven people crashed on New Year's Day. It is understood a Volkswagen Polo was involved in a “serious single-vehicle collision” in the early hours of January 1. Police then rushed to Banbury Road near Bishop’s Tachbrook at about 3.45am."
       },
       {
@@ -755,6 +826,31 @@
         "summary": "Vladimir Putin's close ally has issued a chilling warning to Europe and its leaders as the new year draws in. Dmitry Medvedev, a veteran Russian politician who served as Russian President for four years, vowed to \"burn [Europe] to the ground\" until \"only ashes remain\"."
       },
       {
+        "title": "Britain urgently evacuates staff from Iran as Donald Trump mulls renewed strikes on Islamic Republic",
+        "rewrite": "Britain urgently evacuates staff from Iran as Donald Trump mulls renewed strikes on Islamic Republic",
+        "url": "https://www.gbnews.com/news/world/iran-british-embassy-evacuated-us-strikes-donald-trump",
+        "source": "GB News",
+        "published": "2027-01-02T04:49:11+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "UK",
+        "is_new": false,
+        "image": "https://www.gbnews.com/media-library/tehran-donald-trump.png?id=69060712&width=1200&height=600&coordinates=0%2C49%2C0%2C71",
+        "summary": "Britain has temporarily withdrawn its embassy staff from Iran because of a deteriorating security situation in Tehran, the Foreign Office said. The embassy is operating remotely, and the UK still advises against all travel to Iran. The withdrawal comes as President Trump considers fresh strikes; a day earlier he said nothing was imminent but that Iran was 'misbehaving'."
+      },
+      {
+        "title": "Mega tiny homes developer files for bankruptcy with massive debt — as new CEO puts out positive message",
+        "rewrite": "Mega tiny homes developer files for bankruptcy with massive debt — as new CEO puts out positive message",
+        "url": "https://nypost.com/2027/01/01/us-news/san-diego-tiny-home-developer-files-for-bankruptcy-with-20m-debt/",
+        "source": "New York Post",
+        "published": "2027-01-02T09:19:30+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": true,
+        "summary": "Infill Innovation, formerly known as SDRE Homebuyers, filed for Chapter 11 bankruptcy on Dec. 23, but new CEO Brian Doyle has plans to reorganize."
+      },
+      {
         "title": "Bet365 boss gets £276m payout but profits fall",
         "rewrite": "Bet365 boss gets £276m payout but profits fall",
         "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
@@ -763,32 +859,8 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
-      },
-      {
-        "title": "Woolworths reveals $1 billion cost of cyber attack",
-        "rewrite": "Woolworths reveals $1 billion cost of cyber attack",
-        "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T12:39:03+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion."
-      },
-      {
-        "title": "Consumers urged to check credit scores after Equifax breach",
-        "rewrite": "Consumers urged to check credit scores after Equifax breach",
-        "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
-        "source": "ABC News Australia",
-        "published": "2026-12-31T09:12:35+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "BUSINESS",
-        "is_new": false,
-        "summary": "Equifax has confirmed an unauthorised third party accessed some credit files. Consumers are being urged to check their credit scores and stay alert for fraud attempts."
       },
       {
         "title": "Taxpayers set to lose millions through ore stockpile sale",
@@ -799,8 +871,32 @@
         "slot": "column",
         "urgent": false,
         "section": "BUSINESS",
-        "is_new": true,
+        "is_new": false,
         "summary": "The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used. Taxpayers are set to lose millions through the stockpile sale."
+      },
+      {
+        "title": "US raises tariffs on Canadian vehicles in trade war escalation",
+        "rewrite": "US raises tariffs on Canadian vehicles in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+        "source": "BBC News",
+        "published": "2027-01-01T15:10:27+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "BUSINESS",
+        "is_new": false,
+        "summary": "Trump signed a proclamation raising tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, effective in a week. Canada's PM Mark Carney called it 'entirely unjustified'; Trump said Canada had 'taken advantage' of the US but the two would 'probably make a deal'."
+      },
+      {
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "rewrite": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+        "source": "Cointelegraph",
+        "published": "2027-01-01T03:59:29+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "MARKETS",
+        "is_new": true,
+        "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
       },
       {
         "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
@@ -811,7 +907,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin ETFs recorded $7.3 billion in net outflows in 2026, marking their first calendar year of net withdrawals."
       },
       {
@@ -823,7 +919,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
       },
       {
@@ -835,7 +931,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
       },
       {
@@ -847,7 +943,7 @@
         "slot": "column",
         "urgent": false,
         "section": "MARKETS",
-        "is_new": true,
+        "is_new": false,
         "summary": "Relay halted services at the start of 2027 after a suspected exploit of about $11 million. The project said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
       },
       {
@@ -864,6 +960,18 @@
         "summary": "An ETF tracking oil tanker freight costs (BWET) was the year's top trade, per CNBC. Freight rates from the Persian Gulf to Asia topped $1 million a day in the fall as Iran escalated attacks on tankers transiting the Strait of Hormuz."
       },
       {
+        "title": "China looks to tighten government control over AI with new draft law",
+        "rewrite": "China looks to tighten government control over AI with new draft law",
+        "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+        "source": "Washington Examiner",
+        "published": "2027-01-02T04:33:43+11:00",
+        "slot": "column",
+        "urgent": false,
+        "section": "TECHNOLOGY",
+        "is_new": true,
+        "summary": "China released a draft law Friday that would promote the use of artificial intelligence while curbing its “extreme” risks."
+      },
+      {
         "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
         "rewrite": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
         "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/",
@@ -872,7 +980,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Frontier artificial intelligence developers operating in New York are now required to report critical safety incidents to a state agency within 72 hours and to publish transparency reports when they release new or substantially different models, Gov. Kathy Hochul said on Friday."
       },
       {
@@ -884,7 +992,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "The only court level looked at in the study that did not have AI usage was the Supreme Court."
       },
       {
@@ -896,7 +1004,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Mustafa Suleyman, Microsoft's head of AI, posted 15 predictions on X for where AI is headed over the next 12 months. He warns of surging cyberattacks, mass automation of white-collar work and a possible \"loss of control\" incident involving AI systems."
       },
       {
@@ -908,7 +1016,7 @@
         "slot": "column",
         "urgent": false,
         "section": "TECHNOLOGY",
-        "is_new": true,
+        "is_new": false,
         "summary": "Last year, hundreds of food stores on the continent descended into chaos after they were targeted by cyber attackers who shut down their refrigeration systems."
       },
       {
@@ -924,18 +1032,6 @@
         "summary": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers."
       },
       {
-        "title": "NSA names cryptographic algorithms at risk from AI advances",
-        "rewrite": "NSA names cryptographic algorithms at risk from AI advances",
-        "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-        "source": "Cointelegraph",
-        "published": "2026-12-31T10:26:58+11:00",
-        "slot": "column",
-        "urgent": false,
-        "section": "TECHNOLOGY",
-        "is_new": false,
-        "summary": "Five US agencies have identified cryptographic algorithms for urgent migration following recent AI-assisted discoveries, including pairing-based cryptography."
-      },
-      {
         "title": "Britain's AI data centre building boom stalls as developers struggle to get connected to grid",
         "rewrite": "Britain's AI data centre building boom stalls as developers struggle to get connected to grid",
         "url": "https://www.dailymail.com/news/article-16403611/britain-ai-data-centre-blitz-stalls-grid.html?ns_campaign=1490",
@@ -949,17 +1045,17 @@
       }
     ]
   },
-  "image_url": "https://www.gbnews.com/media-library/tehran-donald-trump.png?id=69060712&width=1200&height=600&coordinates=0%2C49%2C0%2C71",
-  "image_source_url": "https://www.gbnews.com/news/world/iran-british-embassy-evacuated-us-strikes-donald-trump",
+  "image_url": "https://media.breitbart.com/media/2027/01/People-Walk-Past-Supreme-Leader-Iran-Portrait-640x335.jpeg",
+  "image_source_url": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/",
   "counts": {
-    "total": 77,
+    "total": 85,
     "featured": 4,
     "columns": {
-      "left": 22,
-      "center": 28,
-      "right": 22
+      "left": 26,
+      "center": 30,
+      "right": 24
     },
-    "feeds_ok": 47,
-    "feeds_failed": 9
+    "feeds_ok": 49,
+    "feeds_failed": 7
   }
 }
